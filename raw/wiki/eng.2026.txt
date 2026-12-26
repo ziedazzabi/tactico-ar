@@ -1,4 +1,4 @@
-<!--2026-12-23T22:51:39Z-->
+<!--2026-12-26T17:36:28Z-->
 {{Short description|Football season in England}}
 {{other uses}}
 {{Use British English|date=May 2026}}
@@ -15,8 +15,8 @@
 | continental_cup2_qualifiers = 
 | continental_cup3 = [[2027–28 UEFA Conference League|Conference League]]
 | continental_cup3_qualifiers = 
-| matches = 160
-| goals = 453
+| matches = 161
+| goals = 455
 | best_player = 
 | top_goalscorer = [[Erling Haaland]]<br/>(15 goals)
 | top_goalscorer_section = Top scorers
@@ -25,7 +25,7 @@
 | biggest_away_win = [[Coventry City F.C.|Coventry City]] 0–6<br/>[[Aston Villa F.C.|Aston Villa]]<br/>(13 December 2026)
 | highest_scoring = [[Manchester City F.C.|Manchester City]] 5–3<br/>[[Sunderland A.F.C.|Sunderland]]<br/>(20 September 2026) [[Manchester United F.C.|Manchester United]] 4–4<br/>Aston Villa<br/>(8 November 2026)
 | longest_winning_run = 7 games<br/>Manchester City
-| longest_unbeaten_run = 12 games<br/>Aston Villa
+| longest_unbeaten_run = 13 games<br/>Aston Villa
 | longest_winless_run = 11 games<br/>Manchester United
 | longest_losing_run = 7 games<br/>Crystal Palace
 | highest_attendance = 74,161<br/>Manchester United 0–1 Manchester City<br/>(13 September 2026)
@@ -455,7 +455,8 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | data-sort-value="O'Neil, Gary" |{{#invoke:flag|icon|ENG}} Gary O'Neil<ref>{{cite news |date=20 December 2026 |title=Club statement: Gary O'Neil |url=https://www.itfc.co.uk/news/2026/december/20/ipswich-town-club-statement/ |publisher=Ipswich Town F.C.}}</ref>
 |20 December 2026
 |19th
-|
+|data-sort-value="Aluko, Sone" |{{#invoke:flag|icon|NGA}} [[Sone Aluko]] (caretaker)
+|20 December 2026
 |}
 
 ==League table==
@@ -518,7 +519,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |note_res_ELLS=The winners of the [[2026–27 FA Cup]] and the 5th-placed team both qualify for the Europa League. If the FA Cup winners finish in the top five, the 6th-placed team will qualify. If England are one of the two associations with the highest UEFA coefficient points, 5th place will qualify for the [[UEFA Champions League|Champions League]] and the other qualifying spots will move down one position.
 
 <!--Update match results here; these automatically generate the standings table. Don't forget to update the date (update parameter).-->
-|update=21 December 2026
+|update=26 December 2026
 
 |match_ARS_AVL=
 |match_ARS_BOU=4–1
@@ -551,7 +552,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_AVL_FUL=1–1
 |match_AVL_HUL=
 |match_AVL_IPS=
-|match_AVL_LEE=
+|match_AVL_LEE=2–0
 |match_AVL_LIV=
 |match_AVL_MCI=2–1
 |match_AVL_MUN=
@@ -697,14 +698,14 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_EVE_MUN=2–2
 |match_EVE_NEW=
 |match_EVE_NFO=
-|match_EVE_SUN=
+|match_EVE_SUN=0–2
 |match_EVE_TOT=
 
 |match_FUL_ARS=
 |match_FUL_AVL=
 |match_FUL_BOU=1–2
 |match_FUL_BRE=[[West London derby|0–2]]
-|match_FUL_BHA=
+|match_FUL_BHA=0–4
 |match_FUL_CHE=[[West London derby|2–3]]
 |match_FUL_COV=
 |match_FUL_CRY=2–3
@@ -743,7 +744,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_IPS_ARS=
 |match_IPS_AVL=2–2
 |match_IPS_BOU=1–2
-|match_IPS_BRE=
+|match_IPS_BRE=0–0
 |match_IPS_BHA=
 |match_IPS_CHE=
 |match_IPS_COV=
@@ -902,7 +903,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 
 |match_TOT_ARS=[[North London derby|1–1]]
 |match_TOT_AVL=2–3
-|match_TOT_BOU=
+|match_TOT_BOU=1–0
 |match_TOT_BRE=
 |match_TOT_BHA=
 |match_TOT_CHE=[[Chelsea F.C.–Tottenham Hotspur F.C. rivalry|a]]
@@ -938,15 +939,13 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | align="left" | Manchester City
 | 15
 |-
-| 2
+| rowspan="2" | 2
 | align="left" | {{#invoke:flag|icon|ENG}} [[Dominic Calvert-Lewin]]
 | align="left" | Leeds United
-| 10
+| rowspan="2" | 10
 |-
-| 3
 | align="left" | {{#invoke:flag|icon|SEN}} [[Nicolas Jackson]]
 | align="left" rowspan="2" | Aston Villa
-| 9
 |-
 | rowspan="2" | 4
 | align="left" | {{#invoke:flag|icon|BRA}} [[Alysson (footballer, born 2006)|Alysson]] 
@@ -1032,10 +1031,10 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | align="left" | {{#invoke:flag|icon|ENG}} [[James Trafford]]
 | align="left" | Leeds United
 |-
-| rowspan="4" | 4
+| rowspan="5" | 4
 | align="left" | {{#invoke:flag|icon|BRA}} [[Alisson Becker|Alisson]]
 | align="left" | Liverpool
-| rowspan="4" | 6
+| rowspan="5" | 6
 |-
 | align="left" | {{#invoke:flag|icon|IRL}} [[Caoimhín Kelleher]]
 | align="left" | Brentford
@@ -1046,16 +1045,16 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | align="left" | {{#invoke:flag|icon|GRE}} [[Konstantinos Tzolakis]]
 | align="left" | Hull City
 |-
-| rowspan="3" | 8
+| align="left" |{{#invoke:flag|icon|JPN}} [[Zion Suzuki]]
+| align="left" |Aston Villa
+|-
+| rowspan="2" | 9
 | align="left" | {{#invoke:flag|icon|SRB}} [[Đorđe Petrović (footballer)|Đorđe Petrović]]
 | align="left" | Bournemouth
-| rowspan="3" | 5
+| rowspan="2" | 5
 |-
 | align="left" | {{#invoke:flag|icon|NED}} [[Robin Roefs]]
 | align="left" | Sunderland
-|-
-| align="left" | {{#invoke:flag|icon|JPN}} [[Zion Suzuki]]
-| align="left" | Aston Villa
 |}
 
 ===Discipline===

@@ -1,4 +1,4 @@
-<!--2026-12-25T15:39:46Z-->
+<!--2026-12-26T15:33:36Z-->
 {{Infobox football league season
 |name                        = [[Tunisian Ligue Professionnelle 1]]
 |season                      = 2026–27
@@ -14,14 +14,14 @@
 |biggest_away_win            = {{nowrap|[[CS Hammam-Lif]] 0–3 [[ES Métlaoui]]<br>(20 November 2026)<br>[[ES Métlaoui]] 0–3 [[US Ben Guerdane]]<br>(28 November 2026)}}
 |highest_scoring             = {{nowrap|[[US Monastir (football)|US Monastir]] 3–3 [[US Ben Guerdane]]<br>(12 September 2026)}}
 |longest_winning_run         = [[Stade Tunisien]] (4 matches)
-|longest_unbeaten_run        = [[Espérance Sportive de Tunis|Espérance de Tunis]] (9 matches)
+|longest_unbeaten_run        = [[Espérance Sportive de Tunis|Espérance de Tunis]] (10 matches)
 |longest_winless_run         = [[ES Hammam Sousse]]<br>[[Olympique Béja]]<br>(11 matches each)
 |longest_losing_run          = [[ES Hammam Sousse]] (6 matches)
-|matches                     = 89
+|matches                     = 91
 |goals                       = 173
 |prev_season                 = [[2025–26 Tunisian Ligue Professionnelle 1|2025–26]]
 |next_season                 = ''2027–28''
-|updated                     = 25 December 2026
+|updated                     = 26 December 2026
 }}
 The '''2026–27 [[Tunisian Ligue Professionnelle 1]]''' (''Tunisian Professional League'') season is the 72nd season of top-tier football in [[Tunisia]].
 
@@ -150,7 +150,7 @@ The '''2026–27 [[Tunisian Ligue Professionnelle 1]]''' (''Tunisian Professiona
 ==Competition==
 ===Table===
 <onlyinclude>{{#invoke:Sports table|main|style=WDL
-|update=25 December 2026
+|update=26 December 2026
 |source=Flashscore<ref>{{Cite web |title=TUNISIA: Ligue Professionnelle 1 |url=https://www.flashscore.com/standings/6RacM8Ea/G4Jhegue/ |access-date=2026-10-10 |website=www.flashscore.com |language=en}}</ref>
 
 <!--Update team positions here-->
@@ -158,21 +158,21 @@ The '''2026–27 [[Tunisian Ligue Professionnelle 1]]''' (''Tunisian Professiona
 
 <!--Head-to-head-->
 
-|win_ASM =1 |draw_ASM =5 |loss_ASM =4 |gf_ASM =8 |ga_ASM =9 |status_ASM = <!-- AS Marsa -->
+|win_ASM =1 |draw_ASM =6 |loss_ASM =4 |gf_ASM =8 |ga_ASM =9 |status_ASM = <!-- AS Marsa -->
 |win_CA  =6 |draw_CA  =3 |loss_CA  =2 |gf_CA  =12|ga_CA  =7 |status_CA  = <!-- Club Africain -->
 |win_CAB =5 |draw_CAB =4 |loss_CAB =3 |gf_CAB =12|ga_CAB =10|status_CAB = <!-- CA Bizertin -->
 |win_CSHL=3 |draw_CSHL=2 |loss_CSHL=6 |gf_CSHL=7 |ga_CSHL=12|status_CSHL= <!-- CS Hammam-Lif -->
 |win_CSS =6 |draw_CSS =4 |loss_CSS =1 |gf_CSS =14|ga_CSS =8 |status_CSS = <!-- CS Sfaxien -->
-|win_ESHS=0 |draw_ESHS=2 |loss_ESHS=9 |gf_ESHS=3 |ga_ESHS=16|status_ESHS= <!-- ES Hammam Sousse -->
+|win_ESHS=0 |draw_ESHS=3 |loss_ESHS=9 |gf_ESHS=3 |ga_ESHS=16|status_ESHS= <!-- ES Hammam Sousse -->
 |win_ESM =3 |draw_ESM =1 |loss_ESM =7 |gf_ESM =9 |ga_ESM =15|status_ESM = <!-- ES Métlaoui -->
 |win_ESS =3 |draw_ESS =4 |loss_ESS =3 |gf_ESS =11|ga_ESS =12|status_ESS = <!-- Étoile du Sahel -->
-|win_EST =7 |draw_EST =3 |loss_EST =1 |gf_EST =16|ga_EST =8 |status_EST = <!-- Espérance de Tunis -->
+|win_EST =7 |draw_EST =4 |loss_EST =1 |gf_EST =16|ga_EST =8 |status_EST = <!-- Espérance de Tunis -->
 |win_ESZ =3 |draw_ESZ =1 |loss_ESZ =7 |gf_ESZ =9 |ga_ESZ =14|status_ESZ = <!-- ES Zarzis -->
 |win_JSO =3 |draw_JSO =4 |loss_JSO =5 |gf_JSO =9 |ga_JSO =13|status_JSO = <!-- JS El Omrane -->
 |win_OB  =0 |draw_OB  =5 |loss_OB  =6 |gf_OB  =10|ga_OB  =17|status_OB  = <!-- Olympique Béja -->
 |win_PSS =3 |draw_PSS =6 |loss_PSS =3 |gf_PSS =6 |ga_PSS =5 |status_PSS = <!-- PS Sakiet Eddaïer -->
 |win_ST  =7 |draw_ST  =3 |loss_ST  =2 |gf_ST  =15|ga_ST  =9 |status_ST  = <!-- Stade Tunisien -->
-|win_USBG=7 |draw_USBG=3 |loss_USBG=1 |gf_USBG=17|ga_USBG=8 |status_USBG= <!-- US Ben Guerdane -->
+|win_USBG=7 |draw_USBG=4 |loss_USBG=1 |gf_USBG=17|ga_USBG=8 |status_USBG= <!-- US Ben Guerdane -->
 |win_USM =5 |draw_USM =4 |loss_USM =2 |gf_USM =15|ga_USM =10|status_USM = <!-- US Monastir -->
 
 <!--Update team qualifications here (defined below)-->
@@ -213,7 +213,7 @@ The '''2026–27 [[Tunisian Ligue Professionnelle 1]]''' (''Tunisian Professiona
 ===Results===
 {{#invoke:sports results|main
 |matches_style=FBR|solid_cell=grey
-|update=25 December 2026 |a_note=yes
+|update=26 December 2026 |a_note=yes
 |source=Tunisian Football Federation
 |team1=ASM |team2=CA |team3=CAB |team4=CSHL |team5=CSS |team6=ESHS |team7=ESM |team8=ESS |team9=EST |team10=ESZ |team11=JSO |team12=OB |team13=PSS |team14=ST |team15=USBG |team16=USM
 
@@ -303,7 +303,7 @@ The '''2026–27 [[Tunisian Ligue Professionnelle 1]]''' (''Tunisian Professiona
 | match_CSS_USM  =
 
 | name_ESHS = [[ES Hammam Sousse]]
-| match_ESHS_ASM =
+| match_ESHS_ASM = 0–0
 | match_ESHS_CA  =
 | match_ESHS_CAB =
 | match_ESHS_CSHL=
@@ -464,7 +464,7 @@ The '''2026–27 [[Tunisian Ligue Professionnelle 1]]''' (''Tunisian Professiona
 | match_USBG_ESHS=
 | match_USBG_ESM =
 | match_USBG_ESS =
-| match_USBG_EST =
+| match_USBG_EST = 0–0
 | match_USBG_ESZ =
 | match_USBG_JSO =
 | match_USBG_OB  =
@@ -494,7 +494,7 @@ The '''2026–27 [[Tunisian Ligue Professionnelle 1]]''' (''Tunisian Professiona
 {{#invoke:sports rbr table|table|legendpos=b
 |team1=ASM |team2=CA |team3=CAB |team4=CSHL |team5=CSS |team6=ESHS |team7=ESM |team8=ESS |team9=EST |team10=ESZ |team11=JSO |team12=OB |team13=PSS |team14=ST |team15=USBG |team16=USM
 |name_ASM = [[AS Marsa]]
-| pos_ASM = L/D/L/ /D/W/D/D/L/D/L/ / / / / / / / / / / / / / / / / / /
+| pos_ASM = L/D/L/ /D/W/D/D/L/D/L/D/ / / / / / / / / / / / / / / / / /
 |name_CA  = [[Club Africain]]
 | pos_CA  = W/W/L/W/L/W/D/D/D/W/W/ / / / / / / / / / / / / / / / / / /
 |name_CAB = [[CA Bizertin]]
@@ -504,13 +504,13 @@ The '''2026–27 [[Tunisian Ligue Professionnelle 1]]''' (''Tunisian Professiona
 |name_CSS = [[CS Sfaxien]]
 | pos_CSS = D/W/D/W/L/D/D/W/W/W/W/ / / / / / / / / / / / / / / / / / /
 |name_ESHS= [[ES Hammam Sousse]]
-| pos_ESHS= D/L/L/L/L/L/L/D/L/L/L/ / / / / / / / / / / / / / / / / / /
+| pos_ESHS= D/L/L/L/L/L/L/D/L/L/L/D/ / / / / / / / / / / / / / / / / /
 |name_ESM = [[ES Métlaoui]]
 | pos_ESM = L/L/W/L/L/L/W/W/L/D/L/ / / / / / / / / / / / / / / / / / /
 |name_ESS = [[Étoile Sportive du Sahel|Étoile du Sahel]]
 | pos_ESS = L/W/D/ /L/W/D/L/D/W/D/ / / / / / / / / / / / / / / / / / /
 |name_EST = [[Espérance Sportive de Tunis|Espérance de Tunis]]
-| pos_EST = W/L/W/W/W/D/W/D/W/D/W/ / / / / / / / / / / / / / / / / / /
+| pos_EST = W/L/W/W/W/D/W/D/W/D/W/D/ / / / / / / / / / / / / / / / / /
 |name_ESZ = [[ES Zarzis]]
 | pos_ESZ = W/L/L/L/W/L/L/W/L/D/L/ / / / / / / / / / / / / / / / / / /
 |name_JSO = [[JS El Omrane]]
@@ -522,14 +522,14 @@ The '''2026–27 [[Tunisian Ligue Professionnelle 1]]''' (''Tunisian Professiona
 |name_ST  = [[Stade Tunisien]]
 | pos_ST  = D/L/W/W/W/W/L/W/W/D/D/W/ / / / / / / / / / / / / / / / / /
 |name_USBG= [[US Ben Guerdane]]
-| pos_USBG= W/W/D/D/W/W/W/L/W/D/W/ / / / / / / / / / / / / / / / / / /
+| pos_USBG= W/W/D/D/W/W/W/L/W/D/W/D/ / / / / / / / / / / / / / / / / /
 |name_USM = [[US Monastir (football)|US Monastir]]
 | pos_USM = D/W/W/D/D/W/L/W/W/D/L/ / / / / / / / / / / / / / / / / / /
 <!-- -->
 |color_W=blue2  |text_W=Win
 |color_D=yellow2|text_D=Draw
 |color_L=red2   |text_L=Lose
-|update=25 December 2026
+|update=26 December 2026
 |source=Tunisian Football Federation
 }}
 
@@ -580,7 +580,7 @@ The '''2026–27 [[Tunisian Ligue Professionnelle 1]]''' (''Tunisian Professiona
 }}
 
 ===Goals scored per round===
-''{{As of|2026|12|25}}''
+''{{As of|2026|12|26}}''
 <timeline>
 Colors=
   id:lightgrey value:gray(0.9)         legend:Other_total
@@ -702,7 +702,7 @@ PlotData=
 
 ==Season statistics==
 ===Top goalscorers===
-''{{As of|2026|12|25}}''
+''{{As of|2026|12|26}}''
 {| class="wikitable" style="font-size: 95%;"
 |- bgcolor="#CCCCCC" align="center"
 !scope="col"|Rank
