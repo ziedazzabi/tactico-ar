@@ -23,4 +23,11 @@ export function boxes(t0){const t=clean(t0),out=[];const heads=[...t.matchAll(/^
   const date=dm?`${dm[1]}-${pad(dm[2])}-${pad(dm[3])}`:d2?`${d2[3]}-${pad(M.indexOf(d2[2])+1)}-${pad(d2[1])}`:'';
   const s=sc2(p.score),pen=sc2(p.penaltyscore);out.push({path:path.filter(Boolean),date,h:link(p.team1),a:link(p.team2),hc:nat(p.team1),ac:nat(p.team2),s,aet:!!(p.aet&&/yes|y|1/i.test(p.aet))||/a\.e\.t|aet/i.test(p.score||''),pen,stadium:link(p.stadium)?.d||'',raw:[p.team1,p.score,p.team2]})}
  return out}
+// شجرة الأدوار الإقصائية: مواجهات كل دور بترتيبها في الشجرة
+export function bracket(t){const m=t.match(/^=+\s*Bracket\s*=+\s*$/m);if(!m)return{};let sec=t.slice(m.index+m[0].length);const e=sec.search(/^==[^=]/m);if(e>0)sec=sec.slice(0,e);const o={};
+ const key=s=>/play-?offs/i.test(s)?'PO':/round of 16/i.test(s)?'R16':/quarter/i.test(s)?'QF':/semi/i.test(s)?'SF':/final/i.test(s)?'F':null;
+ const b=blocks(sec,/Bracket|RoundN|#invoke:\s*RoundN/i)[0];if(!b)return{};const hd={};for(const x of b.body.matchAll(/\|\s*RD(\d)\s*=\s*([^\n]*)/g))hd[x[1]]=key((x[2].match(/\|([^\]|]*)\]\]/)||[0,x[2]])[1]);
+ const p=params(b.body.replace(/<!--[\s\S]*?-->/g,''));if(Object.keys(p).some(k=>/^RD\d-team\d+$/.test(k))){for(const r in hd){if(!hd[r])continue;const l=[];for(let i=1;p[`RD${r}-team${i}`]!==undefined||p[`RD${r}-team0${i}`]!==undefined;i+=2){const g=j=>link(p[`RD${r}-team${j}`]??p[`RD${r}-team0${j}`]);l.push([g(i)?.t,g(i+1)?.t])}if(l.length)o[hd[r]]=l}return o}
+ let cur=null;for(const ln of b.body.split('\n')){const c=ln.match(/^\s*<!--\s*(.*?)\s*-->/);if(c){const k=key(c[1]);if(k)cur=k}const w=ln.replace(/<!--[\s\S]*?-->/g,'').replace(/'''?/g,'');if(!cur||!/^\s*\|/.test(w)||/^\s*\|\s*RD\d/.test(w))continue;const parts=[...w.matchAll(/\{\{fb[a-z-]*icon\|?([A-Z]*)[^}]*\}\}\s*(\[\[[^\]]*\]\])?|(\[\[[^\]]*\]\])\s*\{\{fbaicon/g)].map(x=>link(x[2]||x[3]||'')?.t);if(parts.length>=2)(o[cur]??=[]).push([parts[0],parts[1]])}
+ return o}
 export {clean};

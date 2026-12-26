@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import {SEASON,pages,OPENFOOTBALL,LEAGUES} from './sources.mjs';
-import {load,matrix,boxes,table,clean} from './wiki.mjs';
+import {load,matrix,boxes,table,clean,bracket} from './wiki.mjs';
 fs.mkdirSync('raw/wiki',{recursive:true});fs.mkdirSync('raw/fix',{recursive:true});
 const UA={'user-agent':'tactico-ar/1.0 (https://github.com/ziedazzabi/tactico-ar)'},log=[],sleep=ms=>new Promise(r=>setTimeout(r,ms));
 export async function get(u,text){for(let i=0;i<4;i++){try{const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(40000)});if(r.ok)return text?await r.text():await r.json();throw new Error('HTTP '+r.status)}catch(e){if(i===3)throw e;await sleep(2500*(i+1))}}}
@@ -15,7 +15,7 @@ await run('wiki',async()=>{const old=k=>{const y=+(k.split('.')[1]||9999);return
   await sleep(400)}});
 // الاسم الموحد للنادي واسمه العربي من روابط اللغات في ويكيبيديا
 await run('names',async()=>{const F='raw/names.json',N=fs.existsSync(F)?JSON.parse(fs.readFileSync(F)):{},need=new Set();
- for(const k of Object.keys(pages())){const t=load(k);if(!t)continue;const c=clean(t);if(LEAGUES[k.split(/[._]/)[0]]){for(const m of matrix(c))for(const x of Object.values(m.nm))need.add(x.t);for(const T of table(c))for(const x of T.teams)if(x.t)need.add(x.t)}else for(const b of boxes(t))for(const x of[b.h,b.a])if(x)need.add(x.t)}
+ for(const k of Object.keys(pages())){const t=load(k);if(!t)continue;const c=clean(t);if(LEAGUES[k.split(/[._]/)[0]]){for(const m of matrix(c))for(const x of Object.values(m.nm))need.add(x.t);for(const T of table(c))for(const x of T.teams)if(x.t)need.add(x.t)}else {for(const b of boxes(t))for(const x of[b.h,b.a])if(x)need.add(x.t);for(const l of Object.values(bracket(t)))for(const x of l.flat())if(x)need.add(x)}}
  const L=[...need].filter(t=>!N[t]);for(let i=0;i<L.length;i+=40){const part=L.slice(i,i+40);let cont={};const red={},ar={};do{const j=await get('https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=langlinks&lllang=ar&lllimit=500&titles='+encodeURIComponent(part.join('|'))+Object.entries(cont).map(([a,b])=>`&${a}=${encodeURIComponent(b)}`).join(''));
    for(const r of[...(j.query.normalized||[]),...(j.query.redirects||[])])red[r.from]=r.to;for(const p of j.query.pages)if(p.langlinks)ar[p.title]=p.langlinks[0].title;cont=j.continue}while(cont);
   for(const t of part){let n=t;while(red[n])n=red[n];N[t]={t:n,ar:ar[n]||''}}await sleep(250)}

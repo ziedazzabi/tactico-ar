@@ -1,28 +1,60 @@
-name: تحديث البيانات
+name: تحديث التوقعات
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '23 3,9,15,21 * * *'
   push:
     branches: [main]
-    paths: ['pipeline/**', '.github/workflows/update.yml']
+    paths: ['pipeline/**', 'site/**', '.github/workflows/update.yml']
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency:
   group: update
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    outputs:
+      pages: ${{ steps.pages.outputs.on }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - run: node pipeline/fetch.mjs
-      - name: حفظ
+      - name: جلب النتائج
+        run: node pipeline/fetch.mjs
+        continue-on-error: true
+      - name: حساب التوقعات
+        run: node pipeline/build.mjs
+      - name: فحص الأرقام قبل النشر
+        run: node pipeline/test.mjs
+      - name: حفظ البيانات
         run: |
           git config user.name "tactico-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add raw
+          git add raw site/data
           git diff --cached --quiet || git commit -m "تحديث البيانات"
-          git pull --rebase origin main
+          git pull --rebase -X theirs origin main
           git push
+      # لا يُنشر الموقع إلا بعد أن يفعّل المالك GitHub Pages من الإعدادات
+      - id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: if gh api repos/${{ github.repository }}/pages >/dev/null 2>&1; then echo "on=true" >> "$GITHUB_OUTPUT"; else echo "on=false" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.pages.outputs.on == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+  deploy:
+    needs: update
+    if: needs.update.outputs.pages == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v5
