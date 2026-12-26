@@ -1,0 +1,460 @@
+<!--2026-12-24T22:55:44Z-->
+{{Short description|none}}
+<noinclude>{{main|2026–27 La Liga}}
+<!--'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.-->
+<onlyinclude>
+{{#invoke:Sports table|main|style=WDL
+|source=[https://www.laliga.com/en-GB/laliga-easports/standing LaLiga EA Sports]
+
+<!--Automatically generate standings-->
+|auto_generate_standings=y
+|ranking_criteria=pts, h2h_pts, h2h_gd, gd, gf
+|h2h_after_complete=yes
+
+<!--Team definitions (wikilinks in table)-->
+|name_ALA=[[Deportivo Alavés|Alavés]]
+|name_ATH=[[Athletic Bilbao]]
+|name_ATM=[[Atlético Madrid]]
+|name_BAR=[[FC Barcelona|Barcelona]]
+|name_CEL=[[RC Celta de Vigo|Celta Vigo]]
+|name_DEP=[[Deportivo de A Coruña|Deportivo A Coruña]]
+|name_ELC=[[Elche CF|Elche]]
+|name_ESP=[[RCD Espanyol|Espanyol]]
+|name_GET=[[Getafe CF|Getafe]]
+|name_LEV=[[Levante UD|Levante]]
+|name_MAL=[[Málaga CF|Málaga]] 
+|name_OSA=[[CA Osasuna|Osasuna]]
+|name_RAC=[[Racing de Santander|Racing Santander]]
+|name_RAY=[[Rayo Vallecano]]
+|name_BET=[[Real Betis]]
+|name_RMA=[[Real Madrid CF|Real Madrid]]
+|name_RSO=[[Real Sociedad]]
+|name_SEV=[[Sevilla FC|Sevilla]]
+|name_VAL=[[Valencia CF|Valencia]]
+|name_VIL=[[Villarreal CF|Villarreal]] 
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Goal difference; 5) Goals scored; 6) Fair-play points (if three or more teams tied); 7) Play-off at neutral site.<ref>{{cite book |url=https://rfef.es/sites/default/files/2025-11/20251112_Reglamento_de_Competiciones_2025.pdf |title=Reglamento de Competiciones |trans-title=Competition Regulations |chapter=Artículo 29: Sistema de puntos |trans-chapter=Article 29: Points system |publisher=[[Royal Spanish Football Federation]] |pages=29–30 |date=26 June 2025 |access-date=12 September 2026 |language=es}}</ref><br>(Note: Head-to-head record is used only after all the matches between the teams in question have been played)
+
+<!--Results settings-->
+|matches_style=FBR
+|a_note=yes
+
+<!--Default order of teams when tied-->
+|default_order=<!--DO NOT CHANGE, THIS DOESN'T DETERMINE THE ACTUAL RANKING-->ALA, ATH, ATM, BAR, CEL, DEP, ELC, ESP, GET, LEV, MAL, OSA, RAC, RAY, BET, RMA, RSO, SEV, VAL, VIL
+
+<!--Qualification definitions-->
+|result1=CLLS |result2=CLLS |result3=CLLS |result4=CLLS |result5=ELLS |result6=ECLPO |result18=REL |result19=REL |result20=REL
+|res_col_header=QR
+|col_CLLS=green1 |text_CLLS={{nowrap|[[2027–28 UEFA Champions League#League phase|Qualification for the UEFA Champions League league phase]]}}
+|col_ELLS=blue1 |text_ELLS={{nowrap|[[2027–28 UEFA Europa League#League phase|Qualification for the UEFA Europa League league phase]]}}
+|col_ECLPO=yellow1 |text_ECLPO={{nowrap|[[2027–28 UEFA Conference League#Play-off round|Qualification for the UEFA Conference League play-off round]]}}
+|col_REL=red1 |text_REL=Relegation to [[2027–28 Segunda División|Segunda División]]
+
+<!--Update team match results here. Don't forget to update the date (update parameter).-->
+|update=21 December 2026
+
+| match_ALA_ATH = [[Basque football derbies|a]]
+| match_ALA_ATM = 1–2
+| match_ALA_BAR =
+| match_ALA_CEL =
+| match_ALA_DEP = 3–1
+| match_ALA_ELC = 2–0
+| match_ALA_ESP = 2–2
+| match_ALA_GET = 3–0
+| match_ALA_LEV =
+| match_ALA_MAL = 1–1
+| match_ALA_OSA = 5–2
+| match_ALA_RAC =
+| match_ALA_RAY =
+| match_ALA_BET =
+| match_ALA_RMA =
+| match_ALA_RSO = [[Basque football derbies|a]]
+| match_ALA_SEV =
+| match_ALA_VAL = 0–1
+| match_ALA_VIL = 1–0
+
+| match_ATH_ALA = 0–0
+| match_ATH_ATM = 3–0
+| match_ATH_BAR = [[Athletic–Barcelona clásico|a]]
+| match_ATH_CEL =
+| match_ATH_DEP =
+| match_ATH_ELC = 1–1
+| match_ATH_ESP = 0–1
+| match_ATH_GET = 4–0
+| match_ATH_LEV =
+| match_ATH_MAL =
+| match_ATH_OSA = [[Basque football derbies|a]]
+| match_ATH_RAC =
+| match_ATH_RAY =
+| match_ATH_BET = 2–1
+| match_ATH_RMA = [[El Viejo Clásico|1–1]]
+| match_ATH_RSO = [[Basque derby|2–1]]
+| match_ATH_SEV = 1–3
+| match_ATH_VAL =
+| match_ATH_VIL =
+
+| match_ATM_ALA =
+| match_ATM_ATH =
+| match_ATM_BAR = [[El Otro Clásico|1–2]]
+| match_ATM_CEL =
+| match_ATM_DEP = 1–0
+| match_ATM_ELC =
+| match_ATM_ESP =
+| match_ATM_GET =
+| match_ATM_LEV =
+| match_ATM_MAL = 2–0
+| match_ATM_OSA = 4–0
+| match_ATM_RAC =
+| match_ATM_RAY =
+| match_ATM_BET = 5–6
+| match_ATM_RMA = [[Madrid derby|2–1]]
+| match_ATM_RSO =
+| match_ATM_SEV =
+| match_ATM_VAL = 2–2
+| match_ATM_VIL = 2–2
+
+| match_BAR_ALA = 6–1
+| match_BAR_ATH = 2–0
+| match_BAR_ATM = [[El Otro Clásico|2–1]]
+| match_BAR_CEL = 4–1
+| match_BAR_DEP =
+| match_BAR_ELC =
+| match_BAR_ESP = [[Derbi Barceloní|a]]
+| match_BAR_GET = 3–0
+| match_BAR_LEV =
+| match_BAR_MAL =
+| match_BAR_OSA =
+| match_BAR_RAC = 7–2
+| match_BAR_RAY = 5–2
+| match_BAR_BET =
+| match_BAR_RMA = [[El Clásico|1–2]]
+| match_BAR_RSO = 3-0
+| match_BAR_SEV =
+| match_BAR_VAL =
+| match_BAR_VIL = 3–2
+
+| match_CEL_ALA = 2–1
+| match_CEL_ATH = 0–2
+| match_CEL_ATM = 0–2
+| match_CEL_BAR =
+| match_CEL_DEP = [[Galician derby|a]]
+| match_CEL_ELC =
+| match_CEL_ESP =
+| match_CEL_GET =
+| match_CEL_LEV = 0–0
+| match_CEL_MAL = 1–1
+| match_CEL_OSA = 1–2
+| match_CEL_RAC = 5–0
+| match_CEL_RAY =
+| match_CEL_BET = 0–0
+| match_CEL_RMA =
+| match_CEL_RSO =
+| match_CEL_SEV =
+| match_CEL_VAL =
+| match_CEL_VIL = 1–2
+
+| match_DEP_ALA =
+| match_DEP_ATH = 1–1
+| match_DEP_ATM =
+| match_DEP_BAR = 1–5
+| match_DEP_CEL = [[Galician derby|a]]
+| match_DEP_ELC = 1–1
+| match_DEP_ESP = 
+| match_DEP_GET =
+| match_DEP_LEV = 1–1
+| match_DEP_MAL =
+| match_DEP_OSA = 2–1
+| match_DEP_RAC =
+| match_DEP_RAY =
+| match_DEP_BET = 1–1
+| match_DEP_RMA = 0–3
+| match_DEP_RSO =
+| match_DEP_SEV = 0–1
+| match_DEP_VAL = 3–1
+| match_DEP_VIL =
+
+| match_ELC_ALA =
+| match_ELC_ATH =
+| match_ELC_ATM = 2–3
+| match_ELC_BAR = 0–5
+| match_ELC_CEL = 0–0
+| match_ELC_DEP =
+| match_ELC_ESP =
+| match_ELC_GET =
+| match_ELC_LEV =
+| match_ELC_MAL =
+| match_ELC_OSA =
+| match_ELC_RAC =
+| match_ELC_RAY =
+| match_ELC_BET = 0–2
+| match_ELC_RMA = 2–3
+| match_ELC_RSO = 2–3
+| match_ELC_SEV = 0–0
+| match_ELC_VAL = 0–1
+| match_ELC_VIL =
+
+| match_ESP_ALA =
+| match_ESP_ATH =
+| match_ESP_ATM = 0–1
+| match_ESP_BAR = [[Derbi Barceloní|a]]
+| match_ESP_CEL = 1–1
+| match_ESP_DEP = 0–0
+| match_ESP_ELC = 1–3
+| match_ESP_GET = 0–0
+| match_ESP_LEV = 3–0
+| match_ESP_MAL =
+| match_ESP_OSA =
+| match_ESP_RAC =
+| match_ESP_RAY =
+| match_ESP_BET =
+| match_ESP_RMA = 1–2
+| match_ESP_RSO =
+| match_ESP_SEV = 1–1
+| match_ESP_VAL =
+| match_ESP_VIL =
+
+| match_GET_ALA =
+| match_GET_ATH =
+| match_GET_ATM = 0–3
+| match_GET_BAR =
+| match_GET_CEL = 1–1
+| match_GET_DEP = 1–1
+| match_GET_ELC =
+| match_GET_ESP =
+| match_GET_LEV = 1–0
+| match_GET_MAL = 1–0
+| match_GET_OSA =
+| match_GET_RAC = 1–0
+| match_GET_RAY = 1–1
+| match_GET_BET =
+| match_GET_RMA =
+| match_GET_RSO =
+| match_GET_SEV = 3–1
+| match_GET_VAL = 0–3
+| match_GET_VIL =
+
+| match_LEV_ALA = 3–3
+| match_LEV_ATH = 3–1
+| match_LEV_ATM = 0–2
+| match_LEV_BAR = 2–4
+| match_LEV_CEL =
+| match_LEV_DEP =
+| match_LEV_ELC = 1–1
+| match_LEV_ESP =
+| match_LEV_GET =
+| match_LEV_MAL =
+| match_LEV_OSA =
+| match_LEV_RAC = 1–3
+| match_LEV_RAY =
+| match_LEV_BET = 5–2
+| match_LEV_RMA =
+| match_LEV_RSO =
+| match_LEV_SEV = 3–3
+| match_LEV_VAL = [[Valencia derby|a]]
+| match_LEV_VIL =
+
+| match_MAL_ALA =
+| match_MAL_ATH = 3–4
+| match_MAL_ATM =
+| match_MAL_BAR = 0–6
+| match_MAL_CEL =
+| match_MAL_DEP = 1–1
+| match_MAL_ELC =
+| match_MAL_ESP = 1–1
+| match_MAL_GET =
+| match_MAL_LEV = 0–0
+| match_MAL_OSA =
+| match_MAL_RAC = 1–2
+| match_MAL_RAY =
+| match_MAL_BET =
+| match_MAL_RMA =
+| match_MAL_RSO = 2–5
+| match_MAL_SEV =
+| match_MAL_VAL =
+| match_MAL_VIL = 1–3
+
+| match_OSA_ALA = [[Basque football derbies|a]]
+| match_OSA_ATH = 1–1
+| match_OSA_ATM =
+| match_OSA_BAR =
+| match_OSA_CEL =
+| match_OSA_DEP =
+| match_OSA_ELC = 2–0
+| match_OSA_ESP = 0–2
+| match_OSA_GET = 1–0
+| match_OSA_LEV = 0–0
+| match_OSA_MAL = 1–0
+| match_OSA_RAC = 2–0
+| match_OSA_RAY = 1–1
+| match_OSA_BET =
+| match_OSA_RMA =
+| match_OSA_RSO = [[Basque football derbies|a]]
+| match_OSA_SEV =
+| match_OSA_VAL =
+| match_OSA_VIL = 1–3
+
+| match_RAC_ALA = 2–1
+| match_RAC_ATH =
+| match_RAC_ATM =
+| match_RAC_BAR =
+| match_RAC_CEL =
+| match_RAC_DEP = 1–2
+| match_RAC_ELC = 3–2
+| match_RAC_ESP = 2–1
+| match_RAC_GET =
+| match_RAC_LEV =
+| match_RAC_MAL =
+| match_RAC_OSA =
+| match_RAC_RAY =
+| match_RAC_BET =
+| match_RAC_RMA = 0–3
+| match_RAC_RSO = 3–2
+| match_RAC_SEV =
+| match_RAC_VAL = 2–2
+| match_RAC_VIL = 2–2
+
+| match_RAY_ALA = 1–1
+| match_RAY_ATH = 0–5
+| match_RAY_ATM =
+| match_RAY_BAR =
+| match_RAY_CEL = 3–0
+| match_RAY_DEP =
+| match_RAY_ELC = 0–3
+| match_RAY_ESP = 2–1
+| match_RAY_GET =
+| match_RAY_LEV = 2–1
+| match_RAY_MAL = 3–2
+| match_RAY_OSA =
+| match_RAY_RAC = 3–2
+| match_RAY_BET =
+| match_RAY_RMA =
+| match_RAY_RSO =
+| match_RAY_SEV =
+| match_RAY_VAL = 0–1
+| match_RAY_VIL =
+
+| match_BET_ALA =
+| match_BET_ATH =
+| match_BET_ATM =
+| match_BET_BAR = 2–5
+| match_BET_CEL =
+| match_BET_DEP =
+| match_BET_ELC =
+| match_BET_ESP =
+| match_BET_GET = 1–0
+| match_BET_LEV =
+| match_BET_MAL = 2–1
+| match_BET_OSA = 5–2
+| match_BET_RAC = 1–1
+| match_BET_RAY = 0–1
+| match_BET_RMA = 1–0
+| match_BET_RSO = 1–0
+| match_BET_SEV = [[Seville derby|a]]
+| match_BET_VAL =
+| match_BET_VIL =
+
+| match_RMA_ALA = 1–2
+| match_RMA_ATH = [[El Viejo Clásico|a]]
+| match_RMA_ATM = [[Madrid derby|a]]
+| match_RMA_BAR = [[El Clásico|a]]
+| match_RMA_CEL = 2–1
+| match_RMA_DEP =
+| match_RMA_ELC =
+| match_RMA_ESP =
+| match_RMA_GET =
+| match_RMA_LEV =
+| match_RMA_MAL = 4–0
+| match_RMA_OSA = 5–0
+| match_RMA_RAC =
+| match_RMA_RAY = 4–1
+| match_RMA_BET =
+| match_RMA_RSO = 4–1
+| match_RMA_SEV = 4–1
+| match_RMA_VAL =
+| match_RMA_VIL = 1–0
+
+| match_RSO_ALA = [[Basque football derbies|a]]
+| match_RSO_ATH = [[Basque derby|a]]
+| match_RSO_ATM = 0–3
+| match_RSO_BAR =
+| match_RSO_CEL = 0–0
+| match_RSO_DEP = 3–2
+| match_RSO_ELC =
+| match_RSO_ESP = 2–1
+| match_RSO_GET = 2–0
+| match_RSO_LEV = 2–1
+| match_RSO_MAL =
+| match_RSO_OSA = [[Basque football derbies|a]]
+| match_RSO_RAC =
+| match_RSO_RAY = 1–0
+| match_RSO_BET =
+| match_RSO_RMA = 0–4
+| match_RSO_SEV = 2–4
+| match_RSO_VAL =
+| match_RSO_VIL =
+
+| match_SEV_ALA = 0–0
+| match_SEV_ATH =
+| match_SEV_ATM = 1–3
+| match_SEV_BAR = 1–3
+| match_SEV_CEL =
+| match_SEV_DEP =
+| match_SEV_ELC =
+| match_SEV_ESP =
+| match_SEV_GET =
+| match_SEV_LEV =
+| match_SEV_MAL = 6–1
+| match_SEV_OSA = 2–0
+| match_SEV_RAC = 4–0
+| match_SEV_RAY = 2–1
+| match_SEV_BET = [[Seville derby|1–1]]
+| match_SEV_RMA =
+| match_SEV_RSO =
+| match_SEV_VAL = 1–0
+| match_SEV_VIL =
+
+| match_VAL_ALA =
+| match_VAL_ATH = 0–0
+| match_VAL_ATM =
+| match_VAL_BAR = 0–5
+| match_VAL_CEL = 0–0
+| match_VAL_DEP =
+| match_VAL_ELC =
+| match_VAL_ESP = 0–2
+| match_VAL_GET =
+| match_VAL_LEV = [[Valencia derby|a]]
+| match_VAL_MAL =
+| match_VAL_OSA = 1–1
+| match_VAL_RAC =
+| match_VAL_RAY =
+| match_VAL_BET = 0–1
+| match_VAL_RMA = 0–3
+| match_VAL_RSO = 2–3
+| match_VAL_SEV =
+| match_VAL_VIL = [[Derbi de la Comunitat|1–2]]
+
+| match_VIL_ALA =
+| match_VIL_ATH =
+| match_VIL_ATM =
+| match_VIL_BAR =
+| match_VIL_CEL =
+| match_VIL_DEP = 2–3
+| match_VIL_ELC = 0–0
+| match_VIL_ESP = 0–1
+| match_VIL_GET = 2–0
+| match_VIL_LEV = 3–1
+| match_VIL_MAL =
+| match_VIL_OSA =
+| match_VIL_RAC =
+| match_VIL_RAY = 2–0
+| match_VIL_BET = 1–2
+| match_VIL_RMA =
+| match_VIL_RSO = 3–1
+| match_VIL_SEV =
+| match_VIL_VAL = [[Derbi de la Comunitat|a]]
+}}</onlyinclude>
+<!--
+-->==References==
+{{reflist}}
