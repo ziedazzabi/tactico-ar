@@ -1,0 +1,67 @@
+<!--2026-12-22T11:04:48Z-->
+<noinclude>{{main|2026–27 Saudi Pro League}}</noinclude>
+<onlyinclude>{{#invoke:Sports table|main|style=WDL|param1_valid=y
+|class_rules=
+|source=[https://www.spl.com.sa/en/table?compSeason=867 Saudi Pro League]
+
+<!--Update team positions below (check tiebreakers)-->
+|team_order= HIL, NAS, QAD, AHL, ITT, SHA, NEO, KHO, ETT, DIR, KHA, FAY, FAI, HAZ, RDH, TAW, FAT, ABH
+
+<!--Update team results below (including date)-->
+|update=18 December 2026
+
+|win_ABH=0 |draw_ABH=5 |loss_ABH=11 |gf_ABH=9 |ga_ABH=24 |status_ABH=
+|win_AHL=11|draw_AHL=1 |loss_AHL=4 |gf_AHL=40 |ga_AHL=24 |status_AHL=
+|win_DIR=5 |draw_DIR=5 |loss_DIR=6 |gf_DIR=18 |ga_DIR=20 |status_DIR=
+|win_ETT=6 |draw_ETT=4 |loss_ETT=6 |gf_ETT=22 |ga_ETT=25 |status_ETT=
+|win_FAI=3 |draw_FAI=5 |loss_FAI=8 |gf_FAI=19 |ga_FAI=31 |status_FAI=
+|win_FAT=2 |draw_FAT=3 |loss_FAT=11|gf_FAT=14 |ga_FAT=32 |status_FAT=
+|win_FAY=3 |draw_FAY=6 |loss_FAY=7 |gf_FAY=22 |ga_FAY=28 |status_FAY=
+|win_HAZ=3 |draw_HAZ=4 |loss_HAZ=9 |gf_HAZ=22 |ga_HAZ=31 |status_HAZ=
+|win_HIL=14|draw_HIL=1 |loss_HIL=1 |gf_HIL=45 |ga_HIL=12 |status_HIL=
+|win_ITT=9 |draw_ITT=6 |loss_ITT=1 |gf_ITT=31 |ga_ITT=18 |status_ITT=
+|win_KHA=3 |draw_KHA=7 |loss_KHA=6 |gf_KHA=19 |ga_KHA=31 |status_KHA=
+|win_KHO=6 |draw_KHO=5 |loss_KHO=5 |gf_KHO=27 |ga_KHO=32 |status_KHO=
+|win_NAS=13|draw_NAS=1 |loss_NAS=2 |gf_NAS=37 |ga_NAS=17 |status_NAS=
+|win_QAD=12|draw_QAD=1 |loss_QAD=3 |gf_QAD=42 |ga_QAD=15 |status_QAD=
+|win_RDH=3 |draw_RDH=4 |loss_RDH=9 |gf_RDH=13 |ga_RDH=38 |status_RDH=
+|win_SHA=6 |draw_SHA=6 |loss_SHA=4 |gf_SHA=31 |ga_SHA=23 |status_SHA=
+|win_TAW=2 |draw_TAW=6 |loss_TAW=8 |gf_TAW=11 |ga_TAW=24 |status_TAW=
+|win_NEO=7 |draw_NEO=2 |loss_NEO=7 |gf_NEO=21 |ga_NEO=18 |status_NEO=
+
+<!--Team definitions-->
+
+|name_ABH=[[Abha Club|Abha]]
+|name_AHL=[[Al-Ahli Saudi FC|Al-Ahli]]
+|name_DIR=[[Diriyah Club|Al-Diriyah]]
+|name_ETT=[[Al-Ettifaq Club|Al-Ettifaq]]
+|name_FAI=[[Al Faisaly FC|Al-Faisaly]]
+|name_FAT=[[Al Fateh SC|Al-Fateh]]
+|name_FAY=[[Al-Fayha Club|Al-Fayha]]
+|name_HAZ=[[Al-Hazem FC|Al-Hazem]]
+|name_HIL=[[Al Hilal SFC|Al-Hilal]]
+|name_ITT=[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+|name_KHA=[[Al-Khaleej FC|Al-Khaleej]]
+|name_KHO=[[Al-Kholood Club|Al-Kholood]]
+|name_NAS=[[Al-Nassr FC|Al-Nassr]]
+|name_QAD=[[Al Qadsiah FC|Al-Qadsiah]]
+|name_RDH=[[Al-Riyadh SC|Al-Riyadh]]
+|name_SHA=[[Al Shabab Club|Al-Shabab]]
+|name_TAW=[[Al Taawoun FC|Al-Taawoun]]
+|name_NEO=[[Neom SC|Neom]]
+
+<!--Table settings and rules-->
+|show_limit=5
+
+<!--Qualification column definitions-->
+|res_col_header=Q
+
+|result1=AFC1 |result2=AFC1 |result3=AFC1 |result4=AFC2 |result5=AFC2 |result6=ACL2|result7=GCCL|result8=GCCL
+|result16=REL |result17=REL |result18=REL
+|col_AFC1=green1 |text_AFC1=[[AFC Champions League Elite]] League stage
+|col_AFC2=green2 |text_AFC2=[[AFC Champions League Elite]] Preliminary stage
+|col_ACL2=blue1 |text_ACL2=[[AFC Champions League Two]] Group stage
+|col_ACCC=yellow1 | text_ACCC=Qualification for the {{nowrap|[[2027 Arab Club Champions Cup|Arab Club Champions Cup group stage]]}}
+|col_GCCL=orange1 | text_GCCL=Qualification for the {{nowrap|[[2027–28 GFF Gulf Club Champions League|GFF Gulf Club Champions League group stage]]}}
+|col_REL=red1 |text_REL=Relegation to {{nowrap|[[2027–28 Saudi First Division|Saudi First Division]]}}
+}}</onlyinclude>

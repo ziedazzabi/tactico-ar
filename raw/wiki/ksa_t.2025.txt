@@ -1,0 +1,76 @@
+<!--2026-12-09T10:56:02Z-->
+<noinclude>{{main|2025–26 Saudi Pro League}}</noinclude>
+{{#invoke:Sports table|main|style=WDL
+|source=[https://spl.sa/en/table SPL]
+
+<!--Update team positions here-->
+|team_order = NSR, HIL, AHL, QAD, ITT, TWN, ETT, NEO, HAZ, FAY, FTH, KHJ, SHB, KHO, RIY, DAM, OKH, NAJ
+
+<!--Update team results here and then (if needed) positions above-->
+|update=complete
+|win_AHL=25 |draw_AHL=6 |loss_AHL=3 |gf_AHL=71 |ga_AHL=25 <!-- Al-Ahli -->
+|win_ETT=14 |draw_ETT=8 |loss_ETT=12 |gf_ETT=51 |ga_ETT=55 <!-- Al-Ettifaq -->
+|win_FTH=9 |draw_FTH=10 |loss_FTH=15 |gf_FTH=41 |ga_FTH=55 <!-- Al-Fateh -->
+|win_FAY=10 |draw_FAY=8 |loss_FAY=16 |gf_FAY=41 |ga_FAY=54 <!-- Al-Fayha -->
+|win_HAZ=11 |draw_HAZ=9 |loss_HAZ=14 |gf_HAZ=38 |ga_HAZ=57 <!-- Al-Hazem -->
+|win_HIL=25 |draw_HIL=9 |loss_HIL=0 |gf_HIL=85 |ga_HIL=27 <!-- Al-Hilal -->
+|win_ITT=16 |draw_ITT=7 |loss_ITT=11 |gf_ITT=55 |ga_ITT=48 <!-- Al-Ittihad -->
+|win_KHJ=10 |draw_KHJ=7 |loss_KHJ=17 |gf_KHJ=54 |ga_KHJ=62 <!-- Al-Khaleej -->
+|win_KHO=9 |draw_KHO=6 |loss_KHO=19 |gf_KHO=39 |ga_KHO=61 <!-- Al Kholood -->
+|win_NSR=28 |draw_NSR=2 |loss_NSR=4 |gf_NSR=91 |ga_NSR=28 <!-- Al-Nassr -->
+|win_OKH=5 |draw_OKH=5 |loss_OKH=24 |gf_OKH=27 |ga_OKH=70 <!-- Al-Okhdood -->
+|win_NAJ=3 |draw_NAJ=7 |loss_NAJ=24 |gf_NAJ=32 |ga_NAJ=76 <!-- Al-Najma -->
+|win_QAD=23 |draw_QAD=8 |loss_QAD=3 |gf_QAD=83 |ga_QAD=34 <!-- Al-Qadsiah -->
+|win_RIY=7 |draw_RIY=9 |loss_RIY=18 |gf_RIY=35 |ga_RIY=63 <!-- Al-Riyadh -->
+|win_SHB=8 |draw_SHB=11 |loss_SHB=15 |gf_SHB=44 |ga_SHB=57 <!-- Al-Shabab -->
+|win_TWN=15 |draw_TWN=8 |loss_TWN=11 |gf_TWN=59 |ga_TWN=46 <!-- Al-Taawoun -->
+|win_DAM=6 |draw_DAM=11 |loss_DAM=17 |gf_DAM=32 |ga_DAM=55 <!-- Damac -->
+|win_NEO=12 |draw_NEO=9 |loss_NEO=13 |gf_NEO=43 |ga_NEO=48 <!-- Neom -->
+
+<!--Update team qualifications here (defined below)-->
+|result1=ACLE |result2=ACLE |result3=ACLE |result4=ACLE |result5=ACLEPO |result6=ACL2 |result7=AGC |result8=AGC |result16=REL 
+|result17=REL |result18=REL
+
+<!--Team status-->
+|status_NSR=C
+|status_DAM=R
+|status_OKH=R
+|status_NAJ=R
+
+|note_res_ACLE=Al-Ahli also qualified as [[2025–26 AFC Champions League Elite]] winners.
+
+<!--Team definitions (wikilinks in table)-->
+|name_AHL=[[Al-Ahli Saudi FC|Al-Ahli]]
+|name_ETT=[[Al-Ettifaq Club|Al-Ettifaq]]
+|name_FTH=[[Al Fateh SC|Al-Fateh]]
+|name_FAY=[[Al-Fayha FC|Al-Fayha]]
+|name_HAZ=[[Al-Hazem FC|Al-Hazem]]
+|name_HIL=[[Al Hilal SFC|Al-Hilal]]
+|name_ITT=[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+|name_KHJ=[[Al-Khaleej FC|Al-Khaleej]]
+|name_KHO=[[Al-Kholood Club|Al-Kholood]]
+|name_NAJ=[[Al-Najma SC (Saudi Arabia)|Al-Najma]]
+|name_NSR=[[Al-Nassr FC|Al-Nassr]]
+|name_OKH=[[Al-Okhdood Club|Al-Okhdood]]
+|name_QAD=[[Al Qadsiah FC|Al-Qadsiah]]
+|name_RIY=[[Al-Riyadh SC|Al-Riyadh]]
+|name_SHB=[[Al Shabab Club|Al-Shabab]]
+|name_TWN=[[Al Taawoun FC|Al-Taawoun]]
+|name_DAM=[[Damac Club|Damac]]
+|name_NEO=[[Neom SC|Neom]]
+
+<!--Table settings and rules-->
+|show_limit={{{show_limit|5}}}
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Total goal difference; 5) Total goals scored; 6) Fair-play points<br>(Note: Head-to-head record is used only after all the matches between the teams in question have been played).<ref name="regulations">{{cite web|url=http://www.saff.com.sa/uploadcenter/saffFiles1566501148.pdf|title= اللائحة التنظيمية لكأس دوري الأمير محمد بن سلمان للمحترفين |trans-title=Regulations of Prince Mohammed bin Salman Professional League Cup|publisher=Saudi Arabian Football Federation|language=ar|format=PDF|access-date=19 August 2019}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_ACLE=green1 |text_ACLE=Qualification for {{season link|2026–27|AFC Champions League Elite}} league stage
+|col_ACLEPO=green2 |text_ACLEPO=Qualification for {{nowrap|{{season link|2026–27|AFC Champions League Elite}} preliminary stage}}
+|col_ACL2=blue1 |text_ACL2=Qualification for [[2026–27_AFC_Champions_League Two#Group stage|AFC Champions League Two group stage]]
+|note_res_ACL2    = Since the winners of the [[2025–26 King's Cup (Saudi Arabia)|2025–26 King's Cup]], Al-Hilal, had already qualified for the Champions League Elite, the spot given to the King's Cup winners (Champions League Two) was passed to the sixth-placed team.<ref>{{Cite news |title=SAFF approves mechanism for participation of Saudi clubs in AFC competitions |url=https://www.saudigazette.com.sa/article/636064 |website=Saudi Gazette}}</ref> 
+|col_AGC=yellow1 |text_AGC=Qualification for {{nowrap|[[2026–27 GFF Gulf Club Champions League#Group stage|GFF Gulf Club Champions League group stage]]}}
+|col_REL=red1    |text_REL=Relegation to {{nowrap|{{#ifexist:2026–27 Saudi First Division League|[[2026–27 Saudi First Division League|Yelo League]]|[[Saudi First Division League|FD League]]}}}}
+}}<noinclude>
+{{Template references list}}
+</noinclude>

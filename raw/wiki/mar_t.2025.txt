@@ -1,0 +1,78 @@
+<!--2026-11-09T10:12:13Z-->
+<noinclude>{{main|2025–26 Botola Pro}}
+'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
+</noinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://site.frmf.ma/fr/competitions/botola-d1/classement/ FRMF]
+
+<!--Update team positions here-->
+|team_order = MAS, RSB, RCA, ASFAR, WAC, DHJ, IRT, FUS, KACM, CODM, RCAZ, HUSA, UTS, OD, USYM, OCS
+
+<!--Head-to-head-->
+|hth_KACM= Head-to-head Goal Difference: KACM +2, CODM -2
+|hth_CODM=KACM
+|hth_RCAZ= Tied on head-to-head Goal Difference and number of wins. RCAZ was ranked ahead for having scored more goals.
+|hth_HUSA=RCAZ
+|hth_OD= Head-to-head Goal Difference: OD +1, USYM -1
+|hth_USYM=OD
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update= 21 July 2026
+|win_ASFAR=13 |draw_ASFAR=16 |loss_ASFAR=1 |gf_ASFAR=45 |ga_ASFAR=22  <!-- AS FAR -->
+|win_CODM=9  |draw_CODM=9  |loss_CODM=12 |gf_CODM=24  |ga_CODM=33   <!-- COD Meknès -->
+|win_DHJ=9   |draw_DHJ=13  |loss_DHJ=8   |gf_DHJ=30   |ga_DHJ=34    <!-- Difaâ El Jadidi -->
+|win_FUS=9   |draw_FUS=10  |loss_FUS=11  |gf_FUS=31   |ga_FUS=36    <!-- FUS Rabat -->
+|win_HUSA=8  |draw_HUSA=9  |loss_HUSA=13 |gf_HUSA=27  |ga_HUSA=39   <!-- HUS Agadir -->
+|win_IRT=9   |draw_IRT=12  |loss_IRT=9   |gf_IRT=27   |ga_IRT=31    <!-- IR Tanger -->
+|win_KACM=8  |draw_KACM=12 |loss_KACM=10 |gf_KACM=27  |ga_KACM=26   <!-- Kawkab Marrakech -->
+|win_MAS=16  |draw_MAS=11  |loss_MAS=3   |gf_MAS=40   |ga_MAS=17    <!-- Maghreb de Fès -->|status_MAS=C
+|win_OCS=3   |draw_OCS=13  |loss_OCS=14  |gf_OCS=24   |ga_OCS=42    <!-- OC Safi -->|status_OCS=R
+|win_OD=7    |draw_OD=9    |loss_OD=14   |gf_OD=29    |ga_OD=40     <!-- Olympic Dcheira -->|status_OD=R
+|win_RCA=16  |draw_RCA=8   |loss_RCA=6   |gf_RCA=39   |ga_RCA=19    <!-- Raja CA -->
+|win_RCAZ=8  |draw_RCAZ=9  |loss_RCAZ=13 |gf_RCAZ=28  |ga_RCAZ=37   <!-- RCA Zemamra -->
+|win_RSB=16  |draw_RSB=9   |loss_RSB=5   |gf_RSB=44   |ga_RSB=27    <!-- RS Berkane -->
+|win_USYM=7  |draw_USYM=9  |loss_USYM=14 |gf_USYM=34  |ga_USYM=44   <!-- US Yacoub Mansour -->|status_USYM=R
+|win_UTS=6   |draw_UTS=13  |loss_UTS=11  |gf_UTS=32   |ga_UTS=40    <!-- UTS Rabat -->|status_UTS=O
+|win_WAC=13  |draw_WAC=4   |loss_WAC=13  |gf_WAC=39   |ga_WAC=33    <!-- Wydad AC -->|
+
+<!--Update team qualifications here (defined below)-->
+|result1=CCL |result2=CCL |result3=CCC |result4=CCC |result13=PRO |result14=PRO |result15=REL |result16=REL
+
+<!--Team definitions (wikilinks in table)-->
+|name_ASFAR= [[AS FAR (football club)|AS FAR]]
+|name_CODM= [[COD Meknès|COD Meknes]]
+|name_DHJ= [[Difaâ El Jadidi|DH El Jadida]]
+|name_FUS= [[Fath Union Sport|FUS Rabat]]
+|name_HUSA= [[Hassania Agadir]]
+|name_IRT= [[Ittihad Tanger]]
+|name_MAS= [[MAS Fès|Maghreb Fez]]
+|name_OCS= [[Olympic Safi]]
+|name_OD= [[Olympic Dcheira]]
+|name_RCA= [[Raja CA]]
+|name_RCAZ= [[RCA Zemamra]]
+|name_RSB= [[RS Berkane]]
+|name_KACM= [[Kawkab Marrakech]]
+|name_USYM= [[US Yacoub El Mansour|US Yacoub Mansour]]
+|name_UTS= [[Union de Touarga|UTS Rabat]]
+|name_WAC=  [[Wydad AC]]
+
+<!--status->
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2a) Head-to-head goal difference if there are two teams with equal points; 2b) Goal difference if there are more than two teams with equal points; 3) Number of wins; 4) Goals scored; 5) Play-off between involved teams if necessary.<br>Source: [https://prod-media.frmf.ma/media/reglement-des-competitions-de-la-frmf-2025-692c20e648d7b004323130.pdf FRMF Competitions ruleset: Article 54.2]
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CCL=green1 |text_CCL={{nowrap|Qualification for [[2026-27 CAF Champions League|Champions League]]}}
+|col_CCC=blue1  |text_CCC={{nowrap|Qualification for [[2026-27 CAF Confederation Cup|Confederation Cup]]}}
+|note_res_CCC= Since the 2024-25 Throne Cup was postponed until the following season, its spot in the CAF Confederation Cup was given to the fourth placed team.
+
+|col_PRO=red2   |text_PRO=Qualification to relegation play-offs
+|col_REL=red1   |text_REL=Relegation to [[Botola Pro 2]]
+
+<!--Notes-->
+
+}}<noinclude>
+{{Template reference list}}
+[[Category:Morocco football standings templates]]
+</noinclude>
