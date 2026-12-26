@@ -9,7 +9,7 @@ const CONT={ucl_lp:'UEFA Champions League league phase',ucl_ko:'UEFA Champions L
  acle_ls:'AFC Champions League Elite league stage',acle_ko:'AFC Champions League Elite knockout stage',acl2_gs:'AFC Champions League Two group stage',acl2_ko:'AFC Champions League Two knockout stage',
  cafcl_gs:'CAF Champions League group stage',cafcl_ko:'CAF Champions League knockout stage',cafcc_gs:'CAF Confederation Cup group stage',cafcc_ko:'CAF Confederation Cup knockout stage',
  ucl:'UEFA Champions League',uel:'UEFA Europa League',acle:'AFC Champions League Elite',acl2:'AFC Champions League Two',cafcl:'CAF Champions League',cafcc:'CAF Confederation Cup'};
-export function pages(){const o={};for(const k in LEAGUES)for(const y of[SEASON,SEASON-1]){o[`${k}.${y}`]=leagueTitle(k,y);if(['eng','esp','ita','ger','fra'].includes(k))o[`${k}_t.${y}`]=`Template:${leagueTitle(k,y)} table`}
+export function pages(){const o={};for(const k in LEAGUES)for(const y of[SEASON,SEASON-1]){o[`${k}.${y}`]=leagueTitle(k,y);if(!['eng','uae','qat','egy','tun','alg','por','ned','tur'].includes(k))o[`${k}_t.${y}`]=`Template:${leagueTitle(k,y).replace('Botola Pro','Botola')} table`}
  for(const k in CONT)for(const y of[SEASON,SEASON-1,SEASON-2])o[`${k}.${y}`]=`${s(y)} ${CONT[k]}`;
  o.asiancup='2027 AFC Asian Cup';o.asiancup_ko='2027 AFC Asian Cup knockout stage';o.afcon='2027 Africa Cup of Nations';o.afcon_q='2027 Africa Cup of Nations qualification';return o}
 export const OPENFOOTBALL={eng:'en.1',esp:'es.1',ita:'it.1',ger:'de.1',fra:'fr.1',por:'pt.1',ned:'nl.1'};
