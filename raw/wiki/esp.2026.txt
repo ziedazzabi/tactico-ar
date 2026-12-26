@@ -1,4 +1,4 @@
-<!--2026-12-24T03:00:03Z-->
+<!--2026-12-26T10:39:19Z-->
 {{Short description|96th season of La Liga}}
 {{Infobox football league season
 | image = 
@@ -418,7 +418,7 @@ On 16 May 2026, [[Racing de Santander|Racing Santander]] became the first side t
 !Team
 !Outgoing manager
 !Manner of departure
-!rowspan=2|Date of vacancy
+!Date of vacancy
 !Position in the table
 !Incoming manager
 !Date of appointment
