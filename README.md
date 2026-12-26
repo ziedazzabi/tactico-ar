@@ -10,3 +10,4 @@
 
 المصادر: ويكيبيديا الإنجليزية والعربية (CC BY-SA 4.0)، openfootball (ملكية عامة)، martj42/international_results (CC0).
 الخطوط: Cairo وBarlow Condensed (SIL OFL، انظر `site/fonts/LICENSE.txt`).
+
