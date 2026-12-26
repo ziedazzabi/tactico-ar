@@ -1,0 +1,953 @@
+<!--2026-12-03T16:34:22Z-->
+{{Short description|International football competition}}
+{{Infobox international football competition
+|name         = CAF Champions League group stage
+|year         = 2025–26
+|dates        = {{nowrap|21 November 2025 – 15 February 2026}}
+|matches      = 48
+|goals        = 91
+|prev_season  = [[2024–25 CAF Champions League group stage|2024–25]]
+|next_season  = [[2026–27 CAF Champions League group stage|2026–27]]
+}}
+The '''2025–26 CAF Champions League group stage''' began on 21 November 2025 and ended on 15 February 2026. 16 teams competed in the group stage to decide the eight places in the [[2025–26 CAF Champions League knockout stage|knockout stage]] of the [[2025–26 CAF Champions League]].
+
+==Draw==
+<section begin=Draw />
+The draw for the group stage was held on 3 November 2025, 12:00 [[Greenwich Mean Time|GMT]] (14:00 [[South Africa Standard Time|local time]], [[UTC+02:00|UTC+2]]), in [[Johannesburg]], [[South Africa]].<ref>{{cite web |url=https://www.cafonline.com/news/caf-interclub-group-stages-draw-to-be-held-in-johannesburg-on-03-november/ |title=CAF Interclub Group Stages Draw to be held in Johannesburg on 03 November |website=Confederation of African Football |date=23 October 2025 |language=en}}</ref> The 16 winners of the [[2025–26 CAF Champions League qualifying rounds#Second round|second round]] of [[2025–26 CAF Champions League qualifying rounds|qualifying rounds]] were drawn into four groups of four.
+
+The teams were seeded by their performances in the CAF competitions for the previous five seasons ([[CAF 5-year ranking]] points shown next to every team). Each group contained one team from each of Pot 1, Pot 2, Pot 3, and Pot 4, and each team was allocated to the positions in their group according to their pot.
+
+{| style="margin:auto;text-align:left"
+|- valign=top
+|
+{| class="wikitable" style="white-space:nowrap"
+|+Pot 1
+|-
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+| style="text-align:center" | 78
+|-
+| {{fbaicon|RSA}} [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+| style="text-align:center" | 62
+|-
+| {{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+| style="text-align:center" | 57
+|-
+| {{fbaicon|MAR}} [[RS Berkane]]
+| style="text-align:center" | 52
+|-
+|}
+|
+{| class="wikitable" style="white-space:nowrap"
+|+Pot 2
+|-
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|TAN}} [[Simba S.C.|Simba]]
+| style="text-align:center" | 48
+|-
+| {{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+| style="text-align:center" | 47
+|-
+| {{fbaicon|SDN}} [[Al Hilal Club (Omdurman)|Al Hilal]]
+| style="text-align:center" | 34
+|-
+| {{fbaicon|TAN}} [[Young Africans S.C.|Young Africans]]
+| style="text-align:center" | 34
+|-
+|}
+|
+{| class="wikitable" style="white-space:nowrap"
+|+Pot 3
+|-
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|ANG}} [[Atlético Petróleos de Luanda|Petro de Luanda]]
+| style="text-align:center" | 27
+|-
+| {{fbaicon|MAR}} [[AS FAR]]
+| style="text-align:center" | 21
+|-
+| {{fbaicon|ALG}} [[MC Alger]]
+| style="text-align:center" | 18
+|-
+| {{fbaicon|NGA}} [[Rivers United F.C.|Rivers United]]
+| style="text-align:center" | 14
+|-
+|}
+|
+{| class="wikitable" style="white-space:nowrap"
+|+Pot 4
+|-
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|ALG}} [[JS Kabylie]]
+| style="text-align:center" | 13
+|-
+| {{fbaicon|MLI}} [[Stade Malien]]
+| style="text-align:center" | 10.5
+|-
+| {{fbaicon|COD}} [[FC Saint-Éloi Lupopo|Saint-Éloi Lupopo]]
+| style="text-align:center" | 3
+|-
+| {{fbaicon|ZAM}} [[Power Dynamos F.C.|Power Dynamos]]
+| style="text-align:center" | —
+|}
+|}<section end=Draw />
+
+==Format==
+In the group stage, each group was played on a home-and-away [[round-robin tournament|round-robin]] basis. The winners and runners-up of each group advanced to the [[2025–26 CAF Champions League knockout stage#Quarter-finals|quarter-finals]] of the [[2025–26 CAF Champions League knockout stage|knockout stage]].
+
+===Tiebreakers===
+The teams were ranked according to [[Three points for a win|points]] (3 points for a win, 1 point for a draw, 0 points for a loss). If tied on points, tiebreakers were applied in the following order (Regulations III. 20 & 21):
+#Points in head-to-head matches among tied teams;
+#[[Goal difference]] in head-to-head matches among tied teams;
+#Goals scored in head-to-head matches among tied teams;
+#[[Away goals rule|Away goals]] scored in head-to-head matches among tied teams;
+#If more than two teams were tied, and after applying all head-to-head criteria above, a subset of teams was still tied, all head-to-head criteria above were reapplied exclusively to this subset of teams;
+#Goal difference in all group matches;
+#Goals scored in all group matches;
+#Away goals scored in all group matches;
+#Drawing of lots.
+
+==Schedule==
+The schedule of each matchday was as follows.<ref>{{cite web |url=https://www.cafonline.com/media/lbrjaicd/fixtures-caf-cl-2025-26.pdf |title=Fixtures |website=Confederation of African Football |date=3 November 2025 |language=en}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Matchday
+!Dates
+|-
+|Matchday 1
+|21–23 November 2025
+|-
+|Matchday 2
+|28–30 November 2025
+|-
+|Matchday 3
+|23–25 January 2026
+|-
+|Matchday 4
+|30 January – 1 February 2026
+|-
+|Matchday 5
+|6–8 February 2026
+|-
+|Matchday 6
+|13–15 February 2026
+|}
+
+==Groups==
+''All times are local''.
+
+===Group A===
+{{2025–26 CAF Champions League group tables|Group A|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = RS Berkane v Power Dynamos
+|date       = {{Start date|2025|11|22|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[RS Berkane]] {{fbaicon|MAR}}
+|score      = 3–0
+|team2      = {{fbaicon|ZAM}} [[Power Dynamos F.C.|Power Dynamos]]
+|goals1     =
+*[[Aaron Katebe|Katebe]] {{goal|13|o.g.}}
+*[[Mounir Chouiar|Chouiar]] {{goal|16}}
+*[[Paul Bassène|Bassène]] {{goal|65|pen.}}
+|goals2     =
+|stadium    = [[Berkane Municipal Stadium]], [[Berkane]]
+|attendance =
+|referee    = Boubou Traoré ([[Malian Football Federation|Mali]])
+|report     = https://www.flashscore.com/match/football/berkane-Me4oCiMn/power-dynamos-KlN00gNJ/?mid=QgGkzWfR
+}}
+{{Football box
+|id         = Pyramids v Rivers United
+|date       = {{Start date|2025|11|22|df=y}}
+|time       = {{UTZ|21:00|2}}
+|team1      = [[Pyramids FC|Pyramids]] {{fbaicon|EGY}}
+|score      = 3–0
+|team2      = {{fbaicon|NGA}} [[Rivers United F.C.|Rivers United]]
+|goals1     =
+*[[Ahmed Atef (footballer, born 2002)|Atef]] {{goal|52||57||72}}
+|goals2     =
+|stadium    = [[30 June Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Mahmood Ismail]] ([[Sudan Football Association|Sudan]])
+|report     = https://www.flashscore.com/match/football/pyramids-zyHMiDZ6/rivers-united-b1JSz0K3/?mid=dx7LU9Il
+}}
+----
+{{Football box
+|id         = Rivers United v RS Berkane
+|date       = {{Start date|2025|11|28|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Rivers United F.C.|Rivers United]] {{fbaicon|NGA}}
+|score      = 1–2
+|team2      = {{fbaicon|MAR}} [[RS Berkane]]
+|goals1     =
+*[[Mamadou Camara (footballer, born 2003)|Camara]] {{goal|37|o.g.}}
+|goals2     =
+*[[Youness El Kaabi|El Kaabi]] {{goal|90+7}}
+*[[Mounir Chouiar|Chouiar]] {{goal|90+8}}
+|stadium    = [[Godswill Akpabio International Stadium]], [[Uyo]]
+|attendance =
+|referee    = Issa Sy ([[Senegalese Football Federation|Senegal]])
+|report     = https://www.flashscore.com/match/football/berkane-Me4oCiMn/rivers-united-b1JSz0K3/?mid=IieUSmm1
+}}
+{{Football box
+|id         = Power Dynamos v Pyramids
+|date       = {{Start date|2025|11|29|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Power Dynamos F.C.|Power Dynamos]] {{fbaicon|ZAM}}
+|score      = 0–1
+|team2      = {{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+|goals1     =
+|goals2     =
+*[[Mohamed Reda (footballer)|Reda]] {{goal|51}}
+|stadium    = [[Levy Mwanawasa Stadium]], [[Ndola]]
+|attendance =
+|referee    = [[Omar Artan]] ([[Somali Football Federation|Somalia]])
+|report     = https://www.flashscore.com/match/football/power-dynamos-KlN00gNJ/pyramids-zyHMiDZ6/?mid=QHbxRRHD
+}}
+----
+{{Football box
+|id         = Power Dynamos v Rivers United
+|date       = {{Start date|2026|1|24|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Power Dynamos F.C.|Power Dynamos]] {{fbaicon|ZAM}}
+|score      = 0–0
+|team2      = {{fbaicon|NGA}} [[Rivers United F.C.|Rivers United]]
+|goals1     =
+|goals2     =
+|stadium    = [[Levy Mwanawasa Stadium]], [[Ndola]]
+|attendance =
+|referee    = Lucky Kasalirwe ([[Federation of Uganda Football Associations|Uganda]])
+|report     = https://www.flashscore.com/match/football/power-dynamos-KlN00gNJ/rivers-united-b1JSz0K3/?mid=tQSMYwyK
+}}
+{{Football box
+|id         = RS Berkane v Pyramids
+|date       = {{Start date|2026|1|24|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[RS Berkane]] {{fbaicon|MAR}}
+|score      = 0–0
+|team2      = {{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+|goals1     =
+|goals2     =
+|stadium    = [[Berkane Municipal Stadium]], [[Berkane]]
+|attendance =
+|referee    = Yannick Malala ([[Congolese Association Football Federation|DR&nbsp;Congo]])
+|report     = https://www.flashscore.com/match/football/berkane-Me4oCiMn/pyramids-zyHMiDZ6/?mid=zXH6077t
+}}
+----
+{{Football box
+|id         = Rivers United v Power Dynamos
+|date       = {{Start date|2026|2|1|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Rivers United F.C.|Rivers United]] {{fbaicon|NGA}}
+|score      = 0–1
+|team2      = {{fbaicon|ZAM}} [[Power Dynamos F.C.|Power Dynamos]]
+|goals1     =
+|goals2     =
+*[[Kondwani Chiboni|Chiboni]] {{goal|50}}
+|stadium    = [[Godswill Akpabio International Stadium]], [[Uyo]]
+|attendance =
+|referee    = Leonidas Barbosa ([[Cape Verdean Football Federation|Cape&nbsp;Verde]])
+|report     = https://www.flashscore.com/match/football/power-dynamos-KlN00gNJ/rivers-united-b1JSz0K3/?mid=xdEhTHbs
+}}
+{{Football box
+|id         = Pyramids v RS Berkane
+|date       = {{Start date|2026|2|1|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Pyramids FC|Pyramids]] {{fbaicon|EGY}}
+|score      = 3–0
+|team2      = {{fbaicon|MAR}} [[RS Berkane]]
+|goals1     =
+*[[Mahmoud Zalaka|Zalaka]] {{goal|11}}
+*[[Nasser Maher|Maher]] {{goal|74}}
+*[[Ahmed Atef (footballer, born 2002)|Atef]] {{goal|80}}
+|goals2     =
+|stadium    = [[30 June Stadium]], [[Cairo]]
+|attendance =
+|referee    = Abdel Aziz Bouh ([[Football Federation of the Islamic Republic of Mauritania|Mauritania]])
+|report     = https://www.flashscore.com/match/football/berkane-Me4oCiMn/pyramids-zyHMiDZ6/?mid=WbBFboxg
+}}
+----
+{{Football box
+|id         = Power Dynamos v RS Berkane
+|date       = {{Start date|2026|2|7|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Power Dynamos F.C.|Power Dynamos]] {{fbaicon|ZAM}}
+|score      = 2–0
+|team2      = {{fbaicon|MAR}} [[RS Berkane]]
+|goals1     =
+*[[Ronel Manyanga|Manyanga]] {{goal|47}}
+*[[Prince Mumba (footballer)|Mumba]] {{goal|90+2}}
+|goals2     =
+|stadium    = [[Levy Mwanawasa Stadium]], [[Ndola]]
+|attendance =
+|referee    = Samuel Uwikunda ([[Rwanda Football Federation|Rwanda]])
+|report     = https://www.flashscore.com/match/football/berkane-Me4oCiMn/power-dynamos-KlN00gNJ/?mid=YN71ReTg
+}}
+{{Football box
+|id         = Rivers United v Pyramids
+|date       = {{Start date|2026|2|8|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Rivers United F.C.|Rivers United]] {{fbaicon|NGA}}
+|score      = 1–4
+|team2      = {{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+|goals1     =
+*[[Stephen Manyo|Manyo]] {{goal|33}}
+|goals2     =
+*[[Mostafa Fathi|Fathi]] {{goal|52}}
+*[[Marwan Hamdy|Ma. Hamdy]] {{goal|77|pen.}}
+*[[Odeh Al-Fakhouri|Al-Fakhouri]] {{goal|88}}
+*[[Nasser Maher|Maher]] {{goal|90+1}}
+|stadium    = [[Godswill Akpabio International Stadium]], [[Uyo]]
+|attendance =
+|referee    = Mehrez Melki ([[Tunisian Football Federation|Tunisia]])
+|report     = https://www.flashscore.com/match/football/pyramids-zyHMiDZ6/rivers-united-b1JSz0K3/?mid=4C9NdP65
+}}
+----
+{{Football box
+|id         = RS Berkane v Rivers United
+|date       = {{Start date|2026|2|14|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[RS Berkane]] {{fbaicon|MAR}}
+|score      = 3–0
+|team2      = {{fbaicon|NGA}} [[Rivers United F.C.|Rivers United]]
+|goals1     =
+*[[Youssef Mehri|Mehri]] {{goal|38}}
+*[[Paul Bassène|Bassène]] {{goal|43||53}}
+|goals2     =
+|stadium    = [[Berkane Municipal Stadium]], [[Berkane]]
+|attendance =
+|referee    = Mutaz Ibrahim ([[Libyan Football Federation|Libya]])
+|report     = https://www.flashscore.com/match/football/berkane-Me4oCiMn/rivers-united-b1JSz0K3/?mid=tlB9PZc6
+}}
+{{Football box
+|id         = Pyramids v Power Dynamos
+|date       = {{Start date|2026|2|14|df=y}}
+|time       = {{UTZ|21:00|2}}
+|team1      = [[Pyramids FC|Pyramids]] {{fbaicon|EGY}}
+|score      = 3–1
+|team2      = {{fbaicon|ZAM}} [[Power Dynamos F.C.|Power Dynamos]]
+|goals1     =
+*[[Mostafa Ziko|Ziko]] {{goal|17}}
+*[[Youssef Obama|Obama]] {{goal|33}}
+*[[Ewerton (footballer, born 1996)|Ewerton]] {{goal|59}}
+|goals2     =
+*[[Fredrick Mulambia|Mulambia]] {{goal|19}}
+|stadium    = [[30 June Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Pierre Atcho]] ([[Gabonese Football Federation|Gabon]])
+|report     = https://www.flashscore.com/match/football/power-dynamos-KlN00gNJ/pyramids-zyHMiDZ6/?mid=23aINDSI
+}}
+
+===Group B===
+{{2025–26 CAF Champions League group tables|Group B|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = Young Africans v AS FAR
+|date       = {{Start date|2025|11|22|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Young Africans S.C.|Young Africans]] {{fbaicon|TAN}}
+|score      = 1–0
+|team2      = {{fbaicon|MAR}} [[AS FAR]]
+|goals1     =
+*[[Prince Dube|Dube]] {{goal|58}}
+|goals2     =
+|stadium    = [[Amaan Stadium]], [[Zanzibar City]] ([[Zanzibar]])
+|attendance =
+|referee    = Richard Kokora ([[Ivorian Football Federation|Ivory&nbsp;Coast]])
+|report     = https://www.flashscore.com/match/football/far-rabat-CMn7Clai/young-africans-dMbOiRbT/?mid=APvOf3yI
+}}
+{{Football box
+|id         = Al Ahly v JS Kabylie
+|date       = {{Start date|2025|11|22|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Al Ahly SC|Al Ahly]] {{fbaicon|EGY}}
+|score      = 4–1
+|team2      = {{fbaicon|ALG}} [[JS Kabylie]]
+|goals1     =
+*[[Trézéguet (Egyptian footballer)|Trézéguet]] {{goal|36||84}}
+*[[Mohamed Sherif|Sherif]] {{goal|39}}
+*[[Mohamed Idir Hadid|Hadid]] {{goal|90+3|o.g.}}
+|goals2     =
+*[[Mohamed El Shenawy|El Shenawy]] {{goal|57|o.g.}}
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance =
+|referee    = Mehrez Melki ([[Tunisian Football Federation|Tunisia]])
+|report     = https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/kabylie-Wfaskwf0/?mid=fB13oHKP
+}}
+----
+{{Football box
+|id         = JS Kabylie v Young Africans
+|date       = {{Start date|2025|11|28|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[JS Kabylie]] {{fbaicon|ALG}}
+|score      = 0–0
+|team2      = {{fbaicon|TAN}} [[Young Africans S.C.|Young Africans]]
+|goals1     =
+|goals2     =
+|stadium    = [[Hocine Aït Ahmed Stadium]], [[Tizi Ouzou]]
+|attendance =
+|referee    = Ahmad Heeralall ([[Mauritius Football Association|Mauritius]])
+|report     = https://www.flashscore.com/match/football/kabylie-Wfaskwf0/young-africans-dMbOiRbT/?mid=Eerzterm
+}}
+{{Football box
+|id         = AS FAR v Al Ahly
+|date       = {{Start date|2025|11|28|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[AS FAR]] {{fbaicon|MAR}}
+|score      = 1–1
+|team2      = {{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+|goals1     =
+*[[Mouhcine Bouriga|Bouriga]] {{goal|37}}
+|goals2     =
+*[[Trézéguet (Egyptian footballer)|Trézéguet]] {{goal|68}}
+|stadium    = [[Moulay El Hassan Stadium]], [[Rabat]]
+|attendance =
+|referee    = Abdulrazg Ahmed ([[Libyan Football Federation|Libya]])
+|report     = https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/far-rabat-CMn7Clai/?mid=IkrWhs6U
+}}
+----
+{{Football box
+|id         = Al Ahly v Young Africans
+|date       = {{Start date|2026|1|23|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Al Ahly SC|Al Ahly]] {{fbaicon|EGY}}
+|score      = 2–0
+|team2      = {{fbaicon|TAN}} [[Young Africans S.C.|Young Africans]]
+|goals1     =
+*[[Trézéguet (Egyptian footballer)|Trézéguet]] {{goal|45+3||75}}
+|goals2     =
+|stadium    = [[Borg El Arab Stadium]], [[Alexandria]]
+|attendance =
+|referee    = Daouda Gueye ([[Senegalese Football Federation|Senegal]])
+|report     = https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/young-africans-dMbOiRbT/?mid=UTBlBOLb
+}}
+{{Football box
+|id         = JS Kabylie v AS FAR
+|date       = {{Start date|2026|1|24|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[JS Kabylie]] {{fbaicon|ALG}}
+|score      = 0–0
+|team2      = {{fbaicon|MAR}} [[AS FAR]]
+|goals1     =
+|goals2     =
+|stadium    = [[Hocine Aït Ahmed Stadium]], [[Tizi Ouzou]]
+|attendance =
+|referee    = Abdoul Karim Twagirumukiza ([[Rwanda Football Federation|Rwanda]])
+|report     = https://www.flashscore.com/match/football/far-rabat-CMn7Clai/kabylie-Wfaskwf0/?mid=M38tDpin
+}}
+----
+{{Football box
+|id         = Young Africans v Al Ahly
+|date       = {{Start date|2026|1|31|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Young Africans S.C.|Young Africans]] {{fbaicon|TAN}}
+|score      = 1–1
+|team2      = {{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+|goals1     =
+*[[Ibrahim Hamad|Hamad]] {{goal|45+1}}
+|goals2     =
+*[[Aliou Dieng|Dieng]] {{goal|60}}
+|stadium    = [[Amaan Stadium]], [[Zanzibar City]] ([[Zanzibar]])
+|attendance =
+|referee    = Antoine Effa ([[Cameroonian Football Federation|Cameroon]])
+|report     = https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/young-africans-dMbOiRbT/?mid=n9trvZCa
+}}
+{{Football box
+|id         = AS FAR v JS Kabylie
+|date       = {{Start date|2026|1|31|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[AS FAR]] {{fbaicon|MAR}}
+|score      = 1–0
+|team2      = {{fbaicon|ALG}} [[JS Kabylie]]
+|goals1     =
+*[[Hamza Khabba|Khabba]] {{goal|74}}
+|goals2     =
+|stadium    = [[Rabat Olympic Stadium]], [[Rabat]]
+|attendance =
+|referee    = Hillary Hambaba ([[Football Association of Zambia|Zambia]])
+|report     = https://www.flashscore.com/match/football/far-rabat-CMn7Clai/kabylie-Wfaskwf0/?mid=OS4c92jB
+}}
+----
+{{Football box
+|id         = JS Kabylie v Al Ahly
+|date       = {{Start date|2026|2|7|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[JS Kabylie]] {{fbaicon|ALG}}
+|score      = 0–0
+|team2      = {{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+|goals1     =
+|goals2     =
+|stadium    = [[Hocine Aït Ahmed Stadium]], [[Tizi Ouzou]]
+|attendance =
+|referee    = Brighton Chimene ([[Zimbabwe Football Association|Zimbabwe]])
+|report     = https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/kabylie-Wfaskwf0/?mid=dt357tLN
+}}
+{{Football box
+|id         = AS FAR v Young Africans
+|date       = {{Start date|2026|2|7|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[AS FAR]] {{fbaicon|MAR}}
+|score      = 1–0
+|team2      = {{fbaicon|TAN}} [[Young Africans S.C.|Young Africans]]
+|goals1     =
+*[[Anas Bach|Bach]] {{goal|85}}
+|goals2     =
+|stadium    = [[Rabat Olympic Stadium]], [[Rabat]]
+|attendance =
+|referee    = [[Abongile Tom]] ([[South African Football Association|South&nbsp;Africa]])
+|report     = https://www.flashscore.com/match/football/far-rabat-CMn7Clai/young-africans-dMbOiRbT/?mid=ryzixDsC
+}}
+----
+{{Football box
+|id         = Al Ahly v AS FAR
+|date       = {{Start date|2026|2|15|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Al Ahly SC|Al Ahly]] {{fbaicon|EGY}}
+|score      = 0–0
+|team2      = {{fbaicon|MAR}} [[AS FAR]]
+|goals1     =
+|goals2     =
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance =
+|referee    = Djindo Houngnandande ([[Benin Football Federation|Benin]])
+|report     = https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/far-rabat-CMn7Clai/?mid=GQqx2Kro
+}}
+{{Football box
+|id         = Young Africans v JS Kabylie
+|date       = {{Start date|2026|2|15|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Young Africans S.C.|Young Africans]] {{fbaicon|TAN}}
+|score      = 3–0
+|team2      = {{fbaicon|ALG}} [[JS Kabylie]]
+|goals1     =
+*[[Depú]] {{goal|36|pen.|63}}
+*[[Chadrack Boka|Boka]] {{goal|66}}
+|goals2     =
+|stadium    = [[Amaan Stadium]], [[Zanzibar City]] ([[Zanzibar]])
+|attendance =
+|referee    = [[Jean-Jacques Ndala]] ([[Congolese Association Football Federation|DR&nbsp;Congo]])
+|report     = https://www.flashscore.com/match/football/kabylie-Wfaskwf0/young-africans-dMbOiRbT/?mid=lYxaziCO
+}}
+
+===Group C===
+{{2025–26 CAF Champions League group tables|Group C|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = Al Hilal v MC Alger
+|date       = {{Start date|2025|11|21|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Al Hilal Club (Omdurman)|Al Hilal]] {{fbaicon|SDN}}
+|score      = 2–1
+|team2      = {{fbaicon|ALG}} [[MC Alger]]
+|goals1     =
+*[[Abdel Raouf|Raouf]] {{goal|45+2}}
+*[[Mohamed Abdelrahman (footballer, born 1993)|Abdelrahman]] {{goal|75}}
+|goals2     =
+*[[Mustafa Karshoum|Karshoum]] {{goal|53|o.g.}}
+|stadium    = [[Amahoro Stadium]], [[Kigali]] ([[Rwanda]])
+|attendance =
+|referee    = Charles Bulu ([[Ghana Football Association|Ghana]])
+|report     = https://www.flashscore.com/match/football/al-hilal-omdurman-Ior3fTEA/mc-alger-tnY2Lfcp/?mid=0C6HhYRh
+}}
+{{Football box
+|id         = Mamelodi Sundowns v Saint-Éloi Lupopo
+|date       = {{Start date|2025|11|22|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]] {{fbaicon|RSA}}
+|score      = 3–1
+|team2      = {{fbaicon|COD}} [[FC Saint-Éloi Lupopo|Saint-Éloi Lupopo]]
+|goals1     =
+*[[Nuno Santos (footballer, born 1999)|Santos]] {{goal|5||77}}
+*[[Marcelo Allende|Allende]] {{goal|61}}
+|goals2     =
+*[[Wanet Kashala|Kashala]] {{goal|44}}
+|stadium    = [[Loftus Versfeld Stadium]], [[Pretoria]]
+|attendance =
+|referee    = [[Peter Waweru]] ([[Football Kenya Federation|Kenya]])
+|report     = https://www.flashscore.com/match/football/mamelodi-sundowns-lxZ6Bzh6/st-eloi-lupopo-IVLgRZlm/?mid=hn39ffct
+}}
+----
+{{Football box
+|id         = MC Alger v Mamelodi Sundowns
+|date       = {{Start date|2025|11|28|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[MC Alger]] {{fbaicon|ALG}}
+|score      = 0–0
+|team2      = {{fbaicon|RSA}} [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|goals1     =
+|goals2     =
+|stadium    = [[Ali La Pointe Stadium]], [[Algiers]]
+|attendance =
+|referee    = Jean Ouattara ([[Burkinabé Football Federation|Burkina&nbsp;Faso]])
+|report     = https://www.flashscore.com/match/football/mamelodi-sundowns-lxZ6Bzh6/mc-alger-tnY2Lfcp/?mid=dv0QjCd5
+}}
+{{Football box
+|id         = Saint-Éloi Lupopo v Al Hilal
+|date       = {{Start date|2025|11|30|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[FC Saint-Éloi Lupopo|Saint-Éloi Lupopo]] {{fbaicon|COD}}
+|score      = 1–1
+|team2      = {{fbaicon|SDN}} [[Al Hilal Club (Omdurman)|Al Hilal]]
+|goals1     =
+*[[Wanet Kashala|Kashala]] {{goal|79}}
+|goals2     =
+*[[Abdel Raouf|Raouf]] {{goal|12}}
+|stadium    = [[Stade TP Mazembe]], [[Lubumbashi]]
+|attendance =
+|referee    = [[Dahane Beida]] ([[Football Federation of the Islamic Republic of Mauritania|Mauritania]])
+|report     = https://www.flashscore.com/match/football/al-hilal-omdurman-Ior3fTEA/st-eloi-lupopo-IVLgRZlm/?mid=UibYljRH
+}}
+----
+{{Football box
+|id         = Mamelodi Sundowns v Al Hilal
+|date       = {{Start date|2026|1|23|df=y}}
+|time       = {{UTZ|20:00|2}}
+|team1      = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]] {{fbaicon|RSA}}
+|score      = 2–2
+|team2      = {{fbaicon|SDN}} [[Al Hilal Club (Omdurman)|Al Hilal]]
+|goals1     =
+*[[Arthur Sales (footballer, born 2002)|Sales]] {{goal|22}}
+*[[Teboho Mokoena (soccer, born 1997)|Mokoena]] {{goal|64}}
+|goals2     =
+*[[Abdel Raouf|Raouf]] {{goal|15||71}}
+|stadium    = [[Loftus Versfeld Stadium]], [[Pretoria]]
+|attendance =
+|referee    = Ousmane Diakité ([[Malian Football Federation|Mali]])
+|report     = https://www.flashscore.com/match/football/al-hilal-omdurman-Ior3fTEA/mamelodi-sundowns-lxZ6Bzh6/?mid=4nQWN154
+}}
+{{Football box
+|id         = Saint-Éloi Lupopo v MC Alger
+|date       = {{Start date|2026|1|25|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[FC Saint-Éloi Lupopo|Saint-Éloi Lupopo]] {{fbaicon|COD}}
+|score      = 1–0
+|team2      = {{fbaicon|ALG}} [[MC Alger]]
+|goals1     =
+*[[Michael Kimputu|Kimputu]] {{goal|90+5|pen.}}
+|goals2     =
+|stadium    = [[Stade TP Mazembe]], [[Lubumbashi]]
+|attendance =
+|referee    = Joseph Ogabor ([[Nigeria Football Federation|Nigeria]])
+|report     = https://www.flashscore.com/match/football/mc-alger-tnY2Lfcp/st-eloi-lupopo-IVLgRZlm/?mid=rXyOPNzh
+}}
+----
+{{Football box
+|id         = Al Hilal v Mamelodi Sundowns
+|date       = {{Start date|2026|1|30|df=y}}
+|time       = {{UTZ|21:00|2}}
+|team1      = [[Al Hilal Club (Omdurman)|Al Hilal]] {{fbaicon|SDN}}
+|score      = 2–1
+|team2      = {{fbaicon|RSA}} [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|goals1     =
+*[[Mohamed Abdelrahman (footballer, born 1993)|Abdelrahman]] {{goal|45+3|pen.}}
+*[[Jean Girumugisha|Girumugisha]] {{goal|49}}
+|goals2     =
+*[[Arthur Sales (footballer, born 2002)|Sales]] {{goal|61}}
+|stadium    = [[Amahoro Stadium]], [[Kigali]] ([[Rwanda]])
+|attendance =
+|referee    = Mahmoud Nagy ([[Egyptian Football Association|Egypt]])
+|report     = https://www.flashscore.com/match/football/al-hilal-omdurman-Ior3fTEA/mamelodi-sundowns-lxZ6Bzh6/?mid=nTxaWsBj
+}}
+{{Football box
+|id         = MC Alger v Saint-Éloi Lupopo
+|date       = {{Start date|2026|2|1|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[MC Alger]] {{fbaicon|ALG}}
+|score      = 2–0
+|team2      = {{fbaicon|COD}} [[FC Saint-Éloi Lupopo|Saint-Éloi Lupopo]]
+|goals1     =
+*[[Marwane Khelif|Khelif]] {{goal|53}}
+*[[Zakaria Naidji|Naidji]] {{goal|82}}
+|goals2     =
+|stadium    = [[Ali La Pointe Stadium]], [[Algiers]]
+|attendance =
+|referee    = Celso Alvação ([[Mozambican Football Federation|Mozambique]])
+|report     = https://www.flashscore.com/match/football/mc-alger-tnY2Lfcp/st-eloi-lupopo-IVLgRZlm/?mid=j3OvMuzH
+}}
+----
+{{Football box
+|id         = MC Alger v Al Hilal
+|date       = {{Start date|2026|2|6|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[MC Alger]] {{fbaicon|ALG}}
+|score      = 2–1
+|team2      = {{fbaicon|SDN}} [[Al Hilal Club (Omdurman)|Al Hilal]]
+|goals1     =
+*[[Moslem Anatouf|Anatouf]] {{goal|15}}
+*[[Zinedine Ferhat|Ferhat]] {{goal|44}}
+|goals2     =
+*[[Ahmed M'Bracek|M'Bracek]] {{goal|77}}
+|stadium    = [[Ali La Pointe Stadium]], [[Algiers]]
+|attendance =
+|referee    = Clément Kpan ([[Ivorian Football Federation|Ivory&nbsp;Coast]])
+|report     = https://www.flashscore.com/match/football/al-hilal-omdurman-Ior3fTEA/mc-alger-tnY2Lfcp/?mid=r13JEcSj
+}}
+{{Football box
+|id         = Saint-Éloi Lupopo v Mamelodi Sundowns
+|date       = {{Start date|2026|2|8|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[FC Saint-Éloi Lupopo|Saint-Éloi Lupopo]] {{fbaicon|COD}}
+|score      = 1–1
+|team2      = {{fbaicon|RSA}} [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|goals1     =
+*[[Henoc Molia|Molia]] {{goal|19}}
+|goals2     =
+*[[Jayden Adams|Adams]] {{goal|55}}
+|stadium    = [[Stade TP Mazembe]], [[Lubumbashi]]
+|attendance =
+|referee    = [[Peter Waweru]] ([[Football Kenya Federation|Kenya]])
+|report     = https://www.flashscore.com/match/football/mamelodi-sundowns-lxZ6Bzh6/st-eloi-lupopo-IVLgRZlm/?mid=nVHmKJ4T
+}}
+----
+{{Football box
+|id         = Mamelodi Sundowns v MC Alger
+|date       = {{Start date|2026|2|14|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]] {{fbaicon|RSA}}
+|score      = 2–0
+|team2      = {{fbaicon|ALG}} [[MC Alger]]
+|goals1     =
+*[[Brayan León|León]] {{goal|6||63}}
+|goals2     =
+|stadium    = [[Loftus Versfeld Stadium]], [[Pretoria]]
+|attendance =
+|referee    = Lominson Todihajaniaina ([[Malagasy Football Federation|Madagascar]])
+|report     = https://www.flashscore.com/match/football/mamelodi-sundowns-lxZ6Bzh6/mc-alger-tnY2Lfcp/?mid=EZUpfo3c
+}}
+{{Football box
+|id         = Al Hilal v Saint-Éloi Lupopo
+|date       = {{Start date|2026|2|14|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Al Hilal Club (Omdurman)|Al Hilal]] {{fbaicon|SDN}}
+|score      = 1–0
+|team2      = {{fbaicon|COD}} [[FC Saint-Éloi Lupopo|Saint-Éloi Lupopo]]
+|goals1     =
+*[[Steven Ebuela|Ebuela]] {{goal|26}}
+|goals2     =
+|stadium    = [[Amahoro Stadium]], [[Kigali]] ([[Rwanda]])
+|attendance =
+|referee    = Thabang Ketshabile ([[Botswana Football Association|Botswana]])
+|report     = https://www.flashscore.com/match/football/al-hilal-omdurman-Ior3fTEA/st-eloi-lupopo-IVLgRZlm/?mid=b9o6x1Kc
+}}
+
+===Group D===
+{{2025–26 CAF Champions League group tables|Group D|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = Espérance de Tunis v Stade Malien
+|date       = {{Start date|2025|11|22|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Espérance Sportive de Tunis|Espérance de Tunis]] {{fbaicon|TUN}}
+|score      = 0–0
+|team2      = {{fbaicon|MLI}} [[Stade Malien]]
+|goals1     =
+|goals2     =
+|stadium    = [[Hammadi Agrebi Stadium]], [[Tunis]]
+|attendance =
+|referee    = [[Abongile Tom]] ([[South African Football Association|South&nbsp;Africa]])
+|report     = https://www.flashscore.com/match/football/esperance-tunis-bVINpDMl/stade-malien-dCu6JsVb/?mid=zkJghPX9
+}}
+{{Football box
+|id         = Simba v Petro de Luanda
+|date       = {{Start date|2025|11|23|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Simba S.C.|Simba]] {{fbaicon|TAN}}
+|score      = 0–1
+|team2      = {{fbaicon|ANG}} [[Atlético Petróleos de Luanda|Petro de Luanda]]
+|goals1     =
+|goals2     =
+*[[Bernardo Dias|Benny]] {{goal|78}}
+|stadium    = [[Benjamin Mkapa Stadium]], [[Dar es Salaam]]
+|attendance =
+|referee    = Messie Nkounkou ([[Congolese Football Federation|Congo]])
+|report     = https://www.flashscore.com/match/football/petro-atletico-2P2lAvWP/simba-C2SQy01d/?mid=jH3DzukA
+}}
+----
+{{Football box
+|id         = Petro de Luanda v Espérance de Tunis
+|date       = {{Start date|2025|11|29|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Atlético Petróleos de Luanda|Petro de Luanda]] {{fbaicon|ANG}}
+|score      = 1–1
+|team2      = {{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+|goals1     =
+*[[Tiago Reis|Reis]] {{goal|49}}
+|goals2     =
+*[[Aboubacar Diakité|Diakité]] {{goal|89}}
+|stadium    = [[Estádio 11 de Novembro]], [[Luanda]]
+|attendance =
+|referee    = [[Jean-Jacques Ndala]] ([[Congolese Association Football Federation|DR&nbsp;Congo]])
+|report     = https://www.flashscore.com/match/football/esperance-tunis-bVINpDMl/petro-atletico-2P2lAvWP/?mid=A5GoIWYr
+}}
+{{Football box
+|id         = Stade Malien v Simba
+|date       = {{Start date|2025|11|30|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Stade Malien]] {{fbaicon|MLI}}
+|score      = 2–1
+|team2      = {{fbaicon|TAN}} [[Simba S.C.|Simba]]
+|goals1     =
+*[[Taddeus Nkeng|Nkeng]] {{goal|16}}
+*[[Ismaila Simpara|Simpara]] {{goal|23}}
+|goals2     =
+*[[Neo Maema|Maema]] {{goal|54}}
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance =
+|referee    = Andofetra Rakotojaona ([[Malagasy Football Federation|Madagascar]])
+|report     = https://www.flashscore.com/match/football/simba-C2SQy01d/stade-malien-dCu6JsVb/?mid=IVJgGA3e
+}}
+----
+{{Football box
+|id         = Espérance de Tunis v Simba
+|date       = {{Start date|2026|1|24|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Espérance Sportive de Tunis|Espérance de Tunis]] {{fbaicon|TUN}}
+|score      = 1–0
+|team2      = {{fbaicon|TAN}} [[Simba S.C.|Simba]]
+|goals1     =
+*[[Jack Diarra|Diarra]] {{goal|21}}
+|goals2     =
+|stadium    = [[Hammadi Agrebi Stadium]], [[Tunis]]
+|attendance =
+|referee    = Jean Pierre Nguiene ([[Congolese Football Federation|Congo]])
+|report     = https://www.flashscore.com/match/football/esperance-tunis-bVINpDMl/simba-C2SQy01d/?mid=EcD2ElY7
+}}
+{{Football box
+|id         = Stade Malien v Petro de Luanda
+|date       = {{Start date|2026|1|25|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Stade Malien]] {{fbaicon|MLI}}
+|score      = 2–0
+|team2      = {{fbaicon|ANG}} [[Atlético Petróleos de Luanda|Petro de Luanda]]
+|goals1     =
+*[[Taddeus Nkeng|Nkeng]] {{goal|54}}
+*[[Mamadou Traoré (footballer, born 1999)|M. Traoré]] {{goal|59}}
+|goals2     =
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance =
+|referee    = André Kolissala ([[Central African Football Federation|Central&nbsp;African&nbsp;Republic]])
+|report     = https://www.flashscore.com/match/football/petro-atletico-2P2lAvWP/stade-malien-dCu6JsVb/?mid=rFM1j32M
+}}
+----
+{{Football box
+|id         = Petro de Luanda v Stade Malien
+|date       = {{Start date|2026|1|31|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Atlético Petróleos de Luanda|Petro de Luanda]] {{fbaicon|ANG}}
+|score      = 0–0
+|team2      = {{fbaicon|MLI}} [[Stade Malien]]
+|goals1     =
+|goals2     =
+|stadium    = [[Estádio 11 de Novembro]], [[Luanda]]
+|attendance =
+|referee    = Richard Kokora ([[Ivorian Football Federation|Ivory&nbsp;Coast]])
+|report     = https://www.flashscore.com/match/football/petro-atletico-2P2lAvWP/stade-malien-dCu6JsVb/?mid=nsIXpsQq
+}}
+{{Football box
+|id         = Simba v Espérance de Tunis
+|date       = {{Start date|2026|2|1|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Simba S.C.|Simba]] {{fbaicon|TAN}}
+|score      = 2–2
+|team2      = {{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+|goals1     =
+*[[Shomari Kapombe|Kapombe]] {{goal|39}}
+*[[Yusuph Kagoma|Kagoma]] {{goal|45}}
+|goals2     =
+*[[Aboubacar Diakité|Diakité]] {{goal|64}}
+*[[Kouceila Boualia|Boualia]] {{goal|79}}
+|stadium    = [[Benjamin Mkapa Stadium]], [[Dar es Salaam]]
+|attendance =
+|referee    = Luxolo Badi ([[South African Football Association|South&nbsp;Africa]])
+|report     = https://www.flashscore.com/match/football/esperance-tunis-bVINpDMl/simba-C2SQy01d/?mid=KfGuqLfd
+}}
+----
+{{Football box
+|id         = Petro de Luanda v Simba
+|date       = {{Start date|2026|2|7|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Atlético Petróleos de Luanda|Petro de Luanda]] {{fbaicon|ANG}}
+|score      = 1–1
+|team2      = {{fbaicon|TAN}} [[Simba S.C.|Simba]]
+|goals1     =
+*[[Pedro Pinto (footballer, born 1994)|Pinto]] {{goal|13}}
+|goals2     =
+*[[Anicet Oura|Oura]] {{goal|81}}
+|stadium    = [[Estádio 11 de Novembro]], [[Luanda]]
+|attendance =
+|referee    = Yannick Malala ([[Congolese Association Football Federation|DR&nbsp;Congo]])
+|report     = https://www.flashscore.com/match/football/petro-atletico-2P2lAvWP/simba-C2SQy01d/?mid=z3bS6On3
+}}
+{{Football box
+|id         = Stade Malien v Espérance de Tunis
+|date       = {{Start date|2026|2|8|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Stade Malien]] {{fbaicon|MLI}}
+|score      = 1–0
+|team2      = {{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+|goals1     =
+*[[Daouda Coulibaly|D. Coulibaly]] {{goal|54}}
+|goals2     =
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance =
+|referee    = [[Mustapha Ghorbal]] ([[Algerian Football Federation|Algeria]])
+|report     = https://www.flashscore.com/match/football/esperance-tunis-bVINpDMl/stade-malien-dCu6JsVb/?mid=6i0lxhQE
+}}
+----
+{{Football box
+|id         = Espérance de Tunis v Petro de Luanda
+|date       = {{Start date|2026|2|14|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Espérance Sportive de Tunis|Espérance de Tunis]] {{fbaicon|TUN}}
+|score      = 2–0
+|team2      = {{fbaicon|ANG}} [[Atlético Petróleos de Luanda|Petro de Luanda]]
+|goals1     =
+*[[Aboubacar Diakité|Diakité]] {{goal|46}}
+*[[Jack Diarra|Diarra]] {{goal|81}}
+|goals2     =
+|stadium    = [[Hammadi Agrebi Stadium]], [[Tunis]]
+|attendance =
+|referee    = [[Peter Waweru]] ([[Football Kenya Federation|Kenya]])
+|report     = https://www.flashscore.com/match/football/esperance-tunis-bVINpDMl/petro-atletico-2P2lAvWP/?mid=rT1z52HF
+}}
+{{Football box
+|id         = Simba v Stade Malien
+|date       = {{Start date|2026|2|14|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Simba S.C.|Simba]] {{fbaicon|TAN}}
+|score      = 1–0
+|team2      = {{fbaicon|MLI}} [[Stade Malien]]
+|goals1     =
+*[[Anicet Oura|Oura]] {{goal|4}}
+|goals2     =
+|stadium    = [[Benjamin Mkapa Stadium]], [[Dar es Salaam]]
+|attendance =
+|referee    = Godfrey Nkhakananga ([[Football Association of Malawi|Malawi]])
+|report     = https://www.flashscore.com/match/football/simba-C2SQy01d/stade-malien-dCu6JsVb/?mid=4rjq3tnS
+}}
+
+==See also==
+*[[2025–26 CAF Confederation Cup group stage]]
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.cafonline.com/caf-champions-league/ TotalEnergies CAF Champions League], CAFonline.com
+
+{{2025–26 in African football (CAF)}}
+
+{{DEFAULTSORT:Caf Champions League Group Stage 2025-26}}
+[[Category:2025–26 CAF Champions League|*2]]
+[[Category:November 2025 sports events in Africa]]
+[[Category:January 2026 sports events in Africa]]
+[[Category:February 2026 sports events in Africa]]

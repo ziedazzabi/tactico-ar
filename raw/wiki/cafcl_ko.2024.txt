@@ -1,0 +1,420 @@
+<!--2026-11-29T03:08:25Z-->
+{{Infobox international football competition
+|name         = CAF Champions League knockout stage
+|year         = 2024–25
+|dates        = {{nowrap|1 April – 1 June 2025}}
+|matches      = 14
+|goals        = 23
+|attendance   = {{#expr: <!--Quarter-finals 1st leg-->+ 30000 + 2000 + 20000 + 60000 <!--Quarter-finals 2nd leg-->+ 1000 + 12000 + 50000 + 35000 <!--Semi-finals 1st leg-->+ 40000 + 40000 <!--Semi-finals 2nd leg-->+ 70000 + 2000 <!--Final 1st leg-->+ 50000 <!--Final 2nd leg-->+ 25000}}
+|prev_season  = [[2023–24 CAF Champions League knockout stage|2023–24]]
+|next_season  = [[2025–26 CAF Champions League knockout stage|2025–26]]
+}}
+The '''2024–25 CAF Champions League knockout stage''' started on 1 April with the quarter-finals and ended on 1 June 2025 with the [[2025 CAF Champions League final#Second leg|second leg]] of the [[2025 CAF Champions League final|final]] to decide the champions of the [[2024–25 CAF Champions League]]. 8 teams competed in the knockout stage.
+
+Times are local.
+
+==Round and draw dates==
+The schedule was as follows.<ref>{{cite web |url=https://www.cafonline.com/media/0uwfhl1r/2025-comp-calendar.pdf |title=CAF Competitions Calendar 2025 |website=Confederation of African Football |date=19 December 2024 |language=en}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|Quarter-finals
+|rowspan=3|20 February 2025
+|1 April 2025
+|8 April 2025
+|-
+|Semi-finals
+|18–19 April 2025
+|25–26 April 2025
+|-
+|Final
+|24 May 2025
+|1 June 2025
+|}
+
+==Format==
+Each tie in the [[single-elimination tournament|knockout phase]] was played over [[two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score is level, the [[away goals rule]] was applied, i.e. the team that scored more goals away from home over the two legs advanced. If away goals were also equal, then [[Overtime (sports)#Association football|extra time]] was not played and the winners were decided by a [[Penalty shoot-out (association football)|penalty shoot-out]] (Regulations III. 26 & 27).
+<section begin=Format />
+The mechanism of the draws for each round was as follows:
+*In the draw for the quarter-finals, the four group winners were seeded, and the four group runners-up were unseeded. The seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same group could not be drawn against each other, while teams from the same association could be drawn against each other.
+*In the draws for the semi-finals, there were no seedings, and teams from the same group or the same association could be drawn against each other. As the draws for the quarter-finals and semi-finals were held together before the quarter-finals were played, the identity of the quarter-final winners was not known at the time of the semi-final draw.<section end=Format />
+
+==Qualified teams==
+The knockout stage involved the 8 teams qualifying as winners and runners-up of each of the eight groups in the [[2024–25 CAF Champions League group stage|group stage]].
+<section begin=Qualified teams />
+{| class="wikitable"
+|-
+!Group
+!width=200|Winners
+!width=200|Runners-up
+|-
+![[2024–25 CAF Champions League group stage#Group A|A]]
+|{{fbaicon|SDN}} [[Al-Hilal Club (Omdurman)|Al Hilal]]
+|{{fbaicon|ALG}} [[MC Alger]]
+|-
+![[2024–25 CAF Champions League group stage#Group B|B]]
+|{{fbaicon|MAR}} [[AS FAR]]
+|{{fbaicon|RSA}} [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]] 
+|-
+![[2024–25 CAF Champions League group stage#Group C|C]]
+|{{fbaicon|RSA}} [[Orlando Pirates F.C.|Orlando Pirates]]
+|{{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+|-
+![[2024–25 CAF Champions League group stage#Group D|D]]
+|{{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+|{{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+|}<section end=Qualified teams />
+
+==Bracket==
+The bracket of the knockout stage was determined as follows:
+
+{| class=wikitable
+|-
+!Round
+!Matchups
+|-
+!Quarter-finals
+|(Group winners hosted the second leg, matchups decided by draw, teams from same group cannot play each other)
+*QF1
+*QF2
+*QF3
+*QF4
+|-
+!Semi-finals
+|(Matchups and order of legs decided by draw, between winners QF1, QF2, QF3, QF4)
+*SF1
+*SF2
+|-
+!Final
+|Winners SF1 and SF2 faced each other in two legs to decide the champions
+|}
+<section begin=Bracket />
+The bracket was decided after the draw for the knockout stage, which was held on 20 February 2025, 18:00 [[UTC+03:00#Arabia Standard Time|AST]] ([[UTC+03:00|UTC+3]]) at the [[beIN Sports]] headquarters in [[Doha]], [[Qatar]].<ref>{{cite web |url=https://www.cafonline.com/news/caf-announces-quarter-finals-draw-dates-for-totalenergies-caf-champions-league-and-totalenergies-caf-confederation-cup/ |title=CAF announces Quarter-Finals Draw Dates for TotalEnergies CAF Champions League and TotalEnergies CAF Confederation Cup |website=Confederation of African Football |date=5 February 2025 |language=en}}</ref>
+
+{{8TeamBracket-2Leg |noseeds=y
+| team-width = 220
+| RD1 = [[2024–25 CAF Champions League knockout stage#Quarter-finals|Quarter-finals]]
+| RD2 = [[2024–25 CAF Champions League knockout stage#Semi-finals|Semi-finals]]
+| RD3 = [[2025 CAF Champions League final|Final]]
+
+| RD1-team1      = {{fbaicon|RSA}} '''[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]'''
+| RD1-score1-1   = 1
+| RD1-score1-2   = 0
+| RD1-score1-agg = '''1'''
+| RD1-team2      = {{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+| RD1-score2-1   = 0
+| RD1-score2-2   = 0
+| RD1-score2-agg = '''0'''
+
+| RD1-team3      = {{fbaicon|EGY}} '''[[Al Ahly SC|Al Ahly]]'''
+| RD1-score3-1   = 1
+| RD1-score3-2   = 1
+| RD1-score3-agg = '''2'''
+| RD1-team4      = {{fbaicon|SDN}} [[Al-Hilal Club (Omdurman)|Al Hilal]]
+| RD1-score4-1   = 0
+| RD1-score4-2   = 0
+| RD1-score4-agg = '''0'''
+
+| RD1-team5      = {{fbaicon|ALG}} [[MC Alger]]
+| RD1-score5-1   = 0
+| RD1-score5-2   = 0
+| RD1-score5-agg = '''0'''
+| RD1-team6      = {{fbaicon|RSA}} '''[[Orlando Pirates F.C.|Orlando Pirates]]'''
+| RD1-score6-1   = 1
+| RD1-score6-2   = 0
+| RD1-score6-agg = '''1'''
+
+| RD1-team7      = {{fbaicon|EGY}} '''[[Pyramids FC|Pyramids]]'''
+| RD1-score7-1   = 4
+| RD1-score7-2   = 0
+| RD1-score7-agg = '''4'''
+| RD1-team8      = {{fbaicon|MAR}} [[AS FAR]]
+| RD1-score8-1   = 1
+| RD1-score8-2   = 2
+| RD1-score8-agg = '''3'''
+
+| RD2-team1      = {{fbaicon|RSA}} '''[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]''' ([[Away goals rule|a]])
+| RD2-score1-1   = 0
+| RD2-score1-2   = 1
+| RD2-score1-agg = '''1'''
+| RD2-team2      = {{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+| RD2-score2-1   = 0
+| RD2-score2-2   = 1
+| RD2-score2-agg = '''1'''
+
+| RD2-team3      = {{fbaicon|RSA}} [[Orlando Pirates F.C.|Orlando Pirates]]
+| RD2-score3-1   = 0
+| RD2-score3-2   = 2
+| RD2-score3-agg = '''2'''
+| RD2-team4      = {{fbaicon|EGY}} '''[[Pyramids FC|Pyramids]]'''
+| RD2-score4-1   = 0
+| RD2-score4-2   = 3
+| RD2-score4-agg = '''3'''
+
+| RD3-team1      = {{fbaicon|RSA}} [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+| RD3-score1-1   = 1
+| RD3-score1-2   = 1
+| RD3-score1-agg = '''2'''
+| RD3-team2      = {{fbaicon|EGY}} '''[[Pyramids FC|Pyramids]]'''
+| RD3-score2-1   = 1
+| RD3-score2-2   = 2
+| RD3-score2-agg = '''3'''
+}}<section end=Bracket />
+
+==Quarter-finals==
+The draw for the quarter-finals was held on 20 February 2025.
+
+===Summary===
+The first legs were played on 1 April, and the second legs were played on 8 and 9 April 2025.
+<section begin=QF />
+{{#invoke:Sports series|main
+|[[Al Ahly SC|Al Ahly]]|EGY|2–0|[[Al-Hilal Club (Omdurman)|Al Hilal]]|SDN|[[2024–25 CAF Champions League knockout stage#Al Ahly v Al Hilal|1–0]]|[[2024–25 CAF Champions League knockout stage#Al Hilal v Al Ahly|1–0]]
+|[[Pyramids FC|Pyramids]]|EGY|4–3|[[AS FAR]]|MAR|[[2024–25 CAF Champions League knockout stage#Pyramids v AS FAR|4–1]]|[[2024–25 CAF Champions League knockout stage#AS FAR v Pyramids|0–2]]
+|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]|RSA|1–0|[[Espérance Sportive de Tunis|Espérance de Tunis]]|TUN|[[2024–25 CAF Champions League knockout stage#Mamelodi Sundowns v Espérance de Tunis|1–0]]|[[2024–25 CAF Champions League knockout stage#Espérance de Tunis v Mamelodi Sundowns|0–0]]
+|[[MC Alger]]|ALG|0–1|[[Orlando Pirates F.C.|Orlando Pirates]]|RSA|[[2024–25 CAF Champions League knockout stage#MC Alger v Orlando Pirates|0–1]]|[[2024–25 CAF Champions League knockout stage#Orlando Pirates v MC Alger|0–0]]
+}}<section end=QF />
+
+===Matches===
+{{Football box
+|id         = Al Ahly v Al Hilal
+|date       = {{Start date|2025|4|1|df=y}}
+|time       = {{UTZ|21:00|2}}
+|team1      = [[Al Ahly SC|Al Ahly]] {{fbaicon|EGY}}
+|score      = 1–0
+|team2      = {{fbaicon|SDN}} [[Al-Hilal Club (Omdurman)|Al Hilal]]
+|goals1     =
+*[[Mohamed Hany|Hany]] {{goal|11}}
+|goals2     =
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance = 30,000
+|referee    = [[Alhadi Allaou Mahamat]] ([[Chadian Football Federation|Chad]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2511703
+}}
+{{Football box
+|id         = Al Hilal v Al Ahly
+|date       = {{Start date|2025|4|8|df=y}}
+|time       = {{UTZ|19:00|0}}
+|team1      = Al Hilal {{fbaicon|SDN}}
+|score      = 0–1
+|team2      = {{fbaicon|EGY}} Al Ahly
+|goals1     =
+|goals2     =
+*[[Emam Ashour|Ashour]] {{goal|80}}
+|stadium    = [[Cheikha Ould Boïdiya Stadium]], [[Nouakchott]] ([[Mauritania]]){{refn|group=note|name=Al Hilal|Al Hilal played their knockout stage home matches at [[Cheikha Ould Boïdiya Stadium]] in [[Nouakchott]] ([[Mauritania]]), instead of their regular stadium, [[Al-Hilal Stadium|Al Hilal Stadium]], [[Omdurman]], due to the [[Sudanese civil war (2023–present)|Sudanese civil war]].}}
+|attendance = 1,000
+|referee    = [[Pierre Atcho]] ([[Gabonese Football Federation|Gabon]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2511707
+}}
+''Al Ahly won 2–0 on aggregate.''
+----
+{{Football box
+|id         = Pyramids v AS FAR
+|date       = {{Start date|2025|4|1|df=y}}
+|time       = {{UTZ|21:00|2}}
+|team1      = [[Pyramids FC|Pyramids]] {{fbaicon|EGY}}
+|score      = 4–1
+|team2      = {{fbaicon|MAR}} [[AS FAR]]
+|goals1     =
+*[[Fiston Mayele|Mayele]] {{goal|2||12}}
+*[[Ibrahim Adel|Adel]] {{goal|38||67}}
+|goals2     =
+*[[Abdelfattah Hadraf|Hadraf]] {{goal|45}}
+|stadium    = [[30 June Stadium]], [[Cairo]]
+|attendance = 2,000
+|referee    = [[Omar Artan]] ([[Somali Football Federation|Somalia]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2511704
+}}
+{{Football box
+|id         = AS FAR v Pyramids
+|date       = {{Start date|2025|4|8|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = AS FAR {{fbaicon|MAR}}
+|score      = 2–0
+|team2      = {{fbaicon|EGY}} Pyramids
+|goals1     =
+*[[Youssef El Fahli|El Fahli]] {{goal|8}}
+*[[Joël Beya|Beya]] {{goal|82}}
+|goals2     =
+|stadium    = [[Honneur Stadium (Meknes)|Honneur Stadium]], [[Meknes]]{{refn|group=note|name=AS FAR|AS FAR played their knockout stage home matches at [[Honneur Stadium (Meknes)|Honneur Stadium]], [[Meknes]], instead of their regular stadium, [[Prince Moulay Abdellah Stadium]], [[Rabat]], due to renovation works.}}
+|attendance = 12,000
+|referee    = [[Mutaz Ibrahim]] ([[Libyan Football Federation|Libya]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2511708
+}}
+''Pyramids won 4–3 on aggregate.''
+----
+{{Football box
+|id         = Mamelodi Sundowns v Espérance de Tunis
+|date       = {{Start date|2025|4|1|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]] {{fbaicon|RSA}}
+|score      = 1–0
+|team2      = {{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+|goals1     =
+*[[Peter Shalulile|Shalulile]] {{goal|54}}
+|goals2     =
+|stadium    = [[Loftus Versfeld Stadium]], [[Pretoria]]
+|attendance = 20,000
+|referee    = [[Jean-Jacques Ndala Ngambo]] ([[Congolese Association Football Federation|DR&nbsp;Congo]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2511705
+}}
+{{Football box
+|id         = Espérance de Tunis v Mamelodi Sundowns
+|date       = {{Start date|2025|4|8|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = Espérance de Tunis {{fbaicon|TUN}}
+|score      = 0–0
+|team2      = {{fbaicon|RSA}} Mamelodi Sundowns
+|goals1     =
+|goals2     =
+|stadium    = [[Hammadi Agrebi Stadium]], [[Tunis]]
+|attendance = 50,000
+|referee    = [[Issa Sy]] ([[Senegalese Football Federation|Senegal]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2511709
+}}
+''Mamelodi Sundowns won 1–0 on aggregate.''
+----
+{{Football box
+|id         = MC Alger v Orlando Pirates
+|date       = {{Start date|2025|4|1|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[MC Alger]] {{fbaicon|ALG}}
+|score      = 0–1
+|team2      = {{fbaicon|RSA}} [[Orlando Pirates F.C.|Orlando Pirates]]
+|goals1     =
+|goals2     =
+*[[Mohau Nkota|Nkota]] {{goal|65}}
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]]
+|attendance = 60,000
+|referee    = [[Mahmood Ismail]] ([[Sudan Football Association|Sudan]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2511706
+}}
+{{Football box
+|id         = Orlando Pirates v MC Alger
+|date       = {{Start date|2025|4|9|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = Orlando Pirates {{fbaicon|RSA}}
+|score      = 0–0
+|team2      = {{fbaicon|ALG}} MC Alger
+|goals1     =
+|goals2     =
+|stadium    = [[Orlando Stadium]], [[Johannesburg]]
+|attendance = 35,000
+|referee    = [[Ibrahim Kalilou Traoré]] ([[Ivorian Football Federation|Ivory&nbsp;Coast]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2511710
+}}
+''Orlando Pirates won 1–0 on aggregate.''
+
+==Semi-finals==
+The draw for the semi-finals was held on 20 February 2025 (after the quarter-finals draw).
+
+===Summary===
+The first legs were played on 19 April, and the second legs were played on 25 April 2025.
+<section begin=SF />
+{{#invoke:Sports series|main
+|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]|RSA|1–1 ([[Away goals rule|a]])|[[Al Ahly SC|Al Ahly]]|EGY|[[2024–25 CAF Champions League knockout stage#Mamelodi Sundowns v Al Ahly|0–0]]|[[2024–25 CAF Champions League knockout stage#Al Ahly v Mamelodi Sundowns|1–1]]
+|[[Orlando Pirates F.C.|Orlando Pirates]]|RSA|2–3|[[Pyramids FC|Pyramids]]|EGY|[[2024–25 CAF Champions League knockout stage#Orlando Pirates v Pyramids|0–0]]|[[2024–25 CAF Champions League knockout stage#Pyramids v Orlando Pirates|2–3]]
+}}<section end="SF" />
+
+===Matches===
+{{Football box
+|id         = Mamelodi Sundowns v Al Ahli
+|date       = {{Start date|2025|4|19|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]] {{fbaicon|RSA}}
+|score      = 0–0
+|team2      = {{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+|goals1     =
+|goals2     =
+|stadium    = [[Loftus Versfeld Stadium]], [[Pretoria]]
+|attendance = 40,000
+|referee    = [[Omar Artan]] ([[Somali Football Federation|Somalia]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2553066
+}}
+{{Football box
+|id         = Al Ahly v Mamelodi Sundowns
+|date       = {{Start date|2025|4|25|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = Al Ahly {{fbaicon|EGY}}
+|score      = 1–1
+|team2      = {{fbaicon|RSA}} Mamelodi Sundowns
+|goals1     =
+*[[Taher Mohamed|Mohamed]] {{goal|24}}
+|goals2     =
+*[[Yasser Ibrahim|Ibrahim]] {{goal|90|o.g.}}
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance = 70,000
+|referee    = [[Dahane Beida]] ([[Football Federation of the Islamic Republic of Mauritania|Mauritania]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2553068
+}}
+''1–1 on aggregate. Mamelodi Sundowns won on away goals.''
+----
+{{Football box
+|id         = Orlando Pirates v Pyramids
+|date       = {{Start date|2025|4|19|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Orlando Pirates F.C.|Orlando Pirates]] {{fbaicon|RSA}}
+|score      = 0–0
+|team2      = {{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+|goals1     =
+|goals2     =
+|stadium    = [[FNB Stadium|Soccer City]], [[Johannesburg]]
+|attendance = 40,000
+|referee    = [[Pacifique Ndabihawenimana]] ([[Football Federation of Burundi|Burundi]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2553067
+}}
+{{Football box
+|id         = Pyramids v Orlando Pirates
+|date       = {{Start date|2025|4|25|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = Pyramids {{fbaicon|EGY}}
+|score      = 3–2
+|team2      = {{fbaicon|RSA}} Orlando Pirates
+|goals1     =
+*[[Fiston Mayele|Mayele]] {{goal|45+1||84}}
+*[[Ramadan Sobhi|Sobhi]] {{goal|57}}
+|goals2     =
+*[[Relebohile Mofokeng|Mofokeng]] {{goal|41}}
+*[[Mohau Nkota|Nkota]] {{goal|52}}
+|stadium    = [[30 June Stadium]], [[Cairo]]
+|attendance = 2,000
+|referee    = [[Tanguy Mebiame]] ([[Gabonese Football Federation|Gabon]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2553069
+}}
+''Pyramids won 3–2 on aggregate.''
+
+==Final==
+{{main|2025 CAF Champions League final}}
+<section begin=F />
+The first leg was played on 24 May, and the second leg was played on 1 June 2025.
+
+{{#invoke:Sports series|main
+|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]|RSA|2–3|[[Pyramids FC|Pyramids]]|EGY|[[2025 CAF Champions League final#First leg|1–1]]|[[2025 CAF Champions League final#Second leg|1–2]]
+}}
+
+{{#lst:2025 CAF Champions League final}}
+''Pyramids won 3–2 on aggregate.''<section end=F />
+
+==See also==
+*[[2024–25 CAF Confederation Cup knockout stage]]
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.cafonline.com/caf-champions-league/ TotalEnergies CAF Champions League], CAFonline.com
+
+{{2024–25 in African football (CAF)}}
+
+{{DEFAULTSORT:Caf Champions League Knockout Stage 2024-25}}
+[[Category:2024–25 CAF Champions League]]
+[[Category:April 2025 sports events in Africa]]
+[[Category:May 2025 sports events in Africa]]
+[[Category:June 2025 sports events in Africa]]

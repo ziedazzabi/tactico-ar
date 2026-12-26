@@ -1,0 +1,1796 @@
+<!--2026-10-29T10:25:58Z-->
+{{Short description|Asia secondary club football tournament}}
+
+The '''[[2025–26 AFC Champions League Two]] group stage''' was played from 16 September to 24 December 2025. The top two teams from each group qualified for the [[2025–26 AFC Champions League Two knockout stage|knockout stage]].<ref name="ACL2">{{cite web|url=https://www.the-afc.com/en/club/afc_champions_league_two.html/news/acltwo-group-stage-showdowns-to-be-revealed|title=#ACLTwo Group Stage showdowns to be revealed|website=the-AFC.com|publisher=Asian Football Confederation|date=14 August 2025}}</ref>
+
+==Draw==
+<section begin=Draw />
+The draw for the group stage took place on 15 August in [[Kuala Lumpur]], [[Malaysia]]. The 32 teams were drawn into eight groups of four: four groups each in the West Region (Groups A–D) and the East Region (Groups E–H).<ref name="ACL2"></ref> For each region, teams were seeded into four pots and drawn into the relevant positions within each group, based on their [[2025-26 AFC Champions League Two#Association ranking|association ranking]] and their seeding within their association. Teams from the same association could not be drawn into the same group.<section end=Draw />
+
+The following 32 teams entered the group-stage draw, which included the 27 direct entrants, two losers from the [[2025–26 AFC Champions League Elite#Qualifying play-offs|AFC Champions League Elite qualifying play-offs]] and the three winners of the [[2025–26 AFC Champions League Two#Preliminary stage|preliminary stage]].
+
+{| class="wikitable"
+! width="12%" |Region
+! width="8%" |Groups
+! width="20%" |Pot 1
+! width="20%" |Pot 2
+! width="20%" |Pot 3
+! width="20%" |Pot 4
+|-
+! rowspan="4" |{{nowrap|West Region}}
+! rowspan="4" |A–D
+|{{fbaicon|IRN}} [[Sepahan S.C.|Sepahan]]<sup>[[2025–26 AFC Champions League Elite#Qualifying play-offs|ACLE]]</sup>
+|{{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|{{fbaicon|BHR}} [[Al-Muharraq SC|Al-Muharraq]]
+|{{fbaicon|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+|-
+|{{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+|{{fbaicon|UZB}} [[FK Andijon|Andijon]]
+|{{nowrap|{{fbaicon|IND}} [[Mohun Bagan Super Giant|Mohun Bagan SG]]}}
+|{{fbaicon|BHR}} [[Al-Khaldiya SC|Al Khaldiya]]
+|-
+|{{fbaicon|UAE}} [[Al-Wasl F.C.|Al Wasl]]
+|{{fbaicon|IRQ}} [[Al-Zawraa SC|Al-Zawraa]]
+|{{fbaicon|TJK}} [[FC Istiklol|Istiklol]]
+|{{fbaicon|IND}} [[FC Goa|Goa]]<sup>[[2025–26_AFC_Champions_League_Two#Qualifying_play-offs|PS]]</sup>
+|-
+|{{fbaicon|QAT}} [[Al Ahli SC (Doha)|Al Ahli]]
+|{{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|{{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|{{fbaicon|TKM}} [[Ahal FK|Ahal]]<sup>[[2025–26_AFC_Champions_League_Two#Qualifying_play-offs|PS]]</sup>
+|-
+|colspan=6|
+|-
+! rowspan="4" |{{nowrap|East Region}}
+! rowspan="4" |E–H
+|{{nowrap|{{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]<sup>[[2025–26 AFC Champions League Elite#Qualifying play-offs|ACLE]]</sup>}}
+|{{nowrap|{{fbaicon|THA}} [[BG Pathum United F.C.|BG Pathum United]]}}
+|{{fbaicon|HKG}} [[Tai Po FC|Tai Po]]
+|{{nowrap|{{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]}}
+|-
+|{{fbaicon|JPN}} [[Gamba Osaka]]
+|{{fbaicon|AUS}} [[Macarthur FC|Macarthur]]
+|{{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|{{fbaicon|HKG}} [[Eastern Sports Club|Eastern]]
+|-
+|{{fbaicon|KOR}} [[Pohang Steelers]]
+|{{fbaicon|MAS}} [[Selangor F.C.|Selangor]]
+|{{fbaicon|PHI}} [[Kaya F.C.–Iloilo|Kaya–Iloilo]]
+|{{fbaicon|SGP}} [[Tampines Rovers]]
+|-
+|{{fbaicon|CHN}} [[Beijing Guoan F.C.|Beijing Guoan]]
+|{{fbaicon|VIE}} [[Thep Xanh Nam Dinh|Nam Định]]
+|{{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
+|{{fbaicon|IDN}} [[Persib Bandung|Persib]]<sup>[[2025–26_AFC_Champions_League_Two#Qualifying_play-offs|PS]]</sup>
+|}
+;Legend
+* '''ACLE''': AFC Champions League Elite qualifying play-off losers
+* '''PS''': Preliminary stage winners
+
+==Format==
+In the group stage, each group was played in a double [[round-robin tournament|round-robin]] format on home and away basis. The winners and runners-up of each group advanced to the [[2024-25 AFC Champions League Two knockout stage#Round of 16|round of 16]] of the knockout stage.<section end=Format />
+
+===Tiebreakers===
+<section begin=Tiebreakers />
+The teams were ranked according to [[Three points for a win|points]] (3 points for a win, 1 point for a draw, 0 points for a loss). If tied on points, tiebreakers were applied in the following order (Regulations Article 8.3):<ref name="regulations">{{cite web|title=AFC Champions League Two 2025/26 Competition Regulations|url=https://assets.the-afc.com/downloads/tournament-regulations/AFC-Champions-League-Two-2025_26-Competition-Regulations.pdf|publisher=Asian Football Confederation|access-date=14 August 2025}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}</ref>
+# Points in head-to-head matches among tied teams;
+# [[Goal difference]] in head-to-head matches among tied teams;
+# Goals scored in head-to-head matches among tied teams;
+# If more than two teams were tied, and after applying all head-to-head criteria above, a subset of teams were still tied, all head-to-head criteria above were reapplied exclusively to this subset of teams;
+# Goal difference in all group matches;
+# Goals scored in all group matches;
+# [[Penalty shoot-out (association football)|Penalty shoot-out]] if only two teams playing each other in the last round of the group are tied;
+# Disciplinary points (yellow card = 1 point, red card as a result of two yellow cards = 3 points, direct red card = 3 points, yellow card followed by direct red card = 4 points);
+# Drawing of lots.<section end=Tiebreakers />
+
+==Schedule==
+The schedule of the group stage was as follows.<ref name="calendar">{{cite web|url=https://assets.the-afc.com/downloads/calendars/AFC-Competitions-Calendar-(Jul-2025-Jun-2026)-upd-4-Aug-2025.pdf|title=AFC Competitions Calendar (Jul 2025 - Jun 2026)|website=the-AFC.com|publisher=Asian Football Confederation|access-date=15 August 2025|archive-url=https://web.archive.org/web/20250808125151/https://assets.the-afc.com/downloads/calendars/AFC-Competitions-Calendar-(Jul-2025-Jun-2026)-upd-4-Aug-2025.pdf|archive-date=8 August 2025|url-status=dead}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Dates (West region)
+!Dates (East region)
+|-
+|Matchday 1
+|16–17 September 2025
+|17–18 September 2025
+|-
+|Matchday 2
+|30 September – 1 October 2025
+|1–2 October 2025
+|-
+|Matchday 3
+|21–22 October 2025
+|22–23 October 2025
+|-
+|Matchday 4
+|4–5 November 2025
+|5–6 November 2025
+|-
+|{{nowrap|Matchday 5}}
+|29 October 2025<br>25–26 November 2025
+|26–27 November 2025
+|-
+|Matchday 6
+|23–24 December 2025
+|10–11 December 2025
+|}
+
+==Groups==
+The detailed schedule was announced after the draw ceremony.<ref>{{cite web|url=https://assets.the-afc.com/2025-26_ACL_Two/Downloads/20250827_ACL-Two-GS---Match-Schedule.pdf|title=AFC Champions League Two 2025/26 - Group Stage Draw Results & Match Schedule|website=the-AFC.com|publisher=Asian Football Confederation|access-date=27 August 2025|archive-url=https://web.archive.org/web/20250827112430/https://assets.the-afc.com/2025-26_ACL_Two/Downloads/20250827_ACL-Two-GS---Match-Schedule.pdf|archive-date=27 August 2025|url-status=dead}}</ref>
+
+===West Region===
+====Group A====
+{{2025–26 AFC Champions League Two group tables|Group A|show_matches=yes |teamwidth=240}}
+
+{{Football box
+|id         = WAS v EST 
+|date       = {{Start date|2025|9|17|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wasl F.C.|Al Wasl]] {{fbaicon|UAE}}
+|score      = 7–1
+|team2      = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|goals1     =
+*[[Fábio Lima (footballer, born 1993)|Lima]] {{goal|7||57|pen.}}
+*[[Nicolás Giménez (footballer, born 1996)|Giménez]] {{goal|12}}
+*[[Pedro Malheiro|Malheiro]] {{goal|41}}
+*[[Renato Júnior|R. Júnior]] {{goal|71||90+1}}
+*[[Soufiane Bouftini|Bouftini]] {{goal|84}}
+|goals2     =  
+*[[Roozbeh Cheshmi|Cheshmi]] {{goal|45}}
+|stadium    = [[Zabeel Stadium]], [[Dubai]]
+|referee    = Nivon Robesh Gamini ([[Football Federation of Sri Lanka|Sri Lanka]])
+|attendance = 3,912
+|report     = [https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597710 Report]
+}}
+{{Football box
+|id         = MUH v ALW 
+|date       = {{Start date|2025|9|17|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Muharraq SC|Al-Muharraq]] {{fbaicon|BHR}}
+|score      = 4–0
+|team2      = {{fbaicon|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+|goals1     =
+*[[Elliot Simões|Simões]] {{goal|18}}
+*[[Arthur Rezende|Rezende]] {{goal|25}}
+*[[Lucas Morelatto|Morelatto]] {{goal|86}}
+*[[Ahmad Haikal|Haikal]] {{goal|90+6|o.g.}}
+|goals2     =  
+|stadium    = [[Al Muharraq Stadium]], [[Arad, Bahrain|Arad]]
+|referee    = Nasrullo Kabirov ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 4,865
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597711
+}}
+----
+{{Football box
+|id         = EST v MUH 
+|date       = {{Start date|2025|10|1|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Esteghlal F.C.|Esteghlal]] {{fbaicon|IRN}}
+|score      = 0–1
+|team2      = {{fbaicon|BHR}} [[Al-Muharraq SC|Al-Muharraq]]
+|goals1     =
+|goals2     =  
+*[[Juninho (footballer, born 1999)|Juninho]] {{goal|60}}
+|stadium    = [[Shohada-ye Shahr-e Qods Stadium|Shahr-e Qods Stadium]], [[Shahr-e Qods]]
+|referee    = Hussein Abo Yehia ([[Lebanese Football Association|Lebanon]])
+|attendance = 8,251
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597712
+}}
+{{Football box
+|id         = ALW v WAS 
+|date       = {{Start date|2025|10|1|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Wehdat SC|Al-Wehdat]] {{fbaicon|JOR}}
+|score      = 1–2
+|team2      = {{fbaicon|UAE}} [[Al Wasl F.C.|Al Wasl]]
+|goals1     =
+*[[Oluwafemi Ajayi|Oluwafemi]] {{goal|90+4}}
+|goals2     =  
+*[[Fábio Lima (footballer, born 1993)|Lima]] {{goal|38}}
+*[[Matheus Saldanha|Saldanha]] {{goal|63}}
+|stadium    = [[King Abdullah II Stadium]], [[Amman]]
+|referee    = [[Sivakorn Pu-Udom]] ([[Football Association of Thailand|Thailand]])
+|attendance = 1,865
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597713
+}}
+----
+{{Football box
+|id         = EST v ALW
+|date       = {{Start date|2025|10|22|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Esteghlal F.C.|Esteghlal]] {{fbaicon|IRN}}
+|score      = 2–0
+|team2      = {{fbaicon|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+|goals1     =
+*[[Munir El Haddadi|El Haddadi]] {{goal|8}}
+*[[Jasir Asani|Asani]] {{goal|44}}
+|goals2     =  
+|stadium    = [[Shohada-ye Shahr-e Qods Stadium|Shahr-e Qods Stadium]], [[Shahr-e Qods]]
+|referee    = Khaled Al-Hoish ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 7,143
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597714
+}}
+{{Football box
+|id         = MUH v WAS
+|date       = {{Start date|2025|10|22|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Muharraq SC|Al-Muharraq]] {{fbaicon|BHR}}
+|score      = 0–1
+|team2      = {{fbaicon|UAE}} [[Al Wasl F.C.|Al Wasl]]
+|goals1     =
+|goals2     =  
+*[[Adama Diallo|Diallo]] {{goal|87}}
+|stadium    = [[Al Muharraq Stadium]], [[Arad, Bahrain|Arad]]
+|referee    = Yūsuke Araki ([[Japan Football Association|Japan]])
+|attendance = 5,743
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597715
+}}
+----
+{{Football box
+|id         = ALW v MUH 
+|date       = {{Start date|2025|10|29|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Wehdat SC|Al-Wehdat]] {{fbaicon|JOR}}
+|score      = 2–1
+|team2      = {{fbaicon|BHR}} [[Al-Muharraq SC|Al-Muharraq]]
+|goals1     =
+*[[Mostafa Moawad|Moawad]] {{goal|45+1}}
+*[[Amer Jamous|Jamous]] {{goal|58}}
+|goals2     =  
+*[[Juninho (footballer, born 1999)|Juninho]] {{goal|33}}
+|stadium    = [[King Abdullah II Stadium]], [[Amman]]
+|referee    = [[Mohanad Qasim Sarray]] ([[Iraq Football Association|Iraq]])
+|attendance = 1,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597718
+}}
+----
+{{Football box
+|id         = WAS v MUH 
+|date       = {{Start date|2025|11|5|df=y}}
+|time       = {{UTZ|17:45|4}}
+|team1      = [[Al Wasl F.C.|Al Wasl]] {{fbaicon|UAE}}
+|score      = 2–2
+|team2      = {{fbaicon|BHR}} [[Al-Muharraq SC|Al-Muharraq]]
+|goals1     =
+*[[Nicolás Giménez (footballer, born 1996)|Giménez]] {{goal|45+3|pen.}}
+*[[Adryelson]] {{goal|84}}
+|goals2     =  
+*[[Juninho (footballer, born 1999)|Juninho]] {{goal|2}}
+*[[Elliot Simões|Simões]] {{goal|49}}
+|stadium    = [[Zabeel Stadium]], [[Dubai]]
+|referee    = [[Thoriq Alkatiri]] ([[Football Association of Indonesia|Indonesia]])
+|attendance = 1,180
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597716
+}}
+{{Football box
+|id         = ALW v EST 
+|date       = {{Start date|2025|11|5|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Wehdat SC|Al-Wehdat]] {{fbaicon|JOR}}
+|score      = 1–1
+|team2      = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|goals1     =
+*[[Wajdi Nabhan|Nabhan]] {{goal|19}}
+|goals2     =  
+*[[Mehran Ahmadi (footballer)|Ahmadi]] {{goal|38}}
+|stadium    = [[King Abdullah II Stadium]], [[Amman]]
+|referee    = Ahmad A'Qashah ([[Football Association of Singapore|Singapore]])
+|attendance = 3,130
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597717
+}}
+----
+{{Football box
+|id         = EST v WAS 
+|date       = {{Start date|2025|11|26|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Esteghlal F.C.|Esteghlal]] {{fbaicon|IRN}}
+|score      = 1–1
+|team2      = {{fbaicon|UAE}} [[Al Wasl F.C.|Al Wasl]]
+|goals1     =
+*[[Saeid Saharkhizan|Saharkhizan]] {{goal|6}}
+|goals2     =  
+*[[Hugo (footballer, born 2001)|Hugo]] {{goal|63}}
+|stadium    = [[Shohada-ye Shahr-e Qods Stadium|Shahr-e Qods Stadium]], [[Shahr-e Qods]]
+|referee    = [[Kim Hee-gon]] ([[Korea Football Association|South Korea]])
+|attendance = 9,890
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597719
+}}
+----
+{{Football box
+|id         = WAS v ALW 
+|date       = {{Start date|2025|12|24|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wasl F.C.|Al Wasl]] {{fbaicon|UAE}}
+|score      = 2–1
+|team2      = {{fbaicon|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+|goals1     =
+*[[Adryelson]] {{goal|19}}
+*[[Fábio Lima (footballer, born 1993)|Lima]] {{goal|79}}
+|goals2     =  
+*[[Mostafa Moawad|Moawad]] {{goal|71}}
+|stadium    = [[Zabeel Stadium]], [[Dubai]]
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 1,501
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597720
+}}
+{{Football box
+|id         = MUH v EST
+|date       = {{Start date|2025|12|24|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Muharraq SC|Al-Muharraq]] {{fbaicon|BHR}}
+|score      = 0–3
+|team2      = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|goals1     =
+|goals2     = 
+*[[Esmaeil Gholizadeh|Gholizadeh]] {{goal|15}}
+*[[Duckens Nazon|Nazon]] {{goal|82}}
+*[[Jasir Asani|Asani]] {{goal|87}}
+|stadium    = [[Al Muharraq Stadium]], [[Arad, Bahrain|Arad]]
+|referee    = Rustam Lutfullin ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 5,103
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597721
+}}
+
+====Group B====
+{{2025–26 AFC Champions League Two group tables|Group B|show_matches=yes |teamwidth=240}}
+
+{{Football box
+|id         = ARK v AND
+|date       = {{Start date|2025|9|17|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FK Arkadag|Arkadag]] {{fbaicon|TKM}}
+|score      = 0–0
+|team2      = {{fbaicon|UZB}} [[FC Andijon|Andijon]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Arkadag Stadium]], [[Arkadag]]
+|referee    = Ahmad A'Qashah ([[Football Association of Singapore|Singapore]])
+|attendance = 10,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597722
+}}
+{{Football box
+|id         = AHL v KHA
+|date       = {{Start date|2025|9|17|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Ahli SC (Doha)|Al Ahli]] {{fbaicon|QAT}}
+|score      = 0–0
+|team2      = {{fbaicon|BHR}} [[Al-Khaldiya SC|Al Khaldiya]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Al Thumama Stadium]], [[Doha]]
+|referee    = Tuan Yaasin ([[Football Association of Malaysia|Malaysia]])
+|attendance = 1,103
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597723
+}}
+----
+{{Football box
+|id         = AND v AHL
+|date       = {{Start date|2025|10|1|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[FC Andijon|Andijon]] {{fbaicon|UZB}}
+|score      = 0–0
+|team2      = {{fbaicon|QAT}} [[Al Ahli SC (Doha)|Al Ahli]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Bobur Arena]], [[Andijan]]
+|referee    = Daniel Elder ([[Football Australia|Australia]])
+|attendance = 12,850
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597724
+}}
+{{Football box
+|id         = KHA v ARK
+|date       = {{Start date|2025|10|1|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Khaldiya SC|Al Khaldiya]] {{fbaicon|BHR}}
+|score      = 2–0
+|team2      = {{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|goals1     =
+*[[Joel Beya|Beya]] {{goal|10}}
+*[[Gleison Moreira|Gleison]] {{goal|39}}
+|goals2     =  
+|stadium    = [[Bahrain National Stadium]], [[Riffa]]
+|referee    = [[Kim Hee-gon]] ([[Korea Football Association|South Korea]])
+|attendance = 250
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597725
+}}
+----
+{{Football box
+|id         = AND v KHA
+|date       = {{Start date|2025|10|22|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[FC Andijon|Andijon]] {{fbaicon|UZB}}
+|score      = 0–0
+|team2      = {{fbaicon|BHR}} [[Al-Khaldiya SC|Al Khaldiya]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Bobur Arena]], [[Andijan]]
+|referee    = Ahmad Ibrahim ([[Jordan Football Association|Jordan]])
+|attendance = 6,940
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597726
+}}
+{{Football box
+|id         = AHL v ARK
+|date       = {{Start date|2025|10|22|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Ahli SC (Doha)|Al Ahli]] {{fbaicon|QAT}}
+|score      = 2–2
+|team2      = {{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|goals1     =
+*[[Matej Mitrović|Mitrović]] {{goal|41}}
+*[[Michel Vlap|Vlap]] {{goal|56}}
+|goals2     =  
+*[[Bayram Atayev|Atayev]] {{goal|79}}
+*[[Mekan Saparov|Saparov]] {{goal|90+1}}
+|stadium    = [[Al Thumama Stadium]], [[Doha]]
+|referee    = Wiwat Jumpao-on ([[Football Association of Thailand|Thailand]])
+|attendance = 277
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597727
+}}
+----
+{{Football box
+|id         = KHA v AHL
+|date       = {{Start date|2025|10|29|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Khaldiya SC|Al Khaldiya]] {{fbaicon|BHR}}
+|score      = 1–2
+|team2      = {{fbaicon|QAT}} [[Al Ahli SC (Doha)|Al Ahli]]
+|goals1     = 
+*[[Mohamed Al-Romaihi|Al-Romaihi]] {{goal|74}}
+|goals2     = 
+*[[Driss Fettouhi|Fettouhi]] {{goal|65}}
+*[[Sekou Oumar Yansane|S. Yansane]] {{goal|90}}
+|stadium    = [[Al Muharraq Stadium]], [[Arad, Bahrain|Arad]]
+|referee    = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+|attendance = 288
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597730
+}}
+----
+{{Football box
+|id         = ARK v AHL
+|date       = {{Start date|2025|11|5|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FK Arkadag|Arkadag]] {{fbaicon|TKM}}
+|score      = 1–1
+|team2      = {{fbaicon|QAT}} [[Al Ahli SC (Doha)|Al Ahli]]
+|goals1     =
+*[[Matej Mitrović|Mitrović]] {{goal|26|o.g.}}
+|goals2     =  
+*[[Michel Vlap|Vlap]] {{goal|23}}
+|stadium    = [[Arkadag Stadium]], [[Arkadag]]
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 10,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597728
+}}
+{{Football box
+|id         = KHA v AND
+|date       = {{Start date|2025|11|5|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Khaldiya SC|Al Khaldiya]] {{fbaicon|BHR}}
+|score      = 0–0
+|team2      = {{fbaicon|UZB}} [[FC Andijon|Andijon]]
+|goals1     = 
+|goals2     = 
+|stadium    = [[Al Muharraq Stadium]], [[Arad, Bahrain|Arad]]
+|referee    = Chae Sang-hyeop ([[Korea Football Association|South Korea]])
+|attendance = 244
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597729
+}}
+----
+{{Football box
+|id         = AND v ARK
+|date       = {{Start date|2025|11|26|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[FC Andijon|Andijon]] {{fbaicon|UZB}}
+|score      = 1–1
+|team2      = {{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|goals1     =
+*[[Ismahil Akinade|Akinade]] {{goal|63}}
+|goals2     =  
+*[[Didar Durdyýew|Durdyýew]] {{goal|68}}
+|stadium    = [[Bobur Arena]], [[Andijan]]
+|referee    = Abdullah Jamali ([[Kuwait Football Association|Kuwait]])
+|attendance = 15,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597731
+}}
+----
+{{Football box
+|id         = ARK v KHA
+|date       = {{Start date|2025|12|24|df=y}}
+|time       = {{UTZ|21:00|5}}
+|team1      = [[FK Arkadag|Arkadag]] {{fbaicon|TKM}}
+|score      = 1–0
+|team2      = {{fbaicon|BHR}} [[Al-Khaldiya SC|Al Khaldiya]]
+|goals1     =
+*[[Ýazgylyç Gurbanow|Gurbanow]] {{goal|45}}
+|goals2     =  
+|stadium    = [[Arkadag Stadium]], [[Arkadag]]
+|referee    = Ahmad Yacoub Ibrahim ([[Jordan Football Association|Jordan]])
+|attendance = 10,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597732
+}}
+{{Football box
+|id         = AHL v AND
+|date       = {{Start date|2025|12|24|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Ahli SC (Doha)|Al Ahli]] {{fbaicon|QAT}}
+|score      = 2–0
+|team2      = {{fbaicon|UZB}} [[FC Andijon|Andijon]]
+|goals1     =
+*[[Michel Vlap|Vlap]] {{goal|26||65}}
+|goals2     =  
+|stadium    = [[Al Thumama Stadium]], [[Doha]]
+|referee    = Zaid Thamer Mohammed ([[Iraq Football Association|Iraq]])
+|attendance = 361
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597733
+}}
+
+====Group C====
+{{2025–26 AFC Champions League Two group tables|Group C|show_matches=yes |teamwidth=240}}
+
+{{Football box
+|id         = MBG v AHA
+|date       = {{Start date|2025|9|16|df=y}}
+|time       = {{UTZ|19:15|5:30}}
+|team1      = [[Mohun Bagan Super Giant|Mohun Bagan]] {{fbaicon|IND}}
+|score      = Voided<br>(0–1)
+|team2      = {{fbaicon|TKM}} [[Ahal FK|Ahal]]
+|goals1     =
+|goals2     =  
+*[[Enver Annayev|Annayev]] {{goal|83}}
+|stadium    = [[Salt Lake Stadium|Vivekananda Yuba Bharati Krirangan]], [[Kolkata]]
+|referee    = Clifford Daypuyat ([[Philippine Football Federation|Philippines]])
+|attendance = 41,003
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597734
+}}
+{{Football box
+|id         = ALH v SEP
+|date       = {{Start date|2025|9|16|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Hussein SC (Irbid)|Al-Hussein]] {{fbaicon|JOR}}
+|score      = 1–0
+|team2      = {{fbaicon|IRN}} [[Sepahan S.C.|Sepahan]]
+|goals1     =
+*[[Mahmoud Deeb|Deeb]] {{goal|28}}
+|goals2     =  
+|stadium    = [[Amman International Stadium]], [[Amman]]{{refn|group=note|name="amman"|[[Al-Hussein SC (Irbid)|Al-Hussein]] played their home matches at [[Amman International Stadium]], [[Amman]], instead of their regular home stadium [[Al-Hassan Stadium]], [[Irbid]], which did not meet AFC requirements.}}
+|referee    = Sultan Mohamed Yousif ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 1,542
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597735
+}}
+----
+{{Football box
+|id         = AHA v ALH
+|date       = {{Start date|2025|9|30|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[Ahal FK|Ahal]] {{fbaicon|TKM}}
+|score      = 1–4
+|team2      = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]] 
+|goals1     =
+*[[Elman Tagaýew|Tagaýew]] {{goal|21|pen.}}
+|goals2     =  
+*[[Andrei Bani|Bani Mustafa]] {{goal|16}}
+*[[Luis Kaçorri|Kaçorri]] {{goal|33||45+4}}
+*[[Latyr Fall|Fall]] {{goal|38}}
+|stadium    = [[Arkadag Stadium]], [[Arkadag]]{{refn|group=note|name="arkadagisfahan"|[[Ahal FK|Ahal]] played their home matches at [[Arkadag Stadium]], [[Arkadag]] (first home match) and [[Naghsh-e Jahan Stadium|Naghsh-e-Jahan Stadium]], [[Isfahan]] (Iran) (remaining home matches), instead of their regular home stadium [[Köpetdag Stadium]], [[Ashgabat]], which did not meet AFC requirements.}}
+|referee    = [[Shen Yinhao]] ([[Chinese Football Association|China]])
+|attendance = 10,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597736
+}}
+{{Football box
+|id         = SEP v MBG
+|date       = {{Start date|2025|9|30|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Sepahan S.C.|Sepahan]] {{fbaicon|IRN}}
+|score      = Cancelled{{refn|group=note|On 27 September 2025, AFC announced that Mohun Bagan SG were considered to have withdrawn from the AFC Champions League Two after they failed to appear for their away fixture against [[Sepahan S.C.|Sepahan]], due to the safety purpose of after war reactions of [[Twelve-Day War|Iran War 2025]]. Their single match was voided.<ref name="MBSG">{{Cite web |title=#ACLTwo - Preview: Matchday Two |url=https://www.the-afc.com/en/club/afc_champions_league_two.html/news/acltwo-preview-matchday-two |website=Asian Football Confederation |date=29 September 2025 }}</ref>}}
+|team2      = {{fbaicon|IND}} [[Mohun Bagan Super Giant|Mohun Bagan]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Naghsh-e Jahan Stadium|Naghsh-e-Jahan Stadium]], [[Isfahan]]
+|referee    = [[Fu Ming]] ([[Chinese Football Association|China]])
+|attendance = 
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597737
+}}
+----
+{{Football box
+|id         = AHA v SEP
+|date       = {{Start date|2025|10|21|df=y}}
+|time       = {{UTZ|17:15|3:30}}
+|team1      = [[Ahal FK|Ahal]] {{fbaicon|TKM}}
+|score      = 0–1
+|team2      = {{fbaicon|IRN}} [[Sepahan S.C.|Sepahan]]
+|goals1     =
+|goals2     =  
+*[[Kaveh Rezaei|Rezaei]] {{goal|82}}
+|stadium    = [[Naghsh-e Jahan Stadium|Naghsh-e-Jahan Stadium]], [[Isfahan]] (Iran){{refn|group=note|name="arkadagisfahan"}}
+|referee    = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|attendance = 7,200
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597738
+}}
+{{Football box
+|id         = ALH v MBG
+|date       = {{Start date|2025|10|21|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Hussein SC (Irbid)|Al-Hussein]] {{fbaicon|JOR}}
+|score      = Cancelled
+|team2      = {{fbaicon|IND}} [[Mohun Bagan Super Giant|Mohun Bagan]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Amman International Stadium]], [[Amman]]{{refn|group=note|name="amman"}}
+|referee    = Tuan Yaasin ([[Football Association of Malaysia|Malaysia]])
+|attendance = 
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597739
+}}
+----
+{{Football box
+|id         = MBG v ALH
+|date       = {{Start date|2025|11|4|df=y}}
+|time       = {{UTZ|19:15|5:30}}
+|team1      = [[Mohun Bagan Super Giant|Mohun Bagan]] {{fbaicon|IND}}
+|score      = Cancelled
+|team2      = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Salt Lake Stadium|Vivekananda Yuba Bharati Krirangan]], [[Kolkata]]
+|referee    = 
+|attendance = 
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597740
+}}
+{{Football box
+|id         = SEP v AHA
+|date       = {{Start date|2025|11|4|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Sepahan S.C.|Sepahan]] {{fbaicon|IRN}}
+|score      = 2–2
+|team2      = {{fbaicon|TKM}} [[Ahal FK|Ahal]]
+|goals1     =
+*[[Arash Rezavand|Rezavand]] {{goal|9}}
+*[[Mohammad Askari|Askari]] {{goal|90+6}}
+|goals2     =  
+*[[Suleyman Mirzoyew|Mirzoyew]] {{goal|27}}
+*[[Bagtyyar Gurgenov|Gurgenov]] {{goal|62}}
+|stadium    = [[Naghsh-e Jahan Stadium|Naghsh-e-Jahan Stadium]], [[Isfahan]]
+|referee    = [[Razlan Joffri Ali]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 8,050
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597741
+}}
+----
+{{Football box
+|id         = AHL v MBG
+|date       = {{Start date|2025|11|25|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[Ahal FK|Ahal]] {{fbaicon|TKM}}
+|score      = Cancelled
+|team2      = {{fbaicon|IND}} [[Mohun Bagan Super Giant|Mohun Bagan]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Naghsh-e Jahan Stadium|Naghsh-e-Jahan Stadium]], [[Isfahan]] (Iran){{refn|group=note|name="arkadagisfahan"}}
+|referee    = 
+|attendance = 
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597742
+}}
+{{Football box
+|id         = SEP v ALH
+|date       = {{Start date|2025|11|25|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Sepahan S.C.|Sepahan]] {{fbaicon|IRN}}
+|score      = 2–0
+|team2      = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|goals1     =
+*[[Arya Yousefi|Yousefi]] {{goal|73}}
+*[[Mohammad Askari|Askari]] {{goal|90+4}}
+|goals2     =  
+|stadium    = [[Naghsh-e Jahan Stadium|Naghsh-e-Jahan Stadium]], [[Isfahan]]
+|referee    = [[Thoriq Alkatiri]] ([[Football Association of Indonesia|Indonesia]])
+|attendance = 8,109
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597743
+}}
+----
+{{Football box
+|id         = MBG v SEP
+|date       = {{Start date|2025|12|23|df=y}}
+|time       = {{UTZ|19:15|5:30}}
+|team1      = [[Mohun Bagan Super Giant|Mohun Bagan]] {{fbaicon|IND}}
+|score      = Cancelled
+|team2      = {{fbaicon|IRN}} [[Sepahan S.C.|Sepahan]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Salt Lake Stadium|Vivekananda Yuba Bharati Krirangan]], [[Kolkata]]
+|referee    = 
+|attendance = 
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597744
+}}
+{{Football box
+|id         = ALH v AHA
+|date       = {{Start date|2025|12|23|df=y}}
+|time       = {{UTZ|16:45|3}}
+|team1      = [[Al-Hussein SC (Irbid)|Al-Hussein]] {{fbaicon|JOR}}
+|score      = 3–1
+|team2      = {{fbaicon|TKM}} [[Ahal FK|Ahal]]
+|goals1     =
+*[[Yousef Abu Jalboush|Abu Jalboush]] {{goal|65}}
+*[[Odeh Al-Fakhouri|Al-Fakhouri]] {{goal|74||80}}
+|goals2     =  
+*[[Elman Tagaýew|Tagaýew]] {{goal|53}}
+|stadium    = [[Amman International Stadium]], [[Amman]]{{refn|group=note|name="amman"}}
+|referee    = Meder Tayçiev ([[Kyrgyz Football Union|Kyrgyzstan]])
+|attendance = 704
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597745
+}}
+
+====Group D====
+{{2025–26 AFC Champions League Two group tables|Group D|show_matches=yes |teamwidth=240}}
+
+{{Football box
+|id         = GOA v ZWR
+|date       = {{Start date|2025|9|17|df=y}}
+|time       = {{UTZ|19:30|5:30}}
+|team1      = [[FC Goa|Goa]] {{fbaicon|IND}}
+|score      = 0–2
+|team2      = {{fbaicon|IRQ}} [[Al-Zawraa SC|Al-Zawraa]]
+|goals1     =
+|goals2     = 
+*[[Reziq Bani Hani|Bani Hani]] {{goal|44}}
+*[[Nizar Al-Rashdan|Al-Rashdan]] {{goal|90+5}}
+|stadium    = [[Jawaharlal Nehru Stadium (Margao)|Jawaharlal Nehru Stadium]], [[Margao]]
+|referee    = Baraa Aisha ([[Palestine Football Association|Palestine]])
+|attendance = 8,756
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597746
+}}
+{{Football box
+|id         = NSR v IST
+|date       = {{Start date|2025|9|17|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
+|score      = 5–0
+|team2      = {{fbaicon|TJK}} [[FC Istiklol|Istiklol]]
+|goals1     =
+*[[Abdulrahman Ghareeb|Ghareeb]] {{goal|14}}
+*[[Ângelo Gabriel|Ângelo]] {{goal|17}}
+*[[Wesley (footballer, born 2005)|Wesley]] {{goal|59}}
+*[[Kingsley Coman|Coman]] {{goal|89}}
+*[[Sadio Mané|Mané]] {{goal|90+3}}
+|goals2     = 
+|stadium    = [[King Saud University Stadium|Al-Awwal Park]], [[Riyadh]]
+|referee    = [[Ko Hyung-jin]] ([[Korea Football Association|South Korea]])
+|attendance = 6,038
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597747
+}}
+----
+{{Football box
+|id         = IST v GOA
+|date       = {{Start date|2025|10|1|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Istiklol|Istiklol]] {{fbaicon|TJK}}
+|score      = 2–0
+|team2      = {{fbaicon|IND}} [[FC Goa|Goa]]
+|goals1     =
+*[[Rustam Soirov|Soirov]] {{goal|46}}
+*[[Reza Dehghani|Dehghani]] {{goal|74}}
+|goals2     = 
+|stadium    = [[Hisor Central Stadium]], [[Hisar (Tajikistan)|Hisor]]
+|referee    = [[Thoriq Alkatiri]] ([[Football Association of Indonesia|Indonesia]])
+|attendance = 5,750
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597748
+}}
+{{Football box
+|id         = ZWR v NSR
+|date       = {{Start date|2025|10|1|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Zawraa SC|Al-Zawraa]] {{fbaicon|IRQ}}
+|score      = 0–2
+|team2      = {{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+|goals1     =
+|goals2     = 
+*[[Abdullah Al-Khaibari|Al-Khaibari]] {{goal|52}}
+*[[João Félix]] {{goal|81}}
+|stadium    = [[Al-Zawraa Stadium|Al Zawraa Stadium]], [[Baghdad]]
+|referee    = Salman Falahi ([[Qatar Football Association|Qatar]])
+|attendance = 14,125
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597749
+}}
+----
+{{Football box
+|id         = IST v ZWR
+|date       = {{Start date|2025|10|22|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Istiklol|Istiklol]] {{fbaicon|TJK}}
+|score      = 2–1
+|team2      = {{fbaicon|IRQ}} [[Al-Zawraa SC|Al-Zawraa]]
+|goals1     = 
+*[[Amirbek Juraboev|Juraboev]] {{goal|20}}
+*[[Paul Komolafe|Komolafe]] {{goal|84}}
+|goals2     = 
+*[[Ibrahim Gbadamosi|Gbadamosi]] {{goal|4}}
+|stadium    = [[Hisor Central Stadium]], [[Hisar (Tajikistan)|Hisor]]
+|referee    = Ahmed Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 6,420
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597750
+}}
+{{Football box
+|id         = GOA v NSR
+|date       = {{Start date|2025|10|22|df=y}}
+|time       = {{UTZ|19:30|5:30}}
+|team1      = [[FC Goa|Goa]] {{fbaicon|IND}}
+|score      = 1–2
+|team2      = {{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+|goals1     = 
+*[[Brison Fernandes|Fernandes]] {{goal|41}}
+|goals2     = 
+*[[Ângelo Gabriel|Ângelo]] {{goal|10}}
+*[[Haroune Camara|H. Camara]] {{goal|27}}
+|stadium    = [[Jawaharlal Nehru Stadium (Margao)|Jawaharlal Nehru Stadium]], [[Margao]]
+|referee    = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 14,389
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597751
+}}
+----
+{{Football box
+|id         = ZWR v IST
+|date       = {{Start date|2025|11|5|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Zawraa SC|Al-Zawraa]] {{fbaicon|IRQ}}
+|score      = 2–1
+|team2      = {{fbaicon|TJK}} [[FC Istiklol|Istiklol]]
+|goals1     =
+*[[Hasan Abdulkareem|Abdulkareem]] {{goal|7}}
+*[[Ibrahim Gbadamosi|Gbadamosi]] {{goal|53|pen.}}
+|goals2     = 
+*[[Amirbek Juraboev|Juraboev]] {{goal|64|pen.}}
+|stadium    = [[Al-Zawraa Stadium|Al Zawraa Stadium]], [[Baghdad]]
+|referee    = Ahmed Eisa Darwish ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 11,700
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597752
+}}
+{{Football box
+|id         = NSR v GOA
+|date       = {{Start date|2025|11|5|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
+|score      = 4–0
+|team2      = {{fbaicon|IND}} [[FC Goa|Goa]]
+|goals1     =
+*[[Abdulrahman Ghareeb|Ghareeb]] {{goal|35||53}}
+*[[Mohammed Maran|Maran]] {{goal|65}}
+*[[João Félix]] {{goal|84}}
+|goals2     = 
+|stadium    = [[King Saud University Stadium|Al-Awwal Park]], [[Riyadh]]
+|referee    = [[Kim Hee-gon]] ([[Korea Football Association|South Korea]])
+|attendance = 6,736
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597753
+}}
+----
+{{Football box
+|id         = IST v NSR
+|date       = {{Start date|2025|11|26|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Istiklol|Istiklol]] {{fbaicon|TJK}}
+|score      = 0–4
+|team2      = {{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+|goals1     =
+|goals2     = 
+*[[João Félix]] {{goal|12|pen.}}
+*[[Mohamed Simakan|Simakan]] {{goal|40}}
+*[[Sadio Mané|Mané]] {{goal|84}}
+*[[Aiman Yahya|Yahya]] {{goal|90+2}}
+|stadium    = [[Hisor Central Stadium]], [[Hisar (Tajikistan)|Hisor]]
+|referee    = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+|attendance = 15,150
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597754
+}}
+{{Football box
+|id         = ZWR v GOA
+|date       = {{Start date|2025|11|26|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Zawraa SC|Al-Zawraa]] {{fbaicon|IRQ}}
+|score      = 2–1
+|team2      = {{fbaicon|IND}} [[FC Goa|Goa]]
+|goals1     =
+*[[Kadhim Raad|Raad]] {{goal|38}}
+*[[Hasan Abdulkareem|Abdulkareem]] {{goal|65}}
+|goals2     = 
+*[[Dhurgham Ismail|Ismail]] {{goal|51|o.g.}}
+|stadium    = [[Al-Zawraa Stadium|Al Zawraa Stadium]], [[Baghdad]]
+|referee    = Firdavs Norsafarov ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 8,322
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597755
+}}
+----
+{{Football box
+|id         = GOA v IST
+|date       = {{Start date|2025|12|24|df=y}}
+|time       = {{UTZ|21:30|5:30}}
+|team1      = [[FC Goa|Goa]] {{fbaicon|IND}}
+|score      = 1–2
+|team2      = {{fbaicon|TJK}} [[FC Istiklol|Istiklol]]
+|goals1     =
+*[[Dejan Dražić|Dražić]] {{goal|8}}
+|goals2     = 
+*[[Paul Komolafe|Komolafe]] {{goal|53}}
+*[[Amirbek Juraboev|Juraboev]] {{goal|56|pen.}}
+|stadium    = [[Jawaharlal Nehru Stadium (Margao)|Jawaharlal Nehru Stadium]], [[Margao]]
+|referee    = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|attendance = 1,083
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597756
+}}
+{{Football box
+|id         = NSR v ZWR
+|date       = {{Start date|2025|12|24|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
+|score      = 5–1
+|team2      = {{fbaicon|IRQ}} [[Al-Zawraa SC|Al-Zawraa]]
+|goals1     =
+*[[Kingsley Coman|Coman]] {{goal|12||56}}
+*[[Wesley (footballer, born 2005)|Wesley]] {{goal|19}}
+*[[Abdulelah Al-Amri|Al-Amri]] {{goal|29}}
+*[[João Félix]] {{goal|44}}
+|goals2     = 
+[[Ibrahim Gbadamosi|Gbadamosi]] {{goal|50}}
+|stadium    = [[King Saud University Stadium|Al-Awwal Park]], [[Riyadh]]
+|referee    = [[Fu Ming]] ([[Chinese Football Association|China]])
+|attendance = 8,575
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597757
+}}
+
+===East Region===
+====Group E====
+{{2025–26 AFC Champions League Two group tables|Group E|show_matches=yes |teamwidth=240}}
+
+{{Football box
+|id         = TPF v MAC
+|date       = {{Start date|2025|9|18|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Tai Po FC|Tai Po]] {{fbaicon|HKG}}
+|score      = 2–1
+|team2      = {{fbaicon|AUS}} [[Macarthur FC|Macarthur]]
+|goals1     =
+*[[Gabriel Cividini|Cividini]] {{goal|3}}
+*[[Michel Renner|Renner]] {{goal|66}}
+|goals2     =  
+*[[James Temelkovski|Temelkovski]] {{goal|70|o.g.}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Ahmad Alaeddin ([[Lebanese Football Association|Lebanon]])
+|attendance = 1,875
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597758
+}}
+{{Football box
+|id         = BJG v HNP
+|date       = {{Start date|2025|9|18|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Beijing Guoan F.C.|Beijing Guoan]] {{fbaicon|CHN}}
+|score      = 2–2
+|team2      = {{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]
+|goals1     =
+*[[Chi Zhongguo]] {{goal|49}}
+*[[Zhang Yuan (footballer, born 1997)|Zhang Yuan]] {{goal|65}}
+|goals2     =  
+*[[Vitão (footballer, born 1994)|Vitão]] {{goal|15}}
+*[[China (footballer, born 1996)|China]] {{goal|73}}
+|stadium    = [[Workers' Stadium]], [[Beijing]]
+|referee    = Wiwat Jumpao-on ([[Football Association of Thailand|Thailand]])
+|attendance = 20,071
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597759
+}}
+----
+{{Football box
+|id         = MAC v BJP
+|date       = {{Start date|2025|10|2|df=y}}
+|time       = {{UTZ|17:45|10}}
+|team1      = [[Macarthur FC|Macarthur]] {{fbaicon|AUS}}
+|score      = 3–0
+|team2      = {{fbaicon|CHN}} [[Beijing Guoan F.C.|Beijing Guoan]]
+|goals1     =
+*[[Chris Ikonomidis|Ikonomidis]] {{goal|4}}
+*[[Tomislav Uskok|Uskok]] {{goal|59}}
+*[[Šime Gržan|Gržan]] {{goal|89}}
+|goals2     =  
+|stadium    = [[Campbelltown Sports Stadium]], [[Sydney]]
+|referee    = Mohammed Al-Shammari ([[Qatar Football Association|Qatar]])
+|attendance = 2,960
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597760
+}}
+{{Football box
+|id         = HNP v TPF
+|date       = {{Start date|2025|10|2|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Cong An Hanoi FC|Công An Hà Nội]] {{fbaicon|VIE}}
+|score      = 3–0
+|team2      = {{fbaicon|HKG}} [[Tai Po FC|Tai Po]]
+|goals1     = 
+*[[China (footballer, born 1996)|China]] {{goal|27||33}}
+*[[Phan Văn Đức]] {{goal|88}}
+|goals2     = 
+|stadium    = [[Hàng Đẫy Stadium]], [[Hanoi]]
+|referee    = Mohamed Khaled ([[Bahrain Football Association|Bahrain]])
+|attendance = 5,179
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597761
+}}
+----
+{{Football box
+|id         = TPF v BJG
+|date       = {{Start date|2025|10|23|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Tai Po FC|Tai Po]] {{fbaicon|HKG}}
+|score      = 3–3
+|team2      = {{fbaicon|CHN}} [[Beijing Guoan F.C.|Beijing Guoan]]
+|goals1     =
+*[[Michel Renner|Renner]] {{goal|17||90}}
+*[[James Temelkovski|Temelkovski]] {{goal|29}}
+|goals2     =  
+*[[Bai Yang (footballer)|Bai Yang]] {{goal|36}}
+*[[Michael Ngadeu-Ngadjui|Ngadeu-Ngadjui]] {{goal|53}}
+*[[Fábio Abreu|Abreu]] {{goal|83}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Sashanka Madushanka ([[Football Federation of Sri Lanka|Sri Lanka]])
+|attendance = 3,324
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597762
+}}
+{{Football box
+|id         = HNP v MAC
+|date       = {{Start date|2025|10|23|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Cong An Hanoi FC|Công An Hà Nội]] {{fbaicon|VIE}}
+|score      = 1–1
+|team2      = {{fbaicon|AUS}} [[Macarthur FC|Macarthur]]
+|goals1     =
+*[[Lê Văn Đô]] {{goal|30}}
+|goals2     =  
+*[[Tomislav Uskok|Uskok]] {{goal|77}}
+|stadium    = [[Hàng Đẫy Stadium]], [[Hanoi]]
+|referee    = Hanna Hattab ([[Syrian Football Association|Syria]])
+|attendance = 4,169
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597763
+}}
+----
+{{Football box
+|id         = MAC v HNP
+|date       = {{Start date|2025|11|6|df=y}}
+|time       = {{UTZ|18:45|11}}
+|team1      = [[Macarthur FC|Macarthur]] {{fbaicon|AUS}}
+|score      = 2–1
+|team2      = {{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]
+|goals1     =
+*[[Šime Gržan|Gržan]] {{goal|20}}
+*[[Anthony Caceres|Caceres]] {{goal|75}}
+|goals2     =  
+*[[Leygley Adou|Adou]] {{goal|30}}
+|stadium    = [[Campbelltown Sports Stadium]], [[Sydney]]
+|referee    = Clifford Daypuyat ([[Philippine Football Federation|Philippines]])
+|attendance = 2,889
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597764
+}}
+{{Football box
+|id         = BJG v TPF
+|date       = {{Start date|2025|11|6|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Beijing Guoan F.C.|Beijing Guoan]] {{fbaicon|CHN}}
+|score      = 3–0
+|team2      = {{fbaicon|HKG}} [[Tai Po FC|Tai Po]]
+|goals1     =
+*[[Zhang Yuning (footballer, born 1997)|Zhang Yuning]] {{goal|46}}
+*[[Serginho (footballer, born March 1995)|Serginho]] {{goal|85||90+6}}
+|goals2     =  
+|stadium    = [[Workers' Stadium]], [[Beijing]]
+|referee    = Mahmood Al-Majarafi ([[Oman Football Association|Oman]])
+|attendance = 21,371
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597765
+}}
+----
+{{Football box
+|id         = MAC v TPF
+|date       = {{Start date|2025|11|27|df=y}}
+|time       = {{UTZ|18:45|11}}
+|team1      = [[Macarthur FC|Macarthur]] {{fbaicon|AUS}}
+|score      = 2–1
+|team2      = {{fbaicon|HKG}} [[Tai Po FC|Tai Po]]
+|goals1     =
+*[[Luke Vickery|Vickery]] {{goal|50||70}}
+|goals2     =  
+*[[Igor Sartori|Sartori]] {{goal|24}}
+|stadium    = [[Campbelltown Sports Stadium]], [[Sydney]] {{refn|group=note|name="Taipo Fire"|Players of Tai Po FC wore black armbands and a moment of silence was observed as a remembrance of victims of [[2025 Tai Po apartment complex fire|a major fire]] the day before.<ref>{{cite news |title=Football team from Hong Kong fire district remembers dead |url=https://sports.inquirer.net/650166/football-team-from-hong-kong-fire-district-remembers-dead |access-date=28 November 2025 |agency=Agence France-Presse |publisher=Inquirer |date=27 November 2025}}</ref>}}
+|referee    = Oh Hyeon-jeong ([[Korea Football Association|South Korea]])
+|attendance = 1,544
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597766
+}}
+{{Football box
+|id         = HNP v BJG
+|date       = {{Start date|2025|11|27|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Cong An Hanoi FC|Công An Hà Nội]] {{fbaicon|VIE}}
+|score      = 2–1
+|team2      = {{fbaicon|CHN}} [[Beijing Guoan F.C.|Beijing Guoan]]
+|goals1     =
+*[[Stefan Mauk|Mauk]] {{goal|76}}
+*[[Nguyễn Đình Bắc]] {{goal|90}}
+|goals2     =  
+*[[Lin Liangming]] {{goal|11}}
+|stadium    = [[Hàng Đẫy Stadium]], [[Hanoi]]
+|referee    = Ahmed Khalil ([[Bahrain Football Association|Bahrain]])
+|attendance = 4,739
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597767
+}}
+----
+{{Football box
+|id         = TPF v HNP
+|date       = {{Start date|2025|12|11|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Tai Po FC|Tai Po]] {{fbaicon|HKG}}
+|score      = 1–0
+|team2      = {{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]
+|goals1     =
+*[[James Temelkovski|Temelkovski]] {{goal|13|pen.}}
+|goals2     =  
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Hanna Hattab ([[Syrian Football Association|Syria]])
+|attendance = 2,544
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597768
+}}
+{{Football box
+|id         = BJG v MAC
+|date       = {{Start date|2025|12|11|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Beijing Guoan F.C.|Beijing Guoan]] {{fbaicon|CHN}}
+|score      = 1–2
+|team2      = {{fbaicon|AUS}} [[Macarthur FC|Macarthur]]
+|goals1     =
+*[[Serginho (footballer, born March 1995)|Serginho]] {{goal|59}}
+|goals2     =  
+*[[Kristian Popovic|Popovic]] {{goal|56}}
+*[[Harry Sawyer (soccer)|Sawyer]] {{goal|71|pen.}}
+|stadium    = [[Workers' Stadium]], [[Beijing]]
+|referee    = Ahmad Alaeddin ([[Lebanese Football Association|Lebanon]])
+|attendance = 20,759
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2597769
+}}
+
+====Group F====
+{{2025–26 AFC Champions League Two group tables|Group F|show_matches=yes |teamwidth=240}}
+
+{{Football box
+|id         = GOS v EAS
+|date       = {{Start date|2025|9|17|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gamba Osaka]] {{fbaicon|JPN}}
+|score      = 3–1
+|team2      = {{fbaicon|HKG}} [[Eastern Sports Club|Eastern]]
+|goals1     =
+*[[Welton Felipe (footballer, born 1997)|Welton]] {{goal|28}}
+*[[Takashi Usami|Usami]] {{goal|70}}
+*[[Deniz Hümmet|Hümmet]] {{goal|75}}
+|goals2     =  
+*[[Gil (footballer, born 1991)|Gil]] {{goal|29}}
+|stadium    = [[Suita City Football Stadium]], [[Suita]]
+|referee    = Meder Tayçiev ([[Kyrgyz Football Union|Kyrgyzstan]])
+|attendance = 6,640
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597770
+}}
+{{Football box
+|id         = TND v RPM
+|date       = {{Start date|2025|9|17|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Thep Xanh Nam Dinh F.C.|Nam Định]] {{fbaicon|VIE}}
+|score      = 3–1
+|team2      = {{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
+|goals1     =
+*[[Caio César (footballer)|Caio]] {{goal|35}}
+*[[Brenner Marlos|Brenner]] {{goal|52||57}}
+|goals2     =
+*[[Tana (footballer)|Tana]] {{goal|60}}
+|stadium    = [[Thiên Trường Stadium]], [[Ninh Bình]]
+|referee    = Kim Yu-jeong ([[Korea Football Association|South Korea]])
+|attendance = 8,618
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597771
+}}
+----
+{{Football box
+|id         = EAS v TND
+|date       = {{Start date|2025|10|2|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Eastern Sports Club|Eastern]] {{fbaicon|HKG}}
+|score      = 0–1
+|team2      = {{fbaicon|VIE}} [[Thep Xanh Nam Dinh F.C.|Nam Định]]
+|goals1     =
+|goals2     =  
+*[[Kristoffer Normann Hansen|Hansen]] {{goal|54}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Hasan Akrami ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 1,511
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597772
+}}
+{{Football box
+|id         = RPM v GOS
+|date       = {{Start date|2025|10|2|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Ratchaburi F.C.|Ratchaburi]] {{fbaicon|THA}}
+|score      = 0–2
+|team2      = {{fbaicon|JPN}} [[Gamba Osaka]]
+|goals1     =
+|goals2     =
+*[[Shuto Abe|Abe]] {{goal|64}}
+*[[Ryotaro Meshino|Meshino]] {{goal|90+4}}  
+|stadium    = [[Dragon Solar Park]], [[Ratchaburi province|Ratchaburi]]
+|referee    = Yahya Al-Mulla ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 6,769
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597773
+}}
+----
+{{Football box
+|id         = GOS v TND
+|date       = {{Start date|2025|10|22|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gamba Osaka]] {{fbaicon|JPN}}
+|score      = 3–1
+|team2      = {{fbaicon|VIE}} [[Thep Xanh Nam Dinh F.C.|Nam Định]]
+|goals1     =
+*[[Rin Mito|Mito]] {{goal|16}}
+*[[Issam Jebali|Jebali]] {{goal|52}}
+*[[Wálber]]  {{goal|89|o.g.}}
+|goals2     =  
+*[[Kyle Hudlin|Hudlin]] {{goal|90+4}}
+|stadium    = [[Suita City Football Stadium]], [[Suita]]
+|referee    = Ahmed Khalil ([[Bahrain Football Association|Bahrain]])
+|attendance = 9,231
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597774
+}}
+{{Football box
+|id         = RPM v EAS
+|date       = {{Start date|2025|10|22|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Ratchaburi F.C.|Ratchaburi]] {{fbaicon|THA}}
+|score      = 5–1
+|team2      = {{fbaicon|HKG}} [[Eastern Sports Club|Eastern]]
+|goals1     =
+*[[Tana (footballer)|Tana]] {{goal|2}}
+*[[Denílson (footballer, born 1995)|Denílson]] {{goal|39||49||56}}
+*[[Ikhsan Fandi|Ikhsan]] {{goal|89}}
+|goals2     =  
+*[[Yu Okubo|Okubo]] {{goal|74}}
+|stadium    = [[Dragon Solar Park]], [[Ratchaburi province|Ratchaburi]]
+|referee    = Baraa Aisha ([[Palestine Football Association|Palestine]])
+|attendance = 3,775
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597775
+}}
+----
+{{Football box
+|id         = EAS v RPM
+|date       = {{Start date|2025|11|5|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Eastern Sports Club|Eastern]] {{fbaicon|HKG}}
+|score      = 0–7
+|team2      = {{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
+|goals1     =
+|goals2     =
+*[[Scott Allardice|Allardice]] {{goal|52}}
+*[[Tana (footballer)|Tana]] {{goal|56||72}}
+*[[Denílson (footballer, born 1995)|Denílson]] {{goal|65||83}}
+*[[Ikhsan Fandi|Ikhsan]] {{goal|89||90+5}}  
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Venkatesh Ramachandran ([[All India Football Federation|India]])
+|attendance = 1,137
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597776
+}}
+{{Football box
+|id         = TND v GOS
+|date       = {{Start date|2025|11|5|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Thep Xanh Nam Dinh F.C.|Nam Định]] {{fbaicon|VIE}}
+|score      = 0–1
+|team2      = {{fbaicon|JPN}} [[Gamba Osaka]]
+|goals1     =
+|goals2     =
+*[[Rin Mito|Mito]] {{goal|8}}  
+|stadium    = [[Thiên Trường Stadium]], [[Ninh Bình]]
+|referee    = Baraa Aisha ([[Palestine Football Association|Palestine]])
+|attendance = 4,518
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597777
+}}
+----
+{{Football box
+|id         = EAS v GOS
+|date       = {{Start date|2025|11|27|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Eastern Sports Club|Eastern]] {{fbaicon|HKG}}
+|score      = 0–5
+|team2      = {{fbaicon|JPN}} [[Gamba Osaka]]
+|goals1     =
+|goals2     =  
+*[[Ryoya Yamashita|R. Yamashita]] {{goal|4}}
+*[[Shota Fukuoka|Fukuoka]] {{goal|19}}
+*[[Shuto Abe|Abe]] {{goal|33}}
+*[[Deniz Hümmet|Hümmet]] {{goal|59}}
+*[[Gaku Nawata|Nawata]] {{goal|75}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Ahmad A'Qashah ([[Football Association of Singapore|Singapore]])
+|attendance = 1,881
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597778
+}}
+{{Football box
+| id = RPM v TND
+| date = {{Start date|2025|11|27|df=y}}
+| time = {{UTZ|17:00|7}}
+| team1 = [[Ratchaburi F.C.|Ratchaburi]] {{fbaicon|THA}}
+| score = 2–0
+| team2 = {{fbaicon|VIE}} [[Thep Xanh Nam Dinh F.C.|Nam Định]]
+| goals1 = 
+*[[Sidcley]] {{goal|90+2}}
+*[[Ikhsan Fandi|Ikhsan]] {{goal|90+5}}
+| goals2 = 
+| stadium = [[Dragon Solar Park]], [[Ratchaburi province|Ratchaburi]]
+| referee = Nasrullo Kabirov ([[Tajikistan Football Federation|Tajikistan]])
+| attendance = 3,779
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597779
+}}
+----
+{{Football box
+| id = GOS v RPM
+| date = {{Start date|2025|12|11|df=y}}
+| time = {{UTZ|19:00|9}}
+| team1 = [[Gamba Osaka]] {{fbaicon|JPN}}
+| score = 2–0
+| team2 = {{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
+| goals1 = 
+*[[Gaku Nawata|Nawata]] {{goal|53}}
+*[[Ryoya Yamashita|R. Yamashita]] {{goal|78}}
+| goals2 = 
+| stadium = [[Suita City Football Stadium]], [[Suita]]
+| referee = Dong Fangyu ([[Chinese Football Association|China]])
+| attendance = 9,569
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597780
+}}
+{{Football box
+| id = TND v EAS
+| date = {{Start date|2025|12|11|df=y}}
+| time = {{UTZ|17:00|7}}
+| team1 = [[Thep Xanh Nam Dinh F.C.|Nam Định]] {{fbaicon|VIE}}
+| score = 9–0
+| team2 = {{fbaicon|HKG}} [[Eastern Sports Club|Eastern]]
+| goals1 = 
+*[[Caio César (footballer)|Caio]] {{goal|2}}
+*[[Kevin Pham Ba|Pham-Ba]] {{goal|4}}
+*[[Lý Công Hoàng Anh|Hoàng Anh]] {{goal|10}}
+*[[Rômulo (footballer, born 1996)|Rômulo]] {{goal|17||19}}
+*[[Brenner (footballer, born 1994)|Brenner]] {{goal|42||59|pen.|64}}
+*[[Leung Chun Pong]] {{goal|90+2|o.g.}}
+| goals2 = 
+| stadium = [[Thiên Trường Stadium]], [[Ninh Bình]]
+| referee = Kim Dae-yong ([[Korea Football Association|South Korea]])
+| attendance = 2,988
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597781
+}}
+
+====Group G====
+{{2025–26 AFC Champions League Two group tables|Group G|show_matches=yes |teamwidth=240}}
+
+{{Football box
+| id = SEL v BKU
+| date = {{Start date|2025|9|18|df=y}}
+| time = {{UTZ|18:00|8}}
+| team1 = [[Selangor F.C.|Selangor]] {{fbaicon|MAS}}
+| score = 2–4
+| team2 = {{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+| goals1 = 
+*[[Chrigor]] {{goal|23}}
+*[[Aliff Izwan|Izwan]] {{goal|73}}
+| goals2 = 
+*[[Ilias Alhaft|Alhaft]] {{goal|11||24}}
+*[[Muhsen Al-Ghassani|Al-Ghassani]] {{goal|15}}
+*[[Philipe Maia|Maia]] {{goal|84}}
+| stadium = [[Petaling Jaya Stadium]], [[Petaling Jaya]]
+| referee = [[Mooud Bonyadifard]] ([[Football Federation Islamic Republic of Iran|Iran]])
+| attendance = 3,497
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597782
+}}
+{{Football box
+| id = PSB v LCS
+| date = {{Start date|2025|9|18|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[Persib Bandung|Persib]] {{fbaicon|IDN}}
+| score = 1–1
+| team2 = {{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+| goals1 = 
+*[[Saddil Ramdani|Ramdani]] {{goal|47}}
+| goals2 = 
+*[[Lennart Thy|L. Thy]] {{goal|90+2}}
+| stadium = [[Gelora Bandung Lautan Api Stadium]], [[Bandung]]
+| referee = Hanna Hattab ([[Syrian Football Association|Syria]])
+| attendance = 13,566
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597783
+}}
+----
+{{Football box
+| id = LCS v SEL
+| date = {{Start date|2025|10|1|df=y}}
+| time = {{UTZ|18:00|8}}
+| team1 = [[Lion City Sailors FC|Lion City Sailors]] {{fbaicon|SGP}}
+| score = 4–2
+| team2 = {{fbaicon|MAS}} [[Selangor F.C.|Selangor]]
+| goals1 = 
+*[[Anderson Lopes|Lopes]] {{goal|7||13||45+4||54}}
+| goals2 = 
+*[[Chrigor]] {{goal|37|pen.}}
+*[[Faisal Halim|Halim]] {{goal|73}}
+| stadium = [[Bishan Stadium]], [[Singapore]]
+| referee = Chae Sang-hyeop ([[Korea Football Association|South Korea]])
+| attendance = 1,745
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597784
+}}
+{{Football box
+| id = BKU v PSB
+| date = {{Start date|2025|10|1|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[Bangkok United F.C.|Bangkok United]] {{fbaicon|THA}}
+| score = 0–2
+| team2 = {{fbaicon|IDN}} [[Persib Bandung|Persib]]
+| goals1 = 
+| goals2 = 
+*[[Andrew Jung|Jung]] {{goal|42}}
+*[[Uilliam Barros|Barros]] {{goal|71}}
+| stadium = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]
+| referee = [[Omar Al-Yaqoubi]] ([[Oman Football Association|Oman]])
+| attendance = 1,427
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597785
+}}
+----
+{{Football box
+| id = BKU v LCS
+| date = {{Start date|2025|10|23|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[Bangkok United F.C.|Bangkok United]] {{fbaicon|THA}}
+| score = 1–0
+| team2 = {{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+| goals1 = 
+*[[Muhsen Al-Ghassani|Al-Ghassani]] {{goal|63|pen.}}
+| goals2 = 
+| stadium = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]
+| referee = [[Casey Reibelt]] ([[Football Australia|Australia]])
+| attendance = 1,006
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597786
+}}
+{{Football box
+| id = PSB v SEL
+| date = {{Start date|2025|10|23|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[Persib Bandung|Persib]] {{fbaicon|IDN}}
+| score = 2–0
+| team2 = {{fbaicon|MAS}} [[Selangor F.C.|Selangor]]
+| goals1 = 
+*[[Adam Alis|Alis]] {{goal|29}}
+*[[Andrew Jung|Jung]] {{goal|66|pen.}}
+| goals2 = 
+| stadium = [[Gelora Bandung Lautan Api Stadium]], [[Bandung]]
+| referee = Rustam Lutfullin ([[Uzbekistan Football Association|Uzbekistan]])
+| attendance = 19,679
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597787
+}}
+----
+{{Football box
+| id = LCS v BKU
+| date = {{Start date|2025|11|6|df=y}}
+| time = {{UTZ|18:00|8}}
+| team1 = [[Lion City Sailors FC|Lion City Sailors]] {{fbaicon|SGP}}
+| score = 1–2
+| team2 = {{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+| goals1 = 
+*[[Lennart Thy|L. Thy]] {{goal|90+1}}
+| goals2 = 
+*[[Muhsen Al-Ghassani|Al-Ghassani]] {{goal|45+1}}
+*[[Luka Adžić|Adžić]] {{goal|83}}
+| stadium = [[Bishan Stadium]], [[Singapore]]
+| referee = Ahmad Alaeddin ([[Lebanese Football Association|Lebanon]])
+| attendance = 2,049
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597788
+}}
+{{Football box
+| id = SEL v PSB
+| date = {{Start date|2025|11|6|df=y}}
+| time = {{UTZ|20:15|8}}
+| team1 = [[Selangor F.C.|Selangor]] {{fbaicon|MAS}}
+| score = 2–3
+| team2 = {{fbaicon|IDN}} [[Persib Bandung|Persib]]
+| goals1 = 
+*[[Chrigor]] {{goal|3}}
+*[[Patricio Matricardi|Matricardi]] {{goal|17|o.g.}}
+| goals2 = 
+*[[Andrew Jung|Jung]] {{goal|48}}
+*[[Adam Alis|Alis]] {{goal|81||90+7}}
+| stadium = [[Petaling Jaya Stadium]], [[Petaling Jaya]]
+| referee = Payam Heidari ([[Football Federation Islamic Republic of Iran|Iran]])
+| attendance = 5,505
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597789
+}}
+----
+{{Football box
+| id = BKU v SEL
+| date = {{Start date|2025|11|26|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[Bangkok United F.C.|Bangkok United]] {{fbaicon|THA}}
+| score = 1–1
+| team2 = {{fbaicon|MAS}} [[Selangor F.C.|Selangor]]
+| goals1 = 
+*[[Rungrath Poomchantuek|Rungrath]] {{goal|51}}
+| goals2 = 
+*[[Chrigor]] {{goal|90+4}}
+| stadium = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]
+| referee = [[Zhang Lei (referee)|Zhang Lei]] ([[China Football Association|China]])
+| attendance = 1,091
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597790
+}}
+{{Football box
+| id = LCS v PSB
+| date = {{Start date|2025|11|26|df=y}}
+| time = {{UTZ|20:15|8}}
+| team1 = [[Lion City Sailors FC|Lion City Sailors]] {{fbaicon|SGP}}
+| score = 3–2
+| team2 = {{fbaicon|IDN}} [[Persib Bandung|Persib]]
+| goals1 = 
+*[[Lennart Thy|L. Thy]] {{goal|9}}
+*[[Shawal Anuar|Anuar]] {{goal|62}}
+*[[Anderson Lopes|Lopes]] {{goal|71}}
+| goals2 = 
+*[[Frans Putros|Putros]] {{goal|11}}
+*[[Andrew Jung|Jung]] {{goal|56}}
+| stadium = [[Bishan Stadium]], [[Singapore]]
+| referee = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+| attendance = 2,578
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597791
+}}
+----
+{{Football box
+| id = PSB v BKU
+| date = {{Start date|2025|12|10|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[Persib Bandung|Persib]] {{fbaicon|IDN}}
+| score = 1–0
+| team2 = {{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+| goals1 = 
+*[[Ramon Tanque|R. Tanque]] {{goal|45+1}}
+| goals2 = 
+| stadium = [[Gelora Bandung Lautan Api Stadium]], [[Bandung]]
+| referee = Ahmed Faisal Al-Ali ([[Jordan Football Association|Jordan]])
+| attendance = 28,216
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597792
+}}
+{{Football box
+| id = SEL v LCS
+| date = {{Start date|2025|12|10|df=y}}
+| time = {{UTZ|20:15|8}}
+| team1 = [[Selangor F.C.|Selangor]] {{fbaicon|MAS}}
+| score = 0–1
+| team2 = {{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+| goals1 = 
+| goals2 = 
+*[[Tsiy-William Ndenge|Ndenge]] {{goal|50}}
+| stadium = [[Petaling Jaya Stadium]], [[Petaling Jaya]]
+| referee = [[Hiroki Kasahara (referee)|Hiroki Kasahara]] ([[Japan Football Association|Japan]])
+| attendance = 2,354
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597793
+}}
+
+====Group H====
+{{2025–26 AFC Champions League Two group tables|Group H|show_matches=yes |teamwidth=240}}
+
+{{Football box
+| id = KAY v BGT
+| date = {{Start date|2025|9|18|df=y}}
+| time = {{UTZ|18:00|8}}
+| team1 = [[Kaya F.C.–Iloilo|Kaya–Iloilo]] {{fbaicon|PHI}}
+| score = 0–3
+| team2 = {{fbaicon|SGP}} [[Tampines Rovers FC|Tampines Rovers]]
+| goals1 = 
+| goals2 = 
+*[[Trent Buhagiar|Buhagiar]] {{goal|46||72}}
+*[[Takeshi Yoshimoto|Yoshimoto]] {{goal|52}}
+| stadium = [[New Clark City Athletics Stadium]], [[Capas]]
+| referee = Ahmed Faisal Al-Ali ([[Jordan Football Association|Jordan]])
+| attendance = 120
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597794
+}}
+{{Football box
+| id = BGP v PHS
+| date = {{Start date|2025|9|18|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[BG Pathum United F.C.|BG Pathum United]] {{fbaicon|THA}}
+| score = 0–1
+| team2 = {{fbaicon|KOR}} [[Pohang Steelers]]
+| goals1 = 
+| goals2 = 
+*[[Lee Dong-hyeop]] {{goal|41}}
+| stadium = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]
+| referee = Ahmed Eisa Darwish ([[United Arab Emirates Football Association|United Arab Emirates]])
+| attendance = 5,185
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597795
+}}
+----
+{{Football box
+| id = PHS v KAY
+| date = {{Start date|2025|10|2|df=y}}
+| time = {{UTZ|19:00|9}}
+| team1 = [[Pohang Steelers]] {{fbaicon|KOR}}
+| score = 2–0
+| team2 = {{fbaicon|PHI}} [[Kaya F.C.–Iloilo|Kaya–Iloilo]]
+| goals1 = 
+*[[Kaishu Yamakazi|Yamakazi]] {{goal|82|o.g.}}
+*[[Hwang Seo-woong]] {{goal|90+3}}
+| goals2 = 
+| stadium = [[Pohang Steel Yard]], [[Pohang]]
+| referee = [[Wang Di (referee)|Wang Di]] ([[Chinese Football Association|China]])
+| attendance = 4,781
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597796
+}}
+{{Football box
+| id = BGT v BGP
+| date = {{Start date|2025|10|2|df=y}}
+| time = {{UTZ|18:00|8}}
+| team1 = [[Tampines Rovers FC|Tampines Rovers]] {{fbaicon|SGP}}
+| score = 2–1
+| team2 = {{fbaicon|THA}} [[BG Pathum United F.C.|BG Pathum United]]
+| goals1 = 
+*[[Trent Buhagiar|Buhagiar]] {{goal|42}}
+*[[Hide Higashikawa|Higashikawa]] {{goal|57}}
+| goals2 = 
+*[[Chanathip Songkrasin|Chanathip]] {{goal|86}}
+| stadium = [[Bishan Stadium]], [[Singapore]]
+| referee = Bijan Heydari ([[Football Federation Islamic Republic of Iran|Iran]])
+| attendance = 699
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597797
+}}
+----
+{{Football box
+| id = BGT v PHS
+| date = {{Start date|2025|10|23|df=y}}
+| time = {{UTZ|18:00|8}}
+| team1 = [[Tampines Rovers FC|Tampines Rovers]] {{fbaicon|SGP}}
+| score = 1–0
+| team2 = {{fbaicon|KOR}} [[Pohang Steelers]]
+| goals1 = 
+*[[Hide Higashikawa|Higashikawa]] {{goal|1}}
+| goals2 = 
+| stadium = [[Bishan Stadium]], [[Singapore]]
+| referee = [[Thoriq Alkatiri]] ([[Football Association of Indonesia|Indonesia]])
+| attendance = 887
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597798
+}}
+{{Football box
+| id = KAY v BGP
+| date = {{Start date|2025|10|23|df=y}}
+| time = {{UTZ|18:00|8}}
+| team1 = [[Kaya F.C.–Iloilo|Kaya–Iloilo]] {{fbaicon|PHI}}
+| score = 0–2
+| team2 = {{fbaicon|THA}} [[BG Pathum United F.C.|BG Pathum United]]
+| goals1 = 
+| goals2 = 
+*[[Jordan Emaviwe|Emaviwe]] {{goal|10}}
+*[[Tomoyuki Doi|Doi]] {{goal|69}}
+| stadium = [[New Clark City Athletics Stadium]], [[Capas]]
+| referee = Zaid Thamer Mohammed ([[Iraq Football Association|Iraq]])
+| attendance = 422
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597799
+}}
+----
+{{Football box
+| id = PHS v BGT
+| date = {{Start date|2025|11|6|df=y}}
+| time = {{UTZ|19:00|9}}
+| team1 = [[Pohang Steelers]] {{fbaicon|KOR}}
+| score = 1–1
+| team2 = {{fbaicon|SGP}} [[Tampines Rovers FC|Tampines Rovers]]
+| goals1 = 
+*[[Cho Sang-hyeok]] {{goal|87}}
+| goals2 = 
+*[[Glenn Kweh]] {{goal|56}}
+| stadium = [[Pohang Steel Yard]], [[Pohang]]
+| referee = Nasrullo Kabirov ([[Tajikistan Football Federation|Tajikistan]])
+| attendance = 2,523
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597800
+}}
+{{Football box
+| id = BGP v KAY
+| date = {{Start date|2025|11|6|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[BG Pathum United F.C.|BG Pathum United]] {{fbaicon|THA}}
+| score = 2–1
+| team2 = {{fbaicon|PHI}} [[Kaya F.C.–Iloilo|Kaya–Iloilo]]
+| goals1 = 
+*[[Matheus Fornazari|Fornazari]] {{goal|9||34}}
+| goals2 = 
+*[[Kenshiro Daniels|Daniels]] {{goal|15}}
+| stadium = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]
+| referee = Mohamed Khaled ([[Bahrain Football Association|Bahrain]])
+| attendance = 5,162
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597801
+}}
+----
+{{Football box
+| id = PHS v BGP
+| date = {{Start date|2025|11|27|df=y}}
+| time = {{UTZ|19:00|9}}
+| team1 = [[Pohang Steelers]] {{fbaicon|KOR}}
+| score = 2–0
+| team2 = {{fbaicon|THA}} [[BG Pathum United F.C.|BG Pathum United]]
+| goals1 = 
+*[[Lee Ho-jae (footballer)|Lee Ho-jae]] {{goal|43||54}}
+| goals2 = 
+| stadium = [[Pohang Steel Yard]], [[Pohang]]
+| referee = Payam Heydari ([[Football Federation Islamic Republic of Iran|Iran]])
+| attendance = 3,027
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597802
+}}
+{{Football box
+| id = BGT v KAY
+| date = {{Start date|2025|11|27|df=y}}
+| time = {{UTZ|20:15|8}}
+| team1 = [[Tampines Rovers FC|Tampines Rovers]] {{fbaicon|SGP}}
+| score = 5–3
+| team2 = {{fbaicon|PHI}} [[Kaya F.C.–Iloilo|Kaya–Iloilo]]
+| goals1 = 
+*[[Hide Higashikawa|Higashikawa]] {{goal|7||56}}
+*[[Takeshi Yoshimoto|Yoshimoto]] {{goal|37}}
+*[[Trent Buhagiar|Buhagiar]] {{goal|47}}
+*[[Faris Ramli|Ramli]] {{goal|86}}
+| goals2 = 
+*[[Mike Ott]] {{goal|66}}
+*[[Paolo Bugas|Bugas]] {{goal|74}}
+*[[Amirul Adli|Adli]] {{goal|85|o.g.}}
+| stadium = [[Bishan Stadium]], [[Singapore]]
+| referee = Ahmad Yacoub Ibrahim ([[Jordan Football Association|Jordan]])
+| attendance = 1,069
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597803
+}}
+----
+{{Football box
+| id = BGP v BGT
+| date = {{Start date|2025|12|11|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[BG Pathum United F.C.|BG Pathum United]] {{fbaicon|THA}}
+| score = 0–2
+| team2 = {{fbaicon|SGP}} [[Tampines Rovers FC|Tampines Rovers]]
+| goals1 = 
+| goals2 = 
+*[[Koya Kazama|Kazama]] {{goal|78}}
+*[[Trent Buhagiar|Buhagiar]] {{goal|85}}
+| stadium = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]
+| referee = Yahya Al-Mulla ([[United Arab Emirates Football Association|United Arab Emirates]])
+| attendance = 4,606
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597804
+}}
+{{Football box
+| id = KAY v PHS
+| date = {{Start date|2025|12|11|df=y}}
+| time = {{UTZ|20:15|8}}
+| team1 = [[Kaya F.C.–Iloilo|Kaya–Iloilo]] {{fbaicon|PHI}}
+| score = 0–1
+| team2 = {{fbaicon|KOR}} [[Pohang Steelers]]
+| goals1 = 
+| goals2 = 
+*[[An Jae-jun (footballer, born 2001)|An Jae-jun]] {{goal|18}}
+| stadium = [[New Clark City Athletics Stadium]], [[Capas]]
+| referee = Abdulla Al-Marri ([[Qatar Football Association|Qatar]])
+| attendance = 659
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2597805
+}}
+
+==See also==
+*[[2025–26 AFC Champions League Elite league stage]]
+*[[2025–26 AFC Challenge League group stage]]
+
+==Notes==
+{{notelist}}
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.the-afc.com/en/club/afc_champions_league_two/home.html}}
+
+{{2025–26 in Asian football (AFC)}}
+
+{{DEFAULTSORT:Afc Champions League Two Group Stage 2025-26}}
+
+[[Category:2025–26 AFC Champions League Two|*2]]
+[[Category:September 2025 sports events in Asia]]
+[[Category:October 2025 sports events in Asia]]
+[[Category:November 2025 sports events in Asia]]
+[[Category:December 2025 sports events in Asia]]

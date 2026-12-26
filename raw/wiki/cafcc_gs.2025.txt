@@ -1,0 +1,923 @@
+<!--2026-11-29T03:18:34Z-->
+{{Short description|International football competition in Africa}}
+{{Infobox international football competition
+|name         = CAF Confederation Cup group stage
+|year         = 2025–26
+|dates        = {{nowrap|22 November 2025 – 15 February 2026}}
+|matches      = 48
+|goals        = 102
+|prev_season  = [[2024–25 CAF Confederation Cup group stage|2024–25]]
+|next_season  = [[2026–27 CAF Confederation Cup group stage|2026–27]]
+}}
+The '''2025–26 CAF Confederation Cup group stage''' began on 22 November 2025 and ended on 15 February 2026. 16 teams competed in the group stage to decide the eight places in the [[2025–26 CAF Confederation Cup knockout stage|knockout stage]] of the [[2025–26 CAF Confederation Cup]].
+
+==Draw==
+<section begin=Draw />
+The draw for the group stage was held on 3 November 2025, 11:00 [[Greenwich Mean Time|GMT]] (13:00 [[South Africa Standard Time|local time]], [[UTC+02:00|UTC+2]]), in [[Johannesburg]], [[South Africa]].<ref>{{cite web |url=https://www.cafonline.com/news/caf-interclub-group-stages-draw-to-be-held-in-johannesburg-on-03-november/ |title=CAF Interclub Group Stages Draw to be held in Johannesburg on 03 November |website=Confederation of African Football |date=23 October 2025 |language=en}}</ref> The 16 winners of the [[2025–26 CAF Confederation Cup qualifying rounds#Second round|second round]] of [[2025–26 CAF Confederation Cup qualifying rounds|qualifying rounds]] were drawn into four groups of four.
+
+The teams were seeded by their performances in the CAF competitions for the previous five seasons ([[CAF 5-year ranking]] points shown next to every team). Each group contained one team from each of Pot 1, Pot 2, and Pot 3, and each team was allocated to the positions in their group according to their pot.
+
+{| class="wikitable"
+|-
+!Pot
+!width=25%|Pot 1
+!width=25%|Pot 2
+!width=25%|Pot 3
+!width=25%|Pot 4
+|-
+!Teams
+|valign=top|
+*{{fbaicon|EGY}} [[Zamalek SC|Zamalek]] {{small|(42 pts)}}
+*{{fbaicon|MAR}} [[Wydad AC]] {{small|(39 pts)}}
+*{{fbaicon|ALG}} [[USM Alger]] {{small|(37 pts)}}
+*{{fbaicon|ALG}} [[CR Belouizdad]] {{small|(36 pts)}}
+|valign=top|
+*{{fbaicon|RSA}} [[Stellenbosch F.C.|Stellenbosch]] {{small|(15 pts)}}
+*{{fbaicon|EGY}} [[Al Masry SC|Al Masry]] {{small|(14 pts)}}
+*{{fbaicon|COD}} [[AS Maniema Union|Maniema Union]] {{small|(5 pts)}}
+*{{fbaicon|MLI}} [[Djoliba AC|Djoliba]] {{small|(5 pts)}}
+|valign=top|
+*{{fbaicon|RSA}} [[Kaizer Chiefs F.C.|Kaizer Chiefs]] {{small|(5 pts)}}
+*{{fbaicon|CGO}} [[AS Otohô]] {{small|(2 pts)}}
+|valign=top|
+{{Div col|colwidth=10em}}
+*{{fbaicon|CIV}} [[FC San Pédro|San Pédro]]
+*{{fbaicon|KEN}} [[Nairobi United]]
+*{{fbaicon|MAR}} [[Olympic Club Safi|Olympic Safi]]
+*{{fbaicon|TAN}} [[Azam F.C.|Azam]]
+*{{fbaicon|TAN}} [[Singida Black Stars FC|Singida Black Stars]]
+*{{fbaicon|ZAM}} [[ZESCO United F.C.|ZESCO United]]
+{{Div col end}}
+|}<section end="Draw" />
+
+==Format==
+In the group stage, each group was played on a home-and-away [[round-robin tournament|round-robin]] basis. The winners and runners-up of each group advanced to the [[2025–26 CAF Confederation Cup knockout stage#Quarter-finals|quarter-finals]] of the [[2025–26 CAF Confederation Cup knockout stage|knockout stage]].
+
+===Tiebreakers===
+The teams were ranked according to [[Three points for a win|points]] (3 points for a win, 1 point for a draw, 0 points for a loss). If tied on points, tiebreakers were applied in the following order (Regulations III. 20 & 21):
+#Points in head-to-head matches among tied teams;
+#[[Goal difference]] in head-to-head matches among tied teams;
+#Goals scored in head-to-head matches among tied teams;
+#[[Away goals rule|Away goals]] scored in head-to-head matches among tied teams;
+#If more than two teams were tied, and after applying all head-to-head criteria above, a subset of teams was still tied, all head-to-head criteria above were reapplied exclusively to this subset of teams;
+#Goal difference in all group matches;
+#Goals scored in all group matches;
+#Away goals scored in all group matches;
+#Drawing of lots.
+
+==Schedule==
+The schedule of each matchday was as follows.<ref>{{cite web |url=https://www.cafonline.com/media/322fwcpd/fixtures-caf-cc-2025-26.pdf |title=Fixtures |website=Confederation of African Football |date=3 November 2025 |language=en}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Matchday
+!Dates
+!Matches
+|-
+|Matchday 1
+|22–23 November 2025
+|Team 1 vs. Team 4, Team 2 vs. Team 3
+|-
+|Matchday 2
+|28–30 November 2025
+|Team 3 vs. Team 1, Team 4 vs. Team 2
+|-
+|Matchday 3
+|24–25 January 2026
+|Team 4 vs. Team 3, Team 1 vs. Team 2
+|-
+|Matchday 4
+|1 February 2026
+|Team 3 vs. Team 4, Team 2 vs. Team 1
+|-
+|Matchday 5
+|7–8 February 2026
+|Team 4 vs. Team 1, Team 3 vs. Team 2
+|-
+|Matchday 6
+|14–15 February 2026
+|Team 1 vs. Team 3, Team 2 vs. Team 4
+|}
+
+==Groups==
+''All times are local''.
+
+===Group A===
+{{2025–26 CAF Confederation Cup group tables|Group A|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = Djoliba v Olympic Safi
+|date       = {{Start date|2025|11|23|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Djoliba AC|Djoliba]] {{fbaicon|MLI}}
+|score      = 0–1
+|team2      = {{fbaicon|MAR}} [[Olympic Club Safi|Olympic Safi]]
+|goals1     =
+|goals2     =
+*[[Salaheddine Errahouli|Errahouli]] {{goal|29}}
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance =
+|referee    = [[Daniel Nii Laryea]] ([[Ghana Football Association|Ghana]])
+|report     = https://www.flashscore.com/match/football/djoliba-YBkx7bvs/olympique-de-safi-fFoSR8Sj/?mid=hCW1Qu9C
+}}
+{{Football box
+|id         = USM Alger v San Pédro
+|date       = {{Start date|2025|11|23|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[USM Alger]] {{fbaicon|ALG}}
+|score      = 3–2
+|team2      = {{fbaicon|CIV}} [[FC San Pédro|San Pédro]]
+|goals1     =
+*[[Houssam Ghacha|Ghacha]] {{goal|17}}
+*[[Adem Alilet|Alilet]] {{goal|61}}
+*[[Saâdi Radouani|Radouani]] {{goal|82}}
+|goals2     =
+*[[Dramane Kamagaté|Kamagaté]] {{goal|65}}
+*[[Mouhamadou Karamoko|M. Karamoko]] {{goal|90+7}}
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]] 
+|attendance =
+|referee    = Tewodros Mitiku ([[Ethiopian Football Federation|Ethiopia]])
+|report     = https://www.flashscore.com/match/football/san-pedro-pCVkxE7k/usm-alger-zXBidj5t/?mid=dpwgS1v0
+}}
+----
+{{Football box
+|id         = Olympic Safi v USM Alger
+|date       = {{Start date|2025|11|28|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[Olympic Club Safi|Olympic Safi]] {{fbaicon|MAR}}
+|score      = 0–1
+|team2      = {{fbaicon|ALG}} [[USM Alger]]
+|goals1     =
+|goals2     =
+*[[Zakaria Draoui|Draoui]] {{goal|84}}
+|stadium    = [[El Massira Stadium]], [[Safi, Morocco|Safi]]
+|attendance =
+|referee    = Mohamed Maarouf ([[Egyptian Football Association|Egypt]])
+|report     = https://www.flashscore.com/match/football/olympique-de-safi-fFoSR8Sj/usm-alger-zXBidj5t/?mid=bBbZ7Xho
+}}
+{{Football box
+|id         = San Pédro v Djoliba
+|date       = {{Start date|2025|11|30|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[FC San Pédro|San Pédro]] {{fbaicon|CIV}}
+|score      = 2–0
+|team2      = {{fbaicon|MLI}} [[Djoliba AC|Djoliba]]
+|goals1     =
+*[[Dramane Kamagaté|Kamagaté]] {{goal|21||29}}
+|goals2     =
+|stadium    = [[Laurent Pokou Stadium]], [[San-Pédro, Ivory Coast|San Pédro]]
+|attendance =
+|referee    = Brighton Chimene ([[Zimbabwe Football Association|Zimbabwe]])
+|report     = https://www.flashscore.com/match/football/djoliba-YBkx7bvs/san-pedro-pCVkxE7k/?mid=joNnfHSG
+}}
+----
+{{Football box
+|id         = San Pédro v Olympic Safi
+|date       = {{Start date|2026|1|25|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[FC San Pédro|San Pédro]] {{fbaicon|CIV}}
+|score      = 1–2
+|team2      = {{fbaicon|MAR}} [[Olympic Club Safi|Olympic Safi]]
+|goals1     =
+*[[Aboubakar Karamoko|A. Karamoko]] {{goal|36}}
+|goals2     =
+*[[Imad Khannouss|Khannouss]] {{goal|1}}
+*[[Sofian El Moudane|El Moudane]] {{goal|40|pen.}}
+|stadium    = [[Laurent Pokou Stadium]], [[San-Pédro, Ivory Coast|San Pédro]]
+|attendance =
+|referee    = Abdelkerim Ousmane ([[Chadian Football Federation|Chad]])
+|report     = https://www.flashscore.com/match/football/olympique-de-safi-fFoSR8Sj/san-pedro-pCVkxE7k/?mid=rJvLy9Ck
+}}
+{{Football box
+|id         = USM Alger v Djoliba
+|date       = {{Start date|2026|1|24|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[USM Alger]] {{fbaicon|ALG}}
+|score      = 2–0
+|team2      = {{fbaicon|MLI}} [[Djoliba AC|Djoliba]]
+|goals1     =
+*[[Zakaria Draoui|Draoui]] {{goal|13}}
+*[[Ahmed Khaldi|Khaldi]] {{goal|84}}
+|goals2     =
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]] 
+|attendance =
+|referee    = Mohamed Diraneh ([[Djiboutian Football Federation|Djibouti]])
+|report     = https://www.flashscore.com/match/football/djoliba-YBkx7bvs/usm-alger-zXBidj5t/?mid=GWxTZns2
+}}
+----
+{{Football box
+|id         = Djoliba v USM Alger
+|date       = {{Start date|2026|2|1|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Djoliba AC|Djoliba]] {{fbaicon|MLI}}
+|score      = 0–0
+|team2      = {{fbaicon|ALG}} [[USM Alger]]
+|goals1     =
+|goals2     =
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance =
+|referee    = [[Ahmed Arajiga]] ([[Tanzania Football Federation|Tanzania]])
+|report     = https://www.flashscore.com/match/football/djoliba-YBkx7bvs/usm-alger-zXBidj5t/?mid=v5ONeU3L
+}}
+{{Football box
+|id         = Olympic Safi v San Pédro
+|date       = {{Start date|2026|2|1|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[Olympic Club Safi|Olympic Safi]] {{fbaicon|MAR}}
+|score      = 2–1
+|team2      = {{fbaicon|CIV}} [[FC San Pédro|San Pédro]]
+|goals1     =
+*[[Salaheddine Errahouli|Errahouli]] {{goal|30}}
+*[[Moussa Koné (Senegalese footballer)|Koné]] {{goal|89}}
+|goals2     =
+*[[Amalaman Dimitri Allou|Allou]] {{goal|90+2}}
+|stadium    = [[El Massira Stadium]], [[Safi, Morocco|Safi]]
+|attendance =
+|referee    = Tewodros Mitiku ([[Ethiopian Football Federation|Ethiopia]])
+|report     = https://www.flashscore.com/match/football/olympique-de-safi-fFoSR8Sj/san-pedro-pCVkxE7k/?mid=WvLFcjZ8
+}}
+----
+{{Football box
+|id         = San Pédro v USM Alger
+|date       = {{Start date|2026|2|8|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[FC San Pédro|San Pédro]] {{fbaicon|CIV}}
+|score      = 2–3
+|team2      = {{fbaicon|ALG}} [[USM Alger]]
+|goals1     =
+*[[Issouf Dosso|I. Dosso]] {{goal|6||38}}
+|goals2     =
+*[[Che Malone|Malone]] {{goal|2}}
+*[[Glody Likonza|Likonza]] {{goal|5}}
+*[[Mohamed Bouderbala|Bouderbala]] {{goal|90+2}}
+|stadium    = [[Laurent Pokou Stadium]], [[San-Pédro, Ivory Coast|San Pédro]]
+|attendance =
+|referee    = Naby Laye Touré ([[Guinean Football Federation|Guinea]])
+|report     = https://www.flashscore.com/match/football/san-pedro-pCVkxE7k/usm-alger-zXBidj5t/?mid=Ox0fj8Rr
+}}
+{{Football box
+|id         = Olympic Safi v Djoliba
+|date       = {{Start date|2026|2|8|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[Olympic Club Safi|Olympic Safi]] {{fbaicon|MAR}}
+|score      = 2–1
+|team2      = {{fbaicon|MLI}} [[Djoliba AC|Djoliba]]
+|goals1     =
+*[[Sofian El Moudane|El Moudane]] {{goal|1||50}}
+|goals2     =
+*[[Aboubacar Diarra|A. Diarra]] {{goal|14|pen.}}
+|stadium    = [[El Massira Stadium]], [[Safi, Morocco|Safi]]
+|attendance =
+|referee    = [[Omar Artan]] ([[Somali Football Federation|Somalia]])
+|report     = https://www.flashscore.com/match/football/djoliba-YBkx7bvs/olympique-de-safi-fFoSR8Sj/?mid=Agb2lnde
+}}
+----
+{{Football box
+|id         = USM Alger v Olympic Safi
+|date       = {{Start date|2026|2|14|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[USM Alger]] {{fbaicon|ALG}}
+|score      = 0–0
+|team2      = {{fbaicon|MAR}} [[Olympic Club Safi|Olympic Safi]]
+|goals1     =
+|goals2     =
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]] 
+|attendance =
+|referee    = Sulaiman Kamara ([[Sierra Leone Football Association|Sierra&nbsp;Leone]])
+|report     = https://www.flashscore.com/match/football/olympique-de-safi-fFoSR8Sj/usm-alger-zXBidj5t/?mid=6LiBnQQ7
+}}
+{{Football box
+|id         = Djoliba v San Pédro
+|date       = {{Start date|2026|2|15|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Djoliba AC|Djoliba]] {{fbaicon|MLI}}
+|score      = 4–0
+|team2      = {{fbaicon|CIV}} [[FC San Pédro|San Pédro]]
+|goals1     =
+*[[Fodé Touré|Touré]] {{goal|4||24}}
+*[[Boubacar Keita (footballer, born 2001)|Keita]] {{goal|55}}
+*[[Kénan Glougbé|Glougbé]] {{goal|86}}
+|goals2     =
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance =
+|referee    = Jean Ouattara ([[Burkinabé Football Federation|Burkina&nbsp;Faso]])
+|report     = https://www.flashscore.com/match/football/djoliba-YBkx7bvs/san-pedro-pCVkxE7k/?mid=bFvcATIE
+}}
+
+===Group B===
+{{2025–26 CAF Confederation Cup group tables|Group B|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = Maniema Union v Azam
+|date       = {{Start date|2025|11|23|df=y}}
+|time       = {{UTZ|14:00|1}}
+|team1      = [[AS Maniema Union|Maniema Union]] {{fbaicon|COD}}
+|score      = 2–0
+|team2      = {{fbaicon|TAN}} [[Azam F.C.|Azam]]
+|goals1     =
+*[[Balako Christian Panzi|Panzi]] {{goal|43}}
+*[[Chadoma Ozome|Ozome]] {{goal|85}}
+|goals2     =
+|stadium    = [[Stade des Martyrs]], [[Kinshasa]]
+|attendance =
+|referee    = Joseph Ogabor ([[Nigeria Football Federation|Nigeria]])
+|report     = https://www.flashscore.com/match/football/as-maniema-2BaHDFR2/azam-SrpJwYn3/?mid=E1yRDNt4
+}}
+{{Football box
+|id         = Wydad AC v Nairobi United
+|date       = {{Start date|2025|11|23|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[Wydad AC]] {{fbaicon|MAR}}
+|score      = 3–0
+|team2      = {{fbaicon|KEN}} [[Nairobi United]]
+|goals1     =
+*[[Ayoub Boucheta|Boucheta]] {{goal|3}}
+*[[Mohamed Bouchouari|Bouchouari]] {{goal|44}}
+*[[Mohamed Rayhi|Rayhi]] {{goal|86}}
+|goals2     =
+|stadium    = [[Larbi Zaouli Stadium]], [[Casablanca]]
+|attendance =
+|referee    = Alhadi Allaou Mahamat ([[Chadian Football Federation|Chad]])
+|report     = https://www.flashscore.com/match/football/nairobi-united-6m8PWkft/wydad-athletic-2yuuwjkA/?mid=tzOJFqCi
+}}
+----
+{{Football box
+|id         = Azam v Wydad AC
+|date       = {{Start date|2025|11|28|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Azam F.C.|Azam]] {{fbaicon|TAN}}
+|score      = 0–1
+|team2      = {{fbaicon|MAR}} [[Wydad AC]]
+|goals1     =
+|goals2     =
+*[[Nordin Amrabat|Amrabat]] {{goal|57}}
+|stadium    = [[Amaan Stadium]], [[Zanzibar City]] ([[Zanzibar]])
+|attendance =
+|referee    = Antoine Effa ([[Cameroonian Football Federation|Cameroon]])
+|report     = https://www.flashscore.com/match/football/azam-SrpJwYn3/wydad-athletic-2yuuwjkA/?mid=fsY587mR
+}}
+{{Football box
+|id         = Nairobi United v Maniema Union
+|date       = {{Start date|2025|11|30|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Nairobi United]] {{fbaicon|KEN}}
+|score      = 0–1
+|team2      = {{fbaicon|COD}} [[AS Maniema Union|Maniema Union]]
+|goals1     =
+|goals2     =
+*[[Jeancy Mboma Kinda|Mboma Kinda]] {{goal|66}}
+|stadium    = [[Moi International Sports Centre]], [[Nairobi]]
+|attendance =
+|referee    = Aklesso Gnama ([[Togolese Football Federation|Togo]])
+|report     = https://www.flashscore.com/match/football/as-maniema-2BaHDFR2/nairobi-united-6m8PWkft/?mid=ATUZB1BG   
+}}
+----
+{{Football box
+|id         = Nairobi United v Azam
+|date       = {{Start date|2026|1|25|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Nairobi United]] {{fbaicon|KEN}}
+|score      = 1–2
+|team2      = {{fbaicon|TAN}} [[Azam F.C.|Azam]]
+|goals1     =
+*[[Dancan Odhiambo|Odhiambo]] {{goal|13}}
+|goals2     =
+*[[Japhte Kitambala|Kitambala]] {{goal|17}}
+*[[Ernest Mohammed|Mohammed]] {{goal|78|o.g.}}
+|stadium    = [[Nyayo National Stadium]], [[Nairobi]]
+|attendance =
+|referee    = Chanshi Kasongo ([[Football Association of Zambia|Zambia]])
+|report     = https://www.flashscore.com/match/football/azam-SrpJwYn3/nairobi-united-6m8PWkft/?mid=rsTsAutT
+}}
+{{Football box
+|id         = Wydad AC v Maniema Union
+|date       = {{Start date|2026|1|25|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[Wydad AC]] {{fbaicon|MAR}}
+|score      = 1–0
+|team2      = {{fbaicon|COD}} [[AS Maniema Union|Maniema Union]]
+|goals1     =
+*[[Mohamed Moufid|Moufid]] {{goal|81}}
+|goals2     =
+|stadium    = [[Stade Mohammed V]], [[Casablanca]]
+|attendance =
+|referee    = Vincent Kaboré ([[Burkinabé Football Federation|Burkina&nbsp;Faso]])
+|report     = https://www.flashscore.com/match/football/as-maniema-2BaHDFR2/wydad-athletic-2yuuwjkA/?mid=A7wy3oBl
+}}
+----
+{{Football box
+|id         = Maniema Union v Wydad AC
+|date       = {{Start date|2026|2|1|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[AS Maniema Union|Maniema Union]] {{fbaicon|COD}}
+|score      = 2–1
+|team2      = {{fbaicon|MAR}} [[Wydad AC]]
+|goals1     =
+*[[Beni Namboka|Namboka]] {{goal|33}}
+*[[Mehdi Benabid|Benabid]] {{goal|61|o.g.}}
+|goals2     =
+*[[Hamza Hannouri|Hannouri]] {{goal|66|pen.}}
+|stadium    = [[Stade TP Mazembe]], [[Lubumbashi]]
+|attendance =
+|referee    = Mohamed Ali Moussa ([[Nigerien Football Federation|Niger]])
+|report     = https://www.flashscore.com/match/football/as-maniema-2BaHDFR2/wydad-athletic-2yuuwjkA/?mid=WMRq1Pu1
+}}
+{{Football box
+|id         = Azam v Nairobi United
+|date       = {{Start date|2026|2|1|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Azam F.C.|Azam]] {{fbaicon|TAN}}
+|score      = 1–0
+|team2      = {{fbaicon|KEN}} [[Nairobi United]]
+|goals1     =
+*[[Feisal Salum|Salum]] {{goal|12}}
+|goals2     =
+|stadium    = [[Amaan Stadium]], [[Zanzibar City]] ([[Zanzibar]])
+|attendance =
+|referee    = Gerson Angono ([[Equatoguinean Football Federation|Equatorial&nbsp;Guinea]])
+|report     = https://www.flashscore.com/match/football/azam-SrpJwYn3/nairobi-united-6m8PWkft/?mid=2R9E4J3j
+}}
+----
+{{Football box
+|id         = Azam v Maniema Union
+|date       = {{Start date|2026|2|7|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Azam F.C.|Azam]] {{fbaicon|TAN}}
+|score      = 1–0
+|team2      = {{fbaicon|COD}} [[AS Maniema Union|Maniema Union]]
+|goals1     =
+*[[Sadio Kanouté|Kanouté]] {{goal|24}}
+|goals2     =
+|stadium    = [[Amaan Stadium]], [[Zanzibar City]] ([[Zanzibar]])
+|attendance =
+|referee    = Messie Nkounkou ([[Congolese Football Federation|Congo]])
+|report     = https://www.flashscore.com/match/football/as-maniema-2BaHDFR2/azam-SrpJwYn3/?mid=lKk9Q0Q9
+}}
+{{Football box
+|id         = Nairobi United v Wydad AC
+|date       = {{Start date|2026|2|8|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Nairobi United]] {{fbaicon|KEN}}
+|score      = 0–1
+|team2      = {{fbaicon|MAR}} [[Wydad AC]]
+|goals1     =
+|goals2     =
+*[[Wissam Ben Yedder|Ben Yedder]] {{goal|89}}
+|stadium    = [[Moi International Sports Centre]], [[Nairobi]]
+|attendance =
+|referee    = Ahmad Heeralall ([[Mauritius Football Association|Mauritius]])
+|report     = https://www.flashscore.com/match/football/nairobi-united-6m8PWkft/wydad-athletic-2yuuwjkA/?mid=S410SMec
+}}
+----
+{{Football box
+|id         = Wydad AC v Azam
+|date       = {{Start date|2026|2|15|df=y}}
+|time       = {{UTZ|14:00|0}}
+|team1      = [[Wydad AC]] {{fbaicon|MAR}}
+|score      = 2–0
+|team2      = {{fbaicon|TAN}} [[Azam F.C.|Azam]]
+|goals1     =
+*[[Pascal Msindo|Msindo]] {{goal|64|o.g.}}
+*[[Walid Nassi|Nassi]] {{goal|90+4}}
+|goals2     =
+|stadium    = [[Stade Mohammed V]], [[Casablanca]]
+|attendance =
+|referee    = Emmanuel Mensah ([[Liberia Football Association|Liberia]])
+|report     = https://www.flashscore.com/match/football/azam-SrpJwYn3/wydad-athletic-2yuuwjkA/?mid=vmVia3AD
+}}
+{{Football box
+|id         = Maniema Union v Nairobi United
+|date       = {{Start date|2026|2|15|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[AS Maniema Union|Maniema Union]] {{fbaicon|COD}}
+|score      = 3–0
+|team2      = {{fbaicon|KEN}} [[Nairobi United]]
+|goals1     =
+*[[Beni Namboka|Namboka]] {{goal|5||29}}
+*[[Jeancy Mboma Kinda|Mboma Kinda]] {{goal|44}}
+|goals2     =
+|stadium    = [[Stade TP Mazembe]], [[Lubumbashi]]
+|attendance =
+|referee    = [[Amin Mohamed Omar]] ([[Egyptian Football Association|Egypt]])
+|report     = https://www.flashscore.com/match/football/as-maniema-2BaHDFR2/nairobi-united-6m8PWkft/?mid=dpgHOveM
+}}
+
+===Group C===
+{{2025–26 CAF Confederation Cup group tables|Group C|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = CR Belouizdad v Singida Black Stars
+|date       = {{Start date|2025|11|22|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[CR Belouizdad]] {{fbaicon|ALG}}
+|score      = 2–0
+|team2      = {{fbaicon|TAN}} [[Singida Black Stars FC|Singida Black Stars]]
+|goals1     =
+*[[Morice Chukwu|Chukwu]] {{goal|5|o.g}}
+*[[Abderaouf Benguit|Benguit]] {{goal|14}}
+|goals2     =
+|stadium    = [[Nelson Mandela Stadium]], [[Algiers]]
+|attendance =
+|referee    = Fabrício Duarte ([[Cape Verdean Football Federation|Cape&nbsp;Verde]])
+|report     = https://www.flashscore.com/match/football/cr-belouizdad-vNJLB2jP/singida-black-stars-jTBgEvMq/?mid=GUZmJIIq
+}}
+{{Football box
+|id         = Stellenbosch v AS Otohô
+|date       = {{Start date|2025|11|23|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Stellenbosch F.C.|Stellenbosch]] {{fbaicon|RSA}}
+|score      = 1–0
+|team2      = {{fbaicon|CGO}} [[AS Otohô]]
+|goals1     =
+*[[Ashley Cupido|Cupido]] {{goal|90+3}}
+|goals2     =
+|stadium    = [[Cape Town Stadium]], [[Cape Town]]
+|attendance =
+|referee    = Mohamed El Baroudi ([[Royal Moroccan Football Federation|Morocco]])
+|report     = https://www.flashscore.com/match/football/otoho-d-oyo-0GuF1aSS/stellenbosch-fc-fJsWcA5b/?mid=lrYeHdmd
+}}
+----
+{{Football box
+|id         = AS Otohô v CR Belouizdad
+|date       = {{Start date|2025|11|29|df=y}}
+|time       = {{UTZ|14:00|1}}
+|team1      = [[AS Otohô]] {{fbaicon|CGO}}
+|score      = 4–1
+|team2      = {{fbaicon|ALG}} [[CR Belouizdad]]
+|goals1     =
+*[[Jacques Bowamba|Bowamba]] {{goal|12}}
+*[[Bandiougou Diallo|Diallo]] {{goal|26}}
+*[[Gosim Duvan|Duvan]] {{goal|29}}
+*[[Ravelli Dion|Dion]] {{goal|65}}
+|goals2     =
+*[[Abderrahmane Meziane|Meziane]] {{goal|81|pen.}}
+|stadium    = [[Stade Alphonse Massemba-Débat]], [[Brazzaville]]
+|attendance =
+|referee    = Celso Alvação ([[Mozambican Football Federation|Mozambique]])
+|report     = https://www.flashscore.com/match/football/cr-belouizdad-vNJLB2jP/otoho-d-oyo-0GuF1aSS/?mid=SQxyu0u3
+}}
+{{Football box
+|id         = Singida Black Stars v Stellenbosch
+|date       = {{Start date|2025|11|30|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Singida Black Stars FC|Singida Black Stars]] {{fbaicon|TAN}}
+|score      = 1–1
+|team2      = {{fbaicon|RSA}} [[Stellenbosch F.C.|Stellenbosch]]
+|goals1     =
+*[[Marouf Tchakei|Tchakei]] {{goal|90+1}}
+|goals2     =
+*[[Langelihle Phili|Phili]] {{goal|52}}
+|stadium    = [[Amaan Stadium]], [[Zanzibar City]] ([[Zanzibar]])
+|attendance =
+|referee    = Lamin Jammeh ([[Gambia Football Federation|Gambia]])
+|report     = https://www.flashscore.com/match/football/singida-black-stars-jTBgEvMq/stellenbosch-fc-fJsWcA5b/?mid=zitqwvAF
+}}
+----
+{{Football box
+|id         = Singida Black Stars v AS Otohô
+|date       = {{Start date|2026|1|25|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Singida Black Stars FC|Singida Black Stars]] {{fbaicon|TAN}}
+|score      = 1–0
+|team2      = {{fbaicon|CGO}} [[AS Otohô]]
+|goals1     =
+*[[Elvis Rupia|Rupia]] {{goal|37}}
+|goals2     =
+|stadium    = [[Amaan Stadium]], [[Zanzibar City]] ([[Zanzibar]])
+|attendance =
+|referee    = Hicham Temsamani ([[Royal Moroccan Football Federation|Morocco]])
+|report     = https://www.flashscore.com/match/football/otoho-d-oyo-0GuF1aSS/singida-black-stars-jTBgEvMq/?mid=feDvN62K
+}}
+{{Football box
+|id         = CR Belouizdad v Stellenbosch
+|date       = {{Start date|2026|1|25|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[CR Belouizdad]] {{fbaicon|ALG}}
+|score      = 2–0
+|team2      = {{fbaicon|RSA}} [[Stellenbosch F.C.|Stellenbosch]]
+|goals1     =
+*[[Abdennour Belhocini|Belhocini]] {{goal|5}}
+*[[Farid El Melali|El Melali]] {{goal|90+5|pen.}}
+|goals2     =
+|stadium    = [[Nelson Mandela Stadium]], [[Algiers]]
+|attendance =
+|referee    = Mutaz Ibrahim ([[Libyan Football Federation|Libya]])
+|report     = https://www.flashscore.com/match/football/cr-belouizdad-vNJLB2jP/stellenbosch-fc-fJsWcA5b/?mid=d6UiyIvS
+}}
+----
+{{Football box
+|id         = AS Otohô v Singida Black Stars
+|date       = {{Start date|2026|2|1|df=y}}
+|time       = {{UTZ|14:00|1}}
+|team1      = [[AS Otohô]] {{fbaicon|CGO}}
+|score      = 2–1
+|team2      = {{fbaicon|TAN}} [[Singida Black Stars FC|Singida Black Stars]]
+|goals1     =
+*[[Pomi Nzaou|Nzaou]] {{goal|52||80}}
+|goals2     =
+*[[Joseph Guédé Gnadou|Gnadou]] {{goal|89}}
+|stadium    = [[Stade Alphonse Massemba-Débat]], [[Brazzaville]]
+|attendance =
+|referee    = Aklesso Gnama ([[Togolese Football Federation|Togo]])
+|report     = https://www.flashscore.com/match/football/otoho-d-oyo-0GuF1aSS/singida-black-stars-jTBgEvMq/?mid=SlLNVe2k
+}}
+{{Football box
+|id         = Stellenbosch v CR Belouizdad
+|date       = {{Start date|2026|2|1|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Stellenbosch F.C.|Stellenbosch]] {{fbaicon|RSA}}
+|score      = 0–3
+|team2      = {{fbaicon|ALG}} [[CR Belouizdad]]
+|goals1     =
+|goals2     =
+*[[Mohamed Ali Ben Hammouda|Ben Hammouda]] {{goal|19}}
+*[[Abdennour Belhocini|Belhocini]] {{goal|80}}
+*[[Islam Abbaci|Abbaci]] {{goal|88}}
+|stadium    = [[Cape Town Stadium]], [[Cape Town]]
+|attendance =
+|referee    = Abdallah Jammeh ([[Gambia Football Federation|Gambia]])
+|report     = https://www.flashscore.com/match/football/cr-belouizdad-vNJLB2jP/stellenbosch-fc-fJsWcA5b/?mid=8bTVTZW1
+}}
+----
+{{Football box
+|id         = AS Otohô v Stellenbosch
+|date       = {{Start date|2026|2|8|df=y}}
+|time       = {{UTZ|14:00|1}}
+|team1      = [[AS Otohô]] {{fbaicon|CGO}}
+|score      = 3–0
+|team2      = {{fbaicon|RSA}} [[Stellenbosch F.C.|Stellenbosch]]
+|goals1     =
+*[[Pomi Nzaou|Nzaou]] {{goal|38}}
+*[[Klegnime Kone|Kone]] {{goal|43||79}}
+|goals2     =
+|stadium    = [[Stade Alphonse Massemba-Débat]], [[Brazzaville]]
+|attendance =
+|referee    = Babacar Sarr ([[Football Federation of the Islamic Republic of Mauritania|Mauritania]])
+|report     = https://www.flashscore.com/match/football/otoho-d-oyo-0GuF1aSS/stellenbosch-fc-fJsWcA5b/?mid=jRbAHpQs
+}}
+{{Football box
+|id         = Singida Black Stars v CR Belouizdad
+|date       = {{Start date|2026|2|8|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Singida Black Stars FC|Singida Black Stars]] {{fbaicon|TAN}}
+|score      = 0–1
+|team2      = {{fbaicon|ALG}} [[CR Belouizdad]]
+|goals1     =
+|goals2     =
+*[[Abdennour Belhocini|Belhocini]] {{goal|3}}
+|stadium    = [[Amaan Stadium]], [[Zanzibar City]] ([[Zanzibar]])
+|attendance =
+|referee    = Adalbert Diouf ([[Senegalese Football Federation|Senegal]])
+|report     = https://www.flashscore.com/match/football/cr-belouizdad-vNJLB2jP/singida-black-stars-jTBgEvMq/?mid=0hGHiwP8
+}}
+----
+{{Football box
+|id         = CR Belouizdad v AS Otohô
+|date       = {{Start date|2026|2|15|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[CR Belouizdad]] {{fbaicon|ALG}}
+|score      = 2–1
+|team2      = {{fbaicon|CGO}} [[AS Otohô]]
+|goals1     =
+*[[Abdennour Belhocini|Belhocini]] {{goal|14}}
+*[[Farid El Melali|El Melali]] {{goal|41}}
+|goals2     = 
+*[[Bandiougou Diallo|Diallo]] {{goal|68}}
+|stadium    = [[Nelson Mandela Stadium]], [[Algiers]]
+|attendance =
+|referee    = Omar Sallah ([[Gambia Football Federation|Gambia]])
+|report     = https://www.flashscore.com/match/football/cr-belouizdad-vNJLB2jP/otoho-d-oyo-0GuF1aSS/?mid=ATEBFOff
+}}
+{{Football box
+|id         = Stellenbosch v Singida Black Stars
+|date       = {{Start date|2026|2|15|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Stellenbosch F.C.|Stellenbosch]] {{fbaicon|RSA}}
+|score      = 0–0
+|team2      = {{fbaicon|TAN}} [[Singida Black Stars FC|Singida Black Stars]]
+|goals1     =
+|goals2     =
+|stadium    = [[Cape Town Stadium]], [[Cape Town]]
+|attendance =
+|referee    = Hillary Hambaba ([[Football Association of Zambia|Zambia]])
+|report     = https://www.flashscore.com/match/football/singida-black-stars-jTBgEvMq/stellenbosch-fc-fJsWcA5b/?mid=dK9QkHgL
+}}
+
+===Group D===
+{{2025–26 CAF Confederation Cup group tables|Group D|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = Al Masry v Kaizer Chiefs
+|date       = {{Start date|2025|11|23|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Al Masry SC|Al Masry]] {{fbaicon|EGY}}
+|score      = 2–1
+|team2      = {{fbaicon|RSA}} [[Kaizer Chiefs F.C.|Kaizer Chiefs]]
+|goals1     =
+*[[Bonheur Mugisha|Mugisha]] {{goal|59|pen.}}
+*[[Mohamed Hashem (footballer)|Hashem]] {{goal|87}}
+|goals2     =
+*[[Dillan Solomons|Solomons]] {{goal|66}}
+|stadium    = [[Suez Stadium]], [[Suez]]
+|attendance =
+|referee    = Washington Dolo ([[Liberia Football Association|Liberia]])
+|report     = https://www.flashscore.com/match/football/al-masry-4b8hBolT/kaizer-chiefs-fFZ2CGx0/?mid=lIl5rZoe
+}}
+{{Football box
+|id         = Zamalek v ZESCO United
+|date       = {{Start date|2025|11|23|df=y}}
+|time       = {{UTZ|21:00|2}}
+|team1      = [[Zamalek SC|Zamalek]] {{fbaicon|EGY}}
+|score      = 1–0
+|team2      = {{fbaicon|ZAM}} [[ZESCO United F.C.|ZESCO United]]
+|goals1     =
+*[[Seifeddine Jaziri|Jaziri]] {{goal|42}}
+|goals2     =
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance =
+|referee    = Mohamed Diraneh ([[Djiboutian Football Federation|Djibouti]])
+|report     = https://www.flashscore.com/match/football/zamalek-Qk0VR4IS/zesco-0f5FgmUG/?mid=S20dpeHr
+}}
+----
+{{Football box
+|id         = ZESCO United v Al Masry
+|date       = {{Start date|2025|11|28|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[ZESCO United F.C.|ZESCO United]] {{fbaicon|ZAM}}
+|score      = 2–3
+|team2      = {{fbaicon|EGY}} [[Al Masry SC|Al Masry]]
+|goals1     =
+*[[Freddy Michael Kouablan|Kouablan]] {{goal|5}}
+*[[Peter Musukuma|Musukuma]] {{goal|87}}
+|goals2     =
+*[[Mohamed Hashem (footballer)|Hashem]] {{goal|4}}
+*[[Mounder Temine|Temine]] {{goal|24}}
+*[[Abderrahim Deghmoum|Deghmoum]] {{goal|68}}
+|stadium    = [[Levy Mwanawasa Stadium]], [[Ndola]]
+|attendance =
+|referee    = André Kolissala ([[Central African Football Federation|Central&nbsp;African&nbsp;Republic]])
+|report     = https://www.flashscore.com/match/football/al-masry-4b8hBolT/zesco-0f5FgmUG/?mid=IgIJD2P6
+}}
+{{Football box
+|id         = Kaizer Chiefs v Zamalek
+|date       = {{Start date|2025|11|29|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Kaizer Chiefs F.C.|Kaizer Chiefs]] {{fbaicon|RSA}}
+|score      = 1–1
+|team2      = {{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+|goals1     =
+*[[Mohamed Sobhy (footballer, born 1999)|Sobhy]] {{goal|90+6|o.g.}}
+|goals2     =
+*[[Seifeddine Jaziri|Jaziri]] {{goal|3}}
+|stadium    = [[Peter Mokaba Stadium]], [[Polokwane]]
+|attendance =
+|referee    = Samuel Uwikunda ([[Rwanda Football Federation|Rwanda]])
+|report     = https://www.flashscore.com/match/football/kaizer-chiefs-fFZ2CGx0/zamalek-Qk0VR4IS/?mid=zZnDtDG7
+}}
+----
+{{Football box
+|id         = ZESCO United v Kaizer Chiefs
+|date       = {{Start date|2026|1|25|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[ZESCO United F.C.|ZESCO United]] {{fbaicon|ZAM}}
+|score      = 0–1
+|team2      = {{fbaicon|RSA}} [[Kaizer Chiefs F.C.|Kaizer Chiefs]]
+|goals1     =
+|goals2     =
+*[[Pule Mmodi|Mmodi]] {{goal|2}}
+|stadium    = [[Levy Mwanawasa Stadium]], [[Ndola]]
+|attendance =
+|referee    = Noris Arissol ([[Seychelles Football Federation|Seychelles]])
+|report     = https://www.flashscore.com/match/football/kaizer-chiefs-fFZ2CGx0/zesco-0f5FgmUG/?mid=jsVa4G8E
+}}
+{{Football box
+|id         = Zamalek v Al Masry
+|date       = {{Start date|2026|1|25|df=y}}
+|time       = {{UTZ|21:00|2}}
+|team1      = [[Zamalek SC|Zamalek]] {{fbaicon|EGY}}
+|score      = 0–0
+|team2      = {{fbaicon|EGY}} [[Al Masry SC|Al Masry]]
+|goals1     =
+|goals2     =
+|stadium    = [[Borg El Arab Stadium]], [[Alexandria]]
+|attendance =
+|referee    = Georges Gatogato ([[Football Federation of Burundi|Burundi]])
+|report     = https://www.flashscore.com/match/football/al-masry-4b8hBolT/zamalek-Qk0VR4IS/?mid=v96SBtfJ
+}}
+----
+{{Football box
+|id         = Kaizer Chiefs v ZESCO United
+|date       = {{Start date|2026|2|1|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Kaizer Chiefs F.C.|Kaizer Chiefs]] {{fbaicon|RSA}}
+|score      = 1–0
+|team2      = {{fbaicon|ZAM}} [[ZESCO United F.C.|ZESCO United]]
+|goals1     =
+*[[Makabi Lilepo|Lilepo]] {{goal|14}}
+|goals2     =
+|stadium    = [[Moses Mabhida Stadium]], [[Durban]]
+|attendance =
+|referee    = Mweshitsama Naftal ([[Namibia Football Association|Namibia]])
+|report     = https://www.flashscore.com/match/football/kaizer-chiefs-fFZ2CGx0/zesco-0f5FgmUG/?mid=MTiXo8hm
+}}
+{{Football box
+|id         = Al Masry v Zamalek
+|date       = {{Start date|2026|2|1|df=y}}
+|time       = {{UTZ|21:00|2}}
+|team1      = [[Al Masry SC|Al Masry]] {{fbaicon|EGY}}
+|score      = 1–2
+|team2      = {{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+|goals1     =
+*[[Salah Mohsen|Mohsen]] {{goal|34|pen.}}
+|goals2     =
+*[[Hossam Abdelmaguid|Abdelmaguid]] {{goal|24|pen.}}
+*[[Oday Dabbagh|Dabbagh]] {{goal|75}}
+|stadium    = [[Suez Stadium]], [[Suez]]
+|attendance =
+|referee    = Lotfi Bekouassa ([[Algerian Football Federation|Algeria]])
+|report     = https://www.flashscore.com/match/football/al-masry-4b8hBolT/zamalek-Qk0VR4IS/?mid=6FbEZqnQ
+}}
+----
+{{Football box
+|id         = ZESCO United v Zamalek
+|date       = {{Start date|2026|2|8|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[ZESCO United F.C.|ZESCO United]] {{fbaicon|ZAM}}
+|score      = 1–0
+|team2      = {{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+|goals1     =
+*[[Amine Hiver|Hiver]] {{goal|61|pen.}}
+|goals2     =
+|stadium    = [[Levy Mwanawasa Stadium]], [[Ndola]]
+|attendance =
+|referee    = Abdou Mefire ([[Cameroonian Football Federation|Cameroon]])
+|report     = https://www.flashscore.com/match/football/zamalek-Qk0VR4IS/zesco-0f5FgmUG/?mid=IeotpnNa
+}}
+{{Football box
+|id         = Kaizer Chiefs v Al Masry
+|date       = {{Start date|2026|2|8|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Kaizer Chiefs F.C.|Kaizer Chiefs]] {{fbaicon|RSA}}
+|score      = 2–1
+|team2      = {{fbaicon|EGY}} [[Al Masry SC|Al Masry]]
+|goals1     =
+*[[Flávio Silva|Silva]] {{goal|39|pen.}}
+*[[Aden McCarthy|McCarthy]] {{goal|60}}
+|goals2     =
+*[[Abderrahim Deghmoum|Deghmoum]] {{goal|57}}
+|stadium    = [[Peter Mokaba Stadium]], [[Polokwane]]
+|attendance =
+|referee    = [[Daniel Nii Laryea]] ([[Ghana Football Association|Ghana]])
+|report     = https://www.flashscore.com/match/football/al-masry-4b8hBolT/kaizer-chiefs-fFZ2CGx0/?mid=OWvoUN9m
+}}
+----
+{{Football box
+|id         = Zamalek v Kaizer Chiefs
+|date       = {{Start date|2026|2|14|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Zamalek SC|Zamalek]] {{fbaicon|EGY}}
+|score      = 2–1
+|team2      = {{fbaicon|RSA}} [[Kaizer Chiefs F.C.|Kaizer Chiefs]]
+|goals1     =
+*[[Juan Alvina|Alvina]] {{goal|53}}
+*[[Abdallah El Said|El Said]] {{goal|72}}
+|goals2     =
+*[[Makabi Lilepo|Lilepo]] {{goal|75}}
+|stadium    = [[Suez Canal Stadium]], [[Ismailia]]
+|attendance =
+|referee    = [[Mahmood Ismail]] ([[Sudan Football Association|Sudan]])
+|report     = https://www.flashscore.com/match/football/kaizer-chiefs-fFZ2CGx0/zamalek-Qk0VR4IS/?mid=OhllrQiC
+}}
+{{Football box
+|id         = Al Masry v ZESCO United
+|date       = {{Start date|2026|2|14|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Al Masry SC|Al Masry]] {{fbaicon|EGY}}
+|score      = 2–0
+|team2      = {{fbaicon|ZAM}} [[ZESCO United F.C.|ZESCO United]]
+|goals1     =
+*[[Karim Bambo|Bambo]] {{goal|63}}
+*[[Salah Mohsen|Mohsen]] {{goal|81}}
+|goals2     =
+|stadium    = [[Suez Stadium]], [[Suez]]
+|attendance =
+|referee    = Pacifique Ndabihawenimana ([[Football Federation of Burundi|Burundi]])
+|report     = https://www.flashscore.com/match/football/al-masry-4b8hBolT/zesco-0f5FgmUG/?mid=p8xct4MO
+}}
+
+==See also==
+*[[2025–26 CAF Champions League group stage]]
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.cafonline.com/caf-confederation-cup/ TotalEnergies CAF Confederation Cup], CAFonline.com
+
+{{2025–26 in African football (CAF)}}
+
+{{DEFAULTSORT:Caf Confederation Cup Group Stage 2025-26}}
+[[Category:2025–26 CAF Confederation Cup|*2]]
+[[Category:November 2025 sports events in Africa]]
+[[Category:January 2026 sports events in Africa]]
+[[Category:February 2026 sports events in Africa]]

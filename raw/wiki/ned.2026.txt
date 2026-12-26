@@ -1,0 +1,1369 @@
+<!--2026-12-25T22:40:13Z-->
+{{about|the men's competition|the women's competition|2026–27 Eredivisie (women)}}{{Infobox football league season
+| image = VriendenLoterij Eredivisie Logo.png
+| image_size = 
+| name = [[Eredivisie]]
+| season = 2026–27
+| dates = 7 August 2026 – 23 May 2027
+| champions = 
+| relegated = 
+| continental_cup1 = [[2026–27 UEFA Champions League|Champions League]]
+| continental_cup1_qualifiers = 
+| continental_cup2 = [[2026–27 UEFA Europa League|Europa League]]
+| continental_cup2_qualifiers = 
+| continental_cup3 = [[2026–27 UEFA Europa Conference League|Europa Conference League]]
+| continental_cup3_qualifiers = 
+| matches = 151
+| goals = 550
+| top_goalscorer = [[Thom van Bergen]]<br />{{small|(13 goals)}}
+| best_goalkeeper = 
+| biggest_home_win = {{nowrap|[[PSV Eindhoven]] 7–0 [[Willem II Tilburg|Willem II]]}}<br />{{small|(31 October 2026)}}
+| biggest_away_win = {{nowrap|[[Excelsior Rotterdam|Excelsior]] 0–9 [[FC Twente|Twente]]}}<br />{{small|(1 November 2026)}}
+| highest_scoring = {{nowrap|[[FC Groningen|Groningen]] 6–5 [[Feyenoord]]}}<br />{{small|(13 December 2026)}}
+| longest_winning_run = 8 matches<br />[[SC Heerenveen|Heerenveen]]
+| longest_unbeaten_run = 12 matches<br />[[AFC Ajax|Ajax]]
+| longest_winless_run = 14 matches<br />[[Willem II Tilburg|Willem II]]
+| longest_losing_run = 6 matches<br />[[Willem II Tilburg|Willem II]]
+| highest_attendance = 
+| lowest_attendance = 
+| total_attendance = 
+| average_attendance = 
+| prev_season = [[2025–26 Eredivisie|2025–26]]
+| next_season = [[2027–28 Eredivisie|2027–28]]
+| updated = 20 December 2026
+}}
+The '''2026–27 Eredivisie''', also known as '''VriendenLoterij Eredivisie''' for sponsorship reasons, is the 71st season of [[Eredivisie]], the premier football competition in the [[Netherlands]]. The league games are scheduled to be held between 7 August 2026 and 23 May 2027.<ref>https://x.com/EredivisieEN/status/2002016065635709335</ref> [[PSV Eindhoven]] are the three-time defending champions.
+
+== Teams ==
+
+=== Team changes ===
+{| class="wikitable"
+! {{increase}} from [[2025–26 Eerste Divisie]]
+! {{decrease}} to [[2026–27 Eerste Divisie]]
+|-
+|[[ADO Den Haag]] (promoted after a five-year absence)<br>[[SC Cambuur|Cambuur]] (promoted after a three-year absence)<br>[[Willem II Tilburg|Willem II]] (promoted after a one-year absence)
+|[[FC Volendam|Volendam]] (relegated after one-year in the top flight)<br>[[NAC Breda]] (relegated after two years in the top flight)<br>[[Heracles Almelo]] (relegated after three years in the top flight)<br>
+|}
+
+{{Location map+|Netherlands|places={{Location map~
+| Netherlands
+| lat      = 52.314310
+| long     = 4.942687
+| label    = [[AFC Ajax|Ajax]]
+| position = left
+}}
+{{Location map~
+| Netherlands
+| lat      = 52.612473
+| long     = 4.742358
+| label    = [[AZ Alkmaar|AZ]]
+| position = top
+}}
+{{Location map~
+| Netherlands
+| lat      = 53.205516
+| long     = 5.814654
+| label    = [[SC Cambuur|Cambuur]]
+| position = bottom
+}}
+{{Location map~
+| Netherlands
+| lat      = 52.062817
+| long     = 4.383114
+| label    = [[ADO Den Haag|ADO]]
+| position = top
+}}
+{{Location map~
+| Netherlands
+| lat      = 50.99827
+| long     = 5.86333
+| label    = [[Fortuna Sittard|Fortuna]]
+| position = right
+}}
+{{Location map~
+| Netherlands
+| lat      = 52.25558
+| long     = 6.16173
+| label    = {{nowrap|[[Go Ahead Eagles|GA<br>Eagles]]}}
+| position = bottom
+}}
+{{Location map~
+| Netherlands
+| lat      = 53.206060
+| long     = 6.591530
+| label    = [[FC Groningen|Groningen]]
+| position = top
+}}
+{{Location map~
+| Netherlands
+| lat      = 52.958434
+| long     = 5.935991
+| label    = [[SC Heerenveen|Heerenveen]]
+| position = right
+}}
+{{Location map~
+| Netherlands
+| lat      = 51.822451
+| long     = 5.837236
+| label    = [[NEC Nijmegen|NEC]]
+| position = left
+}}
+{{Location map~
+| Netherlands
+| lat      = 52.50863
+| long     = 6.09289
+| label    = [[PEC Zwolle|Zwolle]]
+| position = top
+}}
+{{Location map~
+| Netherlands
+| lat      = 51.441664
+| long     = 5.467563
+| label    = [[PSV Eindhoven|PSV]]
+| position = top
+}}
+{{Location map~
+| Netherlands
+| lat      = 52.455155
+| long     = 4.634926
+| label    = [[SC Telstar|Telstar]]
+| position = left
+}}
+{{Location map~
+| Netherlands
+| lat      = 52.236539
+| long     = 6.837715
+| label    = [[FC Twente|Twente]]
+| position = left
+}}
+{{Location map~
+| Netherlands
+| lat      = 52.078362
+| long     = 5.145917
+| label    = [[FC Utrecht|Utrecht]]
+| position = bottom
+}}
+{{Location map~
+| Netherlands
+| lat      = 51.55786 
+| long     = 5.08221 
+| label    = [[Willem II Tilburg|Willem II]]
+| position = left}}
+
+{{Location map~
+| Netherlands
+| lat      = 51.916667
+| long     = 4.5
+| label    = '''Rotterdam'''
+| position = top
+}}
+<!--DISPLAY OF ROTTERDAM TEAMS IN BOTTOM LEFT CORNER-->
+{{Location map~
+| Netherlands
+| mark       = TransparentPlaceholder.png
+| marksize   = 1
+| lat        = 51.1
+| long       = 3.5
+| label_size = 97
+| label      = '''[[Rotterdam#Football|Rotterdam]]&nbsp;teams'''<br />
+[[Excelsior Rotterdam|Excelsior]]<br />
+[[Feyenoord]]<br />
+[[Sparta Rotterdam|Sparta]]
+| position   = right
+}}|width=400|float=right|caption=Locations of the 2026–27 Eredivisie teams}}{{Location map+|Netherlands Rotterdam|places={{Location map~
+
+| Netherlands Rotterdam
+
+| lat        = 51.893894
+
+| long       = 4.523253
+
+| label      = '''[[Feyenoord]]'''
+
+| label_size = 85
+
+| marksize   = 
+
+| position   = right
+
+}}
+{{Location map~
+| Netherlands Rotterdam
+| lat      = 51.916944
+| long     = 4.520556
+| label    = '''[[Excelsior Rotterdam|Excelsior]]'''
+| position = right
+}}
+{{Location map~
+| Netherlands Rotterdam
+| lat        = 51.919485
+| long       = 4.433619
+| label      = '''[[Sparta Rotterdam|Sparta]]'''
+| label_size = 85
+| marksize   = 
+| position   = left
+}}|width=350|float=right|caption=Rotterdam Eredivisie football clubs|alt=Rotterdam Eredivisie football clubs}}
+
+=== Stadiums and locations ===
+{| class="wikitable sortable"
+!Club
+!Location
+!Venue
+!Capacity
+!2025–26
+position
+|-
+|[[ADO Den Haag]]
+|[[The Hague]]
+|[[ADO Den Haag Stadium|Werktalent Stadion]]
+|15,000
+|1st ([[2025–26 Eerste Divisie|Eerste Divisie]])
+|-
+|[[AFC Ajax|Ajax]]
+|[[Amsterdam]]
+|[[Johan Cruyff Arena]]
+|55,865
+|5th
+|-
+|[[AZ Alkmaar|AZ]]
+|[[Alkmaar]]
+|[[AFAS Stadion]]
+|19,478
+|7th
+|-
+|[[SC Cambuur|Cambuur]]
+|[[Leeuwarden]]
+|[[Kooi Stadion]]
+|15,000
+|2nd ([[2025–26 Eerste Divisie|Eerste Divisie]])
+|-
+| [[Excelsior Rotterdam|Excelsior]]
+| [[Rotterdam]]
+| [[Van Donge & De Roo Stadion]]
+| 4,500
+|13th
+|-
+|[[Feyenoord]]
+|[[Rotterdam]]
+|[[De Kuip]]
+|47,500
+|2nd
+|-
+| [[Fortuna Sittard]]
+| [[Sittard]]
+| [[Fortuna Sittard Stadion]]
+|12,000
+|11th
+|-
+| [[Go Ahead Eagles]]
+| [[Deventer]]
+| [[De Adelaarshorst]]
+|10,000
+|11th
+|-
+| [[FC Groningen|Groningen]]
+| [[Groningen]]
+| [[Euroborg]]
+|22,550
+|9th
+|-
+|[[SC Heerenveen|Heerenveen]]
+|[[Heerenveen]]
+|[[Abe Lenstra Stadion]]
+|26,100
+|8th
+|-
+|[[NEC Nijmegen|N.E.C.]]
+|[[Nijmegen]]
+|[[Goffertstadion]]
+|12,650
+|3rd
+|-
+| [[PEC Zwolle]]
+| [[Zwolle]]
+| [[MAC³PARK stadion]]
+|14,000
+|15th
+|-
+|[[PSV Eindhoven|PSV]]
+|[[Eindhoven]]
+|[[Philips Stadion]]
+|35,000
+|1st
+|-
+|[[Sparta Rotterdam]]
+|[[Rotterdam]]
+|[[Sparta Stadion Het Kasteel|Sparta Stadion]]
+|11,026
+|10th
+|-
+| [[SC Telstar|Telstar]]
+| [[Velsen]]
+| [[Sportpark Schoonenberg|BUKO Stadion]]
+|5,338
+|14th
+|-
+|[[FC Twente|Twente]]
+|[[Enschede]]
+|[[De Grolsch Veste]]
+|30,205
+|4th
+|-
+| [[FC Utrecht|Utrecht]]
+| [[Utrecht]]
+| [[Stadion Galgenwaard]]
+|23,750
+|6th
+|-
+| [[Willem II Tilburg|Willem II]]
+| [[Tilburg]]
+| {{nowrap|[[Koning Willem II Stadion]]}}
+| 15,220
+| 3rd ([[2025–26 Eerste Divisie|Eerste Divisie]])
+|}
+
+===Number of teams by province===
+{| class="wikitable" style="text-align:center"
+|-
+! Number of teams
+! [[Provinces of the Netherlands|Province]]
+! Team(s)
+|-
+|rowspan="1"|4
+|align="left"|{{#invoke:flag||South Holland}}|| [[ADO Den Haag]], [[Excelsior Rotterdam|Excelsior]], [[Feyenoord]], [[Sparta Rotterdam]]
+|-
+|rowspan="2"|3
+|align="left"|{{#invoke:flag||North Holland}}||[[AFC Ajax|Ajax]], [[AZ Alkmaar|AZ]], [[SC Telstar|Telstar]]
+|-
+|align="left"|{{#invoke:flag||Overijssel}}||[[FC Twente|Twente]], [[Go Ahead Eagles]], [[PEC Zwolle]]
+|-
+|rowspan="2"|2
+|align="left"|{{#invoke:flag||North Brabant}}||[[PSV Eindhoven]], [[Willem II Tilburg|Willem II]]
+|-
+|align="left"|{{#invoke:flag||Friesland}}||[[SC Cambuur|Cambuur]], [[SC Heerenveen|Heerenveen]]
+|-
+|rowspan="5"|1
+|align="left"|{{#invoke:flag||Gelderland}}||[[NEC Nijmegen|NEC]]
+|-
+|align="left"|{{#invoke:flag||Groningen}}||[[FC Groningen|Groningen]]
+|-
+|align="left"|{{#invoke:flag||Limburg (Netherlands)|name=Limburg}}||[[Fortuna Sittard]]
+|-
+|align="left"|{{#invoke:flag||Utrecht}}||[[FC Utrecht|Utrecht]]
+|}
+
+=== Personnel and kits ===
+{| class="wikitable sortable"
+! rowspan="2" |Team
+! rowspan="2" |Chairman
+! rowspan="2" |Manager
+! rowspan="2" |Captain
+! rowspan="2" |Kit maker
+! colspan="2" |Shirt sponsor(s)
+|-
+!Main
+!Other(s){{0}}
+|-
+|[[ADO Den Haag]]
+| data-sort-value="Grinsven-Admiraal, Natascha " | {{#invoke:flag|icon|NED}} {{ill|Natascha van Grinsven-Admiraal|nl}}
+| data-sort-value="Steijn, Maurice" |{{#invoke:flag|icon|NED}} [[Maurice Steijn]]
+| data-sort-value="van Mieghem, Daryl " | {{#invoke:flag|icon|NED}} [[Daryl van Mieghem]]
+|[[Erreà]]
+| Zelesta
+|{{collapsible list|{{smalldiv|
+* '''Back:''' Biersteker Bouw, Dak- en Geveltechniek, #ADOgroen
+* '''Sleeve:''' Easy Technical Solutions, Unicomm ICT Services
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| [[AFC Ajax|Ajax]]
+| data-sort-value="Geelen, Menno" | {{#invoke:flag|icon|NED}} [[Menno Geelen]]
+| data-sort-value="Míchel" |{{#invoke:flag|icon|ESP}} [[Míchel (footballer, born 1975)|Míchel]]
+| data-sort-value="Klaassen, Davy" | {{#invoke:flag|icon|NED}} [[Davy Klaassen]]
+| [[Adidas]]
+| [[Ziggo]]
+|{{collapsible list|{{smalldiv|
+* '''Back:''' {{ill|Olympia Uitzendbureau|lt=Olympia|nl|Olympia (uitzendbureau)}}
+* '''Sleeve:''' Team Rockstars IT
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| [[AZ Alkmaar|AZ]]
+| data-sort-value="Zeeman, Merijn" | {{#invoke:flag|icon|NED}} {{ill|Merijn Zeeman|de||fr||nl}}
+| data-sort-value="Echteld, Lee-Roy" | {{#invoke:flag|icon|NED}} [[Lee-Roy Echteld]]
+| data-sort-value="Clasie, Jordy" | {{#invoke:flag|icon|NED}} [[Jordy Clasie]]
+| [[Nike, Inc.|Nike]]
+| {{ill|AFAS Software|nl}}
+|{{collapsible list|{{smalldiv|
+* '''Front:''' AFAS
+* '''Back:''' [[Leaseweb]]
+* '''Sleeve:''' [[Eurojackpot]], AdeptView
+* '''Shorts:''' AFAS
+}}
+}}
+|-
+|[[SC Cambuur|Cambuur]]
+|{{#invoke:flag|icon|NED}} [[Cees Heijboer]]
+|{{#invoke:flag|icon|NED}} [[Johan Plat]]
+|{{#invoke:flag|icon|NED}} [[Jamal Amofa]]
+|[[Adidas]]
+| Bouwgroep Dijkstra Draisma
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' TanQyou, Effektief Groep
+* '''Sleeve:''' PAX Groep
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| [[Excelsior Rotterdam|Excelsior]]
+| data-sort-value="De Lange, Bob" | {{#invoke:flag|icon|NED}} [[Bob de Lange]]
+| data-sort-value="Den Uil, Ruben" | {{#invoke:flag|icon|NED}} [[Ruben den Uil]]
+| data-sort-value="Naujoks, Noah" | {{#invoke:flag|icon|NED}} [[Noah Naujoks]]
+|{{ill|Robey Sportswear|lt=Robey|it||nl|Robey}}
+| DSW Zorgverzekeraar (YETS Foundation logo on shirt)
+|{{collapsible list|{{smalldiv|
+* '''Front:''' TJIP
+* '''Back:''' Caru Containers, Seeger Appliances
+* '''Sleeve:''' Caru Containers
+* '''Shorts:''' Caru Containers
+}}
+}}
+|-
+| [[Feyenoord]]
+| data-sort-value="Eenhoorn, Robert" | {{#invoke:flag|icon|NED}} [[Robert Eenhoorn]]
+| nowrap|{{#invoke:flag|icon|NED}} [[Pascal Jansen]]
+| data-sort-value="Read, Givairo" | {{#invoke:flag|icon|NED}} [[Givairo Read]]
+| [[Castore]]
+| [[MediaMarkt]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' {{ill|Prijsvrij Vakanties|lt=Prijsvrij|nl}}
+* '''Sleeve:''' [[Eurojackpot]]
+* '''Shorts:''' [[Fairphone]]
+}}
+}}
+|-
+| [[Fortuna Sittard]]
+| data-sort-value="Merks, Martijn" | {{#invoke:flag|icon|NED}} [[Martijn Merks]]
+| data-sort-value="Buijs, Danny" | {{#invoke:flag|icon|NED}} [[Danny Buijs]]
+| data-sort-value="Pinto, Ivo" | {{#invoke:flag|icon|POR}} [[Ivo Pinto]]
+| {{ill|Robey Sportswear|lt=Robey|it||nl|Robey}}
+| Hurkmans Groep
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeve:''' [[Sittard|Winkelhart Sittard]]
+* '''Shorts:''' Holland Drilling
+}}
+}}
+|-
+| [[Go Ahead Eagles]]
+| data-sort-value="Willem van Dop, Jan" | {{#invoke:flag|icon|NED}} [[Jan Willem van Dop]]
+| data-sort-value="Boel, Melvin" | {{#invoke:flag|icon|NED}} [[Joseph Oosting]]
+| data-sort-value="Kramer, Joris" | {{#invoke:flag|icon|NED}} [[Joris Kramer]]
+| Stanno
+| One Click Steel
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Akkuro
+* '''Back:''' Validsign, Salland Zorgverzekeringen
+* '''Sleeve:''' LoooX (Home) / Easy Drain (Away), Matrix Fitness
+* '''Shorts:''' DGS Processing Solutions, Loodgietersbedrijf M. Kramer Epe
+}}
+}}
+|-
+| [[FC Groningen|Groningen]]
+| data-sort-value="van Mosselveld, Frank" | {{#invoke:flag|icon|NED}} [[Frank van Mosselveld]]
+| data-sort-value="Lukkien, Dick" | {{#invoke:flag|icon|NED}} [[Dick Lukkien]]
+| data-sort-value="Blokzijl, Thijmen" | {{#invoke:flag|icon|NED}} [[Thijmen Blokzijl]]
+| {{ill|Robey Sportswear|lt=Robey|it||nl|Robey}}
+| [[Groningen|Groningen Home of Talent]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' [[U-Sport]]
+* '''Sleeve:''' Autokan Financial lease
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| [[SC Heerenveen|Heerenveen]]
+| data-sort-value="de Haan, Ferry" | {{#invoke:flag|icon|NED}} [[Ferry de Haan]]
+| data-sort-value="Veldman, Robin" | {{#invoke:flag|icon|NED}} [[Robin Veldman]]
+| data-sort-value="Willemsen, Maas" | {{#invoke:flag|icon|NED}} [[Maas Willemsen]]
+| [[Macron (sportswear)|Macron]]
+| Effektief Groep
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' Fieten Olie, Moofpeople Payroll Solutions
+* '''Sleeve:''' ''None''
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| [[NEC Nijmegen|NEC]]
+| data-sort-value="van Schaik, Wilco" | {{#invoke:flag|icon|NED}} {{ill|Wilco van Schaik|nl}}
+| data-sort-value="Schreuder, Dick" | {{#invoke:flag|icon|NED}} [[Dick Schreuder]]
+| data-sort-value="Chery, Tjaronn" | {{#invoke:flag|icon|SUR}} [[Tjaronn Chery]]
+| {{ill|Robey Sportswear|lt=Robey|it||nl|Robey}}
+| [[Nexperia]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' KlokGroep
+* '''Sleeve:''' NasWerkt
+* '''Shorts:''' GX Software
+}}
+}}
+|-
+| [[PEC Zwolle]]
+| data-sort-value="Broerse, Joost" | {{#invoke:flag|icon|NED}} [[Joost Broerse]]
+| data-sort-value="Pastoor, Alex" | {{#invoke:flag|icon|NED}} [[Alex Pastoor]]
+| data-sort-value="Thomas, Ryan" | {{#invoke:flag|icon|NZL}} [[Ryan Thomas (footballer)|Ryan Thomas]]
+| [[Adidas]]
+| Zonneplan
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' BONFIX, VDK Groep
+* '''Sleeve:''' VDK Groep
+* '''Shorts:''' Herock Workwear
+}}
+}}
+|-
+| [[PSV Eindhoven]]
+| data-sort-value="Brands, Marcel" | {{#invoke:flag|icon|NED}} [[Marcel Brands]]
+| data-sort-value="Bosz, Peter" | {{#invoke:flag|icon|NED}} [[Peter Bosz]]
+| data-sort-value="Schouten, Jerdy" | {{#invoke:flag|icon|NED}} [[Jerdy Schouten]]
+| [[Puma (brand)|Puma]]
+| [[Metropoolregio Eindhoven|Metropoolregio Brainport Eindhoven]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' GoodHabitz
+* '''Sleeve:''' [[Eurojackpot]], 50+ Mobiel
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| [[Sparta Rotterdam]]
+| data-sort-value="Ruijs, Leo" | {{#invoke:flag|icon|NED}} [[Leo Ruijs]]
+| date-sort-value="Steijn, Maurice" | {{#invoke:flag|icon|NED}} [[Rogier Meijer]]
+| data-sort-value="Martins Indi, Bruno" | {{#invoke:flag|icon|NED}} [[Bruno Martins Indi]]
+| {{ill|Robey Sportswear|lt=Robey|it||nl|Robey}}
+| {{ill|De Goudse Verzekeringen|nl|De Goudse verzekeringen}}
+|{{collapsible list|{{smalldiv|
+* '''Front:''' BICT Groep
+* '''Back:''' Blue10, Van der Helm Logistics
+* '''Sleeve:''' [[Eurojackpot]]
+* '''Shorts:''' Trofi Pack
+}}
+}}
+|-
+| [[SC Telstar|Telstar]]
+| data-sort-value="Jager, Lex" | {{#invoke:flag|icon|NED}} [[Lex de Jager]]
+| data-sort-value="Brugge, Henk" | {{#invoke:flag|icon|NED}} [[Henk Brugge]]
+| data-sort-value="Hardeveld, Jeff" | {{#invoke:flag|icon|NED}} [[Jeff Hardeveld]]
+| {{ill|Robey Sportswear|lt=Robey|it||nl|Robey}}
+| [[North Sea Canal|Port of Energy]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Radio Veronica (Talpa Radio)|Radio Veronica]]
+* '''Back:''' BUKO Group, Amsterdam The Style Outlets
+* '''Sleeve:''' MG Bouw, [[Scotch & Soda (clothing)|Scotch & Soda]]
+* '''Shorts:''' CBOX Containers
+}}
+}}
+|-
+| [[FC Twente|Twente]]
+| data-sort-value="van der Kraan, Paul" | {{#invoke:flag|icon|NED}} {{ill|Paul van der Kraan|nl}}
+| data-sort-value="van den Brom, John" | {{#invoke:flag|icon|NED}} [[John van den Brom]]
+| data-sort-value="Pröpper, Robin" | {{#invoke:flag|icon|NED}} [[Robin Pröpper]]
+| [[Castore]]
+| GGM Gastro
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' D-reizen
+* '''Sleeve:''' [[Eurojackpot]], Looping.com
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| [[FC Utrecht|Utrecht]]
+| data-sort-value="Keuning, Edo" | {{#invoke:flag|icon|NED}} [[Edo Keuning]]
+| data-sort-value="Otten, Mark" | {{#invoke:flag|icon|NED}} [[Mark Otten]]
+| data-sort-value="Overeem, Joris" | {{#invoke:flag|icon|NED}} [[Joris van Overeem]]
+| [[Castore]]
+| [[Indeed]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' Domogo, Wissel.nl
+* '''Sleeve:''' Jongerius Invest
+* '''Shorts:''' {{ill|DASSY Europe|lt=DASSY Workwear|nl}}
+}}
+}}
+|-
+| [[Willem II Tilburg|Willem II]]
+| data-sort-value="Goris, Merijn" | {{#invoke:flag|icon|NED}} [[Merijn Goris]]
+| data-sort-value="Streppel, Jurgen" |  {{#invoke:flag|icon|NED}} [[Jurgen Streppel]]
+| data-sort-value="Hoogma, Justin" | {{#invoke:flag|icon|NED}} [[Justin Hoogma]]
+| [[Meyba]]
+| AVEC Creative
+|{{collapsible list|{{smalldiv|
+* '''Back:'''  Quicargo
+* '''Sleeve:''' Broeren Civil Solutions
+* '''Shorts:''' AVIA Vollenhoven
+}}
+}}
+|}
+
+===Managerial changes===
+{| class="wikitable" style="text-align:left"
+|-
+! Team
+! Outgoing manager
+! Manner of departure
+! Date of vacancy
+! Position in table
+! Replaced by
+! Date of appointment
+|-
+| [[SC Cambuur|Cambuur]]
+| {{#invoke:flag|icon|NED}} [[Henk de Jong]]<ref>{{#invoke:cite|news|date=25 March 2026|title=Henk de Jong tekent bij en kiest na dit seizoen voor andere rol|url=https://cambuur.nl/nieuws/henk-de-jong-tekent-bij-en-kiest-na-dit-seizoen-voor-andere-rol/|language=nl|access-date=3 June 2026|publisher=SC Cambuur}}</ref>
+| Moved to assistant role
+| 24 April 2026
+| rowspan="7"|Pre-season
+| {{#invoke:flag|icon|NED}} [[Johan Plat]]<ref>{{#invoke:cite|news|date=8 April 2026|title=Johan Plat nieuwe hoofdtrainer SC Cambuur|url=https://cambuur.nl/nieuws/johan-plat-nieuwe-hoofdtrainer-sc-cambuur/|language=nl|access-date=3 June 2026|publisher=SC Cambuur}}</ref>
+| 1 July 2026
+|-
+| [[AFC Ajax|Ajax]]
+| {{#invoke:flag|icon|ESP}} [[Óscar García (footballer, born 1973)|Óscar García]]<ref>{{#invoke:cite|news|date=3 March 2026|title=Oscar García takes over Fred Grim's duties|url=https://english.ajax.nl/articles/oscar-garcia-takes-over-fred-grim-s-duties|access-date=3 June 2026|publisher=AFC Ajax}}</ref>
+| End of interim spell
+| 17 May 2026
+| {{#invoke:flag|icon|ESP}} [[Míchel (footballer, born 1975)|Míchel]]<ref>{{#invoke:cite|news|date=2 June 2026|title=Míchel appointed new Ajax head coach|url=https://english.ajax.nl/articles/michel-appointed-new-ajax-head-coach/|access-date=3 June 2026|publisher=AFC Ajax}}</ref>
+| 2 June 2026
+|-
+| [[Go Ahead Eagles]]
+| {{#invoke:flag|icon|NED}} [[Melvin Boel]]<ref>{{#invoke:cite|news|date=3 June 2026|title=Go Ahead Eagles en Melvin Boel na goed overleg uit elkaar|url=https://www.ga-eagles.nl/go-ahead-eagles-en-melvin-boel-na-goed-overleg-uit-elkaar/|language=nl|access-date=4 June 2026|publisher=Go Ahead Eagles}}</ref>
+| rowspan="2"|Sacked
+| 3 June 2026
+| {{#invoke:flag|icon|NED}} [[Joseph Oosting]]<ref>{{#invoke:cite|news|date=11 June 2026|title=Joseph Oosting nieuwe trainer Go Ahead Eagles|url=https://www.ga-eagles.nl/joseph-oosting-nieuwe-trainer-go-ahead-eagles/|access-date=11 June 2026|publisher=Go Ahead Eagles}}</ref>
+| 11 June 2026
+|-
+| [[Feyenoord Rotterdam|Feyenoord]]
+| {{#invoke:flag|icon|NED}} [[Robin van Persie]]<ref>{{#invoke:cite|news|date=7 June 2026|title=Feyenoord parts ways with Robin van Persie|url=https://www.feyenoord.com/en/news/feyenoord-parts-ways-with-robin-van-persie-070626|access-date=7 June 2026|publisher=Feyenoord}}</ref>
+| 7 June 2026
+| {{#invoke:flag|icon|NED}} [[Giovanni van Bronckhorst]]<ref>{{#invoke:cite|news|date=15 June 2026|title=Giovanni van Bronckhorst replaces Premier League icon as head coach days after Liverpool exit|url=https://talksport.com/football/4333179/giovanni-van-bronckhorst-feyenoord-new-manager-liverpool/|language=en|access-date=16 June 2026|publisher=TalkSport}}</ref>
+| 15 June 2026
+|-
+| [[FC Utrecht|Utrecht]]
+| {{#invoke:flag|icon|NED}} [[Ron Jans]]<ref>{{#invoke:cite|news|date=3 January 2026|title=Ron Jans gaat deze zomer met trainerspensioen|url=https://www.fcutrecht.nl/nieuws/2026/januari/ron-jans-gaat-deze-zomer-met-trainerspensioen/|language=nl|access-date=31 May 2026|publisher=FC Utrecht}}</ref>
+| Retired
+| rowspan="3"|30 June 2026
+| {{#invoke:flag|icon|NED}} [[Anthony Correia (footballer, born 1982)|Anthony Correia]]<ref>{{#invoke:cite|news|date=13 April 2026|title=FC Utrecht contracteert Anthony Correia|url=https://www.fcutrecht.nl/nieuws/2026/april/fc-utrecht-contracteert-anthony-correia/|language=nl|access-date=31 May 2026|publisher=FC Utrecht}}</ref>
+| rowspan="3"|1 July 2026
+|-
+| [[SC Telstar|Telstar]]
+| {{#invoke:flag|icon|NED}} [[Anthony Correia (footballer, born 1982)|Anthony Correia]]<ref>{{#invoke:cite|news|date=13 April 2026|title=Anthony Correia maakt overstap naar FC Utrecht|url=https://sctelstar.nl/nieuws/anthony-correia-maakt-overstap-naar-fc-utrecht|language=nl|access-date=31 May 2026|publisher=SC Telstar}}</ref>
+| Signed by [[FC Utrecht|Utrecht]]
+| {{#invoke:flag|icon|NED}} [[Henk Brugge]]<ref>{{#invoke:cite|news|date=18 May 2026|title=Henk Brugge nieuwe hoofdtrainer van Telstar|url=https://sctelstar.nl/nieuws/henk-brugge-nieuwe-hoofdtrainer-van-telstar|language=nl|access-date=31 May 2026|publisher=SC Telstar}}</ref>
+|-
+| [[Sparta Rotterdam]]
+| {{#invoke:flag|icon|NED}} [[Maurice Steijn]]<ref>{{#invoke:cite|news|date=2 March 2026|title=Sparta en Maurice Steijn aan het einde van dit seizoen uit elkaar|url=https://www.sparta-rotterdam.nl/sparta-en-maurice-steijn-aan-het-einde-van-dit-seizoen-uit-elkaar/|language=nl|access-date=31 May 2026|publisher=Sparta Rotterdam}}</ref>
+| End of contract
+| {{#invoke:flag|icon|NED}} [[Rogier Meijer]]<ref>{{#invoke:cite|news|date=25 May 2026 |title=Sparta Rotterdam stelt Rogier Meijer aan als nieuwe trainer|url=https://www.sparta-rotterdam.nl/sparta-rotterdam-stelt-rogier-meijer-aan-als-nieuwe-trainer/|language=nl |access-date=31 May 2026 |publisher=Sparta Rotterdam}}</ref>
+|-
+| [[PEC Zwolle]]
+| {{#invoke:flag|icon|NED}} [[Henry van der Vegt]]
+| rowspan="2"| Sacked
+| 13 October 2026<ref>{{#invoke:cite|news|date=13 October 2026|title=PEC Zwolle neemt afscheid van Henry van der Vegt|url=https://peczwolle.nl/nieuws/pec-zwolle-neemt-afscheid-van-henry-van-der-vegt|language=nl|access-date=18 October 2026|publisher=PEC Zwolle}}</ref>
+| 16th
+| {{#invoke:flag|icon|NED}} [[Dennis van der Ree]]
+{{#invoke:flag|icon|NED}} [[Maikel van der Werff]] (interim)
+| 16 October 2026<ref>{{#invoke:cite|news|date=16 October 2026|title=Duo Van der Ree/Van der Werff op de bank bij IJsselderby|url=https://peczwolle.nl/nieuws/duo-van-der-reevan-der-werff-op-de-bank-bij-ijsselderby|language=nl|access-date=18 October 2026|publisher=PEC Zwolle}}</ref>
+|-
+| rowspan="2"| [[Willem II Tilburg|Willem II]]
+| {{#invoke:flag|icon|NED}} [[John Stegeman]]<ref>{{#invoke:cite|news|date=20 October 2026|title=Willem II en John Stegeman uit elkaar|url=https://www.willem-ii.nl/artikel/willem-ii-en-john-stegeman-uit-elkaar|language=nl|access-date=20 October 2026|publisher=Willem II}}</ref>
+| 20 October 2026
+| rowspan="2"| 18th
+| {{#invoke:flag|icon|NED}} [[Adrie Koster]] (interim)<ref>{{#invoke:cite|news|date=21 October 2026|title=Adrie Koster tijdelijk hoofdtrainer van Willem II|url=https://www.willem-ii.nl/artikel/adrie-koster-tijdelijk-hoofdtrainer-van-willem-ii|language=nl|access-date=21 October 2026|publisher=Willem II}}</ref>
+| 21 October 2026
+|-
+| {{#invoke:flag|icon|NED}} [[Adrie Koster]]
+| End of interim spell
+| 28 October 2026
+| {{#invoke:flag|icon|NED}} [[Jurgen Streppel]]<ref>{{#invoke:cite|news|date=28 October 2026|title=Jurgen Streppel keert terug bij Willem II|url=https://www.willem-ii.nl/artikel/jurgen-streppel-keert-terug-bij-willem-ii|language=nl|access-date=28 October 2026|publisher=Willem II}}</ref>
+| 28 October 2026
+|-
+| [[ADO Den Haag]]
+| {{#invoke:flag|icon|GER}} [[Robin Peter]]<ref name="PeterFired">{{#invoke:cite|news|date=2 November 2026|title=ADO Den Haag beëindigt samenwerking met Robin Peter|trans-title=ADO Den Haag ends cooperation with Robin Peter|url=https://adodenhaag.nl/nl/nieuws/laatste-nieuws/1e-elftal/19512-ado-den-haag-beeindigt-samenwerking-met-robin-peter|language=nl|access-date=2 November 2026|publisher=ADO Den Haag}}</ref>
+| Sacked
+| 2 November 2026
+| 17th
+| {{#invoke:flag|icon|NED}} [[Levi Schwiebbe]] (interim)<ref name="PeterFired"/>
+| 2 November 2026
+|-
+| [[PEC Zwolle]]
+| {{#invoke:flag|icon|NED}} [[Dennis van der Ree]]
+{{#invoke:flag|icon|NED}} [[Maikel van der Werff]] (interim)
+| rowspan="2"| End of interim spell
+| 7 November 2026
+| 13th
+| {{#invoke:flag|icon|NED}} [[Alex Pastoor]]<ref name="PastoorPEC">{{#invoke:cite|news|date=7 November 2026|title= Alex Pastoor nieuwe hoofdtrainer PEC Zwolle|trans-title=Alex Pastoor new PEC Zwolle head coach|url=https://peczwolle.nl/nieuws/alex-pastoor-nieuwe-hoofdtrainer-pec-zwolle|language=nl|access-date=7 November 2026|publisher=PEC Zwolle}}</ref>
+| 7 November 2026
+|-
+| [[ADO Den Haag]]
+| {{#invoke:flag|icon|NED}} [[Levi Schwiebbe]] (a.i.)<ref name="SteijnADO">{{#invoke:cite|news|date=13 November 2026|title=Maurice Steijn keert terug als hoofdtrainer bij ADO Den Haag|trans-title=Maurice Steijn returns as head coach at ADO Den Haag|url=https://adodenhaag.nl/nl/nieuws/laatste-nieuws/1e-elftal/19529-maurice-steijn-keert-terug-als-hoofdtrainer-bij-ado-den-haag|language=nl|access-date=29 November 2026|publisher=ADO Den Haag}}</ref>
+| 13 November 2026
+| 17th
+| {{#invoke:flag|icon|NED}} [[Maurice Steijn]]<ref name="SteijnADO"/>
+| 13 November 2026
+|-
+| [[FC Utrecht|Utrecht]]
+| {{#invoke:flag|icon|NED}} [[Anthony Correia (footballer, born 1982)|Anthony Correia]]<ref name="OttenUTR">{{#invoke:cite|news|date=22 November 2026|title= FC Utrecht neemt afscheid van Anthony Correia|trans-title=FC Utrecht parts ways with Anthony Correia|url=https://fcutrecht.nl/nieuws/2026/november/fc-utrecht-neemt-afscheid-van-anthony-correia/|language=nl|access-date=29 November 2026|publisher=FC Utrecht}}</ref>
+| Sacked
+| 22 November 2026
+| 15th
+| {{#invoke:flag|icon|NED}} [[Mark Otten]] (interim)<ref name="OttenUTR"/>
+| 22 November 2026
+|-
+| rowspan="2" | [[Feyenoord]]
+| {{#invoke:flag|icon|NED}} [[Giovanni van Bronckhorst]]<ref name="VanBronckhorstResigned">{{cite web |url=https://www.vi.nl/nieuws/van-bronckhorst-stapt-op-als-trainer-van-feyenoord |title=Van Bronckhorst stapt op als trainer van Feyenoord |trans-title=Van Bronckhorst resigns as Feyenoord coach |language=Dutch |date=15 December 2026 |access-date=15 December 2026}}</ref>  
+| Resigned
+| 15 December 2026
+| 6th
+| {{#invoke:flag|icon|NED}} [[Sipke Hulshoff]] (interim)<ref name="VanBronckhorstResigned"/>
+| 15 December 2026
+|-
+|{{#invoke:flag|icon|NED}} [[Sipke Hulshoff]] (interim)<ref name="VanBronckhorstResigned" />
+|End of interim spell
+|25 December 2026
+|6th
+|{{#invoke:flag|icon|NED}} [[Pascal Jansen]]<ref>{{Cite web |title=Pascal Jansen appointed as Feyenoord head coach |url=https://www.feyenoord.com/en/news/pascal-jansen-appointed-as-feyenoord-head-coach-251226 |access-date=2026-12-25 |website=www.feyenoord.com |language=en}}</ref>
+|25 December 2026
+|}
+
+== League table ==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://eredivisie.com/competition/table/ Eredivisie]
+
+|<!--Update team positions here--> 
+|team_order = PSV, AJA, HEE, TWE, AZ, FEY, FOR, NEC, GRO, GAE, EXC, CAM, UTR, PEC, SPA, TEL, ADO, WIL
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLLS |result2=CL3Q |result3=EL2Q |result4=EUPO |result5=EUPO |result6=EUPO |result7=EUPO |result16=RPO |result17=REL |result18=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter).-->
+|update=20 December 2026
+|win_ADO=2 |draw_ADO=4 |loss_ADO=10|gf_ADO=19|ga_ADO=35<!--ADO Den Haag-->
+|win_AJA=10|draw_AJA=6 |loss_AJA=1 |gf_AJA=43|ga_AJA=18<!--Ajax-->
+|win_AZ =9 |draw_AZ =3 |loss_AZ =5 |gf_AZ =34|ga_AZ =22<!--AZ-->
+|win_CAM=5 |draw_CAM=4 |loss_CAM=8 |gf_CAM=33|ga_CAM=37<!--Cambuur-->
+|win_EXC=6 |draw_EXC=2 |loss_EXC=8 |gf_EXC=23|ga_EXC=34<!--Excelsior-->
+|win_FEY=7 |draw_FEY=5 |loss_FEY=5 |gf_FEY=45|ga_FEY=32<!--Feyenoord-->
+|win_FOR=6 |draw_FOR=6 |loss_FOR=5 |gf_FOR=23|ga_FOR=25<!--Fortuna-->
+|win_GAE=5 |draw_GAE=6 |loss_GAE=6 |gf_GAE=28|ga_GAE=38<!--GA Eagles-->
+|win_GRO=6 |draw_GRO=5 |loss_GRO=6 |gf_GRO=40|ga_GRO=39<!--FC Groningen-->
+|win_HEE=10|draw_HEE=4 |loss_HEE=3 |gf_HEE=34|ga_HEE=19<!--Heerenveen-->
+|win_NEC=6 |draw_NEC=5 |loss_NEC=6 |gf_NEC=28|ga_NEC=26<!--N.E.C.-->
+|win_PEC=4 |draw_PEC=5 |loss_PEC=8 |gf_PEC=17|ga_PEC=29<!--PEC Zwolle-->
+|win_PSV=13|draw_PSV=2 |loss_PSV=2 |gf_PSV=55|ga_PSV=18<!--PSV-->
+|win_SPA=4 |draw_SPA=4 |loss_SPA=8 |gf_SPA=26|ga_SPA=40<!--Sparta-->
+|win_TEL=3 |draw_TEL=5 |loss_TEL=9 |gf_TEL=23|ga_TEL=35<!--Telstar-->
+|win_TWE=10|draw_TWE=3 |loss_TWE=3 |gf_TWE=39|ga_TWE=17<!--FC Twente-->
+|win_UTR=5 |draw_UTR=4 |loss_UTR=8 |gf_UTR=28|ga_UTR=44<!--FC Utecht-->
+|win_WIL=1 |draw_WIL=5 |loss_WIL=11|gf_WIL=15|ga_WIL=45<!--Willem II-->
+
+<!--Team definitions (wikilinks in table)-->
+|name_ADO=[[ADO Den Haag]] 
+|name_AJA=[[AFC Ajax|Ajax]]
+|name_AZ= [[AZ Alkmaar|AZ]]
+|name_CAM=[[SC Cambuur|Cambuur]]
+|name_EXC=[[Excelsior Rotterdam|Excelsior]]
+|name_FEY=[[Feyenoord]]
+|name_GAE=[[Go Ahead Eagles]]
+|name_GRO=[[FC Groningen|Groningen]] 
+|name_HEE=[[SC Heerenveen|Heerenveen]]
+|name_NEC=[[NEC Nijmegen|NEC]]
+|name_PSV=[[PSV Eindhoven]]
+|name_SPA=[[Sparta Rotterdam]]
+|name_TWE=[[FC Twente|Twente]]
+|name_UTR=[[FC Utrecht|Utrecht]]
+|name_PEC=[[PEC Zwolle]]
+|name_FOR=[[Fortuna Sittard]]
+|name_TEL=[[SC Telstar|Telstar]]
+|name_WIL=[[Willem II Tilburg|Willem II]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules= 1) Points; 2) Less loss points; 3) Goal difference; 4) Goals scored; 5) Head-to-head points; 6) Head-to-head goal difference; 7) Head-to-head away goals scored; 9) Play-off if relevant for deciding champion, relegation or participating in a European league, otherwise by draw. 9) Penalty shoot-out (only after a play-off)
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLLS=green1 |text_CLLS=Qualification for the [[2027–28 UEFA Champions League#League phase|Champions League league phase]]
+|col_CL3Q=green2 |text_CL3Q={{nowrap|Qualification for the [[2027–28 UEFA Champions League Third qualifying round|Champions League third qualifying round]]}}
+<!--|col_ELLS=blue1 |text_ELLS=Qualification for the [[2027–28 UEFA Europa League#League phase|Europa League league phase]]-->
+|col_EL2Q=blue2 |text_EL2Q=Qualification for the [[2027–28 UEFA Europa League Second qualifying round|Europa League second qualifying round]]
+|col_EUPO=yellow1 |text_EUPO=Qualification for the [[European competition play-offs|European competition play-offs]]
+|col_RPO=red2 |text_RPO=Qualification for the [[#Promotion/relegation play-offs|Relegation play-off]]
+|col_REL=red1 |text_REL=Relegation to [[2027–28 Eerste Divisie|Eerste Divisie]]
+}}</onlyinclude>
+
+== Results ==
+{{#invoke:Sports results|main|matches_style=FBR
+|section=Eredivisie results
+|source=[https://www.flashscore.com/football/netherlands/eredivisie/ Flashscore]
+|solid_cell=grey
+|team_nowrap=y
+|a_note=y
+|update=20 December 2026
+
+<!-- Team list order -->
+|team_order = ADO, AJA, AZ, CAM, EXC, FEY, FOR, GAE, GRO, HEE, NEC, PEC, PSV, SPA, TEL, TWE, UTR, WIL,
+
+<!-- Team definitions (wikilinks in table) -->
+|name_ADO=[[ADO Den Haag]]
+|name_AJA=[[AFC Ajax|Ajax]]
+|name_AZ =[[AZ Alkmaar|AZ]]
+|name_CAM=[[SC Cambuur|Cambuur]]
+|name_EXC=[[Excelsior Rotterdam|Excelsior]]
+|name_FEY=[[Feyenoord]]
+|name_FOR=[[Fortuna Sittard]]
+|name_GAE=[[Go Ahead Eagles]]
+|name_GRO=[[FC Groningen|Groningen]]
+|name_HEE=[[SC Heerenveen|Heerenveen]]
+|name_NEC=[[NEC Nijmegen|NEC]]
+|name_PEC=[[PEC Zwolle]]
+|name_PSV=[[PSV Eindhoven]]
+|name_SPA=[[Sparta Rotterdam]]
+|name_TEL=[[SC Telstar|Telstar]]
+|name_TWE=[[FC Twente|Twente]]
+|name_UTR=[[FC Utrecht|Utrecht]]
+|name_WIL=[[Willem II Tilburg|Willem II]]
+
+
+<!-- Match results -->
+| match_ADO_AJA = {{small|7 Mar}}
+| match_ADO_AZ  = {{small|23 May}}
+| match_ADO_CAM = 1–1
+| match_ADO_EXC = {{small|5 Feb}}
+| match_ADO_EXC_note = Match was postponed due to illness among Excelsior players. The match was scheduled to be held on 6 December 2026.
+| match_ADO_FEY = {{small|11 Apr}}
+| match_ADO_FOR = 2–3
+| match_ADO_GAE = {{small|30 Jan}}
+| match_ADO_GRO = 1–4
+| match_ADO_HEE = 2–3
+| match_ADO_NEC = {{small|8 May}}
+| match_ADO_PEC = {{small|16 Jan}}
+| match_ADO_PSV = 2–1
+| match_ADO_SPA = 3–1
+| match_ADO_TEL = {{small|10 Jan}}
+| match_ADO_TWE = {{small|27 Feb}}
+| match_ADO_UTR = 3–4
+| match_ADO_WIL = {{small|20 Mar}}
+
+| match_AJA_ADO = 3–0
+| match_AJA_AZ  = 1–0
+| match_AJA_CAM = 2–1
+| match_AJA_EXC = 2–2
+| match_AJA_FEY = [[De Klassieker|{{small|28 Feb}}]]
+| match_AJA_FOR = {{small|2 May}}
+| match_AJA_GAE = {{small|21 Feb}}
+| match_AJA_GRO = {{small|17 Jan}}
+| match_AJA_HEE = 2–2
+| match_AJA_NEC = 1–1
+| match_AJA_PEC = {{small|14 Mar}}
+| match_AJA_PSV = [[AFC Ajax–PSV Eindhoven rivalry|1–3]]
+| match_AJA_SPA = {{small|16 May}}
+| match_AJA_TEL = {{small|23 Jan}}
+| match_AJA_TWE = {{small|4 Apr}}
+| match_AJA_UTR = 4–0
+| match_AJA_WIL = 5–1
+
+| match_AZ_ADO = 2–0
+| match_AZ_AJA = {{small|9 May}}
+| match_AZ_CAM = {{small|24 Apr}}
+| match_AZ_EXC = {{small|21 Mar}}
+| match_AZ_FEY = {{small|31 Jan}}
+| match_AZ_FOR = {{small|21 Feb}}
+| match_AZ_GAE = 5–2
+| match_AZ_GRO = 4–3
+| match_AZ_HEE = {{small|9 Jan}}
+| match_AZ_NEC = 0–1
+| match_AZ_PEC = {{small|16 May}}
+| match_AZ_PSV = 1–2
+| match_AZ_SPA = {{small|14 Mar}}
+| match_AZ_TEL = 1–0
+| match_AZ_TWE = 0–2
+| match_AZ_UTR = {{small|7 Feb}}
+| match_AZ_WIL = 1–1
+
+| match_CAM_ADO = {{small|14 Mar}}
+| match_CAM_AJA = {{small|23 May}}
+| match_CAM_AZ  = 2–2
+| match_CAM_EXC = 0–4
+| match_CAM_FEY = 2–5
+| match_CAM_FOR = {{small|10 Apr}}
+| match_CAM_GAE = 4–0
+| match_CAM_GRO = 1–2
+| match_CAM_HEE = {{small|9 May}}
+| match_CAM_NEC = 3–0
+| match_CAM_PEC = {{small|28 Feb}}
+| match_CAM_PSV = 2–5
+| match_CAM_SPA = 2–2
+| match_CAM_TEL = {{small|3 Apr}}
+| match_CAM_TWE = 1–4
+| match_CAM_UTR = {{small|12 Feb}}
+| match_CAM_WIL = {{small|17 Jan}}
+
+| match_EXC_ADO = {{small|16 May}}
+| match_EXC_AJA = {{small|14 Feb}}
+| match_EXC_AZ  = 1–3
+| match_EXC_CAM = {{small|30 Apr}}
+| match_EXC_FEY = [[Rotterdam derby|{{small|16 Jan}}]]
+| match_EXC_FOR = {{small|22 Jan}}
+| match_EXC_GAE = 0–1
+| match_EXC_GRO = 1–5
+| match_EXC_HEE = {{small|27 Feb}}
+| match_EXC_NEC = {{small|14 Mar}}
+| match_EXC_PEC = {{small|3 Apr}}
+| match_EXC_PSV = 1–2
+| match_EXC_SPA = [[Rotterdam derby|2–1]]
+| match_EXC_TEL = 1–0
+| match_EXC_TWE = 0–9
+| match_EXC_UTR = 1–2
+| match_EXC_WIL = {{small|25 Apr}}
+
+| match_FEY_ADO = 2–2
+| match_FEY_AJA = [[De Klassieker|1–1]]
+| match_FEY_AZ  = 2–0
+| match_FEY_CAM = {{small|21 Mar}}
+| match_FEY_EXC = [[Rotterdam derby|2–3]]
+| match_FEY_FOR = 1–1
+| match_FEY_GAE = 2–2
+| match_FEY_GRO = {{small|23 May}}
+| match_FEY_HEE = {{small|6 Mar}}
+| match_FEY_NEC = {{small|13 Feb}}
+| match_FEY_PEC = {{small|7 Feb}}
+| match_FEY_PSV = {{small|10 Jan}}
+| match_FEY_SPA = [[Rotterdam derby|{{small|24 Apr}}]]
+| match_FEY_TEL = {{small|20 Feb}}
+| match_FEY_TWE = 1–4
+| match_FEY_UTR = 5–0
+| match_FEY_WIL = {{small|1 May}}
+
+| match_FOR_ADO = {{small|13 Feb}}
+| match_FOR_AJA = 1–5
+| match_FOR_AZ  = 0–2
+| match_FOR_CAM = 3–1
+| match_FOR_EXC = 1–0
+| match_FOR_FEY = {{small|3 Apr}}
+| match_FOR_GAE = {{small|8 May}}
+| match_FOR_GRO = {{small|24 Apr}}
+| match_FOR_HEE = 1–2
+| match_FOR_NEC = {{small|7 Mar}}
+| match_FOR_PEC = 0–0
+| match_FOR_PSV = {{small|16 Jan}}
+| match_FOR_SPA = 1–2
+| match_FOR_TEL = 2–2
+| match_FOR_TWE = 1–1
+| match_FOR_UTR = {{small|26 Feb}}
+| match_FOR_WIL = {{small|16 May}}
+
+| match_GAE_ADO = 3–1
+| match_GAE_AJA = 0–0
+| match_GAE_AZ  = {{small|17 Jan}}
+| match_GAE_CAM = {{small|24 Jan}}
+| match_GAE_EXC = {{small|5 Mar}}
+| match_GAE_FEY = {{small|13 Mar}}
+| match_GAE_FOR = 0–1
+| match_GAE_GRO = 1–1
+| match_GAE_HEE = {{small|16 May}}
+| match_GAE_NEC = {{small|3 Apr}}
+| match_GAE_PEC = [[IJsselderby|{{small|14 Feb}}]]
+| match_GAE_PSV = {{small|1 May}}
+| match_GAE_SPA = 3–3
+| match_GAE_TEL = 3–2
+| match_GAE_TWE = 3–2
+| match_GAE_UTR = {{small|25 Apr}}
+| match_GAE_WIL = 4–1
+
+| match_GRO_ADO = {{small|2 May}}
+| match_GRO_AJA = 2–5
+| match_GRO_AZ  = {{small|13 Feb}}
+| match_GRO_CAM = {{small|16 May}}
+| match_GRO_EXC = {{small|9 Apr}}
+| match_GRO_FEY = 6–5
+| match_GRO_FOR = 2–3
+| match_GRO_GAE = {{small|10 Jan}}
+| match_GRO_HEE = [[Derby of the North|1–3]]
+| match_GRO_NEC = {{small|31 Jan}}
+| match_GRO_PEC = 3–0
+| match_GRO_PSV = {{small|20 Mar}}
+| match_GRO_SPA = 2–3
+| match_GRO_TEL = {{small|6 Mar}}
+| match_GRO_TWE = 2–2
+| match_GRO_UTR = 2–1
+| match_GRO_WIL = 1–1
+
+| match_HEE_ADO = {{small|25 Apr}}
+| match_HEE_AJA = {{small|31 Jan}}
+| match_HEE_AZ  = 2–3
+| match_HEE_CAM = 2–1
+| match_HEE_EXC = 4–0
+| match_HEE_FEY = 5–3
+| match_HEE_FOR = {{small|12 Mar}}
+| match_HEE_GAE = 3–0
+| match_HEE_GRO = [[Derby of the North|{{small|4 Apr}}]]
+| match_HEE_NEC = 1–0
+| match_HEE_PEC = 0–2
+| match_HEE_PSV = {{small|23 May}}
+| match_HEE_SPA = {{small|16 Jan}}
+| match_HEE_TEL = 0–0
+| match_HEE_TWE = 1–0
+| match_HEE_UTR = {{small|1 May}}
+| match_HEE_WIL = {{small|20 Feb}}
+
+| match_NEC_ADO = 3–0
+| match_NEC_AJA = {{small|21 Mar}}
+| match_NEC_AZ  = {{small|28 Feb}}
+| match_NEC_CAM = {{small|10 Jan}}
+| match_NEC_EXC = 2–2
+| match_NEC_FEY = 1–3
+| match_NEC_FOR = 2–2
+| match_NEC_GAE = 1–1
+| match_NEC_GRO = 2–2
+| match_NEC_HEE = {{small|11 Apr}}
+| match_NEC_PEC = {{small|1 May}}
+| match_NEC_PSV = 1–4
+| match_NEC_SPA = {{small|9 Feb}}
+| match_NEC_TEL = 1–2
+| match_NEC_TWE = 0–1
+| match_NEC_UTR = {{small|23 May}}
+| match_NEC_WIL = {{small|24 Jan}}
+
+| match_PEC_ADO = 1–0
+| match_PEC_AJA = 0–2
+| match_PEC_AZ  = 1–1
+| match_PEC_CAM = 0–1
+| match_PEC_EXC = 0–2
+| match_PEC_FEY = 0–7
+| match_PEC_FOR = {{small|30 Jan}}
+| match_PEC_GAE = [[IJsselderby|4–1]]
+| match_PEC_GRO = {{small|19 Feb}}
+| match_PEC_HEE = {{small|20 Mar}}
+| match_PEC_NEC = 1–3
+| match_PEC_PSV = {{small|10 Apr}}
+| match_PEC_SPA = {{small|8 May}}
+| match_PEC_TEL = {{small|24 Apr}}
+| match_PEC_TWE = {{small|23 May}}
+| match_PEC_UTR = {{small|9 Jan}}
+| match_PEC_WIL = {{small|7 Mar}}
+
+| match_PSV_ADO = {{small|10 Feb}}
+| match_PSV_AJA = [[AFC Ajax–PSV Eindhoven rivalry|{{small|25 Apr}}]]
+| match_PSV_AZ  = {{small|3 Apr}}
+| match_PSV_CAM = {{small|20 Feb}}
+| match_PSV_EXC = {{small|8 May}}
+| match_PSV_FEY = 1–1
+| match_PSV_FOR = 2–2
+| match_PSV_GAE = 4–0
+| match_PSV_GRO = 5–1
+| match_PSV_HEE = 2–0
+| match_PSV_NEC = {{small|16 May}}
+| match_PSV_PEC = 1–0
+| match_PSV_SPA = 4–1
+| match_PSV_TEL = 4–1
+| match_PSV_TWE = {{small|13 Feb}}
+| match_PSV_UTR = {{small|6 Mar}}
+| match_PSV_WIL = 7–0
+
+| match_SPA_ADO = {{small|4 Apr}}
+| match_SPA_AJA = 1–2
+| match_SPA_AZ  = 1–5
+| match_SPA_CAM = {{small|7 Mar}}
+| match_SPA_EXC = [[Rotterdam derby|{{small|9 Jan}}]]
+| match_SPA_FEY = [[Rotterdam derby|0–1]]
+| match_SPA_FOR = {{small|23 May}}
+| match_SPA_GAE = {{small|10 Apr}}
+| match_SPA_GRO = {{small|24 Jan}}
+| match_SPA_HEE = 0–4
+| match_SPA_NEC = 0–3
+| match_SPA_PEC = 2–2
+| match_SPA_PSV = {{small|28 Feb}}
+| match_SPA_TEL = {{small|30 Jan}}
+| match_SPA_TWE = {{small|2 May}}
+| match_SPA_UTR = 3–3
+| match_SPA_WIL = 3–2
+
+| match_TEL_ADO = 2–2
+| match_TEL_AJA = 0–4
+| match_TEL_AZ  = {{small|2 May}}
+| match_TEL_CAM = 2–2
+| match_TEL_EXC = {{small|23 May}}
+| match_TEL_FEY = 3–4
+| match_TEL_FOR = {{small|20 Mar}}
+| match_TEL_GAE = {{small|27 Feb}}
+| match_TEL_GRO = 1–1
+| match_TEL_HEE = {{small|14 Feb}}
+| match_TEL_NEC = {{small|16 Jan}}
+| match_TEL_PEC = 1–3
+| match_TEL_PSV = {{small|13 Mar}}
+| match_TEL_SPA = 1–3
+| match_TEL_TWE = {{small|11 Apr}}
+| match_TEL_UTR = 4–2
+| match_TEL_WIL = 2–0
+
+| match_TWE_ADO = 2–0
+| match_TWE_AJA = 2–2
+| match_TWE_AZ  = {{small|6 Mar}}
+| match_TWE_CAM = {{small|31 Jan}}
+| match_TWE_EXC = {{small|20 Feb}}
+| match_TWE_FEY = {{small|16 May}}
+| match_TWE_FOR = {{small|8 Jan}}
+| match_TWE_GAE = {{small|21 Mar}}
+| match_TWE_GRO = {{small|9 May}}
+| match_TWE_HEE = {{small|23 Jan}}
+| match_TWE_NEC = {{small|23 Apr}}
+| match_TWE_PEC = 3–1
+| match_TWE_PSV = 3–2
+| match_TWE_SPA = {{small|5 Feb}}
+| match_TWE_TEL = 1–0
+| match_TWE_UTR = 1–2
+| match_TWE_WIL = 2–1
+
+| match_UTR_ADO = {{small|21 Feb}}
+| match_UTR_AJA = {{small|11 Apr}}
+| match_UTR_AZ  = 1–4
+| match_UTR_CAM = 2–3
+| match_UTR_EXC = {{small|29 Jan}}
+| match_UTR_FEY = {{small|9 May}}
+| match_UTR_FOR = 1–0
+| match_UTR_GAE = 3–3
+| match_UTR_GRO = {{small|13 Mar}}
+| match_UTR_HEE = 0–0
+| match_UTR_NEC = 2–3
+| match_UTR_PEC = 1–1
+| match_UTR_PSV = 1–6
+| match_UTR_SPA = {{small|19 Mar}}
+| match_UTR_TEL = {{small|16 May}}
+| match_UTR_TWE = {{small|17 Jan}}
+| match_UTR_WIL = 3–1
+
+| match_WIL_ADO = 0–0
+| match_WIL_AJA = {{small|9 Jan}}
+| match_WIL_AZ  = {{small|11 Apr}}
+| match_WIL_CAM = 1–6
+| match_WIL_EXC = 0–3
+| match_WIL_FEY = 1–0
+| match_WIL_FOR = 0–1
+| match_WIL_GAE = {{small|23 May}}
+| match_WIL_GRO = {{small|27 Feb}}
+| match_WIL_HEE = 2–2
+| match_WIL_NEC = 1–4
+| match_WIL_PEC = 1–1
+| match_WIL_PSV = {{small|30 Jan}}
+| match_WIL_SPA = {{small|14 Feb}}
+| match_WIL_TEL = {{small|8 May}}
+| match_WIL_TWE = {{small|14 Mar}}
+| match_WIL_UTR = {{small|4 Apr}}
+}}
+
+==Season statistics==
+===Top scorers===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals<ref>{{#invoke:cite|web|access-date=20 December 2026|publisher=Eredivisie|title=Eredivisie Attacking Stats|url=https://eredivisie.eu/stats/attack/}}</ref>
+|-
+|1
+|align="left"|{{#invoke:flag|icon|NED}} [[Thom van Bergen]]
+|align="left"|[[FC Groningen|Groningen]]
+|13
+|-
+|2
+|align="left"|{{#invoke:flag|icon|ISL}} [[Brynjólfur Willumsson]]
+|align="left"|[[FC Groningen|Groningen]]
+|12
+|-
+|3
+|align="left"|{{#invoke:flag|icon|NED}} [[Sven Mijnans]]
+|align="left"|[[PSV Eindhoven]]
+|10
+|-
+|rowspan="5"|4
+|align="left"|{{#invoke:flag|icon|GER}} [[Julian Brandt]]
+|align="left"|[[AFC Ajax|Ajax]]
+|rowspan="5"|9
+|-
+|align="left"|{{#invoke:flag|icon|DEN}} [[Søren Tengstedt]]
+|align="left"|[[Go Ahead Eagles]]
+|-
+|align="left"|{{#invoke:flag|icon|NED}} [[Wout Weghorst]]
+|align="left"|[[FC Twente|Twente]]
+|-
+|align="left"|{{#invoke:flag|icon|NED}} [[Milan Zonneveld]]
+|align="left"|[[Sparta Rotterdam]]
+|-
+|align="left"|{{#invoke:flag|icon|NGA}} [[Tolu Arokodare]]
+|align="left"|[[AFC Ajax|Ajax]]
+|-
+|rowspan="6"|9
+|align="left"|{{#invoke:flag|icon|MAR}} [[Rafik El Arguioui]]
+|align="left"|[[SC Cambuur|Cambuur]]
+|rowspan="6"|8
+|-
+|align="left"|{{#invoke:flag|icon|NED}} [[Mexx Meerdink]]
+|align="left"|[[AZ Alkmaar|AZ]]
+|-
+|align="left"|{{#invoke:flag|icon|ALG}} [[Anis Hadj Moussa]]
+|align="left"|[[Feyenoord]]
+|-
+|align="left"|{{#invoke:flag|icon|NED}} [[Guus Til]]
+|align="left"|[[PSV Eindhoven]]
+|-
+|align="left"|{{#invoke:flag|icon|USA}} [[Ricardo Pepi]]
+|align="left"|[[PSV Eindhoven]]
+|-
+|align="left"|{{#invoke:flag|icon|UKR}} [[Artem Stepanov]]
+|align="left"|[[FC Utrecht|Utrecht]]
+|}
+
+=== Hat-tricks ===
+{{main|List of Eredivisie hat-tricks}}
+
+{| class="wikitable" style="text-align:center"
+|-
+!Rnd
+!Player
+!Club
+!Goals
+!Date
+!Home
+!Score
+!Away
+|-
+|6
+|{{#invoke:flag|icon|ESP}} [[Nacho Ferri]]
+|[[Feyenoord]]
+|18', 23', 49'
+|13 September 2026
+|style="text-align:right"|[[PEC Zwolle]]
+|[https://eredivisie.com/competition/match/pec-zwolle-feyenoord/ 0–7]
+|[[Feyenoord]]
+|-
+|6
+|{{#invoke:flag|icon|NED}} [[Sven Mijnans]]
+|[[PSV Eindhoven]]
+|23', 74', 88'
+|13 September 2026
+|style="text-align:right"|[[PSV Eindhoven]]
+|[https://eredivisie.com/competition/match/psv-sparta-rotterdam/ 4–1]
+|[[Sparta Rotterdam]]
+|-
+|11
+|{{#invoke:flag|icon|NED}} [[Wout Weghorst]]<sup>4</sup>
+|[[FC Twente|Twente]]
+|12', 32', 33', 62' (p)
+|1 November 2026
+|style="text-align:right"|[[Excelsior Rotterdam|Excelsior]]
+|[https://eredivisie.com/competition/match/excelsior-twente/ 0–9]
+|[[FC Twente|Twente]]
+|-
+|12
+|{{#invoke:flag|icon|NED}} [[Ringo Meerveld]]
+|[[SC Heerenveen|Heerenveen]]
+|61', 84', 90+3'
+|8 November 2026
+|style="text-align:right"|[[SC Heerenveen|Heerenveen]]
+|[https://eredivisie.com/competition/match/heerenveen-feyenoord/ 5–3]
+|[[Feyenoord]]
+|-
+|12
+|{{#invoke:flag|icon|NED}} [[Sven Mijnans]]
+|[[PSV Eindhoven]]
+|1', 15', 80'
+|8 November 2026
+|style="text-align:right"|[[SC Cambuur|Cambuur]]
+|[https://eredivisie.com/competition/match/cambuur-psv/ 2–5]
+|[[PSV Eindhoven]]
+|-
+|16
+|{{#invoke:flag|icon|USA}} [[Ricardo Pepi]]
+|[[PSV Eindhoven]]
+|29', 82', 90+3' (p)
+|13 December 2026
+|style="text-align:right"|[[PSV Eindhoven]]
+|[https://eredivisie.com/competition/match/psv-telstar/ 4–1]
+|[[SC Telstar|Telstar]]
+|}
+
+;Notes
+<sup>4</sup> Player scored 4 goals
+
+==Awards==
+
+===Monthly awards===
+{| class="wikitable"
+|-
+! rowspan="2" | Month
+! colspan="2" | [[Eredivisie Player of the Month|Player of the Month]]
+! colspan="2" | Talent of the Month
+! colspan="2" | Manager of the Month
+! rowspan="2" | {{Abbr|Ref.|Reference}}
+|-
+! Player
+! Club
+! Player
+! Club
+! Manager
+! Club
+|-
+| August
+| {{#invoke:flag|icon|NED}} [[Gjivai Zechiël]]
+| [[Feyenoord]]
+| {{#invoke:flag|icon|BEL}} [[Noah Fernandez]]
+| [[PSV Eindhoven]]
+| {{#invoke:flag|icon|NED}} [[Lee-Roy Echteld]]
+| [[AZ Alkmaar|AZ]]
+| <ref>{{#invoke:cite|news|title=Gjivai Zechiël named Player of the Month for August|url=https://eredivisie.com/news/gjivai-zechiel-named-player-of-the-month-for-august/|date=5 September 2026|access-date=5 September 2026|website=Eredivisie}}</ref><ref>{{#invoke:cite|news|title=Noah Fernandez named Johan Cruijff Talent of the Month|url=https://eredivisie.com/news/noah-fernandez-named-johan-cruijff-talent-of-the-month/|date=4 September 2026|access-date=4 September 2026|website=Eredivisie}}</ref><ref>{{#invoke:cite|news|title=Leeroy Echteld named first Rinus Michels Manager of the Month of the 2026/27 Season|url=https://eredivisie.com/news/leeroy-echteld-named-first-rinus-michels-coach-of-the-month-of-the-2026-27-season/|date=3 September 2026|access-date=3 September 2026|website=Eredivisie}}</ref>
+|-
+| September
+| {{#invoke:flag|icon|ALG}} [[Anis Hadj Moussa]]
+| [[Feyenoord]]
+| {{#invoke:flag|icon|NED}} [[Givairo Read]]
+| [[Feyenoord]]
+| {{#invoke:flag|icon|NED}} [[Giovanni van Bronckhorst]]
+| [[Feyenoord]]
+| <ref>{{#invoke:cite|news|title=Anis Hadj Moussa named Player of the Month for September|url=https://eredivisie.com/news/moussa-potm-sep/|date=9 October 2026|access-date=11 October 2026|website=Eredivisie}}</ref><ref>{{#invoke:cite|news|title=Givairo Read named Johan Cruijff Talent of the Month|url=https://eredivisie.com/news/read-jctvdm-sep/|date=9 October 2026|access-date=11 October 2026|website=Eredivisie}}</ref><ref>{{#invoke:cite|news|title=Giovanni van Bronckhorst named Rinus Michels Manager of the Month for September|url=https://eredivisie.com/news/gio-rmcvdm-sep/|date=6 October 2026|access-date=11 October 2026|website=Eredivisie}}</ref>
+|-
+| October
+| {{#invoke:flag|icon|NED}} [[Tyrone Owusu]]
+| [[SC Telstar|Telstar]]
+| {{#invoke:flag|icon|NED}} [[Ruud Nijstad]]
+| [[FC Twente|Twente]]
+| {{#invoke:flag|icon|NED}} [[Johan Plat]]
+| [[SC Cambuur|Cambuur]]
+| <ref>{{#invoke:cite|news|title=Tyrone Owusu earns Telstar their first Player of the Month award|url=https://eredivisie.com/news/owusu-potm-okt/|date=6 November 2026|access-date=7 November 2026|website=Eredivisie}}</ref><ref>{{#invoke:cite|news|title=Ruud Nijstad named Johan Cruijff Talent of the Month|url=https://eredivisie.com/news/nijstad-jctvdm-okt/|date=7 November 2026|access-date=7 November 2026|website=Eredivisie}}</ref><ref>{{#invoke:cite|news|title=Johan Plat named Rinus Michels Manager of the Month for October|url=https://eredivisie.com/news/plat-rmcvdm-okt/|date=6 November 2026|access-date=7 November 2026|website=Eredivisie}}</ref>
+|-
+| November
+| {{#invoke:flag|icon|FRA}} [[Ilyes Hamache]]
+| [[SC Cambuur|Cambuur]]
+| {{#invoke:flag|icon|NED}} [[Ruud Nijstad]]
+| [[FC Twente|Twente]]
+| {{#invoke:flag|icon|NED}} [[Robin Veldman]]
+| [[SC Heerenveen|Heerenveen]]
+| <ref>{{#invoke:cite|news|title=Ilyes Hamache makes history as SC Cambuur’s first Player of the Month|url=https://eredivisie.com/news/hamache-potm-nov/|date=4 December 2026|access-date=4 December 2026|website=Eredivisie}}</ref><ref>{{#invoke:cite|news|title=Ruud Nijstad named Johan Cruijff Talent of the Month for second consecutive month|url=https://eredivisie.com/news/nijstad-jctvdm-nov/|date=4 December 2026|access-date=4 December 2026|website=Eredivisie}}</ref><ref>{{#invoke:cite|news|title=Robin Veldman named Rinus Michels Coach of the Month after a flawless November|url=https://eredivisie.com/news/veldman-rmcvdm-nov/|date=5 December 2026|access-date=5 December 2026|website=Eredivisie}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+{{Eredivisie}}
+{{2026–27 in Dutch football}}
+{{2026–27 in European football (UEFA)}}
+
+{{DEFAULTSORT:2026-27 Eredivisie}}
+[[Category:Eredivisie seasons]]
+[[Category:2026–27 in Dutch football leagues|1]]
+[[Category:2026–27 in European men's top-tier association football leagues|Netherlands]]
+[[Category:Current association football seasons|Netherlands 1]]

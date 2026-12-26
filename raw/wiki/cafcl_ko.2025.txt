@@ -1,0 +1,426 @@
+<!--2026-12-13T08:29:08Z-->
+{{Infobox international football competition
+|name         = CAF Champions League knockout stage
+|year         = 2025–26
+|dates        = {{nowrap|13 March – 24 May 2026}}
+|matches      = 14
+|goals        = 27
+|attendance   = {{#expr: <!--Quarter-finals 1st leg-->+ 8000 + 50000 + 40000 + 0 <!--Quarter-finals 2nd leg-->+ 20000 + 0 + 5000 + 2000 <!--Semi-finals 1st leg-->+ 50000 + 60000 <!--Semi-finals 2nd leg-->+ 45000 + 10000 <!--Final 1st leg-->+ 51000 <!--Final 2nd leg-->+ 60000}}
+|prev_season  = [[2024–25 CAF Champions League knockout stage|2024–25]]
+|next_season  = ''2026–27''
+}}
+The '''2025–26 CAF Champions League knockout stage''' started on 13 March with the quarter-finals and ended on 24 May 2026 with the [[2026 CAF Champions League final#Second leg|second leg]] of the [[2026 CAF Champions League final|final]] to decide the champions of the [[2025–26 CAF Champions League]]. 8 teams competed in the knockout stage.
+
+Times are local.
+
+==Round and draw dates==
+The schedule was as follows.<ref>{{cite web |url=https://www.cafonline.com/media/xkjcrakr/2026-comp-calendar.pdf |title=CAF 2026 Competitions Calendar |website=Confederation of African Football |language=en}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|[[2025–26 CAF Champions League knockout stage#Quarter-finals|Quarter-finals]]
+|rowspan=3|17 February 2026
+|13–14 March 2026
+|20–21 March 2026
+|-
+|[[2025–26 CAF Champions League knockout stage#Semi-finals|Semi-finals]]
+|10–11 April 2026
+|17–18 April 2026
+|-
+|[[2026 CAF Champions League final|Final]]
+|15 May 2026
+|24 May 2026
+|}
+
+==Format==
+Each tie in the [[single-elimination tournament|knockout phase]] was played over [[two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score was level, the [[away goals rule]] was applied, i.e. the team that scored more goals away from home over the two legs advanced. If the away goals rule was also equal, then [[Overtime (sports)#Association football|extra time]] was not played and the winners were decided by a [[Penalty shoot-out (association football)|penalty shoot-out]] (Regulations III. 26 & 27).
+<section begin=Format />
+The mechanism of the draws for each round was as follows:
+*In the draw for the quarter-finals, the four group winners were seeded, and the four group runners-up were unseeded. The seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same group could not be drawn against each other, while teams from the same association could be drawn against each other.
+*In the draws for the semi-finals, there were no seedings, and teams from the same group or the same association could be drawn against each other. As the draws for the quarter-finals and semi-finals were held together before the quarter-finals were played, the identity of the quarter-final winners was not known at the time of the semi-final draw.<section end=Format />
+
+==Qualified teams==
+The knockout stage involved the 8 teams qualifying as winners and runners-up of each of the four groups in the [[2025–26 CAF Champions League group stage|group stage]].
+<section begin=Qualified teams />
+{| class="wikitable" style=white-space:nowrap
+|-
+!Group
+!width=200|Winners
+!width=200|Runners-up
+|-
+![[2025–26 CAF Champions League group stage#Group A|A]]
+|{{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+|{{fbaicon|MAR}} [[RS Berkane]]
+|-
+![[2025–26 CAF Champions League group stage#Group B|B]]
+|{{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+|{{fbaicon|MAR}} [[AS FAR]]
+|-
+![[2025–26 CAF Champions League group stage#Group C|C]]
+|{{fbaicon|SDN}} [[Al Hilal Club (Omdurman)|Al Hilal]]
+|{{fbaicon|RSA}} [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|-
+![[2025–26 CAF Champions League group stage#Group D|D]]
+|{{fbaicon|MLI}} [[Stade Malien]]
+|{{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+|}<section end=Qualified teams />
+
+==Bracket==
+The bracket of the knockout stage was determined as follows:
+
+{| class=wikitable
+|-
+!Round
+!Matchups
+|-
+![[2025–26 CAF Champions League knockout stage#Quarter-finals|Quarter-finals]]
+|(Group winners hosted the second leg, matchups decided by draw, teams from same group cannot play each other)
+*QF1
+*QF2
+*QF3
+*QF4
+|-
+![[2025–26 CAF Champions League knockout stage#Semi-finals|Semi-finals]]
+|(Matchups and order of legs decided by draw, between winners QF1, QF2, QF3, QF4)
+*SF1
+*SF2
+|-
+![[2026 CAF Champions League final|Final]]
+|Winners SF1 and SF2 faced each other in two legs to decide the champions
+|}
+<section begin=Bracket />
+The bracket was decided after the draw for the knockout stage, which was held on 17 February 2026, 12:00 [[Greenwich Mean Time|GMT]] (12:00 [[Egypt Standard Time|local time]], [[UTC+02:00|UTC+2]]), at the [[Egyptian Football Association]] headquarters in [[Cairo]], [[Egypt]].<ref>{{cite web |url=https://www.cafonline.com/news/caf-to-conduct-quarter-final-draws-for-totalenergies-caf-champions-league-and-confederation-cup-in-cairo-on-tuesday/ |title=CAF to conduct Quarter-final draws for TotalEnergies CAF Champions League and Confederation Cup in Cairo on Tuesday |website=Confederation of African Football |date=15 February 2026 |language=en}}</ref>
+
+{{8TeamBracket-2Leg |noseeds=y|nowrap=y
+| team-width = 220
+| RD1 = [[2025–26 CAF Champions League knockout stage#Quarter-finals|Quarter-finals]]
+| RD2 = [[2025–26 CAF Champions League knockout stage#Semi-finals|Semi-finals]]
+| RD3 = [[2025–26 CAF Champions League knockout stage#Final|Final]]
+
+| RD1-team1      = {{fbaicon|TUN}} '''[[Espérance Sportive de Tunis|Espérance de Tunis]]'''
+| RD1-score1-1   = 1
+| RD1-score1-2   = 3
+| RD1-score1-agg = '''4'''
+| RD1-team2      = {{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+| RD1-score2-1   = 0
+| RD1-score2-2   = 2
+| RD1-score2-agg = '''2'''
+
+| RD1-team3      = {{fbaicon|RSA}} '''[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]'''
+| RD1-score3-1   = 3
+| RD1-score3-2   = 0
+| RD1-score3-agg = '''3'''
+| RD1-team4      = {{fbaicon|MLI}} [[Stade Malien]]
+| RD1-score4-1   = 0
+| RD1-score4-2   = 2
+| RD1-score4-agg = '''2'''
+
+| RD1-team5      = {{fbaicon|MAR}} '''[[AS FAR]]'''
+| RD1-score5-1   = 1
+| RD1-score5-2   = 2
+| RD1-score5-agg = '''3'''
+| RD1-team6      = {{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+| RD1-score6-1   = 1
+| RD1-score6-2   = 1
+| RD1-score6-agg = '''2'''
+
+| RD1-team7      = {{fbaicon|MAR}} '''[[RS Berkane]]'''
+| RD1-score7-1   = 1
+| RD1-score7-2   = 1
+| RD1-score7-agg = '''2'''
+| RD1-team8      = {{fbaicon|SDN}} [[Al Hilal Club (Omdurman)|Al Hilal]]
+| RD1-score8-1   = 1
+| RD1-score8-2   = 0
+| RD1-score8-agg = '''1'''
+
+| RD2-team1      = {{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+| RD2-score1-1   = 0
+| RD2-score1-2   = 0
+| RD2-score1-agg = '''0'''
+| RD2-team2      = {{fbaicon|RSA}} '''[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]'''
+| RD2-score2-1   = 1
+| RD2-score2-2   = 1
+| RD2-score2-agg = '''2'''
+
+| RD2-team3      = {{fbaicon|MAR}} '''[[AS FAR]]'''
+| RD2-score3-1   = 2
+| RD2-score3-2   = 0
+| RD2-score3-agg = '''2'''
+| RD2-team4      = {{fbaicon|MAR}} [[RS Berkane]]
+| RD2-score4-1   = 0
+| RD2-score4-2   = 1
+| RD2-score4-agg = '''1'''
+
+| RD3-team1      = {{fbaicon|RSA}} '''[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]'''
+| RD3-score1-1   = 1
+| RD3-score1-2   = 1
+| RD3-score1-agg = '''2'''
+| RD3-team2      = {{fbaicon|MAR}} [[AS FAR]]
+| RD3-score2-1   = 0
+| RD3-score2-2   = 1
+| RD3-score2-agg = '''1'''
+}}<section end=Bracket />
+
+==Quarter-finals==
+The draw for the quarter-finals was held on 17 February 2026.
+
+===Summary===
+The first legs were played on 13, 14, and 15 March, and the second legs were played on 21 and 22 March 2026.
+<section begin=QF />
+{{#invoke:Sports series|main
+|[[RS Berkane]]|MAR|2–1|[[Al Hilal Club (Omdurman)|Al Hilal]]|SDN|[[2025–26 CAF Champions League knockout stage#RS Berkane v Al Hilal|1–1]]|[[2025–26 CAF Champions League knockout stage#Al Hilal v RS Berkane|1–0]]
+|[[Espérance Sportive de Tunis|Espérance de Tunis]]|TUN|4–2|[[Al Ahly SC|Al Ahly]]|EGY|[[2025–26 CAF Champions League knockout stage#Espérance de Tunis v Al Ahly|1–0]]|[[2025–26 CAF Champions League knockout stage#Al Ahly v Espérance de Tunis|3–2]]
+|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]|RSA|3–2|[[Stade Malien]]|MLI|[[2025–26 CAF Champions League knockout stage#Mamelodi Sundowns v Stade Malien|3–0]]|[[2025–26 CAF Champions League knockout stage#Stade Malien v Mamelodi Sundowns|0–2]]
+|[[AS FAR]]|MAR|3–2|[[Pyramids FC|Pyramids]]|EGY|[[2025–26 CAF Champions League knockout stage#AS FAR v Pyramids|1–1]]|[[2025–26 CAF Champions League knockout stage#Pyramids v AS FAR|2–1]]
+}}<section end=QF />
+
+===Matches===
+{{Football box
+|id         = RS Berkane v Al Hilal
+|date       = {{Start date|2026|3|14|df=y}}
+|time       = {{UTZ|22:00|0}}
+|team1      = [[RS Berkane]] {{fbaicon|MAR}}
+|score      = 1–1
+|team2      = {{fbaicon|SDN}} [[Al Hilal Club (Omdurman)|Al Hilal]]
+|goals1     =
+*[[Mounir Chouiar|Chouiar]] {{goal|90+10|pen.}}
+|goals2     =
+*[[Abdel Raouf|Raouf]] {{goal|13}}
+|stadium    = [[Berkane Municipal Stadium]], [[Berkane]]
+|attendance = 8,000
+|referee    = [[Abongile Tom]] ([[South African Football Association|South&nbsp;Africa]])
+|report     = https://www.flashscore.com/match/football/al-hilal-omdurman-Ior3fTEA/berkane-Me4oCiMn/?mid=lGQWcxFl
+}}
+{{Football box
+|id         = Al Hilal v RS Berkane
+|date       = {{Start date|2026|3|22|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = Al Hilal {{fbaicon|SDN}}
+|score      = 0–1
+|team2      = {{fbaicon|MAR}} RS Berkane
+|goals1     =
+|goals2     =
+*[[Mounir Chouiar|Chouiar]] {{goal|90+3}}
+|stadium    = [[Amahoro Stadium]], [[Kigali]] ([[Rwanda]])
+|attendance = 20,000
+|referee    = Abdou Mefire ([[Cameroonian Football Federation|Cameroon]])
+|report     = https://www.flashscore.com/match/football/al-hilal-omdurman-Ior3fTEA/berkane-Me4oCiMn/?mid=dtUvdGq1
+}}
+''RS Berkane won 2–1 on aggregate.''
+----
+{{Football box
+|id         = Espérance de Tunis v Al Ahly
+|date       = {{Start date|2026|3|15|df=y}}
+|time       = {{UTZ|22:00|1}}
+|team1      = [[Espérance Sportive de Tunis|Espérance de Tunis]] {{fbaicon|TUN}}
+|score      = 1–0
+|team2      = {{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+|goals1     =
+*[[Mohamed Amine Tougai|Tougai]] {{goal|73|pen.}}
+|goals2     =
+|stadium    = [[Hammadi Agrebi Stadium]], [[Tunis]]
+|attendance = 50,000
+|referee    = [[Issa Sy]] ([[Senegalese Football Federation|Senegal]])
+|report     = https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/esperance-tunis-bVINpDMl/?mid=Ktp7sHU7
+}}
+{{Football box
+|id         = Al Ahly v Espérance de Tunis
+|date       = {{Start date|2026|3|21|df=y}}
+|time       = {{UTZ|21:00|2}}
+|team1      = Al Ahly {{fbaicon|EGY}}
+|score      = 2–3
+|team2      = {{fbaicon|TUN}} Espérance de Tunis
+|goals1     =
+*[[Trézéguet (Egyptian footballer)|Trézéguet]] {{goal|10}}
+*[[Hamza Jelassi|Jelassi]] {{goal|84|o.g.}}
+|goals2     =
+*[[Florian Danho|Danho]] {{goal|68}}
+*[[Mohamed Amine Tougai|Tougai]] {{goal|78|pen.}}
+*[[Hamza Jelassi|Jelassi]] {{goal|90+4}}
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance = 0 ''([[Behind closed doors (football)|close doors]])''
+|referee    = [[Jalal Jayed]] ([[Royal Moroccan Football Federation|Morocco]])
+|report     = https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/esperance-tunis-bVINpDMl/?mid=hpu13biR
+}}
+''Espérance de Tunis won 4–2 on aggregate.''
+----
+{{Football box
+|id         = Mamelodi Sundowns v Stade Malien
+|date       = {{Start date|2026|3|13|df=y}}
+|time       = {{UTZ|20:00|2}}
+|team1      = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]] {{fbaicon|RSA}}
+|score      = 3–0
+|team2      = {{fbaicon|MLI}} [[Stade Malien]]
+|goals1     =
+*[[Khuliso Mudau|Mudau]] {{goal|34}}
+*[[Brayan León|León]] {{goal|55}}
+*[[Iqraam Rayners|Rayners]] {{goal|74}}
+|goals2     =
+|stadium    = [[Loftus Versfeld Stadium]], [[Pretoria]]
+|attendance = 40,000
+|referee    = [[Pierre Atcho]] ([[Gabonese Football Federation|Gabon]])
+|report     = https://www.flashscore.com/match/football/mamelodi-sundowns-lxZ6Bzh6/stade-malien-dCu6JsVb/?mid=46XnffED
+}}
+{{Football box
+|id         = Stade Malien v Mamelodi Sundowns
+|date       = {{Start date|2026|3|22|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = Stade Malien {{fbaicon|MLI}}
+|score      = 2–0
+|team2      = {{fbaicon|RSA}} Mamelodi Sundowns
+|goals1     =
+*[[Taddeus Nkeng|Nkeng]] {{goal|1}}
+*[[Haman Mandjan|Mandjan]] {{goal|40}}
+|goals2     =
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance = 5,000
+|referee    = Mehrez Melki ([[Tunisian Football Federation|Tunisia]])
+|report     = https://www.flashscore.com/match/football/mamelodi-sundowns-lxZ6Bzh6/stade-malien-dCu6JsVb/?mid=d0KYHc6K
+}}
+''Mamelodi Sundowns won 3–2 on aggregate.''
+----
+{{Football box
+|id         = AS FAR v Pyramids
+|date       = {{Start date|2026|3|13|df=y}}
+|time       = {{UTZ|22:00|0}}
+|team1      = [[AS FAR]] {{fbaicon|MAR}}
+|score      = 1–1
+|team2      = {{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+|goals1     =
+*[[Ahmed Hammoudan|Hammoudan]] {{goal|8}}
+|goals2     =
+*[[Mahmoud Zalaka|Zalaka]] {{goal|52}}
+|stadium    = [[Rabat Olympic Stadium]], [[Rabat]]
+|attendance = 0 ''([[Behind closed doors (football)|close doors]])''
+|referee    = [[Omar Artan]] ([[Somali Football Federation|Somalia]])
+|report     = https://www.flashscore.com/match/football/far-rabat-CMn7Clai/pyramids-zyHMiDZ6/?mid=nToaqw0e
+}}
+{{Football box
+|id         = Pyramids v AS FAR
+|date       = {{Start date|2026|3|21|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = Pyramids {{fbaicon|EGY}}
+|score      = 1–2
+|team2      = {{fbaicon|MAR}} AS FAR
+|goals1     =
+*[[Fiston Mayele|Mayele]] {{goal|62}}
+|goals2     =
+*[[Reda Slim|Slim]] {{goal|9}}
+*[[Mohamed Rabie Hrimat|Hrimat]] {{goal|54}}
+|stadium    = [[30 June Stadium]], [[Cairo]]
+|attendance = 2,000
+|referee    = [[Dahane Beida]] ([[Football Federation of the Islamic Republic of Mauritania|Mauritania]])
+|report     = https://www.flashscore.com/match/football/far-rabat-CMn7Clai/pyramids-zyHMiDZ6/?mid=nmxg5KME
+}}
+''AS FAR won 3–2 on aggregate.''
+
+==Semi-finals==
+The draw for the semi-finals was held on 17 February 2026 (after the quarter-finals draw).
+
+===Summary===
+The first legs were played on 11 and 12 April, and the second legs were played on 18 April 2026.
+<section begin=SF />
+{{#invoke:Sports series|main
+|[[Espérance Sportive de Tunis|Espérance de Tunis]]|TUN|0–2|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]|RSA|[[2025–26 CAF Champions League knockout stage#Espérance de Tunis v Mamelodi Sundowns|0–1]]|[[2025–26 CAF Champions League knockout stage#Mamelodi Sundowns v Espérance de Tunis|0–1]]
+|[[AS FAR]]|MAR|2–1|[[RS Berkane]]|MAR|[[2025–26 CAF Champions League knockout stage#AS FAR v RS Berkane|2–0]]|[[2025–26 CAF Champions League knockout stage#RS Berkane v AS FAR|0–1]]
+}}<section end="SF" />
+
+===Matches===
+{{Football box
+|id         = Espérance de Tunis v Mamelodi Sundowns
+|date       = {{Start date|2026|4|12|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[Espérance Sportive de Tunis|Espérance de Tunis]] {{fbaicon|TUN}}
+|score      = 0–1
+|team2      = {{fbaicon|RSA}} [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|goals1     =
+|goals2     =
+*[[Brayan León|León]] {{goal|51}}
+|stadium    = [[Hammadi Agrebi Stadium]], [[Tunis]]
+|attendance = 50,000
+|referee    = [[Mustapha Ghorbal]] ([[Algerian Football Federation|Algeria]])
+|report     = https://www.flashscore.com/match/football/esperance-tunis-bVINpDMl/mamelodi-sundowns-lxZ6Bzh6/?mid=hbIPkGqe
+}}
+{{Football box
+|id         = Mamelodi Sundowns v Espérance de Tunis
+|date       = {{Start date|2026|4|18|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = Mamelodi Sundowns {{fbaicon|RSA}}
+|score      = 1–0
+|team2      = {{fbaicon|TUN}} Espérance de Tunis
+|goals1     =
+*[[Brayan León|León]] {{goal|35}}
+|goals2     =
+|stadium    = [[Loftus Versfeld Stadium]], [[Pretoria]]
+|attendance = 45,000
+|referee    = [[Omar Artan]] ([[Somali Football Federation|Somalia]])
+|report     = https://www.flashscore.com/match/football/esperance-tunis-bVINpDMl/mamelodi-sundowns-lxZ6Bzh6/?mid=QPVWmfE7
+}}
+''Mamelodi Sundowns won 2–0 on aggregate.''
+----
+{{Football box
+|id         = AS FAR v RS Berkane
+|date       = {{Start date|2026|4|11|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[AS FAR]] {{fbaicon|MAR}}
+|score      = 2–0
+|team2      = {{fbaicon|MAR}} [[RS Berkane]]
+|goals1     =
+*[[Ahmed Hammoudan|Hammoudan]] {{goal|58}}
+*[[Khalid Ait Ouarkhane|Ait Ouarkhane]] {{goal|80}}
+|goals2     =
+|stadium    = [[Prince Moulay Abdellah Stadium]], [[Rabat]]
+|attendance = 60,000
+|referee    = [[Dahane Beida]] ([[Football Federation of the Islamic Republic of Mauritania|Mauritania]])
+|report     = https://www.flashscore.com/match/football/berkane-Me4oCiMn/far-rabat-CMn7Clai/?mid=l2TocbiL
+}}
+{{Football box
+|id         = RS Berkane v AS FAR
+|date       = {{Start date|2026|4|18|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = RS Berkane {{fbaicon|MAR}}
+|score      = 1–0
+|team2      = {{fbaicon|MAR}} AS FAR
+|goals1     =
+*[[Yassine Labhiri|Labhiri]] {{goal|57|pen.}}
+|goals2     =
+|stadium    = [[Berkane Municipal Stadium]], [[Berkane]]
+|attendance = 10,000
+|referee    = [[Pierre Atcho]] ([[Gabonese Football Federation|Gabon]])
+|report     = https://www.flashscore.com/match/football/berkane-Me4oCiMn/far-rabat-CMn7Clai/?mid=KpKHixFr
+}}
+''AS FAR won 2–1 on aggregate.''
+
+==Final==
+{{main|2026 CAF Champions League final}}
+<section begin=F />
+The first leg was played on 17 May, and the second leg was played on 24 May 2026.
+
+{{#invoke:Sports series|main
+|[[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]|RSA|2–1|[[AS FAR]]|MAR|[[2026 CAF Champions League final#First leg|1–0]]|[[2026 CAF Champions League final#Second leg|1–1]]
+}}
+
+{{#lst:2026 CAF Champions League final}}
+''Mamelodi Sundowns won 2–1 on aggregate.''<section end=F />
+
+==See also==
+*[[2025–26 CAF Confederation Cup knockout stage]]
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.cafonline.com/caf-champions-league/ TotalEnergies CAF Champions League], CAFonline.com
+
+{{2025–26 in African football (CAF)}}
+
+{{DEFAULTSORT:Caf Champions League Knockout Stage 2025-26}}
+[[Category:2025–26 CAF Champions League]]
+[[Category:March 2026 sports events in Africa]]
+[[Category:April 2026 sports events in Africa]]
+[[Category:May 2026 sports events in Africa]]

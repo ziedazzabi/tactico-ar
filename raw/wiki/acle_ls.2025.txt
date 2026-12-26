@@ -1,0 +1,1911 @@
+<!--2026-10-31T00:08:53Z-->
+{{Short description|Club football tournament results}}
+The '''[[2025–26 AFC Champions League Elite]] league stage''' was played from 15 September 2025 to 18 February 2026.<ref name="calendar">{{cite web|url=https://assets.the-afc.com/downloads/calendars/AFC-Competitions-Calendar-(Jul-2025-Jun-2026)-upd-4-Aug-2025.pdf|title=AFC Competitions Calendar (Jul 2025 - Jun 2026)|website=the-AFC.com|publisher=Asian Football Confederation|access-date=15 August 2025|archive-url=https://web.archive.org/web/20250808125151/https://assets.the-afc.com/downloads/calendars/AFC-Competitions-Calendar-(Jul-2025-Jun-2026)-upd-4-Aug-2025.pdf|archive-date=8 August 2025|url-status=dead}}</ref>
+
+==Draw==
+The draw for the league stage was held on 15 August 2025, 17:00 [[Malaysia Time|MYT]] ([[UTC+08:00|UTC+8]]), in [[Kuala Lumpur]], [[Malaysia]].<ref name="draw">{{Cite web|url=https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/league-stage-draw-to-unveil-epic-aclelite-battles|title=League Stage draw to unveil epic #ACLElite battles|website=the-AFC.com|publisher=Asian Football Confederation|date=13 August 2025|access-date=14 August 2025}}</ref>
+
+===Seeding===
+For each region, the title holder or the highest seeded team from each member association involved were allocated into Pot 1, while the remaining teams were allocated into Pot 2.<ref name="drawresult">{{cite web|url=https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/aclelite-set-for-lift-off|title=#ACLElite set for lift off|website=the-AFC.com|publisher=Asian Football Confederation|date=15 August 2025|access-date=15 August 2025}}</ref>
+{|class="wikitable"
+!width="20%" |Region
+!width="40%" |Pot 1
+!width="40%" |Pot 2
+|-
+!{{nowrap|West Region}}
+|
+*{{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]  {{small|(ACL)}}
+*{{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]] {{small|(UAE 1)}}
+*{{fbaicon|QAT}} [[Al Sadd SC|Al Sadd]] {{small|(QAT 1)}}
+*{{fbaicon|IRN}} [[Tractor S.C.|Tractor]] {{small|(IRN 1)}}
+*{{fbaicon|UZB}} [[FC Nasaf|Nasaf]] {{small|(UZB 1)}}
+*{{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]] {{small|(IRQ 1)}}
+|
+*{{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]] {{small|(KSA 2)}}
+*{{fbaicon|UAE}} [[Sharjah FC|Sharjah]] {{small|(UAE 2)}}
+*{{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]] {{small|(QAT 2)}}
+*{{fbaicon|KSA}} [[Al-Hilal Saudi FC|Al-Hilal]]  {{small|(KSA 3)}}
+*{{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]] {{small|(UAE 3)}}
+*{{fbaicon|QAT}} [[Al-Duhail SC|Al-Duhail]] {{small|(QAT 3)}}
+|-
+!{{nowrap|East Region}}
+|
+*{{fbaicon|JPN}} [[Vissel Kobe]] {{small|(JPN 1)}}
+*{{fbaicon|KOR}} [[Ulsan HD FC|Ulsan HD]] {{small|(KOR 1)}}
+*{{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]] {{small|(CHN 1)}}
+*{{fbaicon|THA}} [[Buriram United F.C.|Buriram United]] {{small|(THA 1)}}
+*{{fbaicon|AUS}} [[Melbourne City FC|Melbourne City]] {{small|(AUS 1)}}
+*{{nowrap|{{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] {{small|(MAS 1)}}}}
+|
+*{{fbaicon|JPN}} [[Sanfrecce Hiroshima]] {{small|(JPN 2)}}
+*{{fbaicon|KOR}} [[Gangwon FC]] {{small|(KOR 2)}}
+*{{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]] {{small|(CHN 2)}}
+*{{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]] {{small|(JPN 3)}}
+*{{fbaicon|KOR}} [[FC Seoul]] {{small|(KOR 3)}}
+*{{nowrap|{{fbaicon|CHN}} [[Chengdu Rongcheng F.C.|Chengdu Rongcheng]] {{small|(CHN 3)}}}}
+|}
+
+===Grid result===
+Each team was drawn a position in the draw grid for their region: column A–C for West and D–F for East. Teams from Pot 1 were drawn into positions 1 or 2 while teams from Pot 2 were drawn into positions 3 or 4. 
+
+Each position had pre-determined matchups as part of a pairings grid. Teams in each column played matches with the other columns in each region.<ref name="drawresult"/>
+{|class="wikitable"
+!width="10%" |Column
+!width="15%" |A
+!width="15%" |B
+!width="15%" |C
+|rowspan=6|
+!width="15%" |D
+!width="15%" |E
+!width="15%" |F
+|-
+!Number
+!colspan=3|{{nowrap|West Region}}
+!colspan=3|{{nowrap|East Region}}
+|-
+!1
+|{{fbaicon|QAT}} [[Al Sadd SC|Al Sadd]]
+|{{nowrap|{{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]}}
+|{{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|{{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|{{fbaicon|KOR}} [[Ulsan HD FC|Ulsan HD]]
+|{{fbaicon|THA}} [[Buriram United F.C.|Buriram United]]
+|-
+!2
+|{{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|{{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|{{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|{{fbaicon|AUS}} [[Melbourne City FC|Melbourne City]]
+|{{nowrap|{{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]}}
+|{{fbaicon|JPN}} [[Vissel Kobe]]
+|-
+!3
+|{{fbaicon|QAT}} [[Al-Duhail SC|Al-Duhail]]
+|{{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|{{fbaicon|KSA}} [[Al-Hilal Saudi FC|Al-Hilal]] 
+|{{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|{{fbaicon|KOR}} [[FC Seoul]]
+|{{nowrap|{{fbaicon|JPN}} [[Sanfrecce Hiroshima]]}}
+|-
+!4
+|{{nowrap|{{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]}}
+|{{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+|{{nowrap|{{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]}}
+|{{nowrap|{{fbaicon|CHN}} [[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]}}
+|{{fbaicon|KOR}} [[Gangwon FC]]
+|{{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]]
+|}
+
+==Schedule==
+The schedule of the league stage is as follows:
+
+{|class="wikitable" style="text-align:center;white-space:nowrap"
+!Round
+!Dates (West region)
+!Dates (East region)
+|-
+|Matchday 1
+|15–16 September 2025
+|16–17 September 2025
+|-
+|Matchday 2
+|29–30 September 2025
+|30 September–1 October 2025
+|-
+|Matchday 3
+|20–21 October 2025
+|21–22 October 2025
+|-
+|Matchday 4
+|3–4 November 2025
+|4–5 November 2025
+|-
+|Matchday 5
+|24–25 November 2025
+|25–26 November 2025
+|-
+|Matchday 6
+|22–23 December 2025
+|9–10 December 2025
+|-
+|{{nowrap|Matchday 7}}
+|9–10 February 2026
+|10–11 February 2026
+|-
+|Matchday 8
+|16–17 February 2026
+|17–18 February 2026
+|}
+
+==League stage==
+===West Region===
+{{2025–26 AFC Champions League Elite league stage tables|West Region|show_matches=no|teamwidth=240}}
+
+====Results summary====
+<onlyinclude>{{#invoke:transcludable section|main|section=Results summary West|text={{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 1|Matchday 1]]
+|[[Sharjah FC|Sharjah]]|UAE|4–3|[[Al-Gharafa SC|Al-Gharafa]]|QAT
+|[[Al Wahda FC|Al Wahda]]|UAE|2–1|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA
+|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|4–2|[[FC Nasaf|Nasaf]]|UZB
+|[[Al-Shorta SC|Al-Shorta]]|IRQ|1–1|[[Al Sadd SC|Al Sadd]]|QAT
+|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE|1–1|[[Tractor S.C.|Tractor]]|IRN
+|[[Al-Hilal Saudi FC|Al-Hilal]]|KSA|2–1|[[Al-Duhail SC|Al-Duhail]]|QAT
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 2|Matchday 2]]
+|[[FC Nasaf|Nasaf]]|UZB|2–3|[[Al-Hilal Saudi FC|Al-Hilal]]|KSA
+|[[Al-Gharafa SC|Al-Gharafa]]|QAT|2–0|[[Al-Shorta SC|Al-Shorta]]|IRQ
+|[[Tractor S.C.|Tractor]]|IRN|0–0|[[Al Wahda FC|Al Wahda]]|UAE
+|[[Al-Duhail SC|Al-Duhail]]|QAT|2–2|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA
+|[[Al Sadd SC|Al Sadd]]|QAT|1–1|[[Sharjah FC|Sharjah]]|UAE
+|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA|0–1|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 3|Matchday 3]]
+|[[Al Wahda FC|Al Wahda]]|UAE|3–1|[[Al-Duhail SC|Al-Duhail]]|QAT
+|[[Sharjah FC|Sharjah]]|UAE|0–5|[[Tractor S.C.|Tractor]]|IRN
+|[[Al-Shorta SC|Al-Shorta]]|IRQ|1–4|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA
+|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|4–0|[[Al-Gharafa SC|Al-Gharafa]]|QAT
+|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE|4–1|[[FC Nasaf|Nasaf]]|UZB
+|[[Al-Hilal Saudi FC|Al-Hilal]]|KSA|3–1|[[Al Sadd SC|Al Sadd]]|QAT
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 4|Matchday 4]]
+|[[FC Nasaf|Nasaf]]|UZB|1–2|[[Al Wahda FC|Al Wahda]]|UAE
+|[[Tractor S.C.|Tractor]]|IRN|1–0|[[Al-Shorta SC|Al-Shorta]]|IRQ
+|[[Al-Duhail SC|Al-Duhail]]|QAT|4–1|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE
+|[[Al-Gharafa SC|Al-Gharafa]]|QAT|1–2|[[Al-Hilal Saudi FC|Al-Hilal]]|KSA
+|[[Al Sadd SC|Al Sadd]]|QAT|1–2|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA
+|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA|3–0|[[Sharjah FC|Sharjah]]|UAE
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 5|Matchday 5]]
+|[[FC Nasaf|Nasaf]]|UZB|0–1|[[Tractor S.C.|Tractor]]|IRN
+|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE|2–0|[[Al-Gharafa SC|Al-Gharafa]]|QAT
+|[[Al-Duhail SC|Al-Duhail]]|QAT|4–2|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA
+|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|0–1|[[Sharjah FC|Sharjah]]|UAE
+|[[Al Wahda FC|Al Wahda]]|UAE|3–1|[[Al Sadd SC|Al Sadd]]|QAT
+|[[Al-Hilal Saudi FC|Al-Hilal]]|KSA|4–0|[[Al-Shorta SC|Al-Shorta]]|IRQ
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 6|Matchday 6]]
+|[[Sharjah FC|Sharjah]]|UAE|0–1|[[Al-Hilal Saudi FC|Al-Hilal]]|KSA
+|[[Tractor S.C.|Tractor]]|IRN|2–1|[[Al-Duhail SC|Al-Duhail]]|QAT
+|[[Al-Shorta SC|Al-Shorta]]|IRQ|0–5|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA
+|[[Al-Gharafa SC|Al-Gharafa]]|QAT|1–0|[[Al Wahda FC|Al Wahda]]|UAE
+|[[Al Sadd SC|Al Sadd]]|QAT|4–2|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE
+|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA|1–0|[[FC Nasaf|Nasaf]]|UZB
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 7|Matchday 7]]
+|[[FC Nasaf|Nasaf]]|UZB|1–1|[[Al-Shorta SC|Al-Shorta]]|IRQ
+|[[Al Wahda FC|Al Wahda]]|UAE|0–0|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA
+|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE|0–0|[[Al-Hilal Saudi FC|Al-Hilal]]|KSA
+|[[Al-Duhail SC|Al-Duhail]]|QAT|1–1|[[Sharjah FC|Sharjah]]|UAE
+|[[Tractor S.C.|Tractor]]|IRN|0–2|[[Al Sadd SC|Al Sadd]]|QAT
+|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA|7–0|[[Al-Gharafa SC|Al-Gharafa]]|QAT
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 8|Matchday 8]]
+|[[Sharjah FC|Sharjah]]|UAE|1–2|[[FC Nasaf|Nasaf]]|UZB
+|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|4–3|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE
+|[[Al-Hilal Saudi FC|Al-Hilal]]|KSA|2–1|[[Al Wahda FC|Al Wahda]]|UAE
+|[[Al-Shorta SC|Al-Shorta]]|IRQ|3–2|[[Al-Duhail SC|Al-Duhail]]|QAT
+|[[Al Sadd SC|Al Sadd]]|QAT|1–4|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA
+|[[Al-Gharafa SC|Al-Gharafa]]|QAT|0–2|[[Tractor S.C.|Tractor]]|IRN
+}}
+{{columns-end}}
+}}</onlyinclude>
+
+====Matches====
+=====Matchday 1=====
+{{Football box
+|date       = {{Start date|2025|9|15|df=y}}
+|time       = {{UTZ|17:45|4}}
+|team1      = [[Sharjah FC|Sharjah]] {{fbaicon|UAE}}
+|score      = 4–3
+|team2      = {{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|goals1     =
+*[[Rey Manaj|Manaj]] {{Goal|60||90+1}}
+*[[Ousmane Camara (footballer, born 2001)|O. Camara]] {{Goal|62}}
+*[[Igor Coronado|Coronado]] {{Goal|90+10}}
+|goals2     =
+*[[Yacine Brahimi|Brahimi]] {{Goal|33|pen.}}
+*[[Joselu]] {{Goal|45+4||73|pen.}}
+|stadium    = [[Sharjah Stadium (football)|Sharjah Stadium]], [[Sharjah]]
+|referee    = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 1,214
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597854
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|15|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wahda FC|Al Wahda]] {{fbaicon|UAE}}
+|score      = 2–1
+|team2      = {{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+|goals1     =
+*[[Caio Canedo|Canedo]] {{Goal|62}}
+*[[Lucas Pimenta|Pimenta]] {{Goal|90+8}}
+|goals2     =  
+*[[Steven Bergwijn|Bergwijn]] {{Goal|21}}
+|stadium    = [[Al Nahyan Stadium]], [[Abu Dhabi]]
+|referee    = Salman Falahi ([[Qatar Football Association|Qatar]])
+|attendance = 12,131
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597855
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|15|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Shorta SC|Al-Shorta]] {{fbaicon|IRQ}}
+|score      = 1–1
+|team2      = {{fbaicon|QAT}} [[Al Sadd SC|Al Sadd]]
+|goals1     =
+*[[Dominique Mendy (footballer, born 1999)|D. Mendy]] {{goal|28}}
+|goals2     =  
+*[[Hassan Al-Haydos|Al-Haydos]] {{goal|62}}
+|stadium    = [[Al-Zawraa Stadium|Al Zawraa Stadium]], [[Baghdad]]
+|referee    = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+|attendance = 16,117
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597857
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|15|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ahli Saudi FC|Al-Ahli]] {{fbaicon|KSA}}
+|score      = 4–2
+|team2      = {{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|goals1     =
+*[[Enzo Millot|Millot]] {{goal|65||68}}
+*[[Riyad Mahrez|Mahrez]] {{goal|90+4}}
+*[[Mohammed Sulaiman (footballer)|Sulaiman]] {{goal|90+15}}
+|goals2     =  
+*[[Khusayin Norchaev|Norchaev]] {{goal|34||41}}
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = Ryo Tanimoto ([[Japan Football Association|Japan]])
+|attendance = 20,666
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597856
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|16|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}}
+|score      = 1–1
+|team2      = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|goals1     =
+*[[Guilherme Bala|Bala]] {{goal|65}}
+|goals2     =  
+*[[Tomislav Štrkalj|Štrkalj]] {{goal|14}}
+|stadium    = [[Rashid Stadium]], [[Dubai]]
+|referee    = [[Ma Ning (referee)|Ma Ning]] ([[Chinese Football Association|China]])
+|attendance = 3,010
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597858
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|16|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Hilal Saudi FC|Al-Hilal]]  {{fbaicon|KSA}}
+|score      = 2–1
+|team2      = {{fbaicon|QAT}} [[Al-Duhail SC|Al-Duhail]]
+|goals1     =
+*[[Darwin Núñez|Núñez]] {{goal|57}}
+*[[Theo Hernández|Hernández]] {{goal|67}}
+|goals2     =  
+*[[Adil Boulbina|Boulbina]] {{goal|37}}
+|stadium    = [[Kingdom Arena]], [[Riyadh]]
+|referee    = [[Shaun Evans (referee)|Shaun Evans]] ([[Football Australia|Australia]])
+|attendance = 18,802
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597859
+}}
+
+=====Matchday 2=====
+{{Football box
+|date       = {{Start date|2025|9|29|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Nasaf|Nasaf]] {{fbaicon|UZB}}
+|score      = 2–3
+|team2      = {{fbaicon|KSA}} [[Al-Hilal Saudi FC|Al-Hilal]] 
+|goals1     =
+*[[Sardorbek Bakhromov|Bakhromov]] {{goal|27}}
+*[[Javokhir Sidikov|Sidikov]] {{goal|60}}
+|goals2     =  
+*[[Sergej Milinković-Savić|Milinković-Savić]] {{goal|21}}
+*[[Theo Hernández|Hernández]] {{goal|45+2}}
+*[[Marcos Leonardo|Leonardo]] {{goal|79}}
+|stadium    = [[Markaziy Stadium (Qarshi)|Markaziy Stadium]], [[Qarshi]]
+|referee    = Ahmad Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 17,120
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597860
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|29|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
+|score      = 2–0
+|team2      = {{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|goals1     =
+*[[Joselu]] {{goal|48}}
+*[[Ferjani Sassi|Sassi]] {{goal|54}}
+|goals2     =  
+|stadium    = [[Khalifa International Stadium]], [[Al Rayyan]]
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 2,008
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597861
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|29|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Tractor S.C.|Tractor]] {{fbaicon|IRN}}
+|score      = 0–0
+|team2      = {{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Yadegar-e Emam Stadium (Tabriz)|Sahand Stadium]], [[Tabriz]]
+|referee    = Mohammed Al-Hoaish ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 49,403
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597862
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|29|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Duhail SC|Al-Duhail]] {{fbaicon|QAT}}
+|score      = 2–2
+|team2      = {{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|goals1     =
+*[[Edmilson Junior|Ed. Junior]] {{Goal|25}}
+*[[Krzysztof Piątek|Piątek]] {{Goal|48}}
+|goals2     =
+*[[Matheus Gonçalves|Gonçalves]] {{Goal|42}}
+*[[Riyad Mahrez|Mahrez]] {{Goal|45+1}}
+|stadium    = [[Abdullah bin Khalifa Stadium|Abdullah Bin Khalifa Stadium]], [[Doha]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 5,731
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597863
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|30|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Sadd SC|Al Sadd]] {{fbaicon|QAT}}
+|score      = 1–1
+|team2      = {{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|goals1     =
+*[[Akram Afif|Afif]] {{goal|18}}
+|goals2     =  
+*[[Caio Lucas|Lucas]] {{goal|73}}
+|stadium    = [[Jassim bin Hamad Stadium]], [[Doha]]
+|referee    = Zaid Thamer Mohammed ([[Iraq Football Association|Iraq]])
+|attendance = 6,891
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597864
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|30|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ittihad Club (Jeddah)|Al-Ittihad]] {{fbaicon|KSA}}
+|score      = 0–1
+|team2      = {{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|goals1     =
+|goals2     =  
+*[[Saeid Ezatolahi|Ezatolahi]] {{goal|40}}
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 24,179
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597865
+}}
+
+=====Matchday 3=====
+{{Football box
+|date       = {{Start date|2025|10|20|df=y}}
+|time       = {{UTZ|17:45|4}}
+|team1      = [[Al Wahda FC|Al Wahda]] {{fbaicon|UAE}}
+|score      = 3–1
+|team2      = {{fbaicon|QAT}} [[Al-Duhail SC|Al-Duhail]]
+|goals1     =
+*[[Omar Khribin|Khribin]] {{goal|35|pen.}}
+*[[Brahima Diarra|B. Diarra]] {{goal|45+2}}
+*[[Alaeddine Zouhir|Zouhir]] {{goal|67}}
+|goals2     =  
+*[[Krzysztof Piątek|Piątek]] {{goal|20}}
+|stadium    = [[Al Nahyan Stadium]], [[Abu Dhabi]]
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 7,362
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597866
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|10|20|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Sharjah FC|Sharjah]] {{fbaicon|UAE}}
+|score      = 0–5
+|team2      = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|goals1     =
+|goals2     =  
+*[[Regi Lushkja|Lushkja]] {{goal|8||11}}
+*[[Mehdi Hashemnejad|Hashemnejad]] {{goal|40}}
+*[[Danial Esmaeilifar|Esmaeilifar]] {{goal|45+3}}
+*[[Masoud Zayer Kazemayn|Kazemayn]] {{goal|84}}
+|stadium    = [[Sharjah Stadium (football)|Sharjah Stadium]], [[Sharjah]]
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|attendance = 966
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597867
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|10|20|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Shorta SC|Al-Shorta]] {{fbaicon|IRQ}}
+|score      = 1–4
+|team2      = {{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+|goals1     =
+*[[Bassam Shakir|Shakir]] {{goal|5}}
+|goals2     =  
+*[[Moussa Diaby|Diaby]] {{goal|17}}
+*[[Fabinho (footballer, born 1993)|Fabinho]] {{goal|29}}
+*[[Houssem Aouar|Aouar]] {{goal|60||76}}
+|stadium    = [[Al-Madina Stadium|Al-Madina International Stadium]], [[Baghdad]]
+|referee    = [[Omar Al Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 30,647
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597868
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|10|20|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ahli Saudi FC|Al-Ahli]] {{fbaicon|KSA}}
+|score      = 4–0
+|team2      = {{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|goals1     =
+*[[Enzo Millot|Millot]] {{goal|32}}
+*[[Franck Kessié|Kessié]] {{goal|38||41}}
+*[[Saleh Abu Al-Shamat|Abu Al-Shamat]] {{goal|76}}
+|goals2     =  
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = [[Ma Ning (referee)|Ma Ning]] ([[Chinese Football Association|China]])
+|attendance = 8,484
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597869
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|10|21|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}}
+|score      = 4–1
+|team2      = {{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|goals1     =
+*[[Federico Cartabia|Cartabia]] {{goal|8}}
+*[[Renan (footballer, born 2002)|Renan]] {{goal|27}}
+**[[Mateusão]] {{goal|41}}
+*[[Breno Cascardo Lemos|Breno]] {{goal|90+5}}
+|goals2     =  
+*[[Zafarmurod Abdurakhmatov|Abdurakhmatov]] {{goal|10}}
+|stadium    = [[Rashid Stadium]], [[Dubai]]
+|referee    = [[Shen Yinhao]] ([[China Football Association|China]])
+|attendance = 987
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597870
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|10|21|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Hilal Saudi FC|Al-Hilal]]  {{fbaicon|KSA}}
+|score      = 3–1
+|team2      = {{fbaicon|QAT}} [[Al Sadd SC|Al Sadd]]
+|goals1     = 
+*[[Yusuf Akçiçek|Akçiçek]] {{goal|25}}
+*[[Kalidou Koulibaly|Koulibaly]] {{goal|40}}
+*[[Sergej Milinkovic-Savic|Milinkovic-Savic]] {{goal|84}}
+|goals2     =  
+*[[Roberto Firmino|Firmino]] {{goal|67}}
+|stadium    = [[Kingdom Arena]], [[Riyadh]]
+|referee    = [[Ilgiz Tantashev]] ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 25,083
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597871
+}}
+
+=====Matchday 4=====
+{{Football box
+|date       = {{Start date|2025|11|3|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Nasaf|Nasaf]] {{fbaicon|UZB}}
+|score      = 1–2
+|team2      = {{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+|goals1     =
+*[[Sardorbek Bakhromov|Bakhromov]] {{goal|42}}
+|goals2     =  
+*[[Favour Ogbu|Ogbu]] {{goal|52}}
+*[[Caio Canedo|Canedo]] {{goal|89}}
+|stadium    = [[Markaziy Stadium (Qarshi)|Markaziy Stadium]], [[Qarshi]]
+|referee    = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 3,255
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597872
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|3|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Tractor S.C.|Tractor]] {{fbaicon|IRN}}
+|score      = 1–0
+|team2      = {{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|goals1     =
+*[[Mehdi Torabi|Torabi]] {{goal|26}}
+|goals2     =  
+|stadium    = [[Yadegar-e Emam Stadium (Tabriz)|Sahand Stadium]], [[Tabriz]]
+|referee    = Abdulhadi Al-Ruaile ([[Qatar Football Association|Qatar]])
+|attendance = 32,650
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597873
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|3|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Duhail SC|Al-Duhail]] {{fbaicon|QAT}}
+|score      = 4–1
+|team2      = {{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|goals1     =
+*[[Edmilson Junior|Ed. Junior]] {{goal|2}}
+*[[Benjamin Bourigeaud|Bourigeaud]] {{goal|39}}
+*[[Adil Boulbina|Boulbina]] {{goal|57}}
+*[[Luis Alberto (footballer, born 1992)|Alberto]] {{goal|90+2}}
+|goals2     =  
+*[[Breno (footballer, born 2003)|Breno]] {{goal|42}}
+|stadium    = [[Abdullah bin Khalifa Stadium|Abdullah Bin Khalifa Stadium]], [[Doha]]
+|referee    = [[Ko Hyung-jin]] ([[Korea Football Association|South Korea]])
+|attendance = 1,900
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597874
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|3|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
+|score      = 1–2
+|team2      = {{fbaicon|KSA}} [[Al-Hilal Saudi FC|Al-Hilal]] 
+|goals1     =
+*[[Ayoub Al-Alwi|Al-Alwi]] {{goal|90+8}}
+|goals2     = 
+*[[Salem Al-Dawsari|S. Al-Dawsari]] {{goal|9}}
+*[[Kaio César]] {{goal|66}}
+|stadium    = [[Thani bin Jassim Stadium]], [[Al Rayyan]]
+|referee    = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|attendance = 7,429
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597875
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|4|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Sadd SC|Al Sadd]] {{fbaicon|QAT}}
+|score      = 1–2
+|team2      = {{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|goals1     =
+*[[Claudinho (footballer, born 1997)|Claudinho]] {{goal|63}}
+|goals2     =  
+*[[Riyad Mahrez|Mahrez]] {{goal|34}}
+*[[Matheus Gonçalves|Gonçalves]] {{goal|68}}
+|stadium    = [[Jassim bin Hamad Stadium|Jassim Bin Hamad Stadium]], [[Doha]]
+|referee    = [[Shaun Evans (referee)|Shaun Evans]] ([[Football Australia|Australia]])
+|attendance = 13,038
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597876
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|4|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ittihad Club (Jeddah)|Al-Ittihad]] {{fbaicon|KSA}}
+|score      = 3–0
+|team2      = {{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|goals1     =
+*[[Steven Bergwijn|Bergwijn]] {{goal|8}}
+*[[Karim Benzema|Benzema]] {{goal|66}}
+*[[Roger Fernandes|R. Fernandes]] {{goal|90+4}}
+|goals2     =  
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = [[Ahmed Al-Kaf]] ([[Oman Football Association|Oman]])
+|attendance = 20,541
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597877
+}}
+
+=====Matchday 5=====
+{{Football box
+|date       = {{Start date|2025|11|24|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Nasaf|Nasaf]] {{fbaicon|UZB}}
+|score      = 0–1
+|team2      = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|goals1     =
+|goals2     =  
+*[[Regi Lushkja|Lushkja]] {{goal|17}}
+|stadium    = [[Markaziy Stadium (Qarshi)|Markaziy Stadium]], [[Qarshi]]
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 5,283
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597878
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|24|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}}
+|score      = 2–0
+|team2      = {{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|goals1     =
+*[[Kauan Santos|Kauan]] {{goal|9}}
+*[[Guilherme Bala|Bala]] {{goal|28}}
+|goals2     =  
+|stadium    = [[Rashid Stadium]], [[Dubai]]
+|referee    = [[Muhammad Taqi (referee)|Muhammad Taqi]] ([[Football Association of Singapore|Singapore]])
+|attendance = 1,015
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597879
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|24|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Duhail SC|Al-Duhail]] {{fbaicon|QAT}}
+|score      = 4–2
+|team2      = {{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+|goals1     =
+*[[Adil Boulbina|Boulbina]] {{goal|5||33||53}}
+*[[Krzysztof Piątek|Piątek]] {{goal|74}}
+|goals2     =  
+*[[Karim Benzema|Benzema]] {{goal|76||83}}
+|stadium    = [[Abdullah bin Khalifa Stadium|Abdullah Bin Khalifa Stadium]], [[Doha]]
+|referee    = [[Alireza Faghani]] ([[Football Australia|Australia]])
+|attendance = 6,384
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597880
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|24|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ahli Saudi FC|Al-Ahli]] {{fbaicon|KSA}}
+|score      = 0–1
+|team2      = {{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|goals1     =
+|goals2     = 
+*[[Ousmane Camara (footballer, born 2001)|O. Camara]] {{goal|81}} 
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = [[Ilgiz Tantashev]] ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 18,117
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597881
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|25|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wahda FC|Al Wahda]] {{fbaicon|UAE}}
+|score      = 3–1
+|team2      = {{fbaicon|QAT}} [[Al Sadd SC|Al Sadd]]
+|goals1     =
+*[[Dušan Tadić|Tadić]] {{goal|55||66}}
+*[[Caio Canedo|Canedo]] {{goal|87}}
+|goals2     =  
+*[[Claudinho (footballer, born 1997)|Claudinho]] {{goal|45+3|pen.}}
+|stadium    = [[Al Nahyan Stadium]], [[Abu Dhabi]]
+|referee    = Ryo Tanimoto ([[Japan Football Association|Japan]])
+|attendance = 7,319
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597882
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|25|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Hilal Saudi FC|Al-Hilal]] {{fbaicon|KSA}}
+|score      = 4–0
+|team2      = {{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|goals1     =
+*[[Marcos Leonardo|Leonardo]] {{goal|45||72}}
+*[[Sergej Milinković-Savić|Milinković-Savić]] {{goal|63}}
+*[[João Cancelo|Cancelo]] {{goal|90+3}}
+|goals2     =  
+|stadium    = [[Kingdom Arena]], [[Riyadh]]
+|referee    = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+|attendance = 23,637
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597883
+}}
+
+=====Matchday 6=====
+{{Football box
+|date       = {{Start date|2025|12|22|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Sharjah FC|Sharjah]] {{fbaicon|UAE}}
+|score      = 0–1
+|team2      = {{fbaicon|KSA}} [[Al-Hilal Saudi FC|Al-Hilal]] 
+|goals1     =
+|goals2     =  
+*[[Malcom (footballer)|Malcom]] {{goal|81}}
+|stadium    = [[Sharjah Stadium (football)|Sharjah Stadium]], [[Sharjah]]
+|referee    = Salman Falahi ([[Qatar Football Association|Qatar]])
+|attendance = 7,763
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597884
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|12|22|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Tractor S.C.|Tractor]] {{fbaicon|IRN}}
+|score      = 2–1
+|team2      = {{fbaicon|QAT}} [[Al-Duhail SC|Al-Duhail]]
+|goals1     =
+*[[Shojae Khalilzadeh|Khalilzadeh]] {{goal|51}}
+*[[Amirhossein Hosseinzadeh|Hosseinzadeh]] {{goal|90+2}}
+|goals2     =  
+*[[Benjamin Bourigeaud|Bourigeaud]] {{goal|35|pen.}}
+|stadium    = [[Yadegar-e Emam Stadium (Tabriz)|Sahand Stadium]], [[Tabriz]]
+|referee    = Ryo Tanimoto ([[Japan Football Association|Japan]])
+|attendance = 26,203
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597885
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|12|22|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Shorta SC|Al-Shorta]] {{fbaicon|IRQ}}
+|score      = 0–5
+|team2      = {{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|goals1     =
+|goals2     =  
+*[[Roger Ibañez|Ibañez]] {{goal|30}}
+*[[Ivan Toney|Toney]] {{goal|56}}
+*[[Galeno]] {{goal|72}}
+*[[Saleh Abu Al-Shamat|Abu Al-Shamat]] {{goal|81}}
+*[[Ziyad Al-Johani|Al-Johani]] {{goal|86}}
+|stadium    = [[Al-Zawraa Stadium|Al Zawraa Stadium]], [[Baghdad]]
+|referee    = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 4,864
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597886
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|12|22|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
+|score      = 1–0
+|team2      = {{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+|goals1     =
+*[[Seydou Sano|Sano]] {{goal|87}}
+|goals2     =  
+|stadium    = [[Thani bin Jassim Stadium]], [[Al Rayyan]]
+|referee    = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+|attendance = 2,967
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597887
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|12|23|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Sadd SC|Al Sadd]] {{fbaicon|QAT}}
+|score      = 4–2
+|team2      = {{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|goals1     =
+*[[Rafa Mújica|Mújica]] {{goal|75||90+11||90+13}}
+*[[Tarek Salman|Salman]] {{goal|90+5}}
+|goals2     =  
+*[[Federico Cartabia|Cartabia]] {{goal|47}}
+*[[Yahya Al-Ghassani|Al-Ghassani]] {{goal|70|pen.}}
+|stadium    = [[Jassim bin Hamad Stadium]], [[Doha]]
+|referee    = [[Alireza Faghani]] ([[Football Australia|Australia]])
+|attendance = 4,937
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597888
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|12|23|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ittihad Club (Jeddah)|Al-Ittihad]] {{fbaicon|KSA}}
+|score      = 1–0
+|team2      = {{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|goals1     =
+*[[Karim Benzema|Benzema]] {{goal|57}}
+|goals2     =  
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|attendance = 14,829
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597889
+}}
+
+=====Matchday 7=====
+{{Football box
+|date       = {{Start date|2026|2|9|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Nasaf|Nasaf]] {{fbaicon|UZB}}
+|score      = 1–1
+|team2      = {{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|goals1     =
+*[[Murodbek Rakhmatov|Rakhmatov]] {{goal|8}}
+|goals2     =
+*[[Shareef Abdul-Kadhim|Sh. Abdul-Kadhim]] {{goal|68}}
+|stadium    = [[Istiqlol Stadium]], [[Fergana]]
+|referee    = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 1,321
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597890
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|9|df=y}}
+|time       = {{UTZ|17:45|4}}
+|team1      = [[Al Wahda FC|Al Wahda]] {{fbaicon|UAE}}
+|score      = 0–0
+|team2      = {{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|goals1     =
+|goals2     =
+|stadium    = [[Al Nahyan Stadium]], [[Abu Dhabi]]
+|referee    = [[Alireza Faghani]] ([[Football Australia|Australia]])
+|attendance = 2,233
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597891
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|9|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}}
+|score      = 0–0
+|team2      = {{fbaicon|KSA}} [[Al-Hilal Saudi FC|Al-Hilal]] 
+|goals1     =
+|goals2     =
+|stadium    = [[Rashid Stadium]], [[Dubai]]
+|referee    = [[Ilgiz Tantashev]] ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 2,855
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597892
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|9|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Duhail SC|Al-Duhail]] {{fbaicon|QAT}}
+|score      = 1–1
+|team2      = {{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|goals1     =
+*[[Adil Boulbina|Boulbina]] {{goal|81|pen.}}
+|goals2     =
+*[[Igor Coronado|Coronado]] {{goal|41|pen.}}
+|stadium    = [[Abdullah Bin Khalifa Stadium]], [[Doha]]
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|attendance = 2,843
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597893
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|10|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Tractor S.C.|Tractor]] {{fbaicon|IRN}}
+|score      = 0–2
+|team2      = {{fbaicon|QAT}} [[Al Sadd SC|Al Sadd]]
+|goals1     =
+|goals2     =
+*[[Rafa Mújica|Mújica]] {{goal|61}}
+*[[Roberto Firmino|Firmino]] {{goal|89}}
+|stadium    = [[Jassim bin Hamad Stadium]], [[Doha]] (Qatar){{refn|group=note|name="Tractor-iran-massacres"|[[Tractor S.C.|Tractor]] were required to play their home matches at neutral venues instead of their regular home stadium, [[Sahand Stadium]], [[Tabriz]], due to security concerns relating to the [[2026 Iran massacres]].<ref name="sport-thousands-killed">{{Cite web |url=https://www.iranintl.com/en/202601227152 |title=Iran’s bid for normalcy via sport: Matches return but players refuse the script |date=25 January 2026 |website=[[Iran International]]}}</ref>}}
+|referee    = Mohammed Al-Hoaish ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 10,834
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597894
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|10|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ittihad Club (Jeddah)|Al-Ittihad]] {{fbaicon|KSA}}
+|score      = 7–0
+|team2      = {{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|goals1     =
+*[[Youssef En-Nesyri|En-Nesyri]] {{goal|3}}
+*[[Houssem Aouar|Aouar]] {{goal|20||58||79}}
+*[[Roger Fernandes|R. Fernandes]] {{goal|49||62}}
+*[[Danilo Pereira|D. Pereira]] {{goal|51}}
+|goals2     =
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 43,610
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597895
+}}
+
+=====Matchday 8=====
+{{Football box
+|date       = {{Start date|2026|2|16|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Sharjah FC|Sharjah]] {{fbaicon|UAE}}
+|score      = 1–2
+|team2      = {{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|goals1     =
+*[[Caio Lucas|Lucas]] {{goal|80|pen.}}
+|goals2     =  
+*[[Khaled Ibrahim|Ibrahim]] {{goal|30|o.g.}}
+*[[Diyorbek Abdunazarov|Abdunazarov]] {{goal|87}}
+|stadium    = [[Sharjah Stadium (football)|Sharjah Stadium]], [[Sharjah]]
+|referee    = [[Ahmed Al-Kaf]] ([[Oman Football Association|Oman]])
+|attendance = 852
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597896
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|16|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Ahli Saudi FC|Al-Ahli]] {{fbaicon|KSA}}
+|score      = 4–3
+|team2      = {{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|goals1     =
+*[[Firas Al-Buraikan|Al-Buraikan]] {{goal|12}}
+*[[Bogdan Planić|Planić]] {{goal|35|o.g.}}
+*[[Enzo Millot|Millot]] {{goal|45+3}}
+*[[Saleh Abu Al-Shamat|Abu Al-Shamat]] {{goal|52}}
+|goals2     =
+*[[Breno (footballer, born 2003)|Breno]] {{goal|66||78}}
+*[[Mohammed Juma|Juma]] {{goal|90+5}}
+|stadium    = [[Prince Abdullah Al-Faisal Sports City Stadium]], [[Jeddah]]
+|referee    = Ahmad Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 6,166
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597897
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|16|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Hilal Saudi FC|Al-Hilal]]  {{fbaicon|KSA}}
+|score      = 2–1
+|team2      = {{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+|goals1     =
+*[[Darwin Núñez|Núñez]] {{goal|19||77}}
+|goals2     =  
+*[[Brahima Diarra|B. Diarra]] {{goal|32}}
+|stadium    = [[Kingdom Arena]], [[Riyadh]]
+|referee    = [[Ma Ning (referee)|Ma Ning]] ([[Chinese Football Association|China]])
+|attendance = 10,070
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597898
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|16|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Shorta SC|Al-Shorta]] {{fbaicon|IRQ}}
+|score      = 3–2
+|team2      = {{fbaicon|QAT}} [[Al-Duhail SC|Al-Duhail]]
+|goals1     =
+*[[Bassam Shakir|Shakir]] {{goal|19}}
+*[[Bouly Sambou|Sambou]] {{goal|57||58}}
+|goals2     =  
+*[[Krzysztof Piątek|Piątek]] {{goal|10}}
+*[[Benjamin Bourigeaud|Bourigeaud]] {{goal|45+2}}
+|stadium    = [[Al-Zawraa Stadium|Al Zawraa Stadium]], [[Baghdad]]
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 3,452
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597899
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|17|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Sadd SC|Al Sadd]] {{fbaicon|QAT}}
+|score      = 1–4
+|team2      = {{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+|goals1     =
+*[[Rafa Mújica|Mújica]] {{goal|38}}
+|goals2     =  
+*[[Houssem Aouar|Aouar]] {{goal|10}}
+*[[Youssef En-Nesyri|En-Nesyri]] {{goal|18}}
+*[[Pedro Miguel (footballer)|Miguel]] {{goal|33|o.g.}}
+*[[Stephane Keller|Keller]] {{goal|63}}
+|stadium    = [[Jassim bin Hamad Stadium]], [[Doha]]
+|referee    = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|attendance = 12,763
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597900
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|17|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
+|score      = 0–2
+|team2      = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|goals1     =
+|goals2     = 
+*[[Mehdi Hashemnejad|Hashemnejad]] {{goal|61}}
+*[[Amirhossein Hosseinzadeh|Hosseinzadeh]] {{goal|81}}
+|stadium    = [[Thani bin Jassim Stadium]], [[Al Rayyan]]
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|attendance = 1,003
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597901
+}}
+
+===East Region===
+{{2025–26 AFC Champions League Elite league stage tables|East Region|show_matches=no|teamwidth=240}}
+
+====Results summary====
+<onlyinclude>{{#invoke:transcludable section|main|section=Results summary East|text={{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_1_2|Matchday 1]]
+|[[Melbourne City FC|Melbourne City]]|AUS|0–2|[[Sanfrecce Hiroshima]]|JPN
+|[[Gangwon FC]]|KOR|2–1|[[Shanghai Shenhua F.C.|Shanghai Shenhua]]|CHN
+|[[FC Machida Zelvia|Machida Zelvia]]|JPN|1–1|[[FC Seoul]]|KOR
+|[[Buriram United F.C.|Buriram United]]|THA|2–1|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS
+|[[Ulsan HD FC|Ulsan HD]]|KOR|2–1|[[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]|CHN
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|0–3|[[Vissel Kobe]]|JPN
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_2_2|Matchday 2]]
+|[[Sanfrecce Hiroshima]]|JPN|1–1|[[Shanghai Port F.C.|Shanghai Port]]|CHN
+|[[FC Seoul]]|KOR|3–0|[[Buriram United F.C.|Buriram United]]|THA
+|[[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]|CHN|1–0|[[Gangwon FC]]|KOR
+|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS|0–0|[[FC Machida Zelvia|Machida Zelvia]]|JPN
+|[[Vissel Kobe]]|JPN|1–0|[[Melbourne City FC|Melbourne City]]|AUS
+|[[Shanghai Shenhua F.C.|Shanghai Shenhua]]|CHN|1–1|[[Ulsan HD FC|Ulsan HD]]|KOR
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_3_2|Matchday 3]]
+|[[Melbourne City FC|Melbourne City]]|AUS|2–1|[[Buriram United F.C.|Buriram United]]|THA
+|[[Ulsan HD FC|Ulsan HD]]|KOR|1–0|[[Sanfrecce Hiroshima]]|JPN
+|[[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]|CHN|0–2|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|0–2|[[FC Machida Zelvia|Machida Zelvia]]|JPN
+|[[Gangwon FC]]|KOR|4–3|[[Vissel Kobe]]|JPN
+|[[Shanghai Shenhua F.C.|Shanghai Shenhua]]|CHN|2–0|[[FC Seoul]]|KOR
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_4_2|Matchday 4]]
+|[[Sanfrecce Hiroshima]]|JPN|1–0|[[Gangwon FC]]|KOR
+|[[FC Machida Zelvia|Machida Zelvia]]|JPN|1–2|[[Melbourne City FC|Melbourne City]]|AUS
+|[[FC Seoul]]|KOR|0–0|[[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]|CHN
+|[[Buriram United F.C.|Buriram United]]|THA|2–0|[[Shanghai Port F.C.|Shanghai Port]]|CHN
+|[[Vissel Kobe]]|JPN|1–0|[[Ulsan HD FC|Ulsan HD]]|KOR
+|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS|3–1|[[Shanghai Shenhua F.C.|Shanghai Shenhua]]|CHN
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_5_2|Matchday 5]]
+|[[Melbourne City FC|Melbourne City]]|AUS|2–0|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS
+|[[Gangwon FC]]|KOR|1–3|[[FC Machida Zelvia|Machida Zelvia]]|JPN
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|1–3|[[FC Seoul]]|KOR
+|[[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]|CHN|1–1|[[Sanfrecce Hiroshima]]|JPN
+|[[Ulsan HD FC|Ulsan HD]]|KOR|0–0|[[Buriram United F.C.|Buriram United]]|THA
+|[[Shanghai Shenhua F.C.|Shanghai Shenhua]]|CHN|0–2|[[Vissel Kobe]]|JPN
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_6_2|Matchday 6]]
+|[[Vissel Kobe]]|JPN|2–2|[[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]|CHN
+|[[FC Machida Zelvia|Machida Zelvia]]|JPN|3–1|[[Ulsan HD FC|Ulsan HD]]|KOR
+|[[Buriram United F.C.|Buriram United]]|THA|2–2|[[Gangwon FC]]|KOR
+|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS|0–0|[[Shanghai Port F.C.|Shanghai Port]]|CHN
+|[[Sanfrecce Hiroshima]]|JPN|1–0|[[Shanghai Shenhua F.C.|Shanghai Shenhua]]|CHN
+|[[FC Seoul]]|KOR|1–1|[[Melbourne City FC|Melbourne City]]|AUS
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_7_2|Matchday 7]]
+|[[Vissel Kobe]]|JPN|2–0|[[FC Seoul]]|KOR
+|[[Sanfrecce Hiroshima]]|JPN|2–1|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS
+|[[Shanghai Shenhua F.C.|Shanghai Shenhua]]|CHN|0–2|[[FC Machida Zelvia|Machida Zelvia]]|JPN
+|[[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]|CHN|0–1|[[Buriram United F.C.|Buriram United]]|THA
+|[[Ulsan HD FC|Ulsan HD]]|KOR|1–2|[[Melbourne City FC|Melbourne City]]|AUS
+|[[Gangwon FC]]|KOR|0–0|[[Shanghai Port F.C.|Shanghai Port]]|CHN
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_8_2|Matchday 8]]
+|[[FC Machida Zelvia|Machida Zelvia]]|JPN|3–2|[[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]|CHN
+|[[FC Seoul]]|KOR|2–2|[[Sanfrecce Hiroshima]]|JPN
+|[[Buriram United F.C.|Buriram United]]|THA|2–0|[[Shanghai Shenhua F.C.|Shanghai Shenhua]]|CHN
+|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS|1–0|[[Vissel Kobe]]|JPN
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|0–0|[[Ulsan HD FC|Ulsan HD]]|KOR
+|[[Melbourne City FC|Melbourne City]]|AUS|0–0|[[Gangwon FC]]|KOR
+}}
+{{columns-end}}
+}}</onlyinclude>
+
+====Matches====
+=====Matchday 1=====
+{{Football box
+|date       = {{Start date|2025|9|16|df=y}}
+|time       = {{UTZ|17:45|10}}
+|team1      = [[Melbourne City FC|Melbourne City]] {{fbaicon|AUS}}
+|score      = 0–2
+|team2      = {{fbaicon|JPN}} [[Sanfrecce Hiroshima]]
+|goals1     =
+|goals2     =
+*[[Marcos Júnior|M. Júnior]] {{goal|52|pen.}}
+*[[Yotaro Nakajima|Nakajima]] {{goal|81}}
+|stadium    = [[Melbourne Rectangular Stadium]], [[Melbourne]]
+|referee    = Payam Heydari ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 1,423
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597806
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|16|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gangwon FC]] {{fbaicon|KOR}}
+|score      = 2–1
+|team2      = {{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|goals1     =
+*[[Hong Chul]] {{goal|54}}
+*[[Goo Bon-cheul]] {{goal|63}}
+|goals2     =  
+*[[João Carlos Teixeira|Teixeira]] {{goal|45+1}}
+|stadium    = [[Chuncheon Songam Sports Town|Chuncheon Songam Sports Town Stadium]], [[Chuncheon]]
+|referee    = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|attendance = 4,091
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597807
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|16|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Machida Zelvia|Machida Zelvia]] {{fbaicon|JPN}}
+|score      = 1–1
+|team2      = {{fbaicon|KOR}} [[FC Seoul]]
+|goals1     = [[Henry Heroki Mochizuki|Mochizuki]] {{goal|80}}
+|goals2     = [[Marko Dugandžić|Dugandžić]] {{goal|59}}
+|stadium    = [[Machida GION Stadium|Machida City Nozuta Park Stadium]], [[Machida, Tokyo|Machida]]
+|referee    = Asker Nadjafaliev ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 4,798
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597808
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|16|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Buriram United F.C.|Buriram United]] {{fbaicon|THA}}
+|score      = 2–1
+|team2      = {{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|goals1     =
+*[[Suphanat Mueanta|Suphanat]] {{goal|50}}
+*[[Robert Žulj|R. Žulj]] {{goal|54}}
+|goals2     =  
+*[[Antonio Glauder|Glauder]] {{goal|28}}
+|stadium    = [[Chang Arena|Buriram Stadium]], [[Buriram]]
+|referee    = [[Alireza Faghani]] ([[Football Australia|Australia]])
+|attendance = 21,937
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597809
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|17|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Ulsan HD FC|Ulsan HD]] {{fbaicon|KOR}}
+|score      = 2–1
+|team2      = {{fbaicon|CHN}} [[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]
+|goals1     =
+*[[Um Won-sang]] {{goal|76}}
+*[[Heo Yool (footballer)|Heo Yool]] {{goal|90+5}} 
+|goals2     =  
+*[[Pedro Delgado (footballer, born 1997)|Delgado]] {{goal|44}}
+|stadium    = [[Ulsan Munsu Football Stadium]], [[Ulsan]]
+|referee    = [[Ilgiz Tantashev]] ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 3,111
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597810
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|17|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score      = 0–3
+|team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
+|goals1     =
+|goals2     =  
+*[[Erik (footballer, born 1994)|Erik]] {{goal|20}}
+*[[Taisei Miyashiro|Miyashiro]] {{goal|41}}
+*[[Yuya Osako|Osako]] {{goal|45}}
+|stadium    = [[Pudong Football Stadium]], [[Shanghai]]
+|referee    = Choi Hyun-jai ([[Korea Football Association|South Korea]])
+|attendance = 12,966
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597811
+}}
+
+=====Matchday 2=====
+{{Football box
+|date       = {{Start date|2025|9|30|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Sanfrecce Hiroshima]] {{fbaicon|JPN}}
+|score      = 1–1
+|team2      = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|goals1     = 
+*[[Hayato Araki|Araki]] {{goal|19}}
+|goals2     = 
+*[[Gabrielzinho]] {{goal|83}}
+|stadium    = [[Edion Peace Wing Hiroshima|Hiroshima Soccer Stadium]], [[Hiroshima]]
+|referee    = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+|attendance = 7,819
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597812
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|30|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Seoul]] {{fbaicon|KOR}}
+|score      = 3–0
+|team2      = {{fbaicon|THA}} [[Buriram United F.C.|Buriram United]]
+|goals1     =
+*[[Choi Jun]] {{goal|38}}
+*[[Jeong Seung-won (footballer)|Jeong Seung-won]] {{goal|45+3}}
+*[[Lucas Rodrigues (footballer, born 1999)|Lucas]] {{goal|68}}
+|goals2     =
+|stadium    = [[Seoul World Cup Stadium]], [[Seoul]]
+|referee    = [[Abdulrahman Al-Jassim]] ([[Qatar Football Association|Qatar]])
+|attendance = 6,443
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597813
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|30|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Chengdu Rongcheng F.C.|Chengdu Rongcheng]] {{fbaicon|CHN}}
+|score      = 1–0
+|team2      = {{fbaicon|KOR}} [[Gangwon FC]]
+|goals1     =
+*[[Tim Chow|Chow]] {{goal|35}}
+|goals2     =  
+|stadium    = [[Phoenix Hill Football Stadium|Phoenix Hill Sports Park Football Stadium]], [[Chengdu]]
+|referee    = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 41,463
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597814
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|9|30|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] {{fbaicon|MAS}}
+|score      = 0–0
+|team2      = {{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Sultan Ibrahim Stadium]], [[Iskandar Puteri]]
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|attendance = 28,915
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597815
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|10|1|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Vissel Kobe]] {{fbaicon|JPN}}
+|score      = 1–0
+|team2      = {{fbaicon|AUS}} [[Melbourne City FC|Melbourne City]]
+|goals1     =
+*[[Koya Yuruki|Yuruki]] {{goal|90+4}}
+|goals2     =  
+|stadium    = [[Noevir Stadium Kobe|Kobe City Misaki Park Stadium]], [[Kobe]]
+|referee    = Rustam Lutfullin ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 5,119
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597816
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|10|1|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Shanghai Shenhua F.C.|Shanghai Shenhua]] {{fbaicon|CHN}}
+|score      = 1–1
+|team2      = {{fbaicon|KOR}} [[Ulsan HD FC|Ulsan HD]]
+|goals1     =
+*[[Luís Asué|Asué]] {{goal|48}}
+|goals2     =  
+*[[Gustav Ludwigson|Ludwigson]] {{goal|62}}
+|stadium    = [[Shanghai Stadium]], [[Shanghai]]
+|referee    = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|attendance = 30,645
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597817
+}}
+
+=====Matchday 3=====
+{{Football box
+|date       = {{Start date|2025|10|21|df=y}}
+|time       = {{UTZ|18:45|11}}
+|team1      = [[Melbourne City FC|Melbourne City]] {{fbaicon|AUS}}
+|score      = 2–1
+|team2      = {{fbaicon|THA}} [[Buriram United F.C.|Buriram United]]
+|goals1     =
+*[[Elbasan Rashani|Rashani]] {{goal|84}}
+*[[Max Caputo|Caputo]] {{goal|90+7}}
+|goals2     = 
+*[[Goran Čaušić|Čaušić]] {{goal|72}}
+|stadium    = [[Melbourne Rectangular Stadium]], [[Melbourne]]
+|referee    = [[Yoshimi Yamashita]] ([[Japan Football Association|Japan]])
+|attendance = 2,018
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/latest/2597818
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|10|21|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Ulsan HD FC|Ulsan HD]] {{fbaicon|KOR}}
+|score      = 1–0
+|team2      = {{fbaicon|JPN}} [[Sanfrecce Hiroshima]]
+|goals1     =
+*[[Kim Min-hyeok (footballer, born August 1992)|Kim Min-hyeok]] {{goal|12}}
+|goals2     =  
+|stadium    = [[Ulsan Munsu Football Stadium]], [[Ulsan]]
+|referee    = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 2,966
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/latest/2597819
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|10|21|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Chengdu Rongcheng F.C.|Chengdu Rongcheng]] {{fbaicon|CHN}}
+|score      = 0–2
+|team2      = {{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|goals1     =
+|goals2     =  
+*[[Óscar Arribas|Arribas]] {{goal|5}}
+*[[Nacho Méndez|Méndez]] {{goal|62}}
+|stadium    = [[Phoenix Hill Football Stadium|Phoenix Hill Sports Park Football Stadium]], [[Chengdu]]
+|referee    = [[Abdulrahman Al-Jassim]] ([[Qatar Football Association|Qatar]])
+|attendance = 39,093
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597820
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|10|21|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score      = 0–2
+|team2      = {{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]]
+|goals1     =
+|goals2     =
+*[[Fu Huan]] {{goal|12|o.g.}}
+*[[Yūki Sōma|Sōma]] {{goal|25}}  
+|stadium    = [[Pudong Football Stadium]], [[Shanghai]]
+|referee    = Ahmed Eisa Darwish ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 10,197
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597821
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|10|22|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gangwon FC]] {{fbaicon|KOR}}
+|score      = 4–3
+|team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
+|goals1     =
+*[[Lee Sang-heon (footballer, born 1998)|Lee Sang-heon]] {{goal|7}}
+*[[Mo Jae-hyeon]] {{goal|21}}
+*[[Song Jun-seok]] {{goal|43}}
+*[[Kim Gun-hee (footballer)|Kim Gun-hee]] {{goal|90+5}}
+|goals2     =  
+*[[Taisei Miyashiro|Miyashiro]] {{goal|48||89}}
+*[[Jean Patric|Patric]] {{goal|50}}
+|stadium    = [[Chuncheon Songam Sports Town|Chuncheon Songam Sports Town Stadium]], [[Chuncheon]]
+|referee    = [[Mooud Bonyadifard]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 4,158
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597822
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|10|22|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Shanghai Shenhua F.C.|Shanghai Shenhua]] {{fbaicon|CHN}}
+|score      = 2–0
+|team2      = {{fbaicon|KOR}} [[FC Seoul]]
+|goals1     =
+*[[Luís Asué|Asué]] {{goal|57}}
+*[[André Luis (footballer, born 1994)|A. Luis]] {{goal|89}}
+|goals2     =  
+|stadium    = [[Shanghai Stadium]], [[Shanghai]]
+|referee    = Abdullah Jamali ([[Kuwait Football Association|Kuwait]])
+|attendance = 20,427
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597823
+}}
+
+=====Matchday 4=====
+{{Football box
+|date       = {{Start date|2025|11|4|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Sanfrecce Hiroshima]] {{fbaicon|JPN}}
+|score      = 1–0
+|team2      = {{fbaicon|KOR}} [[Gangwon FC]]
+|goals1     =
+*[[Mutsuki Kato|Kato]] {{goal|63}}
+|goals2     =  
+|stadium    = [[Edion Peace Wing Hiroshima|Hiroshima Soccer Stadium]], [[Hiroshima]]
+|referee    = [[Casey Reibelt]] ([[Soccer Australia|Australia]])
+|attendance = 8,924
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597824
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|4|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Machida Zelvia|Machida Zelvia]] {{fbaicon|JPN}}
+|score      = 1–2
+|team2      = {{fbaicon|AUS}} [[Melbourne City FC|Melbourne City]]
+|goals1     =
+*[[Henry Heroki Mochizuki|Mochizuki]] {{goal|24}}
+|goals2     =  
+*[[Gen Shoji|Shoji]] {{goal|1|o.g.}}
+*[[Andrew Nabbout|Nabbout]] {{goal|90+4}}
+|stadium    = [[Machida GION Stadium|Machida City Nozuta Park Stadium]], [[Machida, Tokyo|Machida]]
+|referee    = Abdulla Al-Marri ([[Qatar Football Association|Qatar]])
+|attendance = 4,401
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597825
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|4|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Seoul]] {{fbaicon|KOR}}
+|score      = 0–0
+|team2      = {{fbaicon|CHN}} [[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Seoul World Cup Stadium]], [[Seoul]]
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 6,279
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597826
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|4|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Buriram United F.C.|Buriram United]] {{fbaicon|THA}}
+|score      = 2–0
+|team2      = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|goals1     =
+*[[Supachai Chaided|Supachai]] {{goal|15}}
+*[[Curtis Good|Good]] {{goal|65}}
+|goals2     =  
+|stadium    = [[Chang Arena|Buriram Stadium]], [[Buriram]]
+|referee    = Asker Nadjafaliev ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 14,161
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597827
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|5|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Vissel Kobe]] {{fbaicon|JPN}}
+|score      = 1–0
+|team2      = {{fbaicon|KOR}} [[Ulsan HD FC|Ulsan HD]]
+|goals1     =
+*[[Jean Patric|Patric]] {{goal|58}}
+|goals2     =  
+|stadium    = [[Noevir Stadium Kobe|Kobe City Misaki Park Stadium]], [[Kobe]]
+|referee    = [[Muhammad Taqi (referee)|Muhammad Taqi]] ([[Football Association of Singapore|Singapore]])
+|attendance = 7,117
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597828
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|5|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] {{fbaicon|MAS}}
+|score      = 3–1
+|team2      = {{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|goals1     =
+*[[Jonathan Silva (footballer)|J. Silva]] {{goal|48||88}}
+*[[Óscar Arribas|Arribas]] {{goal|63}}
+|goals2     =  
+*[[Saulo Mineiro|Mineiro]] {{goal|71|pen.}}
+|stadium    = [[Sultan Ibrahim Stadium]], [[Iskandar Puteri]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 20,218
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597829
+}}
+
+=====Matchday 5=====
+{{Football box
+|date       = {{Start date|2025|11|25|df=y}}
+|time       = {{UTZ|18:45|11}}
+|team1      = [[Melbourne City FC|Melbourne City]] {{fbaicon|AUS}}
+|score      = 2–0
+|team2      = {{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|goals1     =
+*[[Max Caputo|Caputo]] {{goal|3}}
+*[[Medin Memeti|Memeti]] {{goal|90+2}}
+|goals2     =  
+|stadium    = [[Melbourne Rectangular Stadium]], [[Melbourne]]
+|referee    = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 2,165
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597830
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|25|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gangwon FC]] {{fbaicon|KOR}}
+|score      = 1–3
+|team2      = {{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]]
+|goals1     =
+*[[Park Ho-young]] {{goal|55}}
+|goals2     =  
+*[[Keiya Sento|Sento]] {{goal|24}}
+*[[Hokuto Shimoda|Shimoda]] {{goal|28}}
+*[[Oh Se-hun (footballer)|Oh Se-hun]] {{goal|39}}
+|stadium    = [[Chuncheon Songam Sports Town|Chuncheon Songam Sports Town Stadium]], [[Chuncheon]]
+|referee    = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 3,502
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597831
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|25|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score      = 1–3
+|team2      = {{fbaicon|KOR}} [[FC Seoul]]
+|goals1     =
+*[[Mateus Vital|Vital]] {{goal|57}}
+|goals2     =
+*[[Jesse Lingard|Lingard]] {{goal|48||77}}
+*[[Lucas Rodrigues (footballer, born 1999)|Lucas]] {{goal|61}}  
+|stadium    = [[Pudong Football Stadium]], [[Shanghai]]
+|referee    = Mohammed Al-Hoish ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 11,501
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597832
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|25|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Chengdu Rongcheng F.C.|Chengdu Rongcheng]] {{fbaicon|CHN}}
+|score      = 1–1
+|team2      = {{fbaicon|JPN}} [[Sanfrecce Hiroshima]]
+|goals1     =
+*[[Felipe (footballer, born 1992)|Felipe]] {{goal|54|pen.}}
+|goals2     =  
+*[[Mutsuki Kato|Kato]] {{goal|63}}
+|stadium    = [[Phoenix Hill Football Stadium|Phoenix Hill Sports Park Football Stadium]], [[Chengdu]]
+|referee    = Abdulla Al-Marri ([[Qatar Football Association|Qatar]])
+|attendance = 27,836
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597833
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|26|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Ulsan HD FC|Ulsan HD]] {{fbaicon|KOR}}
+|score      = 0–0
+|team2      = {{fbaicon|THA}} [[Buriram United F.C.|Buriram United]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Ulsan Munsu Football Stadium]], [[Ulsan]]
+|referee    = Ahmed Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 2,598
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597834
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|11|26|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Shanghai Shenhua F.C.|Shanghai Shenhua]] {{fbaicon|CHN}}
+|score      = 0–2
+|team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
+|goals1     =
+|goals2     =  
+*[[Yosuke Ideguchi|Ideguchi]] {{goal|31}}
+*[[Tetsushi Yamakawa|Yamakawa]] {{goal|39}}
+|stadium    = [[Shanghai Stadium]], [[Shanghai]]
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|attendance = 12,487
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597835
+}}
+
+=====Matchday 6=====
+{{Football box
+|date       = {{Start date|2025|12|9|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Vissel Kobe]] {{fbaicon|JPN}}
+|score      = 2–2
+|team2      = {{fbaicon|CHN}} [[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]
+|goals1     =
+*[[Yoshinori Muto|Muto]] {{goal|18}}
+*[[Daiju Sasaki|D. Sasaki]] {{goal|90|pen.}}
+|goals2     =  
+*[[Felipe (footballer, born 1992)|Felipe]] {{goal|45+1||77|pen.}}
+|stadium    = [[Noevir Stadium Kobe|Kobe City Misaki Park Stadium]], [[Kobe]]
+|referee    = Mohammed Al-Hoaish ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 8,718
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597836 
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|12|9|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Machida Zelvia|Machida Zelvia]] {{fbaicon|JPN}}
+|score      = 3–1
+|team2      = {{fbaicon|KOR}} [[Ulsan HD FC|Ulsan HD]]
+|goals1     =
+*[[Asahi Masuyama|Masuyama]] {{goal|6}}
+*[[Takuma Nishimura (footballer)|Nishimura]] {{goal|21}}
+*[[Oh Se-hun (footballer)|Oh Se-hun]] {{goal|47}}
+|goals2     =
+*[[Um Won-sang]] {{goal|55}}
+|stadium    = [[Machida GION Stadium|Machida City Nozuta Park Stadium]], [[Machida, Tokyo|Machida]]
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 4,345
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597837
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|12|9|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Buriram United F.C.|Buriram United]] {{fbaicon|THA}}
+|score      = 2–2
+|team2      = {{fbaicon|KOR}} [[Gangwon FC]]
+|goals1     =
+*[[Ko Myeong-seok]] {{goal|58}}
+*[[Suphanat Mueanta|Suphanat]] {{goal|65}}
+|goals2     =  
+*[[Mo Jae-hyeon]] {{goal|33}}
+*[[Kim Dae-won (footballer, born 1997)|Kim Dae-won]] {{goal|74|pen.}}
+|stadium    = [[Chang Arena|Buriram Stadium]], [[Buriram]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 15,329
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597838
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|12|9|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] {{fbaicon|MAS}}
+|score      = 0–0
+|team2      = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Sultan Ibrahim Stadium]], [[Iskandar Puteri]]
+|referee    = [[Shaun Evans (referee)|Shaun Evans]] ([[Football Australia|Australia]])
+|attendance = 19,760
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597839
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|12|10|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Sanfrecce Hiroshima]] {{fbaicon|JPN}}
+|score      = 1–0
+|team2      = {{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|goals1     =
+*[[Hayato Araki|Araki]] {{goal|78}}
+|goals2     =  
+|stadium    = [[Edion Peace Wing Hiroshima|Hiroshima Soccer Stadium]], [[Hiroshima]]
+|referee    = Ahmad Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 13,240
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597840
+}}
+-----
+{{Football box
+|date       = {{Start date|2025|12|10|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Seoul]] {{fbaicon|KOR}}
+|score      = 1–1
+|team2      = {{fbaicon|AUS}} [[Melbourne City FC|Melbourne City]]
+|goals1     =
+*[[Jesse Lingard|Lingard]] {{goal|31}}
+|goals2     =  
+*[[Takeshi Kanamori|Kanamori]] {{goal|74}}
+|stadium    = [[Seoul World Cup Stadium]], [[Seoul]]
+|referee    = [[Mohanad Qasim Sarray]] ([[Iraq Football Association|Iraq]])
+|attendance = 8,106
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597841
+}}
+
+=====Matchday 7=====
+{{Football box
+|date       = {{Start date|2026|2|10|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Vissel Kobe]] {{fbaicon|JPN}}
+|score      = 2–0
+|team2      = {{fbaicon|KOR}} [[FC Seoul]]
+|goals1     =
+*[[Yoshinori Muto|Muto]] {{goal|69}}
+*[[Gōtoku Sakai|G. Sakai]] {{goal|73}}
+|goals2     =  
+|stadium    = [[Noevir Stadium Kobe|Kobe City Misaki Park Stadium]], [[Kobe]]
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 7,159
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597842
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|10|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Sanfrecce Hiroshima]] {{fbaicon|JPN}}
+|score      = 2–1
+|team2      = {{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|goals1     =
+*[[Akito Suzuki|A. Suzuki]] {{goal|18|pen.|47}}
+|goals2     =  
+*[[Marcos Guilherme|M. Guilherme]] {{goal|3}}
+|stadium    = [[Edion Peace Wing Hiroshima|Hiroshima Soccer Stadium]], [[Hiroshima]]
+|referee    = [[Ma Ning (referee)|Ma Ning]] ([[Chinese Football Association|China]])
+|attendance = 10,132
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597843
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|10|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Shanghai Shenhua F.C.|Shanghai Shenhua]] {{fbaicon|CHN}}
+|score      = 0–2
+|team2      = {{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]]
+|goals1     =
+|goals2     =  
+*[[Yūki Sōma|Sōma]] {{goal|3|pen.|88}}
+|stadium    = [[Shanghai Stadium]], [[Shanghai]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 16,158
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597844
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|10|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Chengdu Rongcheng F.C.|Chengdu Rongcheng]] {{fbaicon|CHN}}
+|score      = 0–1
+|team2      = {{fbaicon|THA}} [[Buriram United F.C.|Buriram United]]
+|goals1     =
+|goals2     =  
+*[[Guilherme Bissoli|Bissoli]] {{goal|50}}
+|stadium    = [[Phoenix Hill Football Stadium|Phoenix Hill Sports Park Football Stadium]], [[Chengdu]]
+|referee    = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|attendance = 40,676
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597845
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|11|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Ulsan HD FC|Ulsan HD]] {{fbaicon|KOR}}
+|score      = 1–2
+|team2      = {{fbaicon|AUS}} [[Melbourne City FC|Melbourne City]]
+|goals1     =
+*[[Darijan Bojanic|Bojanic]] {{goal|80}}
+|goals2     =  
+*[[Max Caputo|Caputo]] {{goal|36}}
+*[[Marcus Younis|Younis]] {{goal|90+3}}
+|stadium    = [[Ulsan Munsu Football Stadium]], [[Ulsan]]
+|referee    = [[Ahmed Al-Kaf]] ([[Oman Football Association|Oman]])
+|attendance = 3,750
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597846
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|11|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gangwon FC]] {{fbaicon|KOR}}
+|score      = 0–0
+|team2      = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Chuncheon Songam Sports Town|Chuncheon Songam Sports Town Stadium]], [[Chuncheon]]
+|referee    = Ahmad Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 2,527
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597847
+}}
+
+=====Matchday 8=====
+{{Football box
+|date       = {{Start date|2026|2|17|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Machida Zelvia|Machida Zelvia]] {{fbaicon|JPN}}
+|score      = 3–2
+|team2      = {{fbaicon|CHN}} [[Chengdu Rongcheng F.C.|Chengdu Rongcheng]]
+|goals1     =
+*[[Tete Yengi|T. Yengi]] {{goal|7||55}}
+*[[Ryohei Shirasaki|Shirasaki]] {{goal|25}}
+|goals2     =  
+*[[Wei Shihao|Shihao]] {{goal|32}}
+*[[Felipe (footballer, born 1992)|Felipe]] {{goal|90}}
+|stadium    = [[Machida GION Stadium|Machida City Nozuta Park Stadium]], [[Machida, Tokyo|Machida]]
+|referee    = [[Alireza Faghani]] ([[Football Australia|Australia]])
+|attendance = 3,653
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597848
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|17|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Seoul]] {{fbaicon|KOR}}
+|score      = 2–2
+|team2      = {{fbaicon|JPN}} [[Sanfrecce Hiroshima]]
+|goals1     =
+*[[Patryk Klimala|Klimala]] {{goal|10|pen.}}
+*[[Naoto Arai|Arai]] {{goal|27|o.g.}}
+|goals2     =  
+*[[Ryo Germain|Germain]] {{goal|90+3}}
+*[[Kosuke Kinoshita|Kinoshita]] {{goal|90+6}}
+|stadium    = [[Mokdong Stadium]], [[Seoul]]{{refn|group=note|name=Seoul|[[FC Seoul]] played their home matches at [[Mokdong Stadium]], [[Seoul]], instead of their regular home stadium [[Seoul World Cup Stadium]], [[Seoul]].}}
+|referee    = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 7,441
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597849
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|17|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Buriram United F.C.|Buriram United]] {{fbaicon|THA}}
+|score      = 2–0
+|team2      = {{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|goals1     =
+*[[Curtis Good|Good]] {{goal|11}}
+*[[Suphanat Mueanta|Suphanat]] {{goal|22}}
+|goals2     =  
+|stadium    = [[Chang Arena|Buriram Stadium]], [[Buriram]]
+|referee    = [[Abdulrahman Al-Jassim]] ([[Qatar Football Association|Qatar]])
+|attendance = 15,971
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597850
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|17|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] {{fbaicon|MAS}}
+|score      = 1–0
+|team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
+|goals1     =
+*[[Marcos Guilherme|M. Guilherme]] {{goal|74}}
+|goals2     =  
+|stadium    = [[Sultan Ibrahim Stadium]], [[Iskandar Puteri]]
+|referee    = [[Ilgiz Tantashev]] ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 31,673
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597851
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|18|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score      = 0–0
+|team2      = {{fbaicon|KOR}} [[Ulsan HD FC|Ulsan HD]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Pudong Football Stadium]], [[Shanghai]]
+|referee    = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 15,103
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597852
+}}
+-----
+{{Football box
+|date       = {{Start date|2026|2|18|df=y}}
+|time       = {{UTZ|21:00|11}}
+|team1      = [[Melbourne City FC|Melbourne City]] {{fbaicon|AUS}}
+|score      = 0–0
+|team2      = {{fbaicon|KOR}} [[Gangwon FC]]
+|goals1     =
+|goals2     =  
+|stadium    = [[Melbourne Rectangular Stadium]], [[Melbourne]]
+|referee    = Mohammed Al-Shammari ([[Qatar Football Association|Qatar]])
+|attendance = 936
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20252026/2597853
+}}
+
+==See also==
+*[[2025–26 AFC Champions League Two group stage]]
+*[[2025–26 AFC Challenge League group stage]]
+==Notes==
+{{reflist|group=note}}
+==References==
+{{Reflist}}
+
+==External links==
+*{{Official website|https://www.the-afc.com/en/club/afc_champions_league_elite/home.html}}
+{{2025–26 in Asian football (AFC)}}
+{{DEFAULTSORT:Afc Champions League Elite League Stage 2025-26}}
+
+[[Category:2025–26 AFC Champions League Elite]]

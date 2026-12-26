@@ -1,0 +1,794 @@
+<!--2026-10-02T11:35:36Z-->
+{{Short description|Asia secondary club football tournament}}
+{{Use dmy dates|date=February 2025}}
+The '''knockout stage''' of the [[2024–25 AFC Champions League Two]] was played from 11 February to 17 May 2025.<ref name="calendar">{{Cite web|date=|title=AFC Competitions Calendar (Jul 2024 - Jun 2025)|url=https://assets.the-afc.com/downloads/calendars/AFC-Calendar_Jul-2024-Jun-2025_upd-(20-May-2024).pdf|access-date=16 August 2024|website=the-AFC.com|publisher=Asian Football Confederation|archive-url=https://web.archive.org/web/20240817084137/https://assets.the-afc.com/downloads/calendars/AFC-Calendar_Jul-2024-Jun-2025_upd-(20-May-2024).pdf|archive-date=17 August 2024|url-status=dead}}</ref> A total of 16 teams competed in the knockout stage.<ref name="regulations">{{cite web|title=AFC Champions League Two 2024/25 Competition Regulations|url=https://assets.the-afc.com/downloads/tournament-regulations/AFC-Champions-League-Two-2024_25-Competition-Regulations.pdf|website=the-AFC.com|publisher=Asian Football Confederation|access-date=16 August 2024|archive-url=https://web.archive.org/web/20240923220025/https://assets.the-afc.com/downloads/tournament-regulations/AFC-Champions-League-Two-2024_25-Competition-Regulations.pdf|archive-date=23 September 2024|url-status=dead}}</ref>
+
+==Qualified teams==
+<section begin=Qualified/>
+The following teams advanced from the [[2024–25 AFC Champions League Two group stage|group stage]].
+
+{| class="wikitable"
+|-
+!width=120|Region
+!Group
+!Winners
+!Runners-up
+|-
+!rowspan=4|West Region
+![[2024–25 AFC Champions League Two group stage#Group A|A]]
+|{{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|{{fbaicon|QAT}} [[Al-Wakrah SC|Al-Wakrah]]
+|-
+![[2024–25 AFC Champions League Two group stage#Group B|B]]
+|{{fbaicon|SAU}} [[Al Taawoun FC|Al Taawoun]] 
+|{{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|-
+![[2024–25 AFC Champions League Two group stage#Group C|C]]
+|{{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|{{fbaicon|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+|-
+![[2024–25 AFC Champions League Two group stage#Group D|D]]
+|{{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|{{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|-
+!rowspan=4|East Region
+![[2024–25 AFC Champions League Two group stage#Group E|E]]
+|{{fbaicon|JPN}} [[Sanfrecce Hiroshima]]
+|{{fbaicon|AUS}} [[Sydney FC]]
+|-
+![[2024–25 AFC Champions League Two group stage#Group F|F]]
+|{{fbaicon|SIN}} [[Lion City Sailors FC|Lion City Sailors]]
+|{{fbaicon|THA}} [[Port F.C.|Port]]
+|-
+![[2024–25 AFC Champions League Two group stage#Group G|G]]
+|{{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+|{{fbaicon|VIE}} [[Thep Xanh Nam Dinh|Nam Định]]
+|-
+![[2024–25 AFC Champions League Two group stage#Group H|H]]
+|{{nowrap|{{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]}}
+|{{nowrap|{{fbaicon|THA}} [[Muangthong United F.C.|Muangthong United]]}}
+|}<section end=Qualified />
+
+==Format==
+<section begin=Format/>In the knockout stage, the 16 teams played a [[single-elimination tournament]]. Each tie was played on a home-and-away [[two-legged tie|two-legged]] basis, except the final which was played as a single match. [[Overtime (sports)#Association football|Extra time]] and [[penalty shoot-out (association football)|penalty shoot-out]] would be used to decide the winners if necessary (Regulations Article 10). The order of matches (home vs away) would be determined at the draw, except for the final. The final venue was pre-determined on a rotation basis, with the match hosted by the team from the East Region. The draw for the knockout stage was held on 12 December 2024.<!--, 14:00 [[Malaysia Time|MYT]] ([[UTC+08:00|UTC+8]]), at the AFC House in [[Kuala Lumpur]], [[Malaysia]]--><section end=Format />
+
+==Schedule==
+The schedule of the competition was as follows.<ref name="calendar"/>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Stage
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|rowspan=4|{{nowrap|Knockout stage}}
+|Round of 16
+| rowspan="4" |{{nowrap|12 December 2024}}
+|{{nowrap|11–13 February 2025}}
+|{{nowrap|18–20 February 2025}}
+|-
+|{{nowrap|Quarter-finals}}
+|4–6 March 2025
+|11–13 March 2025
+|-
+|Semi-finals
+|8–9 April 2025
+|15–16 April 2025
+|-
+|Final
+|colspan=2|17 May 2025
+|}
+
+==Bracket==
+<section begin=KSBracket/>
+{{16TeamBracket-Info|RD1-legs=2|RD2-legs=2|RD3-legs=2|aggregate=y|nowrap=y| seeds = n
+| RD1 = [[2024–25 AFC Champions League Two knockout stage#Round of 16|Round of 16]]
+| RD2 = [[2024–25 AFC Champions League Two knockout stage#Quarter-finals|Quarter-finals]]
+| RD3 = [[2024–25 AFC Champions League Two knockout stage#Semi-finals|Semi-finals]]
+| RD4 = [[2025 AFC Champions League Two final|Final]]
+| RD2-group1 = East Region
+| RD2-group2 = West Region
+
+| RD1-team1   = {{fbaicon|VIE}} [[Thep Xanh Nam Dinh|Nam Định]]
+| RD1-score1-1=0
+| RD1-score1-2=0
+| RD1-score1-agg='''0'''
+| RD1-team2   = {{fbaicon|JPN}} '''[[Sanfrecce Hiroshima]]'''
+| RD1-score2-1=3
+| RD1-score2-2=4
+| RD1-score2-agg='''7'''
+
+| RD1-team3   ={{fbaicon|THA}} [[Muangthong United F.C.|Muangthong United]]
+| RD1-score3-1=2
+| RD1-score3-2=0
+| RD1-score3-agg='''2'''
+| RD1-team4   ={{fbaicon|SIN}} '''[[Lion City Sailors FC|Lion City Sailors]]'''
+| RD1-score4-1=3
+| RD1-score4-2=4
+| RD1-score4-agg='''7'''
+
+| RD1-team5   ={{fbaicon|THA}} [[Port F.C.|Port]]
+| RD1-score5-1=0
+| RD1-score5-2=0
+| RD1-score5-agg='''0'''
+| RD1-team6   ={{fbaicon|KOR}} '''[[Jeonbuk Hyundai Motors]]'''
+| RD1-score6-1=4
+| RD1-score6-2=1
+| RD1-score6-agg='''5'''
+
+| RD1-team7   ={{fbaicon|AUS}} '''[[Sydney FC]]''' {{aet}}
+| RD1-score7-1=2
+| RD1-score7-2=3
+| RD1-score7-agg='''5'''
+| RD1-team8   ={{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+| RD1-score8-1=2
+| RD1-score8-2=2
+| RD1-score8-agg='''4'''
+
+| RD1-team9   ={{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+| RD1-score9-1=1
+| RD1-score9-2=3
+| RD1-score9-agg='''4'''
+| RD1-team10  ='''{{fbaicon|IRN}} [[Tractor S.C.|Tractor]]'''
+| RD1-score10-1=2
+| RD1-score10-2=3
+| RD1-score10-agg='''5'''
+
+| RD1-team11  ={{fbaicon|QAT}} [[Al-Wakrah SC|Al-Wakrah]]
+| RD1-score11-1=2
+| RD1-score11-2=2
+| RD1-score11-agg='''4 (3)'''
+| RD1-team12  ={{fbaicon|SAU}} '''[[Al Taawoun FC|Al Taawoun]]''' {{pen}} 
+| RD1-score12-1=2
+| RD1-score12-2=2
+| RD1-score12-agg='''4 (4)'''
+
+| RD1-team13  ={{fbaicon|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+| RD1-score13-1=0
+| RD1-score13-2=3
+| RD1-score13-agg='''3'''
+| RD1-team14  ={{fbaicon|UAE}} '''[[Shabab Al Ahli Club|Shabab Al Ahli]]'''
+| RD1-score14-1=2
+| RD1-score14-2=4
+| RD1-score14-agg='''6'''
+
+| RD1-team15  ={{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+| RD1-score15-1=0
+| RD1-score15-2=1
+| RD1-score15-agg='''1 (0)'''
+| RD1-team16  ='''{{fbaicon|UAE}} [[Sharjah FC|Sharjah]]''' {{pen}}
+| RD1-score16-1=1
+| RD1-score16-2=0
+| RD1-score16-agg='''1 (3)'''
+
+| RD2-team1   = {{fbaicon|JPN}} [[Sanfrecce Hiroshima]]
+| RD2-score1-1=0
+| RD2-score1-2=1
+| RD2-score1-agg='''1'''
+| RD2-team2   = '''{{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]'''
+| RD2-score2-1=3
+| RD2-score2-2=1
+| RD2-score2-agg='''4'''
+
+| RD2-team3   ={{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]
+| RD2-score3-1=0
+| RD2-score3-2=2
+| RD2-score3-agg='''2'''
+| RD2-team4   ='''{{fbaicon|AUS}} [[Sydney FC]]'''
+| RD2-score4-1=2
+| RD2-score4-2=3
+| RD2-score4-agg='''5'''
+
+| RD2-team5   ={{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+| RD2-score5-1=0
+| RD2-score5-2=2
+| RD2-score5-agg='''2 (2)'''
+| RD2-team6   ='''{{fbaicon|SAU}} [[Al Taawoun FC|Al Taawoun]]''' {{pen}}
+| RD2-score6-1=0
+| RD2-score6-2=2
+| RD2-score6-agg='''2 (4)'''
+
+| RD2-team7   ={{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+| RD2-score7-1=1
+| RD2-score7-2=1
+| RD2-score7-agg='''2 (4)'''
+| RD2-team8   ={{fbaicon|UAE}} '''[[Sharjah FC|Sharjah]]'''  {{pen}}
+| RD2-score8-1=1
+| RD2-score8-2=1
+| RD2-score8-agg='''2 (5)'''
+
+| RD3-team1   = {{fbaicon|SGP}} '''[[Lion City Sailors FC|Lion City Sailors]]'''
+| RD3-score1-1=2
+| RD3-score1-2=0
+| RD3-score1-agg='''2'''
+| RD3-team2   ={{fbaicon|AUS}} [[Sydney FC]]
+| RD3-score2-1=0
+| RD3-score2-2=1
+| RD3-score2-agg='''1'''
+
+| RD3-team3   ={{fbaicon|SAU}} [[Al Taawoun FC|Al Taawoun]] 
+| RD3-score3-1=1
+| RD3-score3-2=0
+| RD3-score3-agg='''1'''
+| RD3-team4   ={{fbaicon|UAE}} '''[[Sharjah FC|Sharjah]]'''
+| RD3-score4-1=0
+| RD3-score4-2=2
+| RD3-score4-agg='''2'''
+
+| RD4-text1 = 18 May – [[Singapore]] 
+| RD4-team1   ={{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+| RD4-score1 ='''1'''
+| RD4-team2   ={{fbaicon|UAE}} '''[[Sharjah FC|Sharjah]]'''
+| RD4-score2 ='''2'''
+}}<section end=KSBracket/>
+
+==Round of 16==
+===Summary===
+<section begin=R16 />
+The first legs were played on 11, 12 and 13 February, and the second legs on 18, 19 and 20 February 2025.
+
+{{#invoke:Sports series|main|generate_links=y
+|heading1=West Region |heading5=East Region
+|[[Al-Khaldiya SC|Al-Khaldiya]]|BHR|4–5|[[Tractor S.C.|Tractor]]|IRN|1–2|3–3
+|[[Al-Wakrah SC|Al-Wakrah]]|QAT|4–4 (3–4 p)|[[Al Taawoun FC|Al Taawoun]]|KSA|2–2|[[2024–25 AFC Champions League Two knockout stage#R16 West 2.2|2–2]] (aet)
+|[[Al-Wehdat SC|Al-Wehdat]]|JOR|3–6|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE|0–2|3–4
+|[[Al-Hussein SC (Irbid)|Al-Hussein]]|JOR|1–1 (0–3 p)|[[Sharjah FC|Sharjah]]|UAE|0–1|1–0 (aet)
+|[[Thep Xanh Nam Dinh|Nam Định]]|VIE|0–7|[[Sanfrecce Hiroshima]]|JPN|0–3|0–4
+|[[Muangthong United F.C.|Muangthong United]]|THA|2–7|[[Lion City Sailors FC|Lion City Sailors]]|SIN|2–3|0–4
+|[[Port F.C.|Port]]|THA|0–5|[[Jeonbuk Hyundai Motors]]|KOR|0–4|0–1
+|[[Sydney FC]]|AUS|5–4|[[Bangkok United F.C.|Bangkok United]]|THA|2–2|3–2 (aet)
+}}<section end=R16 />
+
+====West Region====
+{{Football box
+| date = {{Start date|2025|2|11|df=y}}
+|time = {{UTZ|19:00|3}}
+|team1 = [[Al-Hussein SC (Irbid)|Al-Hussein]] {{fbaicon|JOR}}
+|score = 0–1
+|team2 = {{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|goals1 =
+|goals2 =
+*[[Caio Lucas|Caio]] {{goal|42}}
+|stadium = [[Amman International Stadium]], [[Amman]]{{refn|group=note|name=Al-Hussein|[[Al-Hussein SC (Irbid)|Al-Hussein]] played their home matches at [[Amman International Stadium]], [[Amman]], instead of their regular home stadium [[Al-Hassan Stadium]], [[Irbid]], which did not meet AFC requirements.}}
+|attendance = 2,911
+|referee = [[Ryo Tanimoto]] ([[Japan Football Association|Japan]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493450
+}}
+{{Football box
+| date = {{Start date|2025|2|18|df=y}}
+| time = {{UTZ|18:00|4}}
+| team1 = Sharjah {{fbaicon|UAE}}
+| score = 0–1
+| team2 = {{fbaicon|JOR}} Al-Hussein
+| goals1 = 
+| goals2 = 
+*[[Mahmoud Al-Mardi|Al-Mardi]] {{goal|41}}
+| stadium = [[Sharjah Stadium (football)|Sharjah Stadium]], [[Sharjah]]
+| attendance = 1,186
+| referee = Khalid Al-Turais ([[Saudi Arabian Football Federation|Saudi Arabia]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493458
+| penaltyscore = 3–0
+| aet = yes
+|penalties1 = 
+*[[Caio Lucas|Caio]] {{pengoal}}
+*[[Firas Ben Larbi|Ben Larbi]] {{pengoal}}
+*[[Shahin Abdulrahman|Abdulrahman]] {{pengoal}}
+|penalties2 = 
+*{{penmiss}} [[Yousef Abu Jalboush|Abu Jalboush]]
+*{{penmiss}} [[Mohammad Abu Zrayq|Sharara]]
+*{{penmiss}} [[Italo Henrique Juvino da Silva|Italo]]
+}}
+''1–1 on aggregate;'' ''Sharjah won 3–0 on penalties.''
+----
+{{Football box
+| date = {{Start date|2025|2|11|df=y}}
+|time = {{UTZ|17:00|3}}
+|team1 = [[Al-Khaldiya SC|Al-Khaldiya]] {{fbaicon|BHR}}
+|score = 1–2
+|team2 = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|goals1 =
+*[[Mohamed Al-Romaihi|Al-Romaihi]] {{goal|48}}
+|goals2 =
+*[[Amirhossein Hosseinzadeh|Hosseinzadeh]] {{goal|50}}
+*[[Domagoj Drožđek|Drožđek]] {{goal|55}}
+|stadium = [[Bahrain National Stadium]], [[Riffa]]
+|attendance = 367
+|referee = Ahmed Faisal Al-Ali ([[Jordan Football Association|Jordan]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493449
+}}
+{{Football box
+| date = {{Start date|2025|2|18|df=y}}
+| time = {{UTZ|19:30|3:30}}
+| team1 = Tractor {{fbaicon|IRN}}
+| score = 3–3
+| team2 = {{fbaicon|BHR}} Al-Khaldiya
+| goals1 = 
+*[[Amirhossein Hosseinzadeh|Hosseinzadeh]] {{goal|15}}
+*[[Tomislav Štrkalj|Štrakalj]] {{goal|32}}
+*[[Mehdi Torabi|Torabi]] {{goal|71}}
+| goals2 = 
+*[[Mahdi Abduljabbar|Abduljabbar]] {{goal|57||63}}
+*[[Mohamed Al-Romaihi|Al-Romaihi]] {{goal|90+3}}
+| stadium = [[Sahand Stadium]], [[Tabriz]]
+| attendance = 50,103
+| referee = Adel Al Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493457
+}}
+''Tractor won 5–4 on aggregate.''
+----
+{{Football box
+| date = {{Start date|2025|2|12|df=y}}
+|time = {{UTZ|17:00|3}}
+|team1 = [[Al-Wehdat SC|Al-Wehdat]] {{fbaicon|JOR}}
+|score = 0–2
+|team2 = {{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|goals1 =
+|goals2 =
+*[[Sardar Azmoun|Azmoun]] {{goal|53||66|pen.}}
+|stadium = [[Amman International Stadium]], [[Amman]]{{refn|group=note|name=Al-Wehdat|[[Al-Wehdat SC|Al-Wehdat]] played their home matches at [[Amman International Stadium]], [[Amman]], instead of their regular home stadium [[King Abdullah II Stadium]], [[Amman]].}}
+|attendance = 467
+|referee = Shukri Al-Hanfosh ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493453
+}}
+{{Football box
+|date = {{Start date|2025|2|19|df=y}}
+|time = {{UTZ|20:00|4}}
+|team1 = Shabab Al Ahli {{fbaicon|UAE}}
+|score = 4–3
+|team2 = {{fbaicon|JOR}} Al-Wehdat
+|goals1 =
+*[[Sardar Azmoun|Azmoun]] {{goal|14||84}}
+*[[Guilherme Bala]] {{goal|80}}
+*[[Mateusão]] {{goal|81}}
+|goals2 =
+*[[Ousseynou Gueye (footballer)|Gueye]] {{goal|35}}
+*[[Mohannad Semreen|Semreen]] {{goal|71}}
+*[[Bogdan Planić|Planić]] {{goal|74|o.g.}}
+|stadium = [[Rashid Stadium]], [[Dubai]]
+|attendance = 1,175
+|referee = [[Ahmed Al-Kaf]] ([[Oman Football Association|Oman]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493461
+}}
+''Shabab Al Ahli won 6–3 on aggregate.''
+----
+{{Football box
+| date = {{Start date|2025|2|12|df=y}}
+|time = {{UTZ|19:00|3}}
+|team1 = [[Al-Wakrah SC|Al-Wakrah]] {{fbaicon|QAT}}
+|score = 2–2
+|team2 = {{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]] 
+|goals1 = [[Ayoub Assal|Assal]] {{goal|55}}<br />[[Gelson Dala]] {{goal|70}}
+|goals2 = [[Aschraf El Mahdioui|El Mahdioui]] {{goal|14|pen.}}<br />[[Roger Martínez]] {{goal|61}} 
+|stadium = [[Khalifa International Stadium]], [[Al Rayyan]]{{refn|group=note|name=Al-Wakrah|[[Al-Wakrah SC|Al-Wakrah]] played their home matches at [[Khalifa International Stadium]], [[Al Rayyan]], instead of their regular home stadium [[Al Janoub Stadium]], [[Al Wakrah]].}}
+|attendance = 1,087
+|referee = [[Fu Ming]] ([[Chinese Football Association|China PR]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493454
+}}
+{{Football box
+| date = {{Start date|2025|2|19|df=y}}
+| time = {{UTZ|21:00|3}}
+| team1 = Al Taawoun  {{fbaicon|KSA}}
+| score = 2–2
+| team2 = {{fbaicon|QAT}} Al-Wakrah
+| goals1 = 
+*[[Mohammed Al-Kuwaykibi|Al-Kuwaykibi]] {{goal|77}}
+*[[Renné Rivas|Rivas]] {{goal|112}}
+| goals2 = 
+*[[Gelson Dala]] {{goal|53||120+4}}
+| stadium = Al-Taawoun Club Stadium, [[Buraidah]]
+| attendance = 3,345
+| referee = [[Yusuke Araki]] ([[Japan Football Association|Japan]]) 
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493462
+| penaltyscore = 4–3
+| aet = yes
+|penalties1 = 
+*[[Aschraf El Mahdioui|El Mahdioui]] {{pengoal}}
+*[[Hattan Bahebri|Bahebri]] {{pengoal}}
+*[[Mohammed Al-Kuwaykibi|Al-Kuwaykibi]] {{pengoal}}
+*[[Andrei Girotto|Girotto]] {{pengoal}}
+|penalties2 = 
+*[[Lucas Mendes (footballer, born 1990)|Mendes]] {{pengoal}}
+*[[Alexander Scholz|Scholz]] {{penmiss}}
+*[[Omar Salah (footballer, born 2003)|Omar Salah]] {{pengoal}}
+*[[Mohamed Khaled Hassan|Hassan]] {{pengoal}}
+*[[Gelson Dala]] {{penmiss}}
+}}
+''4–4 on aggregate; Al Taawoun won 4–3 on penalties.''
+
+====East Region====
+{{Football box
+|date       = {{Start date|2025|2|12|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Thep Xanh Nam Dinh F.C.|Nam Định]] {{fbaicon|VIE}}
+|score      = 0–3
+|team2      = {{fbaicon|JPN}} [[Sanfrecce Hiroshima]]
+|goals1     =
+|goals2     =
+*[[Sota Nakamura|Nakamura]] {{goal|73}}
+*[[Satoshi Tanaka|Tanaka]] {{goal|88}}
+*[[Sota Koshimichi|Koshimichi]] {{goal|90+1}}
+|stadium    = [[Thiên Trường Stadium]], [[Nam Định]]
+|attendance = 10,800
+|referee    = [[Casey Reibelt]] ([[Football Australia|Australia]])
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493452
+}}
+{{Football box
+|date       = {{Start date|2025|2|19|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = Sanfrecce Hiroshima {{fbaicon|JPN}}
+|score      = 4–0
+|team2      = {{fbaicon|VIE}} Nam Định
+|goals1     = 
+*[[Sho Sasaki (footballer)|Sasaki]] {{goal|10}}
+*[[Sota Nakamura|Nakamura]] {{goal|54||90+1}}
+*[[Shuto Nakano|Nakano]] {{goal|66}}
+|goals2     = 
+|stadium    = [[Edion Peace Wing Hiroshima]], [[Hiroshima]]
+|attendance = 9,471
+|referee    = [[Ko Hyung-jin]] ([[Korea Football Association|South Korea]])
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493460
+}}
+''Sanfrecce Hiroshima won 7–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|12|df=y}}
+|time       = {{UTZ|19:00|11}}
+|team1      = [[Sydney FC]] {{fbaicon|AUS}}
+|score      = 2–2 
+|team2      = {{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+|goals1     =
+*[[Adrian Segecic|Segecic]] {{goal|60||79}} 
+|goals2     =
+*[[Richairo Živković|Živković]] {{goal|50|pen.}}
+*[[Thitiphan Puangchan|Thitiphan]] {{goal|90+6}} 
+|stadium    = [[Sydney Football Stadium (2022)|Sydney Football Stadium]], [[Sydney]]
+|attendance = 5,131
+|referee    = [[Yoshimi Yamashita]] ([[Japan Football Association|Japan]]) 
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493451
+}}
+{{Football box
+|date       = {{Start date|2025|2|19|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = Bangkok United {{fbaicon|THA}}
+|score      = 2–3
+|aet        = yes
+|team2      = {{fbaicon|AUS}} Sydney FC
+|goals1     = 
+*[[Muhsen Al-Ghassani|Al-Ghassani]] {{goal|18}}
+*[[Mahmoud Eid|Eid]] {{goal|54}}
+|goals2     = 
+*[[Joe Lolley|Lolley]] {{goal|2}}
+*[[Adrian Segecic|Segecic]] {{goal|88}}
+*[[Douglas Costa|Costa]] {{goal|100}}
+|stadium    = [[Thammasat Stadium]], [[Pathum Thani]]
+|attendance = 1,819
+|referee    = [[Ilgiz Tantashev]] ([[Uzbekistan Football Association|Uzbekistan]])
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493459
+}}''Sydney FC won 5–4 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|13|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Port F.C.|Port]] {{fbaicon|THA}}
+|score      = 0–4
+|team2      = {{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]
+|goals1     =
+|goals2     =
+*[[Park Jin-seob (footballer, born 1995)|Park Jin-seob]] {{goal|19}}
+*[[Andrea Compagno|Compagno]] {{goal|24||60}}
+*[[Song Min-kyu (footballer)|Song Min-kyu]] {{goal|49}}
+|stadium    = [[BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]{{refn|group=note|name=Port|[[Port F.C.|Port]] played their home matches at [[BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]], instead of their regular home stadium [[PAT Stadium]], [[Bangkok]], which did not meet AFC requirements.}}
+|attendance = 1,385
+|referee    = Abdulla Al Marri ([[Qatar Football Association|Qatar]]) 
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493455
+}}
+{{Football box
+|date       = {{Start date|2025|2|20|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = Jeonbuk Hyundai Motors {{fbaicon|KOR}}
+|score      = 1–0
+|team2      = {{fbaicon|THA}} Port
+|goals1     = 
+*[[Park Jae-yong (footballer, born 2000)|Park Jae-yong]] {{goal|5}}
+|goals2     = 
+|stadium    = [[Jeonju World Cup Stadium]], [[Jeonju]]
+|attendance = 3,487
+|referee    = [[Ma Ning (referee) |Ma Ning]] ([[Chinese Football Association|China PR]])
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493463
+}}
+''Jeonbuk Hyundai Motors won 5–0 on aggregate.''
+----
+{{Football box
+|date       = {{Start date|2025|2|13|df=y}}
+|time       = {{UTZ|21:00|7}}
+|team1      = [[Muangthong United F.C.|Muangthong United]] {{fbaicon|THA}}
+|score      = 2–3
+|team2      = {{fbaicon|SIN}} [[Lion City Sailors FC|Lion City Sailors]]
+|goals1     =
+*[[Melvyn Lorenzen|Lorenzen]] {{goal|56}}
+*[[Tristan Do|Do]] {{goal|90+10}}
+|goals2     =
+*[[Shawal Anuar|Anuar]] {{goal|1}}
+*[[Maxime Lestienne|Lestienne]] {{goal|11}}
+*[[Bart Ramselaar|Ramselaar]] {{goal|27}}
+|stadium    = [[Thunderdome Stadium]], [[Nonthaburi]]
+|attendance = 3,865
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493456
+}}
+{{Football box
+|date       = {{Start date|2025|2|20|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = Lion City Sailors {{fbaicon|SIN}}
+|score      = 4–0
+|team2      = {{fbaicon|THA}} Muangthong United
+|goals1     = 
+*[[Maxime Lestienne|Lestienne]] {{goal|3|p}}
+*[[Bart Ramselaar|Ramselaar]] {{goal|45+3}}
+*[[Shawal Anuar|Anuar]] {{goal|63||88}}
+|goals2     = 
+|stadium    = [[Jalan Besar Stadium]], [[Singapore]]
+|attendance = 2,749
+|referee    = Payam Heydari ([[Iran Football Federation|Iran]])
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2493464
+}}
+''Lion City Sailors won 7–2 on aggregate.''
+
+==Quarter-finals==
+===Summary===
+<section begin=QF/>
+{{#invoke:Sports series|main|generate_links=y
+|heading1=West Region|heading3=East Region
+|[[Tractor S.C.|Tractor]]|IRN|2–2 (2–4 p)|[[Al Taawoun FC|Al Taawoun]]|KSA|0–0|2–2 (aet)
+|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE|2–2 (4–5 p)|[[Sharjah FC|Sharjah]]|UAE|1–1|1–1 (aet)
+|[[Sanfrecce Hiroshima]]|JPN|1–4|[[Lion City Sailors FC|Lion City Sailors]]|SGP|0–3{{refn|group="note"|name="germain"|Lion City Sailors were awarded a 0–3 victory by forfeit, after Sanfrecce Hiroshima fielded an ineligible player. The score on the field was originally a 6–1 win by Sanfrecce Hiroshima.<ref>{{Cite web |last=Tan |first=Gabriel |date=8 March 2025|title=Lion City Sailors handed AFC Champions League Two lifeline over Sanfrecce Hiroshima fielding suspended player |url=https://www.espn.com.sg/soccer/story/_/id/44161344/lion-city-sailors-handed-afc-champions-league-two-lifeline-sanfrecce-hiroshima-fielding-suspended-player |access-date=8 March 2025|website=ESPN Singapore}}</ref><ref>{{cite web |title=List of the AFC Disciplinary and Ethics Committee decision 8 March 2025 |url=https://assets.the-afc.com/downloads/disciplinary-matters/-List-of-the-AFC-DEC-decision-8-March-2025.pdf |website=the-AFC.com|publisher=Asian Football Confederation|access-date=9 March 2025 |date=8 March 2025}}</ref>}}|1–1
+|[[Jeonbuk Hyundai Motors]]|KOR|2–5|[[Sydney FC]]|AUS|0–2|2–3
+}}<section end=QF/>
+
+====West Region====
+{{Football box
+|date       = {{Start date|2025|3|4|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Tractor S.C.|Tractor]] {{fbaicon|IRN}} 
+|score      = 0–0
+|team2      = {{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]]
+|goals1     =
+|goals2     =
+|stadium    = [[Sahand Stadium]], [[Tabriz]]
+|attendance = 25,080
+|referee    = Qasim Al Hatmi ([[Oman Football Association|Oman]])
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2510990
+}}
+{{Football box
+|date         = {{Start date|2025|3|11|df=y}}
+|time         = {{UTZ|23:00|3}}
+|team1        = Al Taawoun {{fbaicon|KSA}}
+|score        = 2–2
+|team2        = {{fbaicon|IRN}} Tractor
+|goals1       =
+*[[Musa Barrow|Barrow]] {{goal|54}}
+*[[Sultan Mandash|Mandash]] {{goal|92}}
+|goals2       =
+*[[Ricardo Alves (footballer, born 1993)|Alves]] {{goal|50|p}}
+*[[Domagoj Drožđek|Drožđek]] {{goal|105}}
+|stadium = Al-Taawoun Club Stadium, [[Buraidah]]
+|attendance   = 5,689
+|referee      = [[Shen Yinhao]] ([[Chinese Football Association|China PR]])
+|report       = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2510991
+|penaltyscore = 4–2
+|aet          = yes
+|penalties1   =
+*[[Aschraf El Mahdioui|El Mahdioui]] {{pengoal}}
+*[[Musa Barrow|Barrow]] {{pengoal}}
+*[[Andrei Girotto|Girotto ]] {{pengoal}}
+*[[Abdulfattah Adam]] {{pengoal}}
+|penalties2   = 
+*[[Igor Postonjski|Postonjski]] {{pengoal}}
+*[[Mehdi Shiri (footballer, born 1991)|Shiri]] {{penmiss}}
+*[[Sajjad Ashouri|Ashouri]] {{penmiss}}
+*[[Domagoj Drožđek|Drožđek]] {{pengoal}}
+}}
+''2–2 on aggregate; Al Taawoun won 4–2 on penalties.'' 
+----
+{{Football box
+|date = {{Start date|2025|3|5|df=y}}
+|time = {{UTZ|20:00|4}}
+|team1 = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}} 
+|score = 1–1
+|team2 = {{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|goals1 =
+*[[Sardar Azmoun|Azmoun]] {{goal|46}}
+|goals2 =
+*[[Caio Lucas|Lucas]] {{goal|68}}
+|stadium = [[Rashid Stadium]], [[Dubai]]
+|attendance = 5,135
+|referee = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2510994
+}}
+{{Football box
+|date         = {{Start date|2025|3|12|df=y}}
+|time         = {{UTZ|20:00|4}}
+|team1        = Sharjah {{fbaicon|UAE}}
+|score        = 1–1
+|team2        = {{fbaicon|UAE}} Shabab Al Ahli
+|goals1       =
+*[[Marcus Meloni|Meloni]] {{goal|35}}
+|goals2       =
+*[[Munas Dabbur|Dabbur]] {{goal|90+4}}
+|penaltyscore = 5–4
+|aet          = yes
+|penalties1   = 
+*[[Caio Lucas|Caio]] {{pengoal}}
+*[[Firas Ben Larbi|Ben Larbi]] {{pengoal}}
+*[[Luanzinho]] {{pengoal}}
+*[[Mohammed Abdulbasit|Abdulbasit]] {{pengoal}}
+*[[Guilherme Biro (footballer, born 2004)|Biro]] {{pengoal}}
+|penalties2   = 
+*[[Sardar Azmoun|Azmoun]] {{pengoal}}
+*[[Federico Cartabia|Cartabia]] {{pengoal}}
+*[[Yahya Al-Ghassani|Al-Ghassani]] {{pengoal}}
+*[[Kauan Santos|Kauan]] {{penmiss}}
+*[[Mateusão]] {{pengoal}}
+|stadium      = [[Sharjah Stadium (football)|Sharjah Stadium]], [[Sharjah]]
+|attendance   = 7,681
+|referee      = [[Yusuke Araki]] ([[Japan Football Association|Japan]]) 
+|report       = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2510995
+}}
+''2–2 on aggregate; Sharjah won 5–4 on penalties.''
+
+====East Region====
+{{Football box
+| date = {{Start date|2025|3|5|df=y}}
+|time = {{UTZ|19:00|9}}
+|team1 = [[Sanfrecce Hiroshima]] {{fbaicon|JPN}}
+|score = 0–3<br>Awarded{{refn|group="note"|name="germain"}}
+|team2 = {{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]] 
+|goals1 =
+|goals2 =
+|stadium = [[Edion Peace Wing Hiroshima]], [[Hiroshima]]
+|attendance = 6,812
+|referee = [[Mooud Bonyadifard]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2511498
+}}
+{{Football box
+| date = {{Start date|2025|3|12|df=y}}
+|time = {{UTZ|20:00|8}}
+|team1 = Lion City Sailors {{fbaicon|SGP}} 
+|score = 1–1
+|team2 = {{fbaicon|JPN}} Sanfrecce Hiroshima 
+|goals1 =
+*[[Lennart Thy|Thy]] {{goal|20}}
+|goals2 =
+*[[Yotaro Nakajima|Nakajima]] {{goal|34}}
+|stadium = [[Jalan Besar Stadium]], [[Singapore]]
+|attendance = 4,193
+|referee = Ahmed Issa ([[United Arab Emirates Football Association|United Arab Emirates]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2511499
+}}
+''Lion City Sailors won 4–1 on aggregate.'' 
+----
+{{Football box
+| date = {{Start date|2025|3|6|df=y}}
+|time = {{UTZ|19:00|9}}
+|team1 = [[Jeonbuk Hyundai Motors]] {{fbaicon|KOR}}
+|score = 0–2
+|team2 = {{fbaicon|AUS}} [[Sydney FC]]
+|goals1 =
+|goals2 = [[Patryk Klimala|Klimala]] {{goal|36||66}}
+|stadium = [[Yongin Mireu Stadium]], [[Yongin]]{{refn|group=note|name=Jeonbuk|[[Jeonbuk Hyundai Motors]] played their home matches at [[Yongin Mireu Stadium]], [[Yongin]], instead of their regular home stadium [[Jeonju World Cup Stadium]], [[Jeonju]].}}
+|attendance = 2,561
+|referee = Asker Nadjafaliev ([[Uzbekistan Football Association|Uzbekistan]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2511500
+}}
+{{Football box
+| date = {{Start date|2025|3|13|df=y}}
+| time = {{UTZ|19:00|11}}
+| team1 = Sydney FC {{fbaicon|AUS}}
+| score = 3–2
+| team2 = {{fbaicon|KOR}} Jeonbuk Hyundai Motors
+| goals1 =
+*[[Alex Grant (soccer)|A. Grant]] {{goal|59}}
+*[[Patryk Klimala|Klimala]] {{goal|71}}
+*[[Douglas Costa|Costa]] {{goal|82|p}}
+| goals2 =
+*[[Jeon Jin-woo]] {{goal|35||45+4}}
+| stadium = [[Sydney Football Stadium (2022)|Sydney Football Stadium]], [[Sydney]]
+| attendance = 7,039
+| referee = Abdulla Al Marri ([[Qatar Football Association|Qatar]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2511501
+}}
+
+''Sydney FC won 5–2 on aggregate.''
+
+==Semi-finals==
+===Summary===
+<section begin=SF/>
+{{#invoke:Sports series|main|generate_links=y
+|heading1=West Region|heading2=East Region
+|[[Al Taawoun FC|Al Taawoun]]|SAU|1–2|[[Sharjah FC|Sharjah]]|UAE|1–0|0–2
+|[[Lion City Sailors FC|Lion City Sailors]]|SGP|2–1|[[Sydney FC]]|AUS|2-0|0–1
+}}<section end=SF/>
+
+====West Region====
+{{Football box
+| date = {{Start date|2025|4|8|df=y}}
+|time = {{UTZ|21:00|3}}
+|team1 = [[Al Taawoun FC|Al Taawoun]] {{fbaicon|SAU}} 
+|score = 1–0
+|team2 = {{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|goals1 = [[Abdelhamid Sabiri|Sabiri]] {{goal|2}}
+|goals2 =
+|stadium = Al-Taawoun Club Stadium, [[Buraidah]]
+|attendance = 5,730
+|referee = [[Fu Ming]] ([[Chinese Football Association|China PR]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2512413
+}}
+{{Football box
+| date = {{Start date|2025|4|15|df=y}}
+| time = {{UTZ|20:00|4}}
+| team1 = Sharjah {{fbaicon|UAE}}
+| score = 2–0
+| team2 = {{fbaicon|SAU}} Al Taawoun
+| goals1 =
+*[[Ousmane Camara (footballer, born January 2001)|Camara]] {{goal|90+4}}
+*[[Firas Ben Larbi|Ben Larbi]] {{goal|90+9}}
+| goals2 =
+| stadium = [[Sharjah Stadium (football)|Sharjah Stadium]], [[Sharjah]]
+| attendance = 9,452
+| referee = Rustam Lutfullin ([[Uzbekistan Football Association|Uzbekistan]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2512415
+}}''Sharjah won 2–1 on aggregate.''
+
+====East Region====
+{{Football box
+| date = {{Start date|2025|4|9|df=y}}
+| time = {{UTZ|20:00|8}}
+| team1 = [[Lion City Sailors FC|Lion City Sailors]] {{fbaicon|SGP}}
+| score = 2–0
+| team2 = {{fbaicon|AUS}} [[Sydney FC]]
+| goals1 =
+*[[Bart Ramselaar|Ramselaar]] {{goal|18}}
+*[[Lennart Thy|Thy]] {{goal|53}}
+| goals2 =
+| stadium = [[Jalan Besar Stadium]], [[Singapore]]
+| attendance = 4,213
+| referee = Zaid Thamer Mohammed ([[Iraq Football Association|Iraq]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2512414
+}}
+{{Football box
+| date = {{Start date|2025|4|16|df=y}}
+| time = {{UTZ|20:00|10}}
+| team1 = Sydney FC {{fbaicon|AUS}}
+| score = 1–0
+| team2 = {{fbaicon|SGP}} Lion City Sailors
+| goals1 = [[Joe Lolley|Lolley]] {{goal|85}}
+| goals2 =
+| stadium = [[Sydney Football Stadium (2022)|Sydney Football Stadium]], [[Sydney]]
+| attendance = 10,588
+| referee = Abdullah Jamali ([[Kuwait Football Association|Kuwait]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2512416
+}}
+''Lion City Sailors won 2–1 on aggregate.''
+
+==Final==
+<section begin=F />
+{{main article|2025 AFC Champions League Two final}}
+The final was played on 18 May 2025, with the team from the East region hosting the final. 
+{{:2025 AFC Champions League Two final}}<section end=F />
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{Reflist}}
+
+==External links==
+*{{Official website|http://www.the-afc.com/competitions/afc-champions-league-two/|name=AFC Champions League Two}}, the-AFC.com
+
+{{2024–25 in Asian football (AFC)}}
+
+{{DEFAULTSORT:AFC Champions League Two Knockout Stage 2024-25}}
+[[Category:2024–25 AFC Champions League Two|*3]]
+[[Category:AFC Champions League Two knockout stages|2024-25]]

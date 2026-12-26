@@ -1,0 +1,306 @@
+2026-08-28|20:30|FC Bayern München|VfB Stuttgart|Matchday 1
+2026-08-29|15:30|RB Leipzig|Borussia Mönchengladbach|Matchday 1
+2026-08-29|15:30|1. FSV Mainz 05|SC Paderborn 07|Matchday 1
+2026-08-29|15:30|1. FC Union Berlin|Eintracht Frankfurt|Matchday 1
+2026-08-29|15:30|SV 07 Elversberg|Bayer 04 Leverkusen|Matchday 1
+2026-08-29|15:30|1. FC Köln|TSG 1899 Hoffenheim|Matchday 1
+2026-08-29|18:30|Borussia Dortmund|Hamburger SV|Matchday 1
+2026-08-30|15:30|SC Freiburg|SV Werder Bremen|Matchday 1
+2026-08-30|17:30|FC Augsburg|FC Schalke 04|Matchday 1
+2026-09-04|20:30|VfB Stuttgart|1. FC Köln|Matchday 2
+2026-09-05|15:30|SV Werder Bremen|RB Leipzig|Matchday 2
+2026-09-05|15:30|TSG 1899 Hoffenheim|Borussia Dortmund|Matchday 2
+2026-09-05|15:30|Bayer 04 Leverkusen|1. FC Union Berlin|Matchday 2
+2026-09-05|15:30|Borussia Mönchengladbach|SV 07 Elversberg|Matchday 2
+2026-09-05|15:30|SC Paderborn 07|SC Freiburg|Matchday 2
+2026-09-05|18:30|FC Schalke 04|FC Bayern München|Matchday 2
+2026-09-06|15:30|Hamburger SV|1. FSV Mainz 05|Matchday 2
+2026-09-06|17:30|Eintracht Frankfurt|FC Augsburg|Matchday 2
+2026-09-11|20:30|1. FC Union Berlin|FC Schalke 04|Matchday 3
+2026-09-12|15:30|TSG 1899 Hoffenheim|VfB Stuttgart|Matchday 3
+2026-09-12|15:30|Borussia Dortmund|SC Paderborn 07|Matchday 3
+2026-09-12|15:30|FC Augsburg|Bayer 04 Leverkusen|Matchday 3
+2026-09-12|15:30|1. FSV Mainz 05|Eintracht Frankfurt|Matchday 3
+2026-09-12|15:30|SC Freiburg|Borussia Mönchengladbach|Matchday 3
+2026-09-12|18:30|1. FC Köln|SV Werder Bremen|Matchday 3
+2026-09-13|15:30|RB Leipzig|Hamburger SV|Matchday 3
+2026-09-13|17:30|SV 07 Elversberg|FC Bayern München|Matchday 3
+2026-09-18|20:30|FC Bayern München|1. FC Union Berlin|Matchday 4
+2026-09-19|15:30|Hamburger SV|1. FC Köln|Matchday 4
+2026-09-19|15:30|Borussia Mönchengladbach|1. FSV Mainz 05|Matchday 4
+2026-09-19|15:30|SV Werder Bremen|FC Augsburg|Matchday 4
+2026-09-19|15:30|Eintracht Frankfurt|SC Freiburg|Matchday 4
+2026-09-19|18:30|VfB Stuttgart|Borussia Dortmund|Matchday 4
+2026-09-20|15:30|Bayer 04 Leverkusen|RB Leipzig|Matchday 4
+2026-09-20|17:30|FC Schalke 04|SV 07 Elversberg|Matchday 4
+2026-09-20|19:30|SC Paderborn 07|TSG 1899 Hoffenheim|Matchday 4
+2026-10-09|20:30|Borussia Dortmund|SV Werder Bremen|Matchday 5
+2026-10-10|15:30|1. FSV Mainz 05|Bayer 04 Leverkusen|Matchday 5
+2026-10-10|15:30|SC Paderborn 07|VfB Stuttgart|Matchday 5
+2026-10-10|15:30|1. FC Union Berlin|SV 07 Elversberg|Matchday 5
+2026-10-10|15:30|TSG 1899 Hoffenheim|Hamburger SV|Matchday 5
+2026-10-10|15:30|FC Augsburg|FC Bayern München|Matchday 5
+2026-10-10|18:30|RB Leipzig|Eintracht Frankfurt|Matchday 5
+2026-10-11|15:30|1. FC Köln|Borussia Mönchengladbach|Matchday 5
+2026-10-11|17:30|SC Freiburg|FC Schalke 04|Matchday 5
+2026-10-16|20:30|Eintracht Frankfurt|1. FC Köln|Matchday 6
+2026-10-17|15:30|1. FC Union Berlin|Borussia Dortmund|Matchday 6
+2026-10-17|15:30|Hamburger SV|VfB Stuttgart|Matchday 6
+2026-10-17|15:30|SV Werder Bremen|SC Paderborn 07|Matchday 6
+2026-10-17|15:30|SV 07 Elversberg|FC Augsburg|Matchday 6
+2026-10-17|15:30|FC Schalke 04|1. FSV Mainz 05|Matchday 6
+2026-10-17|18:30|FC Bayern München|RB Leipzig|Matchday 6
+2026-10-18|15:30|Bayer 04 Leverkusen|SC Freiburg|Matchday 6
+2026-10-18|17:30|Borussia Mönchengladbach|TSG 1899 Hoffenheim|Matchday 6
+2026-10-23|20:30|VfB Stuttgart|Borussia Mönchengladbach|Matchday 7
+2026-10-24|15:30|1. FSV Mainz 05|SV Werder Bremen|Matchday 7
+2026-10-24|15:30|1. FC Köln|FC Schalke 04|Matchday 7
+2026-10-24|15:30|RB Leipzig|SV 07 Elversberg|Matchday 7
+2026-10-24|15:30|SC Paderborn 07|Hamburger SV|Matchday 7
+2026-10-24|15:30|FC Augsburg|1. FC Union Berlin|Matchday 7
+2026-10-24|18:30|Borussia Dortmund|Eintracht Frankfurt|Matchday 7
+2026-10-25|15:30|TSG 1899 Hoffenheim|Bayer 04 Leverkusen|Matchday 7
+2026-10-25|17:30|SC Freiburg|FC Bayern München|Matchday 7
+2026-10-30|20:30|SV 07 Elversberg|1. FSV Mainz 05|Matchday 8
+2026-10-31|15:30|Borussia Mönchengladbach|SC Paderborn 07|Matchday 8
+2026-10-31|15:30|FC Schalke 04|RB Leipzig|Matchday 8
+2026-10-31|15:30|FC Augsburg|SC Freiburg|Matchday 8
+2026-10-31|15:30|SV Werder Bremen|TSG 1899 Hoffenheim|Matchday 8
+2026-10-31|15:30|Bayer 04 Leverkusen|VfB Stuttgart|Matchday 8
+2026-10-31|18:30|FC Bayern München|Borussia Dortmund|Matchday 8
+2026-11-01|15:30|1. FC Union Berlin|1. FC Köln|Matchday 8
+2026-11-01|17:30|Eintracht Frankfurt|Hamburger SV|Matchday 8
+2026-11-06|20:30|Hamburger SV|Borussia Mönchengladbach|Matchday 9
+2026-11-07|15:30|RB Leipzig|FC Augsburg|Matchday 9
+2026-11-07|15:30|Borussia Dortmund|SV 07 Elversberg|Matchday 9
+2026-11-07|15:30|1. FSV Mainz 05|FC Bayern München|Matchday 9
+2026-11-07|15:30|SC Paderborn 07|Eintracht Frankfurt|Matchday 9
+2026-11-07|18:30|VfB Stuttgart|SV Werder Bremen|Matchday 9
+2026-11-08|15:30|1. FC Köln|Bayer 04 Leverkusen|Matchday 9
+2026-11-08|17:30|SC Freiburg|1. FC Union Berlin|Matchday 9
+2026-11-08|19:30|TSG 1899 Hoffenheim|FC Schalke 04|Matchday 9
+2026-11-20|20:30|FC Bayern München|1. FC Köln|Matchday 10
+2026-11-21|15:30|Bayer 04 Leverkusen|SC Paderborn 07|Matchday 10
+2026-11-21|15:30|1. FC Union Berlin|RB Leipzig|Matchday 10
+2026-11-21|15:30|SV 07 Elversberg|SC Freiburg|Matchday 10
+2026-11-21|15:30|Borussia Mönchengladbach|Borussia Dortmund|Matchday 10
+2026-11-21|15:30|Eintracht Frankfurt|TSG 1899 Hoffenheim|Matchday 10
+2026-11-21|18:30|FC Schalke 04|VfB Stuttgart|Matchday 10
+2026-11-22|15:30|FC Augsburg|1. FSV Mainz 05|Matchday 10
+2026-11-22|17:30|SV Werder Bremen|Hamburger SV|Matchday 10
+2026-11-27|20:30|SV Werder Bremen|Borussia Mönchengladbach|Matchday 11
+2026-11-28|15:30|1. FC Köln|SV 07 Elversberg|Matchday 11
+2026-11-28|15:30|1. FSV Mainz 05|1. FC Union Berlin|Matchday 11
+2026-11-28|15:30|SC Paderborn 07|FC Schalke 04|Matchday 11
+2026-11-28|15:30|Hamburger SV|FC Bayern München|Matchday 11
+2026-11-28|18:30|VfB Stuttgart|Eintracht Frankfurt|Matchday 11
+2026-11-29|15:30|SC Freiburg|RB Leipzig|Matchday 11
+2026-11-29|17:30|TSG 1899 Hoffenheim|FC Augsburg|Matchday 11
+2026-11-29|19:30|Borussia Dortmund|Bayer 04 Leverkusen|Matchday 11
+2026-12-05||1. FC Union Berlin|Hamburger SV|Matchday 12
+2026-12-05||FC Schalke 04|Borussia Dortmund|Matchday 12
+2026-12-05||Bayer 04 Leverkusen|Borussia Mönchengladbach|Matchday 12
+2026-12-05||Eintracht Frankfurt|SV Werder Bremen|Matchday 12
+2026-12-05||RB Leipzig|1. FSV Mainz 05|Matchday 12
+2026-12-05||SV 07 Elversberg|VfB Stuttgart|Matchday 12
+2026-12-05||SC Freiburg|TSG 1899 Hoffenheim|Matchday 12
+2026-12-05||FC Bayern München|SC Paderborn 07|Matchday 12
+2026-12-05||FC Augsburg|1. FC Köln|Matchday 12
+2026-12-12||SC Paderborn 07|SV 07 Elversberg|Matchday 13
+2026-12-12||SV Werder Bremen|Bayer 04 Leverkusen|Matchday 13
+2026-12-12||VfB Stuttgart|1. FC Union Berlin|Matchday 13
+2026-12-12||Borussia Dortmund|FC Augsburg|Matchday 13
+2026-12-12||Hamburger SV|FC Schalke 04|Matchday 13
+2026-12-12||1. FSV Mainz 05|SC Freiburg|Matchday 13
+2026-12-12||1. FC Köln|RB Leipzig|Matchday 13
+2026-12-12||TSG 1899 Hoffenheim|FC Bayern München|Matchday 13
+2026-12-12||Borussia Mönchengladbach|Eintracht Frankfurt|Matchday 13
+2026-12-19||FC Schalke 04|Borussia Mönchengladbach|Matchday 14
+2026-12-19||FC Bayern München|SV Werder Bremen|Matchday 14
+2026-12-19||SV 07 Elversberg|Hamburger SV|Matchday 14
+2026-12-19||Bayer 04 Leverkusen|Eintracht Frankfurt|Matchday 14
+2026-12-19||SC Freiburg|VfB Stuttgart|Matchday 14
+2026-12-19||RB Leipzig|Borussia Dortmund|Matchday 14
+2026-12-19||1. FSV Mainz 05|1. FC Köln|Matchday 14
+2026-12-19||1. FC Union Berlin|TSG 1899 Hoffenheim|Matchday 14
+2026-12-19||FC Augsburg|SC Paderborn 07|Matchday 14
+2027-01-09||VfB Stuttgart|FC Augsburg|Matchday 15
+2027-01-09||Hamburger SV|Bayer 04 Leverkusen|Matchday 15
+2027-01-09||1. FC Köln|SC Freiburg|Matchday 15
+2027-01-09||Eintracht Frankfurt|FC Schalke 04|Matchday 15
+2027-01-09||TSG 1899 Hoffenheim|SV 07 Elversberg|Matchday 15
+2027-01-09||Borussia Mönchengladbach|FC Bayern München|Matchday 15
+2027-01-09||Borussia Dortmund|1. FSV Mainz 05|Matchday 15
+2027-01-09||SV Werder Bremen|1. FC Union Berlin|Matchday 15
+2027-01-09||SC Paderborn 07|RB Leipzig|Matchday 15
+2027-01-13||1. FSV Mainz 05|TSG 1899 Hoffenheim|Matchday 16
+2027-01-13||SC Freiburg|Hamburger SV|Matchday 16
+2027-01-13||FC Schalke 04|SV Werder Bremen|Matchday 16
+2027-01-13||RB Leipzig|VfB Stuttgart|Matchday 16
+2027-01-13||1. FC Union Berlin|SC Paderborn 07|Matchday 16
+2027-01-13||FC Bayern München|Bayer 04 Leverkusen|Matchday 16
+2027-01-13||FC Augsburg|Borussia Mönchengladbach|Matchday 16
+2027-01-13||SV 07 Elversberg|Eintracht Frankfurt|Matchday 16
+2027-01-13||1. FC Köln|Borussia Dortmund|Matchday 16
+2027-01-16||SV Werder Bremen|SV 07 Elversberg|Matchday 17
+2027-01-16||Eintracht Frankfurt|FC Bayern München|Matchday 17
+2027-01-16||SC Paderborn 07|1. FC Köln|Matchday 17
+2027-01-16||TSG 1899 Hoffenheim|RB Leipzig|Matchday 17
+2027-01-16||Bayer 04 Leverkusen|FC Schalke 04|Matchday 17
+2027-01-16||VfB Stuttgart|1. FSV Mainz 05|Matchday 17
+2027-01-16||Hamburger SV|FC Augsburg|Matchday 17
+2027-01-16||Borussia Mönchengladbach|1. FC Union Berlin|Matchday 17
+2027-01-16||Borussia Dortmund|SC Freiburg|Matchday 17
+2027-01-23||SV Werder Bremen|SC Freiburg|Matchday 18
+2027-01-23||Hamburger SV|Borussia Dortmund|Matchday 18
+2027-01-23||SC Paderborn 07|1. FSV Mainz 05|Matchday 18
+2027-01-23||FC Schalke 04|FC Augsburg|Matchday 18
+2027-01-23||TSG 1899 Hoffenheim|1. FC Köln|Matchday 18
+2027-01-23||VfB Stuttgart|FC Bayern München|Matchday 18
+2027-01-23||Borussia Mönchengladbach|RB Leipzig|Matchday 18
+2027-01-23||Eintracht Frankfurt|1. FC Union Berlin|Matchday 18
+2027-01-23||Bayer 04 Leverkusen|SV 07 Elversberg|Matchday 18
+2027-01-30||SV 07 Elversberg|Borussia Mönchengladbach|Matchday 19
+2027-01-30||FC Augsburg|Eintracht Frankfurt|Matchday 19
+2027-01-30||1. FSV Mainz 05|Hamburger SV|Matchday 19
+2027-01-30||RB Leipzig|SV Werder Bremen|Matchday 19
+2027-01-30||1. FC Köln|VfB Stuttgart|Matchday 19
+2027-01-30||1. FC Union Berlin|Bayer 04 Leverkusen|Matchday 19
+2027-01-30||SC Freiburg|SC Paderborn 07|Matchday 19
+2027-01-30||Borussia Dortmund|TSG 1899 Hoffenheim|Matchday 19
+2027-01-30||FC Bayern München|FC Schalke 04|Matchday 19
+2027-02-06||Eintracht Frankfurt|1. FSV Mainz 05|Matchday 20
+2027-02-06||Borussia Mönchengladbach|SC Freiburg|Matchday 20
+2027-02-06||FC Schalke 04|1. FC Union Berlin|Matchday 20
+2027-02-06||Hamburger SV|RB Leipzig|Matchday 20
+2027-02-06||Bayer 04 Leverkusen|FC Augsburg|Matchday 20
+2027-02-06||SV Werder Bremen|1. FC Köln|Matchday 20
+2027-02-06||VfB Stuttgart|TSG 1899 Hoffenheim|Matchday 20
+2027-02-06||FC Bayern München|SV 07 Elversberg|Matchday 20
+2027-02-06||SC Paderborn 07|Borussia Dortmund|Matchday 20
+2027-02-13||1. FC Köln|Hamburger SV|Matchday 21
+2027-02-13||1. FSV Mainz 05|Borussia Mönchengladbach|Matchday 21
+2027-02-13||1. FC Union Berlin|FC Bayern München|Matchday 21
+2027-02-13||SV 07 Elversberg|FC Schalke 04|Matchday 21
+2027-02-13||Borussia Dortmund|VfB Stuttgart|Matchday 21
+2027-02-13||TSG 1899 Hoffenheim|SC Paderborn 07|Matchday 21
+2027-02-13||SC Freiburg|Eintracht Frankfurt|Matchday 21
+2027-02-13||FC Augsburg|SV Werder Bremen|Matchday 21
+2027-02-13||RB Leipzig|Bayer 04 Leverkusen|Matchday 21
+2027-02-20||FC Schalke 04|SC Freiburg|Matchday 22
+2027-02-20||VfB Stuttgart|SC Paderborn 07|Matchday 22
+2027-02-20||Borussia Mönchengladbach|1. FC Köln|Matchday 22
+2027-02-20||SV Werder Bremen|Borussia Dortmund|Matchday 22
+2027-02-20||Hamburger SV|TSG 1899 Hoffenheim|Matchday 22
+2027-02-20||Bayer 04 Leverkusen|1. FSV Mainz 05|Matchday 22
+2027-02-20||Eintracht Frankfurt|RB Leipzig|Matchday 22
+2027-02-20||FC Bayern München|FC Augsburg|Matchday 22
+2027-02-20||SV 07 Elversberg|1. FC Union Berlin|Matchday 22
+2027-02-27||VfB Stuttgart|Hamburger SV|Matchday 23
+2027-02-27||1. FC Köln|Eintracht Frankfurt|Matchday 23
+2027-02-27||SC Freiburg|Bayer 04 Leverkusen|Matchday 23
+2027-02-27||FC Augsburg|SV 07 Elversberg|Matchday 23
+2027-02-27||1. FSV Mainz 05|FC Schalke 04|Matchday 23
+2027-02-27||TSG 1899 Hoffenheim|Borussia Mönchengladbach|Matchday 23
+2027-02-27||SC Paderborn 07|SV Werder Bremen|Matchday 23
+2027-02-27||RB Leipzig|FC Bayern München|Matchday 23
+2027-02-27||Borussia Dortmund|1. FC Union Berlin|Matchday 23
+2027-03-03||Eintracht Frankfurt|Borussia Dortmund|Matchday 24
+2027-03-03||FC Schalke 04|1. FC Köln|Matchday 24
+2027-03-03||Bayer 04 Leverkusen|TSG 1899 Hoffenheim|Matchday 24
+2027-03-03||FC Bayern München|SC Freiburg|Matchday 24
+2027-03-03||SV Werder Bremen|1. FSV Mainz 05|Matchday 24
+2027-03-03||1. FC Union Berlin|FC Augsburg|Matchday 24
+2027-03-03||SV 07 Elversberg|RB Leipzig|Matchday 24
+2027-03-03||Borussia Mönchengladbach|VfB Stuttgart|Matchday 24
+2027-03-03||Hamburger SV|SC Paderborn 07|Matchday 24
+2027-03-06||Borussia Dortmund|FC Bayern München|Matchday 25
+2027-03-06||SC Freiburg|FC Augsburg|Matchday 25
+2027-03-06||1. FSV Mainz 05|SV 07 Elversberg|Matchday 25
+2027-03-06||Hamburger SV|Eintracht Frankfurt|Matchday 25
+2027-03-06||VfB Stuttgart|Bayer 04 Leverkusen|Matchday 25
+2027-03-06||RB Leipzig|FC Schalke 04|Matchday 25
+2027-03-06||SC Paderborn 07|Borussia Mönchengladbach|Matchday 25
+2027-03-06||1. FC Köln|1. FC Union Berlin|Matchday 25
+2027-03-06||TSG 1899 Hoffenheim|SV Werder Bremen|Matchday 25
+2027-03-13||1. FC Union Berlin|SC Freiburg|Matchday 26
+2027-03-13||SV 07 Elversberg|Borussia Dortmund|Matchday 26
+2027-03-13||Eintracht Frankfurt|SC Paderborn 07|Matchday 26
+2027-03-13||FC Augsburg|RB Leipzig|Matchday 26
+2027-03-13||Borussia Mönchengladbach|Hamburger SV|Matchday 26
+2027-03-13||SV Werder Bremen|VfB Stuttgart|Matchday 26
+2027-03-13||FC Schalke 04|TSG 1899 Hoffenheim|Matchday 26
+2027-03-13||FC Bayern München|1. FSV Mainz 05|Matchday 26
+2027-03-13||Bayer 04 Leverkusen|1. FC Köln|Matchday 26
+2027-03-20||1. FC Köln|FC Bayern München|Matchday 27
+2027-03-20||TSG 1899 Hoffenheim|Eintracht Frankfurt|Matchday 27
+2027-03-20||Borussia Dortmund|Borussia Mönchengladbach|Matchday 27
+2027-03-20||1. FSV Mainz 05|FC Augsburg|Matchday 27
+2027-03-20||VfB Stuttgart|FC Schalke 04|Matchday 27
+2027-03-20||RB Leipzig|1. FC Union Berlin|Matchday 27
+2027-03-20||SC Freiburg|SV 07 Elversberg|Matchday 27
+2027-03-20||Hamburger SV|SV Werder Bremen|Matchday 27
+2027-03-20||SC Paderborn 07|Bayer 04 Leverkusen|Matchday 27
+2027-04-03||RB Leipzig|SC Freiburg|Matchday 28
+2027-04-03||SV 07 Elversberg|1. FC Köln|Matchday 28
+2027-04-03||FC Bayern München|Hamburger SV|Matchday 28
+2027-04-03||FC Augsburg|TSG 1899 Hoffenheim|Matchday 28
+2027-04-03||Borussia Mönchengladbach|SV Werder Bremen|Matchday 28
+2027-04-03||Eintracht Frankfurt|VfB Stuttgart|Matchday 28
+2027-04-03||1. FC Union Berlin|1. FSV Mainz 05|Matchday 28
+2027-04-03||Bayer 04 Leverkusen|Borussia Dortmund|Matchday 28
+2027-04-03||FC Schalke 04|SC Paderborn 07|Matchday 28
+2027-04-10||VfB Stuttgart|SV 07 Elversberg|Matchday 29
+2027-04-10||SC Paderborn 07|FC Bayern München|Matchday 29
+2027-04-10||TSG 1899 Hoffenheim|SC Freiburg|Matchday 29
+2027-04-10||1. FSV Mainz 05|RB Leipzig|Matchday 29
+2027-04-10||SV Werder Bremen|Eintracht Frankfurt|Matchday 29
+2027-04-10||Borussia Dortmund|FC Schalke 04|Matchday 29
+2027-04-10||Hamburger SV|1. FC Union Berlin|Matchday 29
+2027-04-10||Borussia Mönchengladbach|Bayer 04 Leverkusen|Matchday 29
+2027-04-10||1. FC Köln|FC Augsburg|Matchday 29
+2027-04-17||Bayer 04 Leverkusen|SV Werder Bremen|Matchday 30
+2027-04-17||Eintracht Frankfurt|Borussia Mönchengladbach|Matchday 30
+2027-04-17||1. FC Union Berlin|VfB Stuttgart|Matchday 30
+2027-04-17||FC Bayern München|TSG 1899 Hoffenheim|Matchday 30
+2027-04-17||FC Schalke 04|Hamburger SV|Matchday 30
+2027-04-17||SV 07 Elversberg|SC Paderborn 07|Matchday 30
+2027-04-17||FC Augsburg|Borussia Dortmund|Matchday 30
+2027-04-17||SC Freiburg|1. FSV Mainz 05|Matchday 30
+2027-04-17||RB Leipzig|1. FC Köln|Matchday 30
+2027-04-24||SV Werder Bremen|FC Bayern München|Matchday 31
+2027-04-24||1. FC Köln|1. FSV Mainz 05|Matchday 31
+2027-04-24||Hamburger SV|SV 07 Elversberg|Matchday 31
+2027-04-24||Borussia Dortmund|RB Leipzig|Matchday 31
+2027-04-24||TSG 1899 Hoffenheim|1. FC Union Berlin|Matchday 31
+2027-04-24||SC Paderborn 07|FC Augsburg|Matchday 31
+2027-04-24||VfB Stuttgart|SC Freiburg|Matchday 31
+2027-04-24||Borussia Mönchengladbach|FC Schalke 04|Matchday 31
+2027-04-24||Eintracht Frankfurt|Bayer 04 Leverkusen|Matchday 31
+2027-05-08||FC Schalke 04|Eintracht Frankfurt|Matchday 32
+2027-05-08||RB Leipzig|SC Paderborn 07|Matchday 32
+2027-05-08||SC Freiburg|1. FC Köln|Matchday 32
+2027-05-08||1. FSV Mainz 05|Borussia Dortmund|Matchday 32
+2027-05-08||FC Augsburg|VfB Stuttgart|Matchday 32
+2027-05-08||1. FC Union Berlin|SV Werder Bremen|Matchday 32
+2027-05-08||SV 07 Elversberg|TSG 1899 Hoffenheim|Matchday 32
+2027-05-08||Bayer 04 Leverkusen|Hamburger SV|Matchday 32
+2027-05-08||FC Bayern München|Borussia Mönchengladbach|Matchday 32
+2027-05-15||Eintracht Frankfurt|SV 07 Elversberg|Matchday 33
+2027-05-15||SC Paderborn 07|1. FC Union Berlin|Matchday 33
+2027-05-15||VfB Stuttgart|RB Leipzig|Matchday 33
+2027-05-15||Borussia Dortmund|1. FC Köln|Matchday 33
+2027-05-15||Hamburger SV|SC Freiburg|Matchday 33
+2027-05-15||Bayer 04 Leverkusen|FC Bayern München|Matchday 33
+2027-05-15||SV Werder Bremen|FC Schalke 04|Matchday 33
+2027-05-15||Borussia Mönchengladbach|FC Augsburg|Matchday 33
+2027-05-15||TSG 1899 Hoffenheim|1. FSV Mainz 05|Matchday 33
+2027-05-22|15:30|RB Leipzig|TSG 1899 Hoffenheim|Matchday 34
+2027-05-22|15:30|1. FC Union Berlin|Borussia Mönchengladbach|Matchday 34
+2027-05-22|15:30|1. FSV Mainz 05|VfB Stuttgart|Matchday 34
+2027-05-22|15:30|FC Schalke 04|Bayer 04 Leverkusen|Matchday 34
+2027-05-22|15:30|SV 07 Elversberg|SV Werder Bremen|Matchday 34
+2027-05-22|15:30|FC Bayern München|Eintracht Frankfurt|Matchday 34
+2027-05-22|15:30|FC Augsburg|Hamburger SV|Matchday 34
+2027-05-22|15:30|SC Freiburg|Borussia Dortmund|Matchday 34
+2027-05-22|15:30|1. FC Köln|SC Paderborn 07|Matchday 34

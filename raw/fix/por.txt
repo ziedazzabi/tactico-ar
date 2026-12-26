@@ -1,0 +1,306 @@
+2026-08-07|20:15|GD Estoril Praia|FC Famalicão|Matchday 1
+2026-08-08|15:30|CS Marítimo|Casa Pia AC|Matchday 1
+2026-08-08|18:00|Vitória Guimarães|FC Arouca|Matchday 1
+2026-08-08|20:30|CF Estrela da Amadora|Sporting Clube de Portugal|Matchday 1
+2026-08-09|18:00|FC Porto|FC Alverca|Matchday 1
+2026-08-09|20:30|Moreirense FC|Sporting Clube de Braga|Matchday 1
+2026-08-09|20:30|Gil Vicente FC|Rio Ave FC|Matchday 1
+2026-08-09|20:30|Sport Lisboa e Benfica|Académico de Viseu FC|Matchday 1
+2026-08-10|20:15|CD Santa Clara|CD Nacional|Matchday 1
+2026-08-14|20:15|Sporting Clube de Portugal|Vitória Guimarães|Matchday 2
+2026-08-15|15:30|FC Alverca|CF Estrela da Amadora|Matchday 2
+2026-08-15|18:00|Académico de Viseu FC|CD Santa Clara|Matchday 2
+2026-08-15|20:30|Rio Ave FC|FC Porto|Matchday 2
+2026-08-16||Sporting Clube de Braga|Gil Vicente FC|Matchday 2
+2026-08-16|15:30|CD Nacional|GD Estoril Praia|Matchday 2
+2026-08-16|18:00|FC Arouca|Moreirense FC|Matchday 2
+2026-08-16|20:30|FC Famalicão|CS Marítimo|Matchday 2
+2026-08-17|20:15|Casa Pia AC|Sport Lisboa e Benfica|Matchday 2
+2026-08-22|15:30|CS Marítimo|Académico de Viseu FC|Matchday 3
+2026-08-22|18:00|GD Estoril Praia|Rio Ave FC|Matchday 3
+2026-08-22|20:30|Sporting Clube de Portugal|FC Alverca|Matchday 3
+2026-08-23|15:30|Vitória Guimarães|CD Nacional|Matchday 3
+2026-08-23|18:00|CD Santa Clara|FC Famalicão|Matchday 3
+2026-08-23|20:30|FC Porto|FC Arouca|Matchday 3
+2026-08-24|20:15|Gil Vicente FC|Casa Pia AC|Matchday 3
+2026-08-28|20:15|Rio Ave FC|Sporting Clube de Portugal|Matchday 4
+2026-08-29|15:30|FC Alverca|CD Santa Clara|Matchday 4
+2026-08-29|15:30|FC Arouca|CS Marítimo|Matchday 4
+2026-08-29|18:00|Académico de Viseu FC|FC Porto|Matchday 4
+2026-08-30|15:30|CD Nacional|CF Estrela da Amadora|Matchday 4
+2026-08-30|18:00|Casa Pia AC|Moreirense FC|Matchday 4
+2026-08-30|20:30|FC Famalicão|Gil Vicente FC|Matchday 4
+2026-08-31|20:15|Sport Lisboa e Benfica|GD Estoril Praia|Matchday 4
+2026-08-31|20:15|Sporting Clube de Braga|Vitória Guimarães|Matchday 4
+2026-09-04|20:15|FC Porto|Moreirense FC|Matchday 5
+2026-09-05|15:30|CF Estrela da Amadora|FC Famalicão|Matchday 5
+2026-09-05|18:00|FC Alverca|Sporting Clube de Braga|Matchday 5
+2026-09-05|18:00|CS Marítimo|Sport Lisboa e Benfica|Matchday 5
+2026-09-05|20:30|Sporting Clube de Portugal|CD Nacional|Matchday 5
+2026-09-06|15:30|CD Santa Clara|Rio Ave FC|Matchday 5
+2026-09-06|18:00|Vitória Guimarães|Casa Pia AC|Matchday 5
+2026-09-06|20:30|Gil Vicente FC|Académico de Viseu FC|Matchday 5
+2026-09-07|20:15|GD Estoril Praia|FC Arouca|Matchday 5
+2026-09-09|20:45|Moreirense FC|Sport Lisboa e Benfica|Matchday 3
+2026-09-10|20:15|CF Estrela da Amadora|Sporting Clube de Braga|Matchday 3
+2026-09-12|15:30|CD Nacional|FC Alverca|Matchday 6
+2026-09-12|18:00|Casa Pia AC|FC Porto|Matchday 6
+2026-09-12|20:30|Académico de Viseu FC|Vitória Guimarães|Matchday 6
+2026-09-13|18:00|Sport Lisboa e Benfica|Gil Vicente FC|Matchday 6
+2026-09-13|18:00|FC Arouca|CD Santa Clara|Matchday 6
+2026-09-13|20:30|FC Famalicão|Sporting Clube de Portugal|Matchday 6
+2026-09-14|18:45|Rio Ave FC|CF Estrela da Amadora|Matchday 6
+2026-09-14|20:15|Moreirense FC|CS Marítimo|Matchday 6
+2026-09-14|20:45|Sporting Clube de Braga|GD Estoril Praia|Matchday 6
+2026-09-19|15:30|CD Nacional|FC Famalicão|Matchday 7
+2026-09-19|15:30|Gil Vicente FC|CS Marítimo|Matchday 7
+2026-09-19|18:00|FC Alverca|Rio Ave FC|Matchday 7
+2026-09-19|20:30|Sporting Clube de Portugal|FC Arouca|Matchday 7
+2026-09-20|15:30|Vitória Guimarães|Moreirense FC|Matchday 7
+2026-09-20|15:30|CF Estrela da Amadora|Académico de Viseu FC|Matchday 7
+2026-09-20|18:00|CD Santa Clara|Sporting Clube de Braga|Matchday 7
+2026-09-20|18:00|GD Estoril Praia|Casa Pia AC|Matchday 7
+2026-09-20|20:30|FC Porto|Sport Lisboa e Benfica|Matchday 7
+2026-10-09|18:45|Moreirense FC|Gil Vicente FC|Matchday 8
+2026-10-09|20:15|Sporting Clube de Braga|Sporting Clube de Portugal|Matchday 8
+2026-10-10|15:30|Casa Pia AC|CD Santa Clara|Matchday 8
+2026-10-10|18:00|CS Marítimo|FC Porto|Matchday 8
+2026-10-10|20:30|Académico de Viseu FC|GD Estoril Praia|Matchday 8
+2026-10-11|15:30|Rio Ave FC|CD Nacional|Matchday 8
+2026-10-11|18:00|Sport Lisboa e Benfica|Vitória Guimarães|Matchday 8
+2026-10-11|20:30|FC Arouca|CF Estrela da Amadora|Matchday 8
+2026-10-12|20:15|FC Famalicão|FC Alverca|Matchday 8
+2026-10-23|20:45|Vitória Guimarães|CS Marítimo|Matchday 9
+2026-10-24|15:30|CF Estrela da Amadora|Casa Pia AC|Matchday 9
+2026-10-24|18:00|FC Alverca|FC Arouca|Matchday 9
+2026-10-24|20:30|Gil Vicente FC|FC Porto|Matchday 9
+2026-10-25|15:30|GD Estoril Praia|Moreirense FC|Matchday 9
+2026-10-25|18:00|Rio Ave FC|FC Famalicão|Matchday 9
+2026-10-25|18:00|CD Nacional|Sporting Clube de Braga|Matchday 9
+2026-10-25|20:30|Sporting Clube de Portugal|Académico de Viseu FC|Matchday 9
+2026-10-26|18:45|CD Santa Clara|Sport Lisboa e Benfica|Matchday 9
+2026-10-30|20:15|Casa Pia AC|Sporting Clube de Portugal|Matchday 10
+2026-10-31|15:30|Moreirense FC|CF Estrela da Amadora|Matchday 10
+2026-10-31|20:30|FC Porto|GD Estoril Praia|Matchday 10
+2026-11-01|15:30|FC Arouca|CD Nacional|Matchday 10
+2026-11-01|18:00|CS Marítimo|CD Santa Clara|Matchday 10
+2026-11-01|18:00|Académico de Viseu FC|Rio Ave FC|Matchday 10
+2026-11-01|20:30|Sporting Clube de Braga|FC Famalicão|Matchday 10
+2026-11-02|20:15|Sport Lisboa e Benfica|FC Alverca|Matchday 10
+2026-11-02|20:15|Gil Vicente FC|Vitória Guimarães|Matchday 10
+2026-11-06|20:45|FC Famalicão|FC Arouca|Matchday 11
+2026-11-07|15:30|CD Nacional|Académico de Viseu FC|Matchday 11
+2026-11-07|18:00|FC Alverca|Casa Pia AC|Matchday 11
+2026-11-07|20:30|Sporting Clube de Portugal|Moreirense FC|Matchday 11
+2026-11-08|15:30|GD Estoril Praia|CS Marítimo|Matchday 11
+2026-11-08|15:30|CD Santa Clara|Gil Vicente FC|Matchday 11
+2026-11-08|18:00|Vitória Guimarães|FC Porto|Matchday 11
+2026-11-08|20:30|Rio Ave FC|Sporting Clube de Braga|Matchday 11
+2026-11-08|20:30|CF Estrela da Amadora|Sport Lisboa e Benfica|Matchday 11
+2026-11-27|20:15|CS Marítimo|CD Nacional|Matchday 12
+2026-11-28|15:30|Moreirense FC|CD Santa Clara|Matchday 12
+2026-11-28|15:30|FC Arouca|Rio Ave FC|Matchday 12
+2026-11-28|18:00|Académico de Viseu FC|FC Alverca|Matchday 12
+2026-11-28|20:30|Vitória Guimarães|CF Estrela da Amadora|Matchday 12
+2026-11-29|18:00|Gil Vicente FC|GD Estoril Praia|Matchday 12
+2026-11-29|20:30|FC Porto|Sporting Clube de Portugal|Matchday 12
+2026-11-30|20:15|Casa Pia AC|Sporting Clube de Braga|Matchday 12
+2026-11-30|20:15|Sport Lisboa e Benfica|FC Famalicão|Matchday 12
+2026-12-06||Sporting Clube de Portugal|CS Marítimo|Matchday 13
+2026-12-06||CF Estrela da Amadora|Gil Vicente FC|Matchday 13
+2026-12-06||FC Alverca|Moreirense FC|Matchday 13
+2026-12-06||CD Santa Clara|FC Porto|Matchday 13
+2026-12-06||CD Nacional|Sport Lisboa e Benfica|Matchday 13
+2026-12-06||GD Estoril Praia|Vitória Guimarães|Matchday 13
+2026-12-06||Rio Ave FC|Casa Pia AC|Matchday 13
+2026-12-06||Sporting Clube de Braga|FC Arouca|Matchday 13
+2026-12-06||FC Famalicão|Académico de Viseu FC|Matchday 13
+2026-12-13||CS Marítimo|Rio Ave FC|Matchday 14
+2026-12-13||Académico de Viseu FC|FC Arouca|Matchday 14
+2026-12-13||Gil Vicente FC|Sporting Clube de Portugal|Matchday 14
+2026-12-13||Casa Pia AC|CD Nacional|Matchday 14
+2026-12-13||Vitória Guimarães|FC Alverca|Matchday 14
+2026-12-13||Moreirense FC|FC Famalicão|Matchday 14
+2026-12-13||GD Estoril Praia|CD Santa Clara|Matchday 14
+2026-12-13||Sport Lisboa e Benfica|Sporting Clube de Braga|Matchday 14
+2026-12-13||FC Porto|CF Estrela da Amadora|Matchday 14
+2026-12-20||Rio Ave FC|Sport Lisboa e Benfica|Matchday 15
+2026-12-20||Sporting Clube de Braga|Académico de Viseu FC|Matchday 15
+2026-12-20||Sporting Clube de Portugal|GD Estoril Praia|Matchday 15
+2026-12-20||CF Estrela da Amadora|CS Marítimo|Matchday 15
+2026-12-20||FC Famalicão|FC Porto|Matchday 15
+2026-12-20||FC Alverca|Gil Vicente FC|Matchday 15
+2026-12-20||CD Santa Clara|Vitória Guimarães|Matchday 15
+2026-12-20||CD Nacional|Moreirense FC|Matchday 15
+2026-12-20||FC Arouca|Casa Pia AC|Matchday 15
+2026-12-27||Vitória Guimarães|Rio Ave FC|Matchday 16
+2026-12-27||Casa Pia AC|FC Famalicão|Matchday 16
+2026-12-27||FC Porto|CD Nacional|Matchday 16
+2026-12-27||CD Santa Clara|CF Estrela da Amadora|Matchday 16
+2026-12-27||Moreirense FC|Académico de Viseu FC|Matchday 16
+2026-12-27||Sport Lisboa e Benfica|Sporting Clube de Portugal|Matchday 16
+2026-12-27||Gil Vicente FC|FC Arouca|Matchday 16
+2026-12-27||CS Marítimo|Sporting Clube de Braga|Matchday 16
+2026-12-27||GD Estoril Praia|FC Alverca|Matchday 16
+2027-01-10||Sporting Clube de Braga|FC Porto|Matchday 17
+2027-01-10||CF Estrela da Amadora|GD Estoril Praia|Matchday 17
+2027-01-10||FC Famalicão|Vitória Guimarães|Matchday 17
+2027-01-10||CD Nacional|Gil Vicente FC|Matchday 17
+2027-01-10||Rio Ave FC|Moreirense FC|Matchday 17
+2027-01-10||FC Arouca|Sport Lisboa e Benfica|Matchday 17
+2027-01-10||FC Alverca|CS Marítimo|Matchday 17
+2027-01-10||Académico de Viseu FC|Casa Pia AC|Matchday 17
+2027-01-10||Sporting Clube de Portugal|CD Santa Clara|Matchday 17
+2027-01-17||FC Famalicão|GD Estoril Praia|Matchday 18
+2027-01-17||Sporting Clube de Portugal|CF Estrela da Amadora|Matchday 18
+2027-01-17||Sporting Clube de Braga|Moreirense FC|Matchday 18
+2027-01-17||Rio Ave FC|Gil Vicente FC|Matchday 18
+2027-01-17||Casa Pia AC|CS Marítimo|Matchday 18
+2027-01-17||CD Nacional|CD Santa Clara|Matchday 18
+2027-01-17||FC Alverca|FC Porto|Matchday 18
+2027-01-17||Académico de Viseu FC|Sport Lisboa e Benfica|Matchday 18
+2027-01-17||FC Arouca|Vitória Guimarães|Matchday 18
+2027-01-24||CF Estrela da Amadora|FC Alverca|Matchday 19
+2027-01-24||Moreirense FC|FC Arouca|Matchday 19
+2027-01-24||GD Estoril Praia|CD Nacional|Matchday 19
+2027-01-24||FC Porto|Rio Ave FC|Matchday 19
+2027-01-24||Sport Lisboa e Benfica|Casa Pia AC|Matchday 19
+2027-01-24||CD Santa Clara|Académico de Viseu FC|Matchday 19
+2027-01-24||CS Marítimo|FC Famalicão|Matchday 19
+2027-01-24||Gil Vicente FC|Sporting Clube de Braga|Matchday 19
+2027-01-24||Vitória Guimarães|Sporting Clube de Portugal|Matchday 19
+2027-01-31||Casa Pia AC|Gil Vicente FC|Matchday 20
+2027-01-31||CD Nacional|Vitória Guimarães|Matchday 20
+2027-01-31||Sport Lisboa e Benfica|Moreirense FC|Matchday 20
+2027-01-31||Sporting Clube de Braga|CF Estrela da Amadora|Matchday 20
+2027-01-31||FC Arouca|FC Porto|Matchday 20
+2027-01-31||FC Famalicão|CD Santa Clara|Matchday 20
+2027-01-31||Académico de Viseu FC|CS Marítimo|Matchday 20
+2027-01-31||Rio Ave FC|GD Estoril Praia|Matchday 20
+2027-01-31||FC Alverca|Sporting Clube de Portugal|Matchday 20
+2027-02-07||CS Marítimo|FC Arouca|Matchday 21
+2027-02-07||CD Santa Clara|FC Alverca|Matchday 21
+2027-02-07||GD Estoril Praia|Sport Lisboa e Benfica|Matchday 21
+2027-02-07||Sporting Clube de Portugal|Rio Ave FC|Matchday 21
+2027-02-07||FC Porto|Académico de Viseu FC|Matchday 21
+2027-02-07||CF Estrela da Amadora|CD Nacional|Matchday 21
+2027-02-07||Vitória Guimarães|Sporting Clube de Braga|Matchday 21
+2027-02-07||Gil Vicente FC|FC Famalicão|Matchday 21
+2027-02-07||Moreirense FC|Casa Pia AC|Matchday 21
+2027-02-14||FC Arouca|GD Estoril Praia|Matchday 22
+2027-02-14||CD Nacional|Sporting Clube de Portugal|Matchday 22
+2027-02-14||Moreirense FC|FC Porto|Matchday 22
+2027-02-14||Sporting Clube de Braga|FC Alverca|Matchday 22
+2027-02-14||Académico de Viseu FC|Gil Vicente FC|Matchday 22
+2027-02-14||Sport Lisboa e Benfica|CS Marítimo|Matchday 22
+2027-02-14||Casa Pia AC|Vitória Guimarães|Matchday 22
+2027-02-14||FC Famalicão|CF Estrela da Amadora|Matchday 22
+2027-02-14||Rio Ave FC|CD Santa Clara|Matchday 22
+2027-02-21||Vitória Guimarães|Académico de Viseu FC|Matchday 23
+2027-02-21||CS Marítimo|Moreirense FC|Matchday 23
+2027-02-21||GD Estoril Praia|Sporting Clube de Braga|Matchday 23
+2027-02-21||Gil Vicente FC|Sport Lisboa e Benfica|Matchday 23
+2027-02-21||FC Porto|Casa Pia AC|Matchday 23
+2027-02-21||Sporting Clube de Portugal|FC Famalicão|Matchday 23
+2027-02-21||CD Santa Clara|FC Arouca|Matchday 23
+2027-02-21||CF Estrela da Amadora|Rio Ave FC|Matchday 23
+2027-02-21||FC Alverca|CD Nacional|Matchday 23
+2027-02-28||Rio Ave FC|FC Alverca|Matchday 24
+2027-02-28||CS Marítimo|Gil Vicente FC|Matchday 24
+2027-02-28||Casa Pia AC|GD Estoril Praia|Matchday 24
+2027-02-28||Moreirense FC|Vitória Guimarães|Matchday 24
+2027-02-28||Sport Lisboa e Benfica|FC Porto|Matchday 24
+2027-02-28||FC Famalicão|CD Nacional|Matchday 24
+2027-02-28||Sporting Clube de Braga|CD Santa Clara|Matchday 24
+2027-02-28||FC Arouca|Sporting Clube de Portugal|Matchday 24
+2027-02-28||Académico de Viseu FC|CF Estrela da Amadora|Matchday 24
+2027-03-07||Gil Vicente FC|Moreirense FC|Matchday 25
+2027-03-07||FC Porto|CS Marítimo|Matchday 25
+2027-03-07||FC Alverca|FC Famalicão|Matchday 25
+2027-03-07||CD Santa Clara|Casa Pia AC|Matchday 25
+2027-03-07||Sporting Clube de Portugal|Sporting Clube de Braga|Matchday 25
+2027-03-07||CF Estrela da Amadora|FC Arouca|Matchday 25
+2027-03-07||Vitória Guimarães|Sport Lisboa e Benfica|Matchday 25
+2027-03-07||CD Nacional|Rio Ave FC|Matchday 25
+2027-03-07||GD Estoril Praia|Académico de Viseu FC|Matchday 25
+2027-03-14||CS Marítimo|Vitória Guimarães|Matchday 26
+2027-03-14||Sport Lisboa e Benfica|CD Santa Clara|Matchday 26
+2027-03-14||FC Arouca|FC Alverca|Matchday 26
+2027-03-14||Académico de Viseu FC|Sporting Clube de Portugal|Matchday 26
+2027-03-14||FC Porto|Gil Vicente FC|Matchday 26
+2027-03-14||Casa Pia AC|CF Estrela da Amadora|Matchday 26
+2027-03-14||Sporting Clube de Braga|CD Nacional|Matchday 26
+2027-03-14||FC Famalicão|Rio Ave FC|Matchday 26
+2027-03-14||Moreirense FC|GD Estoril Praia|Matchday 26
+2027-03-21||CD Nacional|FC Arouca|Matchday 27
+2027-03-21||Vitória Guimarães|Gil Vicente FC|Matchday 27
+2027-03-21||CF Estrela da Amadora|Moreirense FC|Matchday 27
+2027-03-21||FC Alverca|Sport Lisboa e Benfica|Matchday 27
+2027-03-21||GD Estoril Praia|FC Porto|Matchday 27
+2027-03-21||CD Santa Clara|CS Marítimo|Matchday 27
+2027-03-21||Sporting Clube de Portugal|Casa Pia AC|Matchday 27
+2027-03-21||Rio Ave FC|Académico de Viseu FC|Matchday 27
+2027-03-21||FC Famalicão|Sporting Clube de Braga|Matchday 27
+2027-04-04||FC Arouca|FC Famalicão|Matchday 28
+2027-04-04||Gil Vicente FC|CD Santa Clara|Matchday 28
+2027-04-04||Casa Pia AC|FC Alverca|Matchday 28
+2027-04-04||Moreirense FC|Sporting Clube de Portugal|Matchday 28
+2027-04-04||Académico de Viseu FC|CD Nacional|Matchday 28
+2027-04-04||Sporting Clube de Braga|Rio Ave FC|Matchday 28
+2027-04-04||CS Marítimo|GD Estoril Praia|Matchday 28
+2027-04-04||FC Porto|Vitória Guimarães|Matchday 28
+2027-04-04||Sport Lisboa e Benfica|CF Estrela da Amadora|Matchday 28
+2027-04-11||Sporting Clube de Portugal|FC Porto|Matchday 29
+2027-04-11||FC Famalicão|Sport Lisboa e Benfica|Matchday 29
+2027-04-11||CD Nacional|CS Marítimo|Matchday 29
+2027-04-11||CD Santa Clara|Moreirense FC|Matchday 29
+2027-04-11||Rio Ave FC|FC Arouca|Matchday 29
+2027-04-11||Sporting Clube de Braga|Casa Pia AC|Matchday 29
+2027-04-11||FC Alverca|Académico de Viseu FC|Matchday 29
+2027-04-11||CF Estrela da Amadora|Vitória Guimarães|Matchday 29
+2027-04-11||GD Estoril Praia|Gil Vicente FC|Matchday 29
+2027-04-18||Sport Lisboa e Benfica|CD Nacional|Matchday 30
+2027-04-18||FC Porto|CD Santa Clara|Matchday 30
+2027-04-18||CS Marítimo|Sporting Clube de Portugal|Matchday 30
+2027-04-18||Moreirense FC|FC Alverca|Matchday 30
+2027-04-18||Académico de Viseu FC|FC Famalicão|Matchday 30
+2027-04-18||Vitória Guimarães|GD Estoril Praia|Matchday 30
+2027-04-18||Casa Pia AC|Rio Ave FC|Matchday 30
+2027-04-18||Gil Vicente FC|CF Estrela da Amadora|Matchday 30
+2027-04-18||FC Arouca|Sporting Clube de Braga|Matchday 30
+2027-04-25||FC Alverca|Vitória Guimarães|Matchday 31
+2027-04-25||Rio Ave FC|CS Marítimo|Matchday 31
+2027-04-25||CD Nacional|Casa Pia AC|Matchday 31
+2027-04-25||CF Estrela da Amadora|FC Porto|Matchday 31
+2027-04-25||Sporting Clube de Portugal|Gil Vicente FC|Matchday 31
+2027-04-25||Sporting Clube de Braga|Sport Lisboa e Benfica|Matchday 31
+2027-04-25||CD Santa Clara|GD Estoril Praia|Matchday 31
+2027-04-25||FC Arouca|Académico de Viseu FC|Matchday 31
+2027-04-25||FC Famalicão|Moreirense FC|Matchday 31
+2027-05-02||Gil Vicente FC|FC Alverca|Matchday 32
+2027-05-02||Vitória Guimarães|CD Santa Clara|Matchday 32
+2027-05-02||GD Estoril Praia|Sporting Clube de Portugal|Matchday 32
+2027-05-02||FC Porto|FC Famalicão|Matchday 32
+2027-05-02||Moreirense FC|CD Nacional|Matchday 32
+2027-05-02||Casa Pia AC|FC Arouca|Matchday 32
+2027-05-02||Académico de Viseu FC|Sporting Clube de Braga|Matchday 32
+2027-05-02||CS Marítimo|CF Estrela da Amadora|Matchday 32
+2027-05-02||Sport Lisboa e Benfica|Rio Ave FC|Matchday 32
+2027-05-09||Sporting Clube de Portugal|Sport Lisboa e Benfica|Matchday 33
+2027-05-09||CF Estrela da Amadora|CD Santa Clara|Matchday 33
+2027-05-09||Rio Ave FC|Vitória Guimarães|Matchday 33
+2027-05-09||Académico de Viseu FC|Moreirense FC|Matchday 33
+2027-05-09||FC Famalicão|Casa Pia AC|Matchday 33
+2027-05-09||Sporting Clube de Braga|CS Marítimo|Matchday 33
+2027-05-09||FC Alverca|GD Estoril Praia|Matchday 33
+2027-05-09||FC Arouca|Gil Vicente FC|Matchday 33
+2027-05-09||CD Nacional|FC Porto|Matchday 33
+2027-05-16||CS Marítimo|FC Alverca|Matchday 34
+2027-05-16||Gil Vicente FC|CD Nacional|Matchday 34
+2027-05-16||Sport Lisboa e Benfica|FC Arouca|Matchday 34
+2027-05-16||GD Estoril Praia|CF Estrela da Amadora|Matchday 34
+2027-05-16||FC Porto|Sporting Clube de Braga|Matchday 34
+2027-05-16||Casa Pia AC|Académico de Viseu FC|Matchday 34
+2027-05-16||Vitória Guimarães|FC Famalicão|Matchday 34
+2027-05-16||CD Santa Clara|Sporting Clube de Portugal|Matchday 34
+2027-05-16||Moreirense FC|Rio Ave FC|Matchday 34

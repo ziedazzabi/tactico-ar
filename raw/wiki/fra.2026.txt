@@ -1,0 +1,826 @@
+<!--2026-12-18T08:48:05Z-->
+{{Short description|89th season of the Ligue 1}}
+{{Use dmy dates|date=April 2026}}
+{{Infobox football league season
+| name = [[Ligue 1]]
+| image = [[File:Logo Ligue 1 McDonald's 2024.svg|150px|class=skin-invert]]
+| season = [[2026–27 in French football|2026–27]]
+| dates = 21 August 2026 – 29 May 2027
+| champions = 
+| relegated = 
+| continental_cup1 = [[2027–28 UEFA Champions League|Champions League]]
+| continental_cup1_qualifiers = 
+| continental_cup2 = [[2027–28 UEFA Europa League|Europa League]]
+| continental_cup2_qualifiers = 
+| continental_cup3 = [[2027–28 UEFA Conference League|Conference League]]
+| continental_cup3_qualifiers = 
+| matches = 126
+| goals = 368
+| top_goalscorer = [[Esteban Lepaul]]<br>(12 goals)
+| biggest_home_win = [[Olympique de Marseille|Marseille]] 4–0 [[RC Strasbourg Alsace|Strasbourg]]<br>(21 August 2026)<br>[[Olympique Lyonnais|Lyon]] 4–0 [[Stade Rennais FC|Rennes]]<br>(19 September 2026)<br>[[Stade Brestois 29|Brest]] 5–1 [[Angers SCO|Angers]]<br>(10 October 2026)<br>Strasbourg 5–1 [[AJ Auxerre|Auxerre]]<br>(1 November 2026)
+| biggest_away_win = [[ES Troyes AC|Troyes]] 2–6 Strasbourg<br>(6 September 2026)<br>[[Le Havre AC|Le Havre]] 1–5 [[Paris Saint-Germain FC|Paris Saint-Germain]]<br>(30 October 2026)
+| highest_scoring = Troyes 2–6 Strasbourg<br>(6 September 2026)
+| longest_winning_run = Paris Saint-Germain<br>(9 matches)
+| longest_unbeaten_run = Paris Saint-Germain<br>(9 matches)
+| longest_winless_run = Le Havre<br>(12 matches)
+| longest_losing_run = Le Havre<br>(8 matches)
+| highest_attendance = 65,089<br>Marseille 4–0 Strasbourg<br>(21 August 2026)<ref name="attendance">{{cite web|title=Ligue 1 2026/2027 – Attendance|url=https://www.worldfootball.net/competition/co71/france-ligue-1/se122403/2026-2027/attendance/|access-date=20 September 2026|website=WorldFootball.net}}</ref>
+| lowest_attendance = 5,294<br>Monaco 2–2 [[Toulouse FC|Toulouse]]<br>(10 October 2026)<ref name="attendance"/>
+| calculated_attendance =  {{#expr: <!--Matchweek 1--> + 65089 + 38115 + 19809 + 0 + 25837 + 11655 + 12330 + 18956 + 28255 <!--Matchweek 2--> + 47793 + 29000 + 15044 + 13701 + 12711 + 39841 + 16373 + 25727 + 7080 <!--Matchweek 3--> + 19453 + 36278 + 46945 + 37356 + 15984 + 19266 + 12260 + 11594 + 55955 <!--Matchweek 4--> + 28384 + 30770 + 15656 + 15850 + 13549 + 17992 + 43058 + 22622 + 14944 <!--Matchweek 5--> + 8035 + 17236 + 9876 + 18741 + 42919 + 19171 + 15086 + 19405 + 61499 <!--Matchweek 6--> + 38153 + 41268 + 13510 + 14072 + 5294 + 47926 + 19812 + 27005 + 19022 <!--Matchweek 7--> + 19230 + 31331 + 40779 + 14928 + 10553 + 16867 + 15626 + 19237 + 43633 <!--Matchweek 8--> + 13036 + 37819 + 11041 + 12655 + 15966 + 51767 + 27860 + 23499 + 47926 <!--Matchweek 9--> + 23714 + 18573 + 45632 + 9994 + 30668 + 40579 + 19087 + 39094 + 14075 <!--Matchweek 10--> + 19030 + 15488 + 47807 + 26368 + 11389 + 13588 + 14808 + 21462 + 38170 <!--Matchweek 11--> + 9686 + 34503 + 37385 + 45070 + 4868 + 30591 + 16255 + 16358 + 53065 <!--Matchweek 12--> + 14130 + 10848 + 15980 + 21729 + 16585 + 40938 + 17224 + 21630 + 42325 <!--Matchweek 13--> + 31922 + 41921 + 37817 + 29572 + 17418 + 3378 + 13124 + 25540 + 53917 <!--Matchweek 14--> + 14144 + 47718 + 12525 + 13201 + 14687 + 21050 + 15367 + 27167 + 49554 }}  
+| prev_season = [[2025–26 Ligue 1|2025–26]]
+| next_season = 2027–28
+| updated = 13 December 2026
+}}
+
+The '''2026–27 Ligue 1''', also known as '''Ligue 1 [[McDonald's France|McDonald's]]''' for sponsorship reasons, is the 89th season of the [[Ligue 1]], France's premier football competition.<ref>{{cite news|url=https://www.nytimes.com/athletic/5359153/2024/03/21/mcdonalds-ligue-1-sponsor/|title=French football league to be rebranded as Ligue 1 McDonald's from next season|work=The New York Times |access-date=12 May 2025 |last1=Rutzler |first1=Peter |date=21 March 2024 }}</ref> It began on 21 August 2026 and is set to conclude on 29 May 2027.
+
+[[Paris Saint-Germain FC|Paris Saint-Germain]] are the five-time defending champions.
+
+== Teams ==
+A total of eighteen teams are participating in the 2026–27 edition of the Ligue 1. [[ES Troyes AC|Troyes]] and [[Le Mans FC|Le Mans]] return to the top flight after three and sixteen respective years of absence. [[FC Metz|Metz]] and [[FC Nantes|Nantes]] were relegated to [[2026–27 Ligue 2|Ligue 2]] after one and thirteen respective years in the top flight.
+
+=== Changes ===
+{| class="wikitable"
+! {{increase}} from [[2025–26 Ligue 2]] !! {{decrease}} to [[2026–27 Ligue 2]]
+|-
+|[[ES Troyes AC|Troyes]]
+|[[FC Metz|Metz]]
+|-
+|[[Le Mans FC|Le Mans]]
+|[[FC Nantes|Nantes]]
+|}
+
+=== Stadiums and locations ===
+{{Location map+ |France |width=400|float=right |caption=Location of teams in '''2026–27 Ligue 1''' |places=
+{{location map~ |France |lat=48.841422  |long=2.393053 |label='''[[Paris]]'''|mark=Blue pog.svg|position=top}}
+{{Location map~ |France |lat=47.460427  |long=-0.530804 |label=[[Angers SCO|Angers]]|position=bottom}}
+{{Location map~ |France |lat=47.786753  |long=3.588664  |label=[[AJ Auxerre|Auxerre]]|position=bottom}}
+{{Location map~ |France |lat=48.385567  |long=-4.488992 |label=[[Stade Brestois 29|Brest]]|position=top}}
+{{Location map~ |France |lat=49.501942  |long=0.171061  |label=[[Le Havre AC|Le Havre]]|position=left}}
+{{Location map~ |France |lat=48.014911  |long=0.193153  |label=[[Le Mans FC|Le Mans]]|position=right}}
+{{Location map~ |France |lat=50.43285   |long=2.814853  |label=[[RC Lens|Lens]]|position=left}}
+{{Location map~ |France |lat=50.621137  |long=3.157519  |label=[[Lille OSC|Lille]]|position=right}}
+{{Location map~ |France |lat=47.748430  |long=-3.369073 |label=[[FC Lorient|Lorient]]|position=left}}
+{{Location map~ |France |lat=45.723778  |long=4.93225   |label=[[Olympique Lyonnais|Lyon]]|position=right}}
+{{Location map~ |France |lat=43.269806  |long=5.395922  |label=[[Olympique de Marseille|Marseille]]|position=left}}
+{{Location map~ |France |lat=43.727606  |long=7.415614  |label=[[AS Monaco FC|Monaco]]|position=top}}
+{{Location map~ |France |lat=43.673328  |long=7.258756  |label=[[OGC Nice|Nice]]|position=left}}
+{{Location map~ |France |lat=48.1147    |long=-1.6794   |label=[[Stade Rennais FC|Rennes]]|position=top}}
+{{Location map~ |France |lat=48.5734053 |long=7.7521113 |label=[[RC Strasbourg Alsace|Strasbourg]]|position=top}}
+{{Location map~ |France |lat=43.583314  |long=1.434047  |label=[[Toulouse FC|Toulouse]]|position=left}}
+{{Location map~ |France |lat=48.3075    |long=4.0984    |label=[[ES Troyes AC|Troyes]]|position=top}}
+
+{{Location map~ |France |mark=TransparentPlaceholder.png |marksize=1 |lat=51.0 |long=9.5 |label_size=80|label='''{{nowrap|[[Football in Paris|Paris]] teams:}}'''<br />
+[[Paris FC]]<br />
+{{nowrap|[[Paris Saint-Germain FC|Paris Saint-Germain]]}}|position=left}}
+}}
+
+{| class="wikitable sortable"
+! Club
+! Location
+! Venue
+! Capacity
+|-
+|{{sort|Angers|[[Angers SCO|Angers]]}} 
+|[[Angers]]
+|[[Stade Raymond Kopa]]
+| align="center" | 19 800
+|-
+|{{sort|Auxerre|[[AJ Auxerre|Auxerre]]}}
+|[[Auxerre]]
+|[[Stade Abbé Deschamps]]
+| style="text-align:center;" |17 897
+|-
+|{{sort|Brest|[[Stade Brestois 29|Brest]]}}
+|[[Brest, France|Brest]]
+|[[Stade Francis-Le Blé]]
+| align="center" | 15,220
+|-
+|{{sort|Le Havre|[[Le Havre AC|Le Havre]]}}
+|[[Le Havre]]
+|[[Stade Océane|Stade CMA CGM Océane]]
+| align="center" |25,181
+|-
+|{{sort|Le Mans|[[Le Mans FC|Le Mans]]}}
+|[[Le Mans]]
+|[[Stade Marie-Marvingt]]
+| align="center" | 25,064
+|-
+|{{sort|Lens|[[RC Lens|Lens]]}}
+|[[Lens, Pas-de-Calais|Lens]]
+|[[Stade Bollaert-Delelis]]
+| align="center" |38,223
+|-
+|{{sort|Lille|[[Lille OSC|Lille]]}}
+|[[Villeneuve-d'Ascq]] 
+|[[Stade Pierre-Mauroy|Decathlon Arena – Stade Pierre-Mauroy]]
+| align="center" | 50,186
+|-
+|{{sort|Lorient|[[FC Lorient|Lorient]]}}
+|[[Lorient]]
+|[[Stade du Moustoir]]
+| align="center" |18,110
+|-
+|{{sort|Lyon|[[Olympique Lyonnais|Lyon]]}}
+|[[Décines-Charpieu]]
+|[[Parc Olympique Lyonnais|Groupama Stadium]]
+| align="center" |59,186
+|-
+|{{sort|Marseille|[[Olympique de Marseille|Marseille]]}}
+|[[Marseille]]
+|[[Stade Vélodrome|CEPAC Vélodrome]]
+| align="center" | 67,394
+|-
+|{{sort|Monaco|[[AS Monaco FC|Monaco]]}}
+|{{nowrap|{{flagicon|Monaco}} [[Monaco]]}}
+|[[Stade Louis II]]
+| align="center" | 16,360
+|-
+|{{sort|Nice|[[OGC Nice|Nice]]}}
+|[[Nice]]
+|[[Allianz Riviera]]
+| align="center" | 36,178
+|-
+|{{sort|Paris|[[Paris FC]]}}
+|[[Paris]] {{small|([[16th arrondissement of Paris|Paris 16]])}}
+|[[Stade Jean-Bouin (Paris)|Stade Jean-Bouin]]
+| style="text-align:center;" |20,000
+|-
+|{{sort|Paris Saint-Germain|[[Paris Saint-Germain FC|Paris Saint-Germain]]}}
+|[[Paris]] {{small|([[16th arrondissement of Paris|Paris 16]])}}
+|[[Parc des Princes]]
+| align="center" | 47,926
+|-
+|{{sort|Rennes|[[Stade Rennais FC|Rennes]]}}
+|[[Rennes]]
+|[[Roazhon Park]]
+| align="center" | 29,778
+|-
+|{{sort|Strasbourg|[[RC Strasbourg Alsace|Strasbourg]]}}
+|[[Strasbourg]]
+|[[Stade de la Meinau]]
+| align="center" | 32,000
+|-
+|{{sort|Toulouse|[[Toulouse FC|Toulouse]]}}
+|[[Toulouse]]
+|[[Stadium de Toulouse]]
+| align="center" | 33,150
+|-
+|{{sort|Troyes|[[ES Troyes AC|Troyes]]}}
+|[[Troyes]]
+|[[Stade de l'Aube]]
+|align="center" | 21,877
+|}
+
+===Personnel and kits===
+{| class="wikitable sortable"
+! rowspan="2" | Team
+! rowspan="2" | Chairman
+! rowspan="2" | Manager
+! rowspan="2" | Captain
+! rowspan="2" | Kit maker
+! colspan="2" | Sponsors
+|-
+!Main
+!Other(s){{0}}
+|-
+|[[Angers SCO|Angers]]
+|{{flagicon|FRA}} {{sortname|Romain|Chabane}}
+|{{flagicon|FRA}} {{sortname|Stéphane|Gilli}}
+|{{flagicon|ALG}} {{sortname|Haris|Belkebla}}
+|[[Nike, Inc.|Nike]]
+|[[Angers SCO|École Noir&Blanc]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Maison de l'Atoll, [[Angers]]
+* '''Back:''' ''None''
+* '''Sleeves:''' ''None''
+* '''Shorts:''' [[Système U]]
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[AJ Auxerre|Auxerre]]
+| {{flagicon|FRA}} {{sortname|Baptiste|Malherbe}}
+| {{flagicon|BEL}} {{sortname|Will|Still}}
+| {{flagicon|COD}} {{sortname|Axel|Tuanzebe}}
+| [[Macron (sportswear)|Macron]]
+| X1 Xi Wang Sports Nutrition Drink
+|{{collapsible list|{{smalldiv|
+* '''Front:''' SPPE, JUSSIEU Secours
+* '''Back:''' Les Constructeurs Réunis, Acadomia
+* '''Sleeves:''' [[Groupama]]
+* '''Shorts:''' [[Auxerre]], Advise Énergie, Cichy Manutention
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[Stade Brestois 29|Brest]]
+| {{flagicon|FRA}} {{sortname|Denis|Le Saint}}
+| {{flagicon|FRA}} {{sortname|Julien|Lachuer}}
+| {{flagicon|FRA}} {{sortname|Brendan|Chardonnet}}
+| [[Adidas]]
+| Quéguiner Matériaux <small>(H)</small> / Yaourt Malo <small>(A & 3)</small>
+|{{collapsible list|{{smalldiv|
+* '''Front:''' SILL (H) / [[Breizh Cola]] (A & 3), GUYOT Environnement, Oceania Hotels, Le Football à la Pointe
+* '''Back:''' Oriance, J.Bervas Automobiles
+* '''Sleeves:''' Le Rond Central
+* '''Shorts:''' [[E.Leclerc]], Groupe SOFT
+* '''Socks:''' ''None''
+}}
+}}
+|-
+|[[Le Havre AC|Le Havre]]
+| {{flagicon|USA}} {{sortname|Vincent|Volpe}}
+| {{flagicon|FRA}} {{sortname|Valérien|Ismaël}}
+| {{flagicon|SEN}} {{sortname|Rassoul|Ndiaye}}
+| [[Hummel International|Hummel]]
+| Seafrigo
+|{{collapsible list|{{smalldiv|
+* '''Front:''' SIM Agences d'emploi
+* '''Back:''' ''None''
+* '''Sleeves:''' DF Industrie
+* '''Shorts:''' Zeturf
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[Le Mans FC|Le Mans]]
+| {{flagicon|FRA}} {{sortname|Thierry|Gomez}}
+| {{flagicon|FRA}} {{sortname|Patrick|Videira}}
+| {{flagicon|FRA}} {{sortname|Samuel|Yohou}}
+| [[Adidas]]
+| Hexaom
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Groupe EJ, Oeufs Matines
+* '''Back:''' Passenaud Recyclage
+* '''Sleeves:''' [[Le Mans|Of course Le Mans]]
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[RC Lens|Lens]]
+| {{nowrap|{{flagicon|FRA}} {{sortname|Joseph|Oughourlian}}}}
+| {{flagicon|FRA}} {{sortname|Didier|Digard}}
+| {{flagicon|FRA}} {{sortname|Florian|Thauvin}}
+| [[Adidas]]
+| [[Auchan]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Groupe Lempereur, [[Nexans]]
+* '''Back:''' Murprotec, [[Winamax]]
+* '''Sleeves:''' Aushopping
+* '''Shorts:''' Molinel, [[McDonald's]]
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[Lille OSC|Lille]]
+| {{flagicon|FRA}} {{sortname|Olivier|Létang}}
+| {{flagicon|ITA}} {{sortname|Davide|Ancelotti}}
+| {{flagicon|FRA}} {{sortname|Benjamin|André}}
+| [[New Balance]]
+| Boulanger
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Actual Group
+* '''Back:''' Aushopping, [[Toyota]]
+* '''Sleeves:''' [[eToro]]
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[Olympique Lyonnais|Lyon]]
+| {{flagicon|USA}} {{sortname|Michele|Kang}}
+| {{flagicon|ESP}} {{sortname|Carlos|Vicens}}
+| {{flagicon|FRA}} {{sortname|Corentin|Tolisso}}
+| [[Adidas]]
+| [[Emirates (airline)|Emirates]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' [[Winamax]], [[XTB S.A.|XTB]]
+* '''Sleeves:''' [[MG Motor]]
+* '''Shorts:''' [[Trainline]], Staffmatch
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[FC Lorient|Lorient]]
+| {{flagicon|FRA}} {{sortname|Loïc|Féry}}
+| {{flagicon|FRA}} {{sortname|Alexandre|Dujeux}}
+| {{flagicon|TUN}} {{sortname|Montassar|Talbi}}
+| [[Joma]]
+| Jean Floc'h
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Acadomia, [[Breizh Cola]]
+* '''Back:''' [[World of Tanks]], ANIEL Pièces Auto
+* '''Sleeves:''' Actual Group
+* '''Shorts:''' Cité Marine, [[B&B Hotels]] 
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[Olympique de Marseille|Marseille]]
+| {{flagicon|FRA}} {{sortname|Alban|Juster}}
+| {{flagicon|FRA}} {{sortname|Bruno|Génésio}}
+| {{flagicon|USA}} {{sortname|Timothy|Weah}}
+| [[Puma (brand)|Puma]]
+| [[CMA CGM]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Unibet]]
+* '''Back:''' ''None''
+* '''Sleeves:''' [[Ivory Coast|Sublime Côte d'Ivoire]]
+* '''Shorts:''' ''None'' 
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[AS Monaco FC|Monaco]]
+| {{flagicon|RUS}} {{sortname|Dmitry|Rybolovlev}}
+| {{flagicon|BRA}} {{sortname|Filipe|Luís}}
+| {{flagicon|SUI}} {{sortname|Denis|Zakaria}}
+| [[Mizuno]]
+| [[APM Monaco]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Triangle Intérim
+* '''Back:''' [[Bang & Olufsen]], Teddy Smith
+* '''Sleeves:''' [[DR Congo|RD Congo Coueur d'Afrique]]
+* '''Shorts:''' VBET, Simplicicar
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[OGC Nice|Nice]]
+| {{flagicon|FRA}} {{sortname|Jean-Pierre|Rivère}}
+| {{flagicon|FRA}} {{sortname|Olivier|Pantaloni}}
+| {{flagicon|BEL}} {{sortname|Axel|Witsel}}
+| [[Kappa (brand)|Kappa]]
+| [[Robinhood Markets]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Actual Group
+* '''Back:''' Limova.ai
+* '''Sleeves:''' [[Ineos]]
+* '''Shorts:''' VBET
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[Paris FC]]
+| {{flagicon|FRA}} {{sortname|Antoine|Arnault}} 
+| {{flagicon|ENG}} {{sortname|Liam|Rosenior}}
+| {{flagicon|FRA}} {{sortname|Pierre|Lees-Melou}}
+| [[Adidas]]
+| [[Bahrain|Bahrain Victorious]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Google Pixel]]
+* '''Back:''' [[Vinci SA|Vinci]]
+* '''Sleeves:''' [[Renault]]
+* '''Shorts:''' [[Bwin]]
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[Paris Saint-Germain FC|Paris Saint-Germain]]
+| {{flagicon|QAT}} {{sortname|Nasser|Al-Khelaifi}}
+| {{flagicon|ESP}} {{sortname|Luis|Enrique}}
+| {{flagicon|BRA}} {{sortname|Marquinhos|}}
+| [[Nike, Inc.|Nike]]
+| [[Qatar Airways]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' Snipes
+* '''Sleeves:''' BEYOND Developments
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[Stade Rennais FC|Rennes]]
+| {{flagicon|FRA}} {{sortname|Olivier|Cloarec}}
+| {{flagicon|MAR}} {{sortname|Walid|Regragui}}
+| {{flagicon|FRA}} {{sortname|Valentin|Rongier}}
+| [[Puma (brand)|Puma]]
+| Samsic
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Hellowork, Association ELA
+* '''Back:''' [[Winamax]], Blot Immobilier
+* '''Sleeves:''' ''None''
+* '''Shorts:''' [[BWT (company)|BWT]]
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[RC Strasbourg Alsace|Strasbourg]]
+| {{flagicon|FRA}} {{sortname|Marc|Keller}}
+| {{flagicon|POR}} [[Vítor Matos]]
+| {{flagicon|DEN}} {{sortname|Filip|Jörgensen}} 
+| [[Adidas]]
+| [[Winamax]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Hager Group]], Électricité de Strasbourg
+* '''Back:''' Soprema
+* '''Sleeves:''' [[Würth]]
+* '''Shorts:''' Atheo Ingenierie
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[Toulouse FC|Toulouse]]
+| {{flagicon|FRA}} {{sortname|Richard|Declaude}}
+| {{flagicon|DEN}} {{sortname|Jens Berthel|Askou}} 
+| {{flagicon|DEN}} {{sortname|Rasmus|Nicolaisen}}
+| [[Nike, Inc.|Nike]]
+| Casadora
+|{{collapsible list|{{smalldiv|
+* '''Front:''' LP Promotion
+* '''Back:''' [[Winamax]], Newrest
+* '''Sleeves:''' [[Starbucks]]
+* '''Shorts:''' ''None''
+* '''Socks:''' ''None''
+}}
+}}
+|-
+| [[ES Troyes AC|Troyes]]
+| {{flagicon|ENG}} {{sortname|Edwin|Pindi}}
+| {{flagicon|FRA}} {{sortname|Stéphane|Dumont}}
+| {{flagicon|FRA}} {{sortname|Adrien|Monfray}}
+| [[Puma (brand)|Puma]]
+| [[Etihad Airways]]
+| {{collapsible list|{{smalldiv|
+* '''Front:''' [[Troyes]], norelem, [[McArthurGlen|McArthurGlen Troyes]]
+* '''Back:''' B-Partner
+* '''Sleeves:''' [[Century 21 Real Estate|Century 21 Groupe Martinot]]
+* '''Shorts:''' Amplitude Groupe Automobile, Les Constructeurs Réunis
+}}
+}}
+|}
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+|-
+| [[FC Lorient|Lorient]]
+| {{flagicon|FRA}} {{sortname|Olivier|Pantaloni}}
+| rowspan="2" | End of contract
+| 17 May 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Pour-sa-premiere-sortie-depuis-l-annonce-du-depart-d-olivier-pantaloni-en-fin-de-saison-lorient-n-a-pas-demerite-lors-de-sa-defaite-a-l-ol/1667457 |title=Pour sa première sortie depuis l'annonce du départ d'Olivier Pantaloni en fin de saison, Lorient n'a pas démérité lors de sa défaite à l'OL |trans-title=In its first match since the announcement that Olivier Pantaloni would be leaving at the end of the season, Lorient put up a good fight in its loss to OL |publisher=L'Équipe |language=fr |date=13 April 2026 |access-date=20 May 2026}}</ref>
+| rowspan="12" | ''Pre-season''
+| {{flagicon|FRA}} {{sortname|Alexandre|Dujeux}}
+| 9 June 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Apres-son-depart-d-angers-alexandre-dujeux-succede-officiellement-a-olivier-pantaloni-sur-le-banc-de-lorient/1683359 |title=Après son départ d'Angers, Alexandre Dujeux succède officiellement à Olivier Pantaloni sur le banc de Lorient |trans-title=Following his departure from Angers, Alexandre Dujeux has officially succeeded Olivier Pantaloni as Lorient's head coach |publisher=L'Équipe |language=fr |date=9 June 2026 |access-date=9 June 2026}}</ref>
+|-
+| [[Toulouse FC|Toulouse]]
+| {{flagicon|ESP}} {{sortname|Carles|Martínez Novell}}
+| 17 May 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Toulouse-annonce-le-depart-de-carles-martinez-novell-a-l-issue-de-la-saison/1671816 |title=Toulouse annonce le départ de Carles Martinez Novell à l'issue de la saison |trans-title=Toulouse announces that Carles Martinez Novell will be leaving at the end of the season |publisher=L'Équipe |language=fr |date=29 April 2026 |access-date=20 May 2026}}</ref>
+| {{flagicon|DEN}} {{sortname|Jens Berthel|Askou}} 
+| 21 May 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Toulouse-annonce-l-arrivee-de-l-entraineur-danois-jens-berthel-askou/1677652 |title=Toulouse annonce l'arrivée de l'entraîneur danois Jens Berthel Askou |trans-title=Toulouse announces the arrival of Danish coach Jens Berthel Askou |publisher=L'Équipe |language=fr |date=21 May 2026 |access-date=22 May 2026}}</ref>
+|-
+| [[AJ Auxerre|Auxerre]]
+| {{flagicon|FRA}} {{sortname|Christophe|Pélissier|Christophe Pélissier (football manager)}}
+| Sacked
+| 22 May 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Christophe-pelissier-demis-de-ses-fonctions-d-entraineur-de-l-aj-auxerre/1677899 |title=Christophe Pelissier démis de ses fonctions d'entraîneur de l'AJ Auxerre |trans-title=Christophe Pelissier has been relieved of his duties as head coach of AJ Auxerre |publisher=L'Équipe |language=fr |date=22 May 2026 |access-date=26 May 2026}}</ref>
+| {{flagicon|BEL}} {{sortname|Will|Still}}
+| 12 June 2026<ref>{{cite web |url=https://www.aja.fr/will-still-nouvel-entraineur-de-laj-auxerre/|title=Will Still nouvel entraîneur de l’AJ Auxerre|publisher=AJ Auxerre |language=fr |date=12 June 2026 |access-date=12 June 2026}}</ref>
+|-
+| [[Lille OSC|Lille]]
+| {{flagicon|FRA}} {{sortname|Bruno|Génésio}}
+| Mutual consent
+| 25 May 2026<ref>{{cite web |url=https://losc.fr/actualites/2026-05-25/fin-de-la-collaboration-entre-le-losc-et-bruno-genesio|title=Fin de la collaboration entre le LOSC et Bruno Genesio|publisher=LOSC |language=fr |date=25 May 2026 |access-date=25 May 2026}}</ref>
+| {{flagicon|ITA}} {{sortname|Davide|Ancelotti}}
+| 1 June 2026<ref>{{cite web |url=https://www.losc.fr/actualites/2026-06-01/davide-ancelotti-est-le-nouvel-entraineur-du-losc|title=Davide Ancelotti est le nouvel entraîneur du LOSC|publisher=LOSC |language=fr |date=1 June 2026 |access-date=1 June 2026}}</ref>
+|-
+| [[AS Monaco|Monaco]]
+| {{flagicon|BEL}} {{sortname|Sébastien|Pocognoli}}
+| Sacked
+| 1 June 2026<ref>{{cite web |url=https://www.asmonaco.com/en/news/press-release-as-monaco-end-of-collaboration-with-sebastien-pocognoli|title=End of collaboration with Sébastien Pocognoli|publisher=AS Monaco |date=1 June 2026 |access-date=2 June 2026}}</ref>
+| {{flagicon|BRA}} {{sortname|Filipe|Luís}}
+| 6 July 2026<ref>{{cite web |url=https://www.asmonaco.com/en/news/press-release-filipe-luis-new-head-coach-of-as-monaco |title=Filipe Luís new head coach of AS Monaco |publisher=AS Monaco FC |date=6 July 2026 |access-date=6 July 2026}}</ref>
+|-
+| [[Angers SCO|Angers]]
+| {{flagicon|FRA}} {{sortname|Alexandre|Dujeux}}
+| Resigned
+| 3 June 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Alexandre-dujeux-n-est-plus-l-entraineur-d-angers/1681597 |title=Sous contrat jusqu'en 2028, Alexandre Dujeux quitte son poste d'entraîneur d'Angers |trans-title=Alexandre Dujeux, who is under contract through 2028, is stepping down as head coach of Angers |publisher=L'Équipe |language=fr |date=3 June 2026 |access-date=4 June 2026}}</ref>
+| {{flagicon|FRA}} {{sortname|Stéphane|Gilli}}
+| 9 June 2026<ref>{{cite web |url=https://angers-sco.fr/stephane-gilli-nomme-entraineur-dangers-sco/|title=Bienvenue Stéphane !|publisher=Angers SCO |language=fr |date=9 June 2026 |access-date=10 June 2026}}</ref>
+|-
+| [[RC Lens|Lens]]
+| {{flagicon|FRA}} {{sortname|Pierre|Sage}}
+| Signed by [[Crystal Palace F.C.|Crystal Palace]]
+| 15 June 2026<ref>{{Cite web |title=Merci coach {{!}} RCL |url=https://www.rclens.fr/fr/merci-pierre-sage-20260615 |access-date=2026-06-15 |website=www.rclens.fr}}</ref>
+| {{flagicon|GER}} {{sortname|Dino|Toppmöller}}
+| 16 June 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Le-rc-lens-officialise-l-arrivee-de-son-nouvel-entraineur-allemand-dino-toppmoller/1685314 |title=Le RC Lens officialise l'arrivée de son nouvel entraîneur allemand Dino Toppmöller |trans-title=RC Lens officially announces the arrival of its new German coach, Dino Toppmöller |publisher=L'Équipe |language=fr |date=16 June 2026 |access-date=16 June 2026}}</ref>
+|-
+| [[OGC Nice|Nice]]
+| {{flagicon|FRA}} {{sortname|Claude|Puel}}
+| Sacked
+| 17 June 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Nice-officialise-le-depart-de-claude-puel-maurice-cohen-de-retour-a-la-presidence/1685739 |title=Nice officialise le départ de Claude Puel, Maurice Cohen de retour à la présidence |trans-title=Nice Confirms Claude Puel's Departure; Maurice Cohen Returns as President |publisher=L'Équipe |language=fr |date=17 June 2026 |access-date=17 June 2026}}</ref>
+| {{flagicon|FRA}} {{sortname|Olivier|Pantaloni}}
+| 17 June 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Olivier-pantaloni-officiellement-nomme-entraineur-de-l-ogc-nice/1685812 |title=Olivier Pantaloni officiellement nommé entraîneur de l'OGC Nice |trans-title=Olivier Pantaloni Officially Named Head Coach of OGC Nice |publisher=L'Équipe |language=fr |date=17 June 2026 |access-date=17 June 2026}}</ref>
+|-
+| [[Stade Brestois 29|Brest]]
+| {{flagicon|FRA}} {{sortname|Éric|Roy|Éric Roy (footballer)}}
+| Deceased
+| 17 June 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Éric-roy-l-entraineur-de-brest-est-mort/1685851 |title=Éric Roy, l'entraîneur de Brest, est mort |trans-title=Éric Roy, Brest's coach, has died |publisher=L'Équipe |language=fr |date=17 June 2026 |access-date=17 June 2026}}</ref>
+| {{flagicon|FRA}} {{sortname|Julien|Lachuer}}
+| 27 June 2026<ref>{{cite web |url=https://www.sb29.bzh/27-06-26-julien-lachuer-dans-la-continuite-d-eric-roy.php |title=Julien Lachuer dans la continuité d’Eric Roy |trans-title=Julien Lachuer continuing in the footsteps of Eric Roy |publisher=Stade Brestois 29 |language=fr |date=27 June 2026 |access-date=27 June 2026}}</ref>
+|-
+| [[RC Strasbourg Alsace|Strasbourg]]
+| {{flagicon|ENG}} {{sortname|Gary|O'Neil}}
+| Signed by [[Ipswich Town F.C.|Ipswich Town]]
+| 23 June 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Gary-o-neil-part-a-ipswich-strasbourg-cherche-un-entraineur/1697619 |title=Gary O'Neil part à Ipswich, Strasbourg cherche un entraîneur |trans-title=Gary O'Neil is heading to Ipswich; Strasbourg is looking for a coach |publisher=L'Équipe |language=fr |date=23 June 2026 |access-date=23 June 2026}}</ref>
+| {{flagicon|POR}} [[Hugo Oliveira (football manager)|Hugo Oliveira]]
+| 12 July 2026<ref>{{cite web |url=https://www.rcstrasbourgalsace.fr/hugo-oliveira-nomme-entraineur-du-racing-club-de-strasbourg-alsace/|title=Hugo Oliveira nommé entraîneur du Racing Club de Strasbourg Alsace|publisher=Racing Club de Strasbourg Alsace |language=fr |date=12 July 2026 |access-date=13 July 2026}}</ref>
+|-
+| [[Olympique de Marseille|Marseille]]
+| {{flagicon|SEN}} {{sortname|Habib|Beye}}
+| Sacked
+| 30 June 2026<ref>{{cite web |url=https://www.om.fr/en/news/official-statement-1782837452205 |title=Official statement from Olympique de Marseille. |publisher=Olympique de Marseille |language=fr |date=30 June 2026 |access-date=30 June 2026}}</ref>
+| {{flagicon|FRA}} {{sortname|Bruno|Génésio}}
+| 1 July 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Au-lendemain-du-depart-d-habib-beye-bruno-genesio-officiellement-nomme-entraineur-de-l-om-pour-deux-saisons/1700176 |title=Au lendemain du départ d'Habib Beye, Bruno Genesio officiellement nommé entraîneur de l'OM pour deux saisons |trans-title=Following Habib Beye's departure, Bruno Genesio was officially named head coach of OM for two seasons |publisher=L'Équipe |language=fr |date=1 July 2026 |access-date=1 July 2026}}</ref>
+|-
+| [[Paris FC]]
+| {{flagicon|FRA}} {{sortname|Antoine|Kombouaré}}
+| Resigned
+| 1 July 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/L-entraineur-du-paris-fc-antoine-kombouare-a-resilie-son-contrat-liam-rosenior-arrive/1700308 |title=L'entraîneur du Paris FC Antoine Kombouaré a résilié son contrat, Liam Rosenior arrive |trans-title=Paris FC coach Antoine Kombouaré has terminated his contract; Liam Rosenior is taking over |publisher=L'Équipe |language=fr |date=1 July 2026 |access-date=1 July 2026}}</ref>
+| {{flagicon|ENG}} {{sortname|Liam|Rosenior}}
+| 7 July 2026<ref>{{cite web |url=https://parisfc.fr/equipe-pro/le-paris-fc-ouvre-un-nouveau-chapitre-de-son-projet-avec-la-nomination-de-liam-rosenior/ |title=Le Paris FC ouvre un nouveau chapitre de son projet avec la nomination de Liam Rosenior |trans-title=Paris FC is starting a new chapter in its project with the appointment of Liam Rosenior |publisher=Paris FC |language=fr |date=7 July 2026 |access-date=7 July 2026}}</ref>
+|-
+| Lens
+| {{flagicon|GER}} {{sortname|Dino|Toppmöller}}
+| Mutual consent
+| 15 September 2026<ref>{{cite news |url=https://www.rclens.fr/fr/communique-officiel-rclens-20260916 |title=Communiqué du Racing Club de Lens |trans-title=Press release from Racing Club de Lens |publisher=RC Lens |language=fr |date=15 September 2026 |access-date=15 September 2026}}</ref>
+| 10th
+| {{flagicon|FRA}} {{sortname|Yannick|Cahuzac}}
+| 15 September 2026
+|-
+|[[Le Havre AC|Le Havre]]
+|{{flagicon|FRA}} {{sortname|Didier|Digard}}
+|Sacked
+|31 October 2026<ref name="hac.football-1">{{cite web |title=Communiqué officiel du Havre Athletic Club |url=https://hac.football/fr/posts/communique-de-presse-31-10-26 |date=31 October 2026 |access-date=1 November 2026 |website=hac.football |language=fr}}</ref>
+|18th
+|{{flagicon|FRA}} {{sortname|Valérien|Ismaël}}
+|12 November 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Le-havre-tient-son-nouvel-entraineur-valerien-ismael-a-signe-son-contrat/1743187 |title=Le Havre tient officiellement son nouvel entraîneur : Valérien Ismaël a signé son contrat |trans-title=Le Havre has officially named its new coach: Valérien Ismaël has signed his contract |publisher=L'Équipe |language=fr |date=12 November 2026 |access-date=12 November 2026}}</ref>
+|-
+|[[Olympique Lyonnais|Lyon]]
+|{{flagicon|POR}} {{sortname|Paulo|Fonseca}}
+|Resigned
+|4 November 2026<ref name="Fonseca-OL">{{cite news |url=https://www.ol.fr/fr/actualites/paulo-fonseca-quitte-l-olympique-lyonnais |title=Paulo Fonseca quitte l’Olympique Lyonnais |trans-title=Paulo Fonseca Leaves Olympique Lyonnais |publisher=Olympique Lyonnais |language=fr |date=4 November 2026 |access-date=4 November 2026}}</ref>
+|3rd
+|{{flagicon|ESP}} {{sortname|Carlos|Vicens}}
+|9 November 2026<ref>{{cite news |title=Carlos Vicens, nouvel entraîneur de l’Olympique Lyonnais |url=https://www.ol.fr/fr/actualites/carlos-vicens-nouvel-entraineur-de-l-olympique-lyonnais |publisher=Olympique Lyonnais |language=fr |date=9 November 2026 |access-date=9 November 2026}}</ref>
+|-
+|Lens
+|{{flagicon|FRA}} {{sortname|Yannick|Cahuzac}}
+| rowspan="3" |Sacked
+|10 November 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Yannick-cahuzac-limoge-de-son-poste-d-entraineur-du-rc-lens/1742708 |title=Deux petits mois et puis s'en va : Yannick Cahuzac limogé de son poste d'entraîneur du RC Lens |trans-title=Just two short months and then it's over: Yannick Cahuzac has been fired as head coach of RC Lens |publisher=L'Équipe |language=fr |date=10 November 2026 |access-date=10 November 2026}}</ref>
+|11th
+|{{flagicon|FRA}} {{sortname|Didier|Digard}}
+|13 November 2026<ref>{{cite news |url=https://www.rclens.fr/fr/didier-digard-entraineur-rclens-20261113 |title=Didier Digard nommé entraîneur du RC Lens jusqu'en juin 2028 |trans-title=Didier Digard appointed coach of RC Lens until June 2028 |publisher=RC Lens |language=fr |date=13 November 2026 |access-date=13 November 2026}}</ref>
+|-
+|Strasbourg
+| {{flagicon|POR}} {{sortname|Hugo|Oliveira|Hugo Oliveira (football manager)}}
+|18 November 2026<ref>{{cite news |url=https://www.rcstrasbourgalsace.fr/depart-de-hugo-oliveira/|title=Départ de Hugo Oliveira|publisher=Racing Club de Strasbourg Alsace |language=fr |date=18 November 2026 |access-date=18 November 2026}}</ref>
+|13th
+| {{flagicon|POR}} {{sortname|Vítor|Matos}}
+|18 November 2026<ref>{{cite news |url=https://www.rcstrasbourgalsace.fr/vitor-matos-nomme-entraineur-du-racing-club-de-strasbourg-alsace/|title=Vítor Matos nommé entraîneur du Racing Club de Strasbourg Alsace|publisher=Racing Club de Strasbourg Alsace |language=fr |date=18 November 2026 |access-date=18 November 2026}}</ref>
+|-
+|[[Stade Rennais FC|Rennes]]
+|{{flagicon|FRA}} {{sortname|Franck|Haise}}
+|27 November 2026<ref>{{cite news |url=https://www.staderennais.com/actualites/commmunique-officiel/communique-officiel-5|title=Communiqué officiel|publisher=Stade Rennais FC |language=fr |date=27 November 2026 |access-date=29 November 2026}}</ref>  
+|10th
+|{{flagicon|MAR}} {{sortname|Walid|Regragui}}
+|14 December 2026<ref>{{cite news |url=https://www.lequipe.fr/Football/Actualites/Rennes-officialise-la-nomination-de-walid-regragui-sur-le-banc-et-le-retour-d-olivier-cloarec-en-tant-que-president/1750864?utm_source=Social%20media&utm_campaign=facebook&utm_content=photo&utm_medium=Social%20media |title=Rennes officialise la nomination de Walid Regragui sur le banc et le retour d'Olivier Cloarec en tant que président |trans-title=Rennes officially announces the appointment of Walid Regragui as head coach and the return of Olivier Cloarec as president |publisher=L'Équipe |language=fr |date=14 December 2026 |access-date=14 December 2026}}</ref>
+|}
+
+==League table==
+{{2026–27 Ligue 1 table}}
+
+==Results==
+{{2026–27 Ligue 1 table|show_matches=only}}
+
+==Season statistics==
+{{updated|13 December 2026}}
+===Top scorers===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals<ref>{{cite web|url=https://ligue1.com/en/competitions/ligue1mcdonalds/standings?ranking=scorers|title=Ligue 1 scorers 2026–2027|website=Ligue 1|date=31 August 2026}}</ref>
+|-
+|1
+|align="left"|{{#invoke:flag|icon|FRA}} [[Esteban Lepaul]]
+|align="left"|Rennes
+|12
+|-
+|2
+|align="left"|{{#invoke:flag|icon|ALG}} [[Amine Gouiri]]
+|align="left"|Marseille
+|11
+|-
+|rowspan="2"|3
+|align="left"|{{#invoke:flag|icon|MLI}} [[Lassine Sinayoko]]
+|align="left"|Paris FC
+|rowspan="2"|9
+|-
+|align="left"|{{#invoke:flag|icon|CIV}} [[Elye Wahi]]
+|align="left"|Nice
+|-
+|rowspan="2"|5
+|align="left"|{{#invoke:flag|icon|ENG}} [[Cameron Archer]]
+|align="left"|Auxerre
+|rowspan="2"|7
+|-
+|align="left"|{{#invoke:flag|icon|SEN}} [[Boulaye Dia]]
+|align="left"|Rennes
+|-
+|rowspan="6"|7
+|align="left"|{{#invoke:flag|icon|FRA}} [[Ludovic Ajorque]]
+|align="left"|Brest
+|rowspan="6"|6
+|-
+|align="left"|{{#invoke:flag|icon|CTA}} [[Louis Mafouta]]
+|align="left"|Le Mans
+|-
+|align="left"|{{#invoke:flag|icon|NGR}} [[Josh Maja]]
+|align="left"|Le Havre
+|-
+|align="left"|{{#invoke:flag|icon|SEN}} [[Abdallah Sima]]
+|align="left"|Lens
+|-
+|align="left"|{{#invoke:flag|icon|DEN}} [[Casper Tengstedt]]
+|align="left"|Toulouse
+|-
+|align="left"|{{#invoke:flag|icon|ESP}} [[Ferran Torres]]
+|align="left"|Paris Saint-Germain
+|}
+
+====Hat-tricks====
+{{main|List of Ligue 1 hat-tricks}}
+{| class="wikitable"
+|-
+! Player !! For !! Against !! Result !! Date
+|-
+| {{flagicon|MLI}} [[Lassine Sinayoko]] 
+| Paris FC
+| Marseille  
+| [https://ligue1.com/en/match-sheet/l1_championship_match_73843 3–2 (A)]
+| {{dts|format=dmy|2026|9|6}}
+|-
+| {{flagicon|FRA}} [[Esteban Lepaul]] 
+| Rennes
+| Paris FC  
+| [https://ligue1.com/en/match-sheet/l1_championship_match_73881 3–4 (A)]
+| {{dts|format=dmy|2026|10|18}}
+|-
+| {{flagicon|MAR}} [[Achraf Hakimi]] 
+| Paris Saint-Germain
+| Le Havre 
+| [https://ligue1.com/en/match-sheet/l1_championship_match_73893 5–1 (A)]
+| {{dts|format=dmy|2026|10|30}}
+|-
+| {{flagicon|CIV}} [[Elye Wahi]] 
+| Nice
+| Rennes
+| [https://ligue1.com/en/match-sheet/l1_championship_match_73898 5–2 (H)]
+| {{dts|format=dmy|2026|10|30}}
+|-
+| {{flagicon|SEN}} [[Abdallah Sima]]<sup>5</sup>
+| Lens
+| Angers
+| [https://ligue1.com/en/match-sheet/l1_championship_match_73920/summary 5–2 (A)]
+| rowspan=2| {{dts|format=dmy|2026|11|28}}
+|-
+| {{flagicon|CIV}} [[Elye Wahi]]
+| Nice
+| Troyes
+| [https://ligue1.com/en/match-sheet/l1_championship_match_73926/summary 4–1 (H)]
+|}
+<sup>5</sup> Player scored five goals.
+
+===Clean sheets===
+{| class="wikitable" style="text-align:center"
+!Rank
+!Player
+!Club
+!Clean<br>sheets<ref>{{cite web|url=https://ligue1.com/en/data-zone/ligue1mcdonalds/season-stats/players/cleanSheets|title=Ligue 1 clean sheets 2026–2027|website=Ligue 1|date=31 August 2026}}</ref>
+|-
+|1
+|align="left"|{{#invoke:flag|icon|SUI}} [[Yvon Mvogo]]
+|align="left"|Lorient
+|8
+|-
+|rowspan=2|2
+|align="left"|{{#invoke:flag|icon|RUS}} [[Matvey Safonov]]
+|align="left"|Paris Saint-Germain
+|rowspan=2|6
+|-
+|align="left"|{{#invoke:flag|icon|GER}} [[Kevin Trapp]]
+|align="left"|Paris FC
+|-
+|rowspan="2"|4
+|align="left"|{{#invoke:flag|icon|NED}} [[Jeffrey de Lange]]
+|align="left"|Marseille
+|rowspan="2"|5
+|-
+|align="left"|{{#invoke:flag|icon|TUR}} [[Berke Özer]]
+|align="left"|Lille
+|-
+|rowspan=3|6
+|align="left"|{{#invoke:flag|icon|SVK}} [[Dominik Greif]]
+|align="left"|Lyon
+|rowspan=3|4
+|-
+|align="left"|{{#invoke:flag|icon|POR}} [[Anthony Lopes]]
+|align="left"|Angers
+|-
+|align="left"|{{#invoke:flag|icon|NOR}} [[Egil Selvik]]
+|align="left"|Brest
+|-
+|9
+|align="left"|{{#invoke:flag|icon|BFA}} [[Hillel Konaté]]
+|align="left"|Troyes
+|3
+|-
+|10
+|colspan=2 align="center"|''Five players''
+|2
+|}
+
+===Discipline===
+====Player====
+* Most yellow cards: '''5'''<ref>{{cite web|url=https://ligue1.com/en/data-zone/ligue1mcdonalds/season-stats/players/yellowCards|title=Ligue 1 player yellow cards 2026–2027|website=Ligue 1|date=31 August 2026}}</ref>
+**{{flagicon|CIV}} [[Junior Diaz (footballer, born 2003)|Junior Diaz]] (Troyes)
+
+* Most red cards: '''1'''<ref>{{cite web|url=https://ligue1.com/en/data-zone/ligue1mcdonalds/season-stats/players/redCards|title=Ligue 1 player red cards 2026–2027|website=Ligue 1|date=31 August 2026}}</ref>
+**''Eighteen players''
+
+====Club====
+* Most yellow cards: '''34'''<ref>{{cite web|url=https://ligue1.com/en/data-zone/ligue1mcdonalds/season-stats/clubs/totalYellowCards|title=Ligue 1 club yellow cards 2026–2027|website=Ligue 1|date=16 September 2026}}</ref>
+**Le Mans
+
+* Fewest yellow cards: '''12'''
+**Paris Saint-Germain
+
+* Most red cards: '''4'''<ref>{{cite web|url=https://ligue1.com/en/data-zone/ligue1mcdonalds/season-stats/clubs/totalRedCards|title=Ligue 1 club red cards 2026–2027|website=Ligue 1|date=16 September 2026}}</ref>
+**Le Havre
+
+* Fewest red cards: '''0'''
+**''Seven teams''
+
+== Awards ==
+===Monthly===
+{| class="wikitable"
+!rowspan="2"|Month
+!colspan="2"|[[UNFP Player of the Month|Player of the Month]]
+!rowspan="2"|Ref.
+|-
+!Player
+!Club
+|-
+|September
+|{{flagicon|ESP}} [[Ferran Torres]]
+|Paris Saint-Germain
+|<ref>{{cite web |date=9 October 2026 |title=Ferran Torres, premier joueur du mois de la saison en Ligue 1 McDonald’s |trans-title=Ferran Torres, first McDonald's Ligue 1 Player of the Month for the season |url=https://www.unfp.org/2026/10/ferran-torres-premier-joueur-du-mois-de-la-saison-en-ligue-1-mcdonalds/ |access-date=16 October 2026 |publisher=National Union of Professional Footballers |language=fr}}</ref>
+|-
+|October
+|{{flagicon|MLI}} [[Lassine Sinayoko]]
+|Paris FC
+|<ref>{{cite web |date=20 November 2026 |title=Lassine Sinayoko, joueur du mois d’octobre en Ligue 1 McDonald’s |trans-title=Lassine Sinayoko, McDonald's Ligue 1 Player of the Month for October |url=https://www.unfp.org/2026/11/lassine-sinayoko-joueur-du-mois-doctobre-en-ligue-1-mcdonalds/ |access-date=20 November 2026 |publisher=National Union of Professional Footballers |language=fr}}</ref>
+|-
+|November
+|{{flagicon|ALG}} [[Amine Gouiri]]
+|Marseille
+|<ref>{{cite web |date=11 December 2026 |title=Amine Gouiri, joueur du mois de novembre en Ligue 1 McDonald’s |trans-title=Amine Gouiri, McDonald's Ligue 1 Player of the Month for November |url=https://www.unfp.org/2026/12/amine-gouiri-joueur-du-mois-de-novembre-en-ligue-1-mcdonalds/ |access-date=11 December 2026 |publisher=National Union of Professional Footballers |language=fr}}</ref>
+|}
+
+== See also ==
+* [[2026–27 Ligue 2]]
+* [[2026–27 Ligue 3]]
+* [[2026–27 Championnat National 1]]
+* [[2026–27 Championnat National 2]]
+* [[2026–27 Championnat National 3]]
+* [[2026–27 Coupe de France]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://ligue1.com}}
+
+{{Portal bar|Association football|France}}
+{{Ligue 1 seasons}}
+{{2026–27 in French football}}
+{{2026–27 in European football (UEFA)}}
+{{Authority control}}
+
+{{DEFAULTSORT:2026-27 Ligue 1}}
+[[Category:Ligue 1 seasons]]
+[[Category:2026–27 in European men's top-tier association football leagues|France]]
+[[Category:Current association football seasons|France 1]]
+
+[[Category:Long stubs with short prose]]

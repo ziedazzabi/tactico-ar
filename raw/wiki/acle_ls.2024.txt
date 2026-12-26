@@ -1,0 +1,2042 @@
+<!--2026-10-02T11:35:12Z-->
+{{Short description|Asia premier club football tournament}}
+{{use dmy dates|date=October 2024}}
+The '''[[2024–25 AFC Champions League Elite]] league stage''' was played from 16 September 2024 to 19 February 2025.<ref name="calendar">{{cite web|url=https://assets.the-afc.com/downloads/calendars/AFC-Calendar_Jul-2024-Jun-2025_upd-(20-May-2024).pdf|title=AFC Competitions Calendar (Jul 2024 - Jun 2025)|website=the-AFC.com|publisher=Asian Football Confederation|access-date=7 August 2024|archive-url=https://web.archive.org/web/20240817084137/https://assets.the-afc.com/downloads/calendars/AFC-Calendar_Jul-2024-Jun-2025_upd-(20-May-2024).pdf|archive-date=17 August 2024|url-status=dead}}</ref>
+
+This was the first season with a [[Swiss-system tournament|single-league format]] for each region, which replaced the group format used until the [[2023–24 AFC Champions League|previous season]]. A total of 12 national associations were represented in the league stage.
+
+[[Gwangju FC]] made their debut appearances in the Champions League since the introduction of the group stage. This also marked Gwangju's debut appearances in Asian football. Gwangju's [[Jasir Asani]] was the first-ever goalscorer of the competition's league stage.
+
+==Draw==
+<section begin=Draw />The draw for the league stage took place on 16 August at the [[InterContinental]] [[Kuala Lumpur]] in Kuala Lumpur, Malaysia.<ref name=draw>{{cite web|title=#ACLElite League Stage hopefuls learn opponents|url=https://www.the-afc.com/en/club/afc_champions_league_elite/news/aclelite_league_stage_hopefuls_learn_opponents_2.html|website=Asian Football Confederation|access-date=17 August 2024|date=20 August 2024}}</ref><section end=Draw />
+===Seeding===
+For each region, the title holder or the highest seeded team from each member association involved were allocated into Pot 1, while the remaining teams were allocated into Pot 2.<ref name="drawvideo">{{cite web|title=Live: AFC Champions League Elite™ 2024/25 League Stage Draw|url=https://www.youtube.com/watch?v=VX2ygRoncDA|publisher=Asian Football Confederation|access-date=20 August 2024|format=video|via=YouTube|date=16 August 2024}}</ref>
+{| class="wikitable"
+! width="20%" |Region
+! width="40%" |Pot 1
+! width="40%" |Pot 2
+|-
+!{{nowrap|West Region}}
+|
+*{{fbaicon|UAE}} [[Al Ain FC|Al Ain]]  {{small|(ACL)}}
+*{{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]] {{small|(KSA 1)}}
+*{{fbaicon|QAT}} [[Al Sadd SC|Al-Sadd]] {{small|(QAT 1)}}
+*{{fbaicon|IRN}} [[Persepolis F.C.|Persepolis]] {{small|(IRN 1)}}
+*{{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]] {{small|(UZB 1)}}
+*{{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]] {{small|(IRQ 1)}}
+|
+*{{fbaicon|KSA}} [[Al Nassr FC|Al-Nassr]] {{small|(KSA 2)}}
+*{{fbaicon|QAT}} [[Al Rayyan SC|Al-Rayyan]] {{small|(QAT 2)}}
+*{{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]] {{small|(IRN 2)}}
+*{{fbaicon|UAE}} [[Al Wasl FC|Al Wasl]] {{small|(UAE 1)}}
+*{{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]] {{small|(KSA 3)}}
+*{{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]] {{small|(QAT 3)}}
+|-
+!{{nowrap|East Region}}
+|
+*{{fbaicon|JPN}} [[Vissel Kobe]] {{small|(JPN 1)}}
+*{{fbaicon|KOR}} [[Ulsan HD FC|Ulsan HD]] {{small|(KOR 1)}}
+*{{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]] {{small|(CHN 1)}}
+*{{fbaicon|THA}} [[Buriram United F.C.|Buriram United]] {{small|(THA 1)}}
+*{{fbaicon|AUS}} [[Central Coast Mariners FC|Central Coast Mariners]] {{small|(AUS 1)}}
+*{{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] {{small|(MAS 1)}}
+|
+*{{fbaicon|JPN}} [[Kawasaki Frontale]] {{small|(JPN 2)}}
+*{{fbaicon|KOR}} [[Pohang Steelers]] {{small|(KOR 2)}}
+*{{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]] {{small|(CHN 2)}}
+*{{fbaicon|JPN}} [[Yokohama F. Marinos]] {{small|(JPN 3)}}
+*{{fbaicon|KOR}} [[Gwangju FC]] {{small|(KOR 3)}}
+*{{fbaicon|CHN}} [[Shandong Taishan F.C.|Shandong Taishan]] {{small|(CHN 3)}}
+|}
+
+===Grid result===
+Each team was drawn a position in the draw grid for their region: column A–C for West and D–F for East. Teams from Pot 1 were drawn into positions 1 or 2 while teams from Pot 2 were drawn into positions 3 or 4. 
+
+Each position had pre-determined matchups as part of a pairings grid. Teams in each column played matches with the other columns in each region.<ref name="drawvideo"></ref>
+{| class="wikitable"
+! width="10%" |Column
+! width="15%" |A
+! width="15%" |B
+! width="15%" |C
+| rowspan=6|
+! width="15%" |D
+! width="15%" |E
+! width="15%" |F
+|-
+!Number
+!colspan=3|{{nowrap|West Region}}
+!colspan=3|{{nowrap|East Region}}
+|-
+!1
+|{{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]]
+|{{fbaicon|QAT}} [[Al Sadd SC|Al-Sadd]]
+|{{fbaicon|IRN}} [[Persepolis F.C.|Persepolis]]
+|{{fbaicon|KOR}} [[Ulsan HD FC|Ulsan HD]]
+|{{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|{{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|-
+!2
+|{{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+|{{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|{{fbaicon|UAE}} [[Al Ain FC|Al Ain]]
+|{{fbaicon|AUS}} [[Central Coast Mariners FC|Central Coast Mariners]]
+|{{fbaicon|THA}} [[Buriram United F.C.|Buriram United]]
+|{{fbaicon|JPN}} [[Vissel Kobe]]
+|-
+!3
+|{{fbaicon|KSA}} [[Al Nassr FC|Al-Nassr]]
+|{{fbaicon|QAT}} [[Al Rayyan SC|Al-Rayyan]]
+|{{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|{{fbaicon|KOR}} [[Pohang Steelers]]
+|{{fbaicon|CHN}} [[Shandong Taishan F.C.|Shandong Taishan]]
+|{{fbaicon|JPN}} [[Yokohama F. Marinos]]
+|-
+!4
+|{{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|{{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|{{fbaicon|UAE}} [[Al Wasl FC|Al Wasl]]
+|{{fbaicon|KOR}} [[Gwangju FC]]
+|{{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|{{fbaicon|JPN}} [[Kawasaki Frontale]]
+|}
+
+==Schedule==
+The schedule of the league stage was as follows.<ref>{{Cite web |date=15 January 2025 |title=AFC Competitions Committee approves key decisions on reformatted competitions |url=https://assets.the-afc.com/downloads/calendars/AFC-Calendar-(Jul-2024-Jun-2025)-upd-15Jan2025.pdf |website=AFC}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Dates (West region)
+!Dates (East region)
+|-
+|Matchday 1
+|16–17 September 2024
+|17–18 September 2024
+|-
+|Matchday 2
+|30 September–1 October 2024
+|1–2 October 2024
+|-
+|Matchday 3
+|21–22 October 2024
+|22–23 October 2024
+|-
+|Matchday 4
+|4–5 November 2024
+|5–6 November 2024
+|-
+|Matchday 5
+|25–26 November 2024
+|26–27 November 2024
+|-
+|Matchday 6
+|2–3 December 2024
+|3–4 December 2024
+|-
+|Matchday 7
+|3–4 February 2025
+|11–12 February 2025
+|-
+|Matchday 8
+|17–18 February 2025
+|18–19 February 2025
+|}
+
+==League stage==
+The detailed schedule was announced on 16 August 2024 after the draw ceremony.<ref>{{cite web |title=2024–25 AFC Champions League Elite League Stage Draw Results & Match Schedule |url=https://assets.the-afc.com/2024-25_ACL_Elite/Draw/Group_Stage/ACL-Elite-League-Stage---Draw-Results-&-Match-Schedule.pdf |website=Asian Football Confederation |access-date=17 August 2024 |date=16 August 2024}}</ref><ref>{{cite web |title=2024–25 AFC Champions League Elite League Stage Pairings |url=https://assets.the-afc.com/2024-25_ACL_Elite/Draw/Group_Stage/ACL-Elite-2024-25-League-Stage-Pairings.pdf |website=Asian Football Confederation |access-date=17 August 2024 |date=16 August 2024}}</ref><ref name=draw />
+
+===West Region===
+{{2024–25 AFC Champions League Elite league stage tables|West Region|show_matches=no|teamwidth=240}}
+
+====Results summary====
+<onlyinclude>{{#invoke:transcludable section|main|section=Results summary West|text={{columns-start|num=2}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 1
+|[[Al Ain FC|Al Ain]]|UAE|[[#C2 v B1|1–1]]|[[Al Sadd SC|Al-Sadd]]|QAT
+|[[Al-Shorta SC|Al-Shorta]]|IRQ|[[#B2 v A3|1–1]]|[[Al Nassr FC|Al-Nassr]]|KSA
+|[[Esteghlal F.C.|Esteghlal]]|IRN|[[#C3 v B4|3-0]]|[[Al-Gharafa SC|Al-Gharafa]]|QAT
+|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|[[#A4 v C1|1-0]]|[[Persepolis F.C.|Persepolis]]|IRN
+|[[Pakhtakor FC|Pakhtakor]]|UZB|[[#A1 v C4|0–1]]|'''[[Al Wasl FC|Al Wasl]]'''|UAE
+|[[Al Rayyan SC|Al-Rayyan]]|QAT|[[#B3 v A2|1–3]]|'''[[Al Hilal SFC|Al-Hilal]]'''|KSA
+}}
+{{column}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 2
+|[[Al Sadd SC|Al-Sadd]]|QAT|[[#B1 v C3|2-0]]|[[Esteghlal F.C.|Esteghlal]]|IRN
+|[[Persepolis F.C.|Persepolis]]|IRN|[[#C1 v A1|1-1]]|[[Pakhtakor FC|Pakhtakor]]|UZB
+|[[Al Wasl FC|Al Wasl]]|UAE|[[#C4 v A4|0-2]]|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA
+|[[Al Nassr FC|Al-Nassr]]|KSA|[[#A3 v B3|2-1]]|[[Al Rayyan SC|Al-Rayyan]]|QAT
+|[[Al-Gharafa SC|Al-Gharafa]]|QAT|[[#B4 v C2|4–2]]|[[Al Ain FC|Al Ain]]|UAE
+|[[Al Hilal SFC|Al-Hilal]]|KSA|[[#A2 v B2|5–0]]|[[Al-Shorta SC|Al-Shorta]]|IRQ
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 3
+|[[Al-Shorta SC|Al-Shorta]]|IRQ|[[#B2 v A1|0-0]]|[[Pakhtakor FC|Pakhtakor]]|UZB
+|[[Al Sadd SC|Al-Sadd]]|QAT|[[#B1 v C1|1-0]]|[[Persepolis F.C.|Persepolis]]|IRN
+|[[Al Ain FC|Al Ain]]|UAE|[[#C2 v A2|4-5]]|[[Al Hilal SFC|Al-Hilal]]|KSA
+|[[Al Rayyan SC|Al-Rayyan]]|QAT|[[#B3 v A4|1-2]]|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA
+|[[Esteghlal F.C.|Esteghlal]]|IRN|[[#C3 v A3|0-1]]|[[Al Nassr FC|Al-Nassr]]|KSA
+|[[Al-Gharafa SC|Al-Gharafa]]|QAT|[[#B4 v C4|1-2]]|[[Al Wasl FC|Al Wasl]]|UAE
+}}
+{{column}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 4
+|[[Al Wasl FC|Al Wasl]]|UAE|[[#C4 v B1|1-1]]|[[Al Sadd SC|Al-Sadd]]|QAT
+|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|[[#A4 v B2|5-1]]|[[Al-Shorta SC|Al-Shorta]]|IRQ
+|[[Persepolis F.C.|Persepolis]]|IRN|[[#C1 v B4|1-1]]|[[Al-Gharafa SC|Al-Gharafa]]|QAT
+|[[Al Hilal SFC|Al-Hilal]]|KSA|[[#A2 v C3|3-0]]|[[Esteghlal F.C.|Esteghlal]]|IRN
+|[[Pakhtakor FC|Pakhtakor]]|UZB|[[#A1 v B3|0–1]]|[[Al Rayyan SC|Al-Rayyan]]|QAT
+|[[Al Nassr FC|Al-Nassr]]|KSA|[[#A3 v C2|5–1]]|[[Al Ain FC|Al Ain]]|UAE
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 5
+|[[Al Ain FC|Al Ain]]|UAE|[[#C2 v A4|1–2]]|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA
+|[[Esteghlal F.C.|Esteghlal]]|IRN|[[#C3 v A1|0–0]]|[[Pakhtakor FC|Pakhtakor]]|UZB
+|[[Al Gharafa SC|Al-Gharafa]]|QAT|[[#B4 v A3|1–3]]|[[Al-Nassr FC|Al-Nassr]]|KSA
+|[[Al Rayyan SC|Al-Rayyan]]|QAT|[[#B3 v C1|1–1]]|[[Persepolis F.C.|Persepolis]]|IRN
+|[[Al-Shorta SC|Al-Shorta]]|IRQ|[[#B2 v C4|1–3]]|[[Al Wasl FC|Al Wasl]]|UAE
+|[[Al Sadd SC|Al-Sadd]]|QAT|[[#B1 v A2|1–1]]|[[Al Hilal SFC|Al-Hilal]]|KSA
+}}
+{{column}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 6
+|[[Persepolis F.C.|Persepolis]]|IRN|[[#C1 v B2|2–1]]|[[Al-Shorta SC|Al-Shorta]]|IRQ
+|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|[[#A4 v C3|2–2]]|[[Esteghlal F.C.|Esteghlal]]|IRN
+|[[Al Wasl FC|Al Wasl]]|UAE|[[#C4 v B3|1–1]]|[[Al Rayyan SC|Al-Rayyan]]|QAT
+|[[Al Nassr FC|Al-Nassr]]|KSA|[[#A3 v B1|1–2]]|[[Al Sadd SC|Al-Sadd]]|QAT
+|[[Pakhtakor FC|Pakhtakor]]|UZB|[[#A1 v C2|1–1]]|[[Al Ain FC|Al Ain]]|UAE
+|[[Al Hilal SFC|Al-Hilal]]|KSA|[[#A2 v B4|3–0]]|[[Al-Gharafa SC|Al-Gharafa]]|QAT
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 7
+|[[Al Ain FC|Al Ain]]|UAE|[[#C2 v B3|1–2]]|[[Al Rayyan SC|Al-Rayyan]]|QAT
+|[[Esteghlal F.C.|Esteghlal]]|IRN|[[#C3 v B2|1–1]]|[[Al-Shorta SC|Al-Shorta]]|IRQ
+|[[Al Sadd SC|Al-Sadd]]|QAT|[[#B1 v A4|1–3]]|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA
+|[[Al Nassr FC|Al-Nassr]]|KSA|[[#A3 v C4|4–0]]|[[Al Wasl FC|Al Wasl]]|UAE
+|[[Al-Gharafa SC|Al-Gharafa]]|QAT|[[#B4 v A1|1-0]]|[[Pakhtakor FC|Pakhtakor]]|UZB
+|[[Al Hilal SFC|Al-Hilal]]|KSA|[[#A2 v C1|4-1]]|[[Persepolis F.C.|Persepolis]]|IRN
+}}
+{{column}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 8
+|[[Pakhtakor FC|Pakhtakor]]|UZB|[[#A1 v B1|2–1]]|[[Al Sadd SC|Al-Sadd]]|QAT
+|[[Al-Shorta SC|Al-Shorta]]|IRQ|[[#B2 v C2|2–0]]|[[Al Ain FC|Al Ain]]|UAE
+|[[Persepolis F.C.|Persepolis]]|IRN|[[#C1 v A3|0–0]]|[[Al Nassr FC|Al-Nassr]]|KSA
+|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|[[#A4 v B4|4–2]]|[[Al-Gharafa SC|Al-Gharafa]]|QAT
+|[[Al Rayyan SC|Al-Rayyan]]|QAT|[[#B3 v C3|0–2]]|[[Esteghlal F.C.|Esteghlal]]|IRN
+|[[Al Wasl FC|Al Wasl]]|UAE|[[#C4 v A2|0–2]]|[[Al Hilal SFC|Al-Hilal]]|KSA
+}}
+{{columns-end}}
+}}</onlyinclude>
+
+====Matches====
+
+=====Matchday 1=====
+{{Football box
+|id         = C2 v B1
+|date       = {{Start date|2024|9|16|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Ain FC|Al Ain]] {{fbaicon|UAE}}
+|score      = 1–1
+|team2      = {{fbaicon|QAT}} [[Al Sadd SC|Al-Sadd]]
+|goals1     = 
+*[[Matías Palacios|M. Palacios]] {{goal|80}}
+|goals2     = 
+*[[Akram Afif|Afif]] {{goal|45+1}}
+|stadium    = [[Hazza bin Zayed Stadium]], [[Al Ain]]
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 18,926
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482094
+}}
+-----
+{{Football box
+|id         = B2 v A3
+|date       = {{Start date|2024|9|16|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Shorta SC|Al-Shorta]] {{fbaicon|IRQ}}
+|score      = 1–1
+|team2      = {{fbaicon|KSA}} [[Al Nassr FC|Al-Nassr]]
+|goals1     = 
+*[[Mohammed Dawood Yaseen|Dawood Yaseen]] {{goal|24}}
+|goals2     = 
+*[[Sultan Al-Ghannam|Al-Ghannam]] {{goal|14}}
+|stadium    = [[Al-Madina Stadium|Al-Madina International Stadium]], [[Baghdad]]{{refn|group=note|name=Al-Shorta|[[Al-Shorta SC|Al-Shorta]] played their home matches at [[Al-Madina Stadium|Al-Madina International Stadium]] and [[Al-Zawraa Stadium]], [[Baghdad]], and [[Karbala International Stadium]], [[Karbala]], instead of their regular home stadium [[Al-Shaab Stadium]], [[Baghdad]].}}
+|referee    = Ahmed Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 29,270
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482095
+}}
+-----
+{{Football box
+| id = C3 v B4
+| date = {{Start date|2024|9|16|df=y}}
+| time = {{UTZ|21:30|3:30}}
+| team1 = [[Esteghlal F.C.|Esteghlal]] {{fbaicon|IRN}}
+| score = 3–0
+| team2 = {{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+| goals1 = 
+*A. Yousif {{goal|4|o.g.}}  
+*[[Ramin Rezaeian|Rezaeian]] {{goal|79}} 
+*[[Arash Rezavand|Rezavand]] {{goal|88}}
+| goals2 = 
+| stadium = [[Shahr-e Qods Stadium]], [[Shahr-e Qods]]
+| referee = [[Ma Ning (referee)|Ma Ning]] ([[China Football Association|China]])
+| attendance = 8,572
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482096
+}}
+----
+{{Football box
+|id         = A4 v C1
+|date       = {{Start date|2024|9|16|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al-Ahli Saudi FC|Al-Ahli]] {{fbaicon|KSA}}
+|score      = 1–0
+|team2      = {{fbaicon|IRN}} [[Persepolis F.C.|Persepolis]]
+|goals1     = 
+*[[Franck Kessié|Kessié]] {{goal|2}}
+|goals2     = 
+|stadium    = [[Prince Abdullah Al-Faisal Sports City Stadium]], [[Jeddah]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 15,170
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482097
+}}
+-----
+{{Football box
+|id         = A1 v C4
+|date       = {{Start date|2024|9|17|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[Pakhtakor FC|Pakhtakor]] {{fbaicon|UZB}}
+|score      = 0–1
+|team2      = {{fbaicon|UAE}} [[Al Wasl FC|Al Wasl]]
+|goals1     = 
+|goals2     = 
+*[[Soufiane Bouftini|Bouftini]] {{goal|64}}
+|stadium    = [[JAR Stadium]], [[Tashkent]]{{refn|group=note|name=Pakhtakor|[[Pakhtakor FC|Pakhtakor]] played their home matches at [[JAR Stadium]], [[Tashkent]], instead of their regular home stadium [[Pakhtakor Central Stadium]], [[Tashkent]].}}
+|referee    = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|attendance = 3,750
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482098
+}}
+----
+{{Football box
+|id         = B3 v A2
+|date       = {{Start date|2024|9|17|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Rayyan SC|Al-Rayyan]] {{fbaicon|QAT}}
+|score      = 1–3
+|team2      = {{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+|goals1     = 
+*[[Róger Guedes|Guedes]] {{goal|47}}
+|goals2     = 
+*[[Sergej Milinković-Savić|Milinković-Savić]] {{goal|15}}
+*[[João Cancelo|Cancelo]] {{goal|42}}
+*[[Marcos Leonardo]] {{goal|44}}
+|stadium    = [[Ahmad bin Ali Stadium]], [[Al Rayyan (city)|Al Rayyan]]
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|attendance = 23,471
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482099
+}}
+
+=====Matchday 2=====
+{{Football box
+| id = B1 v C3
+| date = {{Start date|2024|9|30|df=y}}
+| time = {{UTZ|19:00|3}}
+| team1 = [[Al Sadd SC|Al-Sadd]] {{fbaicon|QAT}}
+| score = 2–0
+| team2 = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+| goals1 = 
+*[[Hossein Hosseini (footballer, born 1992)|H. Hosseini]] {{goal|40|o.g.}}
+*[[Akram Afif|Afif]] {{goal|68|pen.}}
+| goals2 = 
+| stadium = [[Jassim bin Hamad Stadium]], [[Al Rayyan (city)|Al Rayyan]]
+| referee = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+| attendance = 6,599
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482106
+}}
+-----
+{{Football box
+| id = C1 v A1
+| date = {{Start date|2024|9|30|df=y}}
+| time = {{UTZ|19:30|3:30}}
+| team1 = [[Persepolis F.C.|Persepolis]] {{fbaicon|IRN}}
+| score = 1–1
+| team2 = {{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]]
+| goals1 = 
+*[[Ali Alipour|Alipour]] {{goal|1}}
+| goals2 = 
+*[[Dragan Ćeran|D. Ćeran]] {{goal|59}}
+| stadium = [[Shahr-e Qods Stadium]], [[Shahr-e Qods]]
+| referee = Abdullah Jamali ([[Kuwait Football Association|Kuwait]])
+| attendance = 6,942
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482107
+}}
+-----
+{{Football box
+| id = C4 v A4
+| date = {{Start date|2024|9|30|df=y}}
+| time = {{UTZ|20:00|4}}
+| team1 = [[Al Wasl FC|Al Wasl]] {{fbaicon|UAE}}
+| score = 0–2
+| team2 = {{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+| goals1 = 
+| goals2 = 
+*[[Riyad Mahrez|Mahrez]] {{goal|3}}
+*[[Roger Ibañez|Ibañez]] {{goal|38}}
+| stadium = [[Zabeel Stadium]], [[Dubai]]
+| referee = [[Kim Hee-gon]] ([[Korea Football Association|South Korea]])
+| attendance = 5,731
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482108
+}}
+----
+{{Football box
+| id = A3 v B3
+| date = {{Start date|2024|9|30|df=y}}
+| time = {{UTZ|21:00|3}}
+| team1 = [[Al Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
+| score = 2–1
+| team2 = {{fbaicon|QAT}} [[Al Rayyan SC|Al-Rayyan]]
+| goals1 = 
+*[[Sadio Mané|Mané]] {{goal|45+1}}
+*[[Cristiano Ronaldo|Ronaldo]] {{goal|76}}
+| goals2 = 
+*[[Róger Guedes|Guedes]] {{goal|87}}
+| stadium = [[King Saud University Stadium|Al-Awwal Park]], [[Riyadh]]
+| referee = [[Shaun Evans (referee)|Shaun Evans]] ([[Football Australia|Australia]])
+| attendance = 14,547
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482109
+}}
+----- 
+{{Football box
+| id = B4 v C2
+| date = {{Start date|2024|10|1|df=y}}
+| time = {{UTZ|19:00|3}}
+| team1 = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
+| score = 4–2
+| team2 = {{fbaicon|UAE}} [[Al Ain FC|Al Ain]]
+| goals1 = 
+*[[Joselu]] {{goal|45+2||48}}
+*[[Seydou Sano|Sano]] {{goal|54}}
+*[[Yacine Brahimi|Brahimi]] {{goal|76}}
+| goals2 = 
+*[[Kaku (footballer)|Kaku]] {{goal|56|pen.}}
+*[[Soufiane Rahimi|Rahimi]] {{goal|66}}
+| stadium = [[Al Bayt Stadium]], [[Al Khor]]{{refn|group=note|name=Al-Gharafa|[[Al-Gharafa SC|Al-Gharafa]] played their home matches at [[Al Bayt Stadium]], [[Al Khor]], instead of their regular home stadium [[Thani bin Jassim Stadium]], [[Al Rayyan (city)|Al Rayyan]].}}
+| referee = Hiroyuki Kimura ([[Japan Football Association|Japan]])
+| attendance = 3,878
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482110
+}}
+----
+{{Football box
+| id = A2 v B2
+| date = {{Start date|2024|10|1|df=y}}
+| time = {{UTZ|21:00|3}}
+| team1 = [[Al Hilal SFC|Al-Hilal]] {{fbaicon|KSA}}
+| score = 5–0
+| team2 = {{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+| goals1 = 
+*[[Marcos Leonardo]] {{goal|11}}
+*[[Aleksandar Mitrović|Mitrović]] {{goal|15}}
+*[[Salem Al-Dawsari|S. Al-Dawsari]] {{goal|47}}
+*[[Nasser Al-Dawsari|N. Al-Dawsari]] {{goal|73}}
+*[[Mohamed Kanno|Kanno]] {{goal|90+5}}
+| goals2 = 
+| stadium = [[Prince Faisal bin Fahd Sports City]], [[Riyadh]]
+| referee = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+| attendance = 12,434
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482111
+}}
+
+=====Matchday 3=====
+{{Football box
+|id         = B2 v A1
+|date       = {{Start date|2024|10|21|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Shorta SC|Al-Shorta]] {{fbaicon|IRQ}}
+|score      = 0–0
+|team2      = {{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]]
+|goals1     = 
+|goals2     = 
+|stadium    = [[Karbala International Stadium]], [[Karbala]]{{refn|group=note|name=Al-Shorta}}
+|referee    = [[Ma Ning (referee)|Ma Ning]] ([[China Football Association|China]])
+|attendance = 7,500
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482118
+}}
+-----
+{{Football box
+|id         = B1 v C1
+|date       = {{Start date|2024|10|21|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Sadd SC|Al-Sadd]] {{fbaicon|QAT}}
+|score      = 1–0
+|team2      = {{fbaicon|IRN}} [[Persepolis F.C.|Persepolis]]
+|goals1     = 
+*[[Mateus Uribe|Uribe]] {{goal|45+2}}
+|goals2     = 
+|stadium    = [[Jassim bin Hamad Stadium]], [[Al Rayyan (city)|Al Rayyan]]
+|referee    = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|attendance = 4,071
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482119
+}}
+-----
+{{Football box
+|id         = C2 v A2
+|date       = {{Start date|2024|10|21|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Ain FC|Al Ain]] {{fbaicon|UAE}}
+|score      = 4–5
+|team2      = {{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+|goals1     = 
+*[[Soufiane Rahimi|Rahimi]] {{goal|39||67||90+6|pen.}}
+*[[Mateo Sanabria|Sanabria]] {{goal|63}}
+|goals2     = 
+*[[Renan Lodi|Lodi]] {{goal|26}}
+*[[Sergej Milinković-Savić|Milinković-Savić]] {{goal|45+2}}
+*[[Salem Al-Dawsari|S. Al-Dawsari]] {{goal|45+5||65||75}}
+|stadium    = [[Hazza bin Zayed Stadium]], [[Al Ain]]
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 24,126
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482120
+}}
+----
+{{Football box
+|id         = B3 v A4
+|date       = {{Start date|2024|10|21|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al Rayyan SC|Al-Rayyan]] {{fbaicon|QAT}}
+|score      = 1–2
+|team2      = {{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|goals1     =
+*[[Fahad Al-Hamad|Al-Hamad]] {{goal|65|o.g.}}
+|goals2     =
+*[[Gabri Veiga|Veiga]] {{goal|16}}
+*[[Firas Al-Buraikan|Al-Buraikan]] {{goal|38}}
+|stadium    = [[Ahmad bin Ali Stadium]], [[Al Rayyan (city)|Al Rayyan]]
+|referee    = Ahmed Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 8,377
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482121
+}}
+----
+{{Football box
+|id         = C3 v A3
+|date       = {{Start date|2024|10|22|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Esteghlal F.C.|Esteghlal]] {{fbaicon|IRN}}
+|score      = 0–1
+|team2      = {{fbaicon|KSA}} [[Al Nassr FC|Al Nassr]]
+|goals1     = 
+|goals2     = 
+*[[Aymeric Laporte|Laporte]] {{goal|81}}
+|stadium    = [[Rashid Stadium]], [[Dubai]] (United Arab Emirates){{refn|group="note"|name="israelistrikes"|Iranian clubs were required to play their home matches at neutral venues due to security concerns relating to the [[October 2024 Israeli strikes on Iran]].}}<ref>{{cite web |date=15 October 2024 |title=AFC confirms Dubai as venue for Al Nassr upcoming match against Esteghlal |url=https://www.saudigazette.com.sa/article/646243/Sports/AFC-confirms-Dubai-as-venue-for-Al-Nassr-upcoming-match-against-Esteghlal |access-date=23 October 2024 |website=Saudi Gazette}}</ref>
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 7,600
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482122
+}}
+----
+{{Football box
+|id         = B4 v C4
+|date       = {{Start date|2024|10|22|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
+|score      = 1–2
+|team2      = {{fbaicon|UAE}} [[Al Wasl FC|Al Wasl]]
+|goals1     = 
+*[[Ferjani Sassi|Sassi]] {{goal|44}}
+|goals2     = 
+*[[Fábio Lima (footballer, born 1993)|Lima]] {{goal|84}}
+*[[Isaac Success|Success]] {{goal|90+2}}
+|stadium    = [[Al Bayt Stadium]], [[Al Khor]]{{refn|group=note|name=Al-Gharafa}}
+|referee    = [[Ko Hyung-jin]] ([[Korea Football Association|South Korea]])
+|attendance = 4,831
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482123 
+}}
+
+=====Matchday 4=====
+{{Football box
+|id         = C4 v B1
+|date       = {{Start date|2024|11|4|df=y}}
+|time       = {{UTZ|18:00|4}}
+|team1      = [[Al Wasl FC|Al Wasl]] {{fbaicon|UAE}}
+|score      = 1–1
+|team2      = {{fbaicon|QAT}} [[Al Sadd SC|Al-Sadd]]
+|goals1     = 
+*[[Alexis Pérez|Pérez]] {{goal|29}}
+|goals2     = 
+*[[Romain Saïss|Saïss]] {{goal|61}}
+|stadium    = [[Zabeel Stadium]], [[Dubai]]
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 3,376
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482130
+}}
+----
+{{Football box
+|id         = A4 v B2
+|date       = {{Start date|2024|11|4|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Ahli Saudi FC|Al-Ahli]] {{fbaicon|KSA}}
+|score      = 5–1
+|team2      = {{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|goals1     = 
+*[[Roberto Firmino|Firmino]] {{goal|14||45+5}}
+*[[Firas Al-Buraikan|Al-Buraikan]] {{goal|53}}
+*[[Riyad Mahrez|Mahrez]] {{goal|61||65}}
+|goals2     = 
+*[[Sajjad Jassim|Jassim]] {{goal|29}}
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 10,395
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482131
+}}
+----
+{{Football box
+|id         = C1 v B4
+|date       = {{Start date|2024|11|4|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Persepolis F.C.|Persepolis]] {{fbaicon|IRN}}
+|score      = 1–1
+|team2      = {{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|goals1     = 
+*[[Farshad Faraji|Faraji]] {{goal|53}}
+|goals2     = 
+*[[Ahmed Al Ganehi|Al Ganehi]] {{goal|56}}
+|stadium    = [[Al Maktoum Stadium]], [[Dubai]] (United Arab Emirates){{refn|group="note"|name="israelistrikes"}}
+|referee    = [[Kim Hee-gon]] ([[Korea Football Association|South Korea]])
+|attendance = 3,941
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482132
+}}
+----
+{{Football box
+|id         = A2 v C3
+|date       = {{Start date|2024|11|4|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al Hilal SFC|Al-Hilal]] {{fbaicon|KSA}}
+|score      = 3–0
+|team2      = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|goals1     = 
+*[[Aleksandar Mitrović|Mitrović]] {{goal|15||33||74}}
+|goals2     = 
+|stadium    = [[Kingdom Arena]], [[Riyadh]]
+|referee    = [[Ko Hyung-jin]] ([[Korea Football Association|South Korea]])
+|attendance = 17,840
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482133
+}}
+----
+{{Football box
+|id         = A1 v B3
+|date       = {{Start date|2024|11|5|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[Pakhtakor FC|Pakhtakor]] {{fbaicon|UZB}}
+|score      = 0–1
+|team2      = {{fbaicon|QAT}} [[Al Rayyan SC|Al-Rayyan]]
+|goals1     = 
+|goals2     = 
+*[[Hazem Shehata|Shehata]] {{goal|51}}
+|stadium    = [[JAR Stadium]], [[Tashkent]]{{refn|group=note|name=Pakhtakor}}
+|referee    = [[Jumpei Iida]] ([[Japan Football Association|Japan]])
+|attendance = 2,142
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/latest/2482134
+}}
+----
+{{Football box
+|id         = A3 v C2
+|date       = {{Start date|2024|11|5|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
+|score      = 5–1
+|team2      = {{fbaicon|UAE}} [[Al Ain FC|Al Ain]]
+|goals1     = 
+*[[Talisca]] {{goal|5||90+4}}
+*[[Cristiano Ronaldo|Ronaldo]] {{goal|31}}
+*[[Fábio Cardoso|Cardoso]] {{goal|37|o.g.}}
+*[[Wesley (footballer, born 2005)|Wesley]] {{goal|81}}
+|goals2     = 
+*[[Bento (footballer)|Bento]] {{goal|56|o.g.}}
+|stadium    = [[King Saud University Stadium|Al-Awwal Park]], [[Riyadh]]
+|referee    = [[Ma Ning (referee)|Ma Ning]] ([[Chinese Football Association|China]])
+|attendance = 23,324
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482135
+}}
+
+=====Matchday 5=====
+{{Football box
+|id         = C2 v A4
+|date       = {{Start date|2024|11|25|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Ain FC|Al Ain]] {{fbaicon|UAE}}
+|score      = 1–2
+|team2      = {{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|goals1     = 
+*[[Kaku (footballer)|Kaku]] {{goal|90+3}}
+|goals2     = 
+*[[Ivan Toney|Toney]] {{goal|70||74}}
+|stadium    = [[Hazza bin Zayed Stadium]], [[Al Ain]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 17,126
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482142
+}}
+----
+{{Football box
+|id         = C3 v A1
+|date       = {{Start date|2024|11|25|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Esteghlal F.C.|Esteghlal]] {{fbaicon|IRN}}
+|score      = 0–0
+|team2      = {{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]]
+|goals1     = 
+|goals2     = 
+|stadium    = [[Rashid Stadium]], [[Dubai]] (United Arab Emirates){{refn|group="note"|name="israelistrikes"}}
+|referee    = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+|attendance = 1,208
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482143
+}}
+----
+{{Football box
+|id         = B4 v A3
+|date       = {{Start date|2024|11|25|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
+|score      = 1–3
+|team2      = {{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+|goals1     = 
+*[[Joselu]] {{goal|75}}
+|goals2     = 
+*[[Cristiano Ronaldo|Ronaldo]] {{goal|46||64}}
+*[[Ângelo Gabriel|Ângelo]] {{goal|58}}
+|stadium    = [[Al Bayt Stadium]], [[Al Khor]]{{refn|group=note|name=Al-Gharafa}}
+|referee    = [[Shaun Evans (referee)|Shaun Evans]] ([[Football Australia|Australia]])
+|attendance = 37,293
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482144
+}}
+----
+{{Football box
+|id         = B3 v C1
+|date       = {{Start date|2024|11|25|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Rayyan SC|Al-Rayyan]] {{fbaicon|QAT}}
+|score      = 1–1
+|team2      = {{fbaicon|IRN}} [[Persepolis F.C.|Persepolis]]
+|goals1     = 
+*[[Achraf Bencharki|Bencharki]] {{goal|57}}
+|goals2     = 
+*[[Farshad Faraji|Faraji]] {{goal|17}}
+|stadium    = [[Ahmad bin Ali Stadium]], [[Al Rayyan (city)|Al Rayyan]]
+|referee    = [[Fu Ming]] ([[Chinese Football Association|China]])
+|attendance = 5,136
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482145
+}}
+----
+{{Football box
+|id         = B2 v C4
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Shorta SC|Al-Shorta]] {{fbaicon|IRQ}}
+|score      = 1–3
+|team2      = {{fbaicon|UAE}} [[Al Wasl FC|Al Wasl]]
+|goals1     = 
+*[[Fahd Youssef|Youssef]] {{goal|50}}
+|goals2     = 
+*[[Jonatas Santos|Santos]] {{goal|14}}
+*[[Fábio Lima (footballer, born 1993)|Lima]] {{goal|64|pen.}}
+*[[Nicolás Giménez (footballer, born 1996)|Giménez]] {{goal|90+2|pen.}}
+|stadium    = [[Karbala International Stadium]], [[Karbala]]{{refn|group=note|name=Al-Shorta}}
+|referee    = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|attendance = 7,643
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482146
+}}
+----
+{{Football box
+|id         = B1 v A2
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Sadd SC|Al-Sadd]] {{fbaicon|QAT}}
+|score      = 1–1
+|team2      = {{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+|goals1     = 
+*[[Paulo Otávio|Otávio]] {{goal|71}}
+|goals2     = 
+*[[Ali Al-Bulaihi|Al-Bulaihi]] {{goal|10}}
+|stadium    = [[Jassim bin Hamad Stadium]], [[Al Rayyan (city)|Al Rayyan]]
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|attendance = 11,327
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482147
+}}
+
+=====Matchday 6=====
+{{Football box
+|id         = C1 v B2
+|date       = {{Start date|2024|12|2|df=y}}
+|time       = {{UTZ|17:00|3}}
+|team1      = [[Persepolis F.C.|Persepolis]] {{fbaicon|IRN}}
+|score      = 2–1
+|team2      = {{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|goals1     = 
+*[[Oston Urunov|Urunov]] {{goal|89}}
+*[[Giorgi Gvelesiani|Gvelesiani]] {{goal|90+13|pen.}}
+|goals2     = 
+*[[Mohanad Ali|Ali]] {{goal|19}}
+|stadium    = [[Hamad bin Khalifa Stadium]], [[Doha]] (Qatar){{refn|group="note"|name="israelistrikes"}}
+|referee    = Kim Dae-yong ([[Korea Football Association|South Korea]])
+|attendance = 530
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482154
+}}
+----
+{{Football box
+|id         = A4 v C3
+|date       = {{Start date|2024|12|2|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Ahli Saudi FC|Al-Ahli]] {{fbaicon|KSA}}
+|score      = 2–2
+|team2      = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|goals1     = 
+*[[Ivan Toney|Toney]] {{goal|45+8|pen.|86|pen.}}
+|goals2     = 
+*[[Raphael Silva]] {{goal|42}}
+*[[Mohammad Hossein Eslami|Eslami]] {{goal|51}}
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = [[Ma Ning (referee)|Ma Ning]] ([[Chinese Football Association|China]])
+|attendance = 16,099
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482155
+}}
+----
+{{Football box
+|id         = C4 v B3
+|date       = {{Start date|2024|12|2|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wasl FC|Al Wasl]] {{fbaicon|UAE}}
+|score      = 1–1
+|team2      = {{fbaicon|QAT}} [[Al Rayyan SC|Al-Rayyan]]
+|goals1     = 
+*[[Caio Canedo|Caio]] {{goal|77}}
+|goals2     = 
+*[[Salem Al-Azizi|Al-Azizi]] {{goal|85|o.g.}}
+|stadium    = [[Zabeel Stadium]], [[Dubai]]
+|referee    = [[Muhammad Taqi (referee)|Muhammad Taqi]] ([[Football Association of Singapore|Singapore]])
+|attendance = 3,852
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482156
+}}
+----
+{{Football box
+|id         = A3 v B1
+|date       = {{Start date|2024|12|2|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
+|score      = 1–2
+|team2      = {{fbaicon|QAT}} [[Al Sadd SC|Al-Sadd]]
+|goals1     = 
+*[[Romain Saïss|Saïss]] {{goal|80|o.g.}}
+|goals2     = 
+*[[Akram Afif|Afif]] {{goal|53}}
+*[[Adam Ounas|Ounas]] {{goal|90+9|pen.}}
+|stadium    = [[King Saud University Stadium|Al-Awwal Park]], [[Riyadh]]
+|referee    = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|attendance = 13,091
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482157
+}}
+----
+{{Football box
+|id         = A1 v C2
+|date       = {{Start date|2024|12|3|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[Pakhtakor FC|Pakhtakor]] {{fbaicon|UZB}}
+|score      = 1–1
+|team2      = {{fbaicon|UAE}} [[Al Ain FC|Al Ain]]
+|goals1     = 
+*[[Otabek Jurakuziev|Jurakuziev]] {{goal|6}}
+|goals2     = 
+*[[Soufiane Rahimi|Rahimi]] {{goal|49}}
+|stadium    = [[JAR Stadium]], [[Tashkent]]{{refn|group=note|name=Pakhtakor}}
+|referee    = Ahmad Al Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 1,511
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482158
+}}
+----
+{{Football box
+|id         = A2 v B4
+|date       = {{Start date|2024|12|3|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al Hilal SFC|Al-Hilal]] {{fbaicon|KSA}}
+|score      = 3–0
+|team2      = {{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|goals1     = 
+*[[Marcos Leonardo]] {{goal|18}}
+*[[Aleksandar Mitrović|Mitrović]] {{goal|82}}
+*[[Sergej Milinković-Savić|Milinković-Savić]] {{goal|85}}
+|goals2     = 
+|stadium    = [[Kingdom Arena]], [[Riyadh]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 18,344
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482159
+}}
+
+=====Matchday 7=====
+{{Football box
+|id         = C2 v B3
+|date       = {{Start date|2025|2|3|df=y}}
+|time       = {{UTZ|18:00|4}}
+|team1      = [[Al Ain FC|Al Ain]] {{fbaicon|UAE}}
+|score      = 1–2
+|team2      = {{fbaicon|QAT}} [[Al Rayyan SC|Al-Rayyan]]
+|goals1     = 
+*[[Kaku (footballer)|Kaku]] {{goal|42}}
+|goals2     = 
+*[[Trézéguet (Egyptian footballer)|Trézéguet]] {{goal|50}}
+*[[Róger Guedes|Guedes]] {{goal|75}}
+|stadium    = [[Hazza bin Zayed Stadium]], [[Al Ain]]
+|referee    = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 6,326
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482166
+}}
+----
+{{Football box
+|id         = C3 v B2
+|date       = {{Start date|2025|2|3|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Esteghlal F.C.|Esteghlal]] {{fbaicon|IRN}}
+|score      = 1–1
+|team2      = {{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|goals1     = 
+*[[Joel Kojo|Kojo]] {{goal|4}}
+|goals2     = 
+*[[Rewan Amin|Amin]] {{goal|49}} 
+|stadium    = [[Azadi Stadium]], [[Tehran]]
+|referee    = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|attendance = 54,873
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482167
+}}
+----
+{{Football box
+|id         = B1 v A4
+|date       = {{Start date|2025|2|3|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Sadd SC|Al-Sadd]] {{fbaicon|QAT}}
+|score      = 1–3
+|team2      = {{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|goals1     = 
+*[[Akram Afif|Afif]] {{goal|1}}
+|goals2     = 
+*[[Roberto Firmino|Firmino]] {{goal|10}}
+*[[Roger Ibañez|Ibañez]] {{goal|39}}
+*[[Riyad Mahrez|Mahrez]] {{goal|81}}
+|stadium    = [[Jassim bin Hamad Stadium]], [[Al Rayyan (city)|Al Rayyan]]
+|referee    = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 9,335
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482168
+}}
+----
+{{Football box
+|id         = A3 v C4
+|date       = {{Start date|2025|2|3|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
+|score      = 4–0
+|team2      = {{fbaicon|UAE}} [[Al Wasl FC|Al Wasl]]
+|goals1     = 
+*[[Ali Al-Hassan|Al-Hassan]] {{goal|25}}
+*[[Cristiano Ronaldo|Ronaldo]] {{goal|44|pen.|78}}
+*[[Mohammed Al-Fatil|Al-Fatil]] {{goal|88}}
+|goals2     = 
+|stadium    = [[King Saud University Stadium|Al-Awwal Park]], [[Riyadh]]
+|referee    = [[Ahmed Al-Kaf]] ([[Oman Football Association|Oman]])
+|attendance = 20,384
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482169
+}}
+{{Football box
+|id         = B4 v A1
+|date       = {{Start date|2025|2|4|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
+|score      = 1–0
+|team2      = {{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]]
+|goals1     = 
+*[[Ferjani Sassi|Sassi]] {{goal|40}}
+|goals2     = 
+|stadium    = [[Thani bin Jassim Stadium]], [[Al Rayyan]]
+|referee    = [[Alireza Faghani]] ([[Football Australia|Australia]])
+|attendance = 1,962
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482170
+}}
+----
+{{Football box
+|id         = A2 v C1
+|date       = {{Start date|2025|2|4|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al Hilal SFC|Al-Hilal]] {{fbaicon|KSA}}
+|score      = 4–1
+|team2      = {{fbaicon|IRN}} [[Persepolis F.C.|Persepolis]]
+|goals1     = 
+*[[Malcom (footballer)|Malcom]] {{goal|10}}
+*[[João Cancelo|Cancelo]] {{goal|25}}
+*[[Salem Al-Dawsari|S. Al-Dawsari]] {{goal|38||45+1}}
+|goals2     = 
+*[[Giorgi Gvelesiani|Gvelesiani]] {{goal|90|pen.}}
+|stadium    = [[Kingdom Arena]], [[Riyadh]]
+|referee    = [[Ma Ning (referee)|Ma Ning]] ([[Chinese Football Association|China]])
+|attendance = 24,460
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482171
+}}
+
+=====Matchday 8=====
+{{Football box
+|id         = A1 v B1
+|date       = {{Start date|2025|2|17|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[Pakhtakor FC|Pakhtakor]] {{fbaicon|UZB}}
+|score      =  2–1
+|team2      = {{fbaicon|QAT}} [[Al Sadd SC|Al-Sadd]]
+|goals1     = 
+*[[Brayan Riascos|Riascos]] {{goal|18||56}} 
+|goals2     = 
+*[[Hassan Al-Haydos|Al-Haydos]] {{goal|37|pen.}} 
+|stadium    = [[JAR Stadium]], [[Tashkent]]{{refn|group=note|name=Pakhtakor}}
+|referee    = [[Shaun Evans (referee)|Shaun Evans]] ([[Football Australia|Australia]])
+|attendance = 5,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482178
+}}
+----
+{{Football box
+|id         = B2 v C2
+|date       = {{Start date|2025|2|17|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Shorta SC|Al-Shorta]] {{fbaicon|IRQ}}
+|score      = 2–0
+|team2      = {{fbaicon|UAE}} [[Al Ain FC|Al Ain]]
+|goals1     = 
+*[[Mahmoud Al-Mawas|Al-Mawas]] {{goal|50}}
+*[[Lucas Esquerdinha|Lucas]] {{goal|90+4}}
+|goals2     = 
+|stadium    = [[Al-Zawraa Stadium]], [[Baghdad]]{{refn|group=note|name=Al-Shorta}}
+|referee    = [[Abdulrahman Al-Jassim]] ([[Qatar Football Association|Qatar]])
+|attendance = 2,772
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482179
+}}
+----
+{{Football box
+|id         = C1 v A3
+|date       = {{Start date|2025|2|17|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Persepolis F.C.|Persepolis]] {{fbaicon|IRN}}
+|score      = 0–0
+|team2      = {{fbaicon|KSA}} [[Al Nassr FC|Al-Nassr]]
+|goals1     = 
+|goals2     = 
+|stadium    = [[Azadi Stadium]], [[Tehran]]
+|referee    = Rustam Lutfullin ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 70,350
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482180
+}}
+----
+{{Football box
+|id         = A4 v B4
+|date       = {{Start date|2025|2|17|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al-Ahli Saudi FC|Al-Ahli]] {{fbaicon|KSA}}
+|score      = 4–2
+|team2      = {{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|goals1     = 
+*[[Ivan Toney|Toney]] {{goal|21}}
+*[[Roberto Firmino|Firmino]] {{goal|34}}
+*[[Galeno]] {{goal|44}}
+*[[Riyad Mahrez|Mahrez]] {{goal|59|pen.}}
+|goals2     = 
+*[[Joselu]] {{goal|6|pen.}}
+*[[Yacine Brahimi|Brahimi]] {{goal|80|pen.}}
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 12,860
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482181
+}}
+----
+{{Football box
+|id         = B3 v C3
+|date       = {{Start date|2025|2|18|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Rayyan SC|Al-Rayyan]] {{fbaicon|QAT}}
+|score      = 0–2
+|team2      = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|goals1     = 
+|goals2     = 
+*[[Mohammad Reza Azadi|Azadi]] {{goal|46}}
+*[[Alireza Koushki|Koushki]] {{goal|69}}
+|stadium    = [[Ahmad bin Ali Stadium]], [[Al Rayyan (city)|Al Rayyan]]
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 3,712
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482182
+}}
+----
+{{Football box
+|id         = C4 v A2
+|date       = {{Start date|2025|2|18|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wasl FC|Al Wasl]] {{fbaicon|UAE}}
+|score      = 0–2
+|team2      = {{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+|goals1     = 
+|goals2     = 
+*[[Marcos Leonardo]] {{goal|13}}
+*[[Salem Al-Dawsari|S. Al-Dawsari]] {{goal|49}}
+|stadium    = [[Zabeel Stadium]], [[Dubai]]
+|referee    = Ahmad Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 5,414
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482183
+}}
+
+===East Region===
+{{2024–25 AFC Champions League Elite league stage tables|East Region|show_matches=no|teamwidth=240}}
+
+====Results summary====
+<onlyinclude>{{#invoke:transcludable section|main|section=Results summary East|text={{columns-start|num=2}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 1
+|[[Gwangju FC]]|KOR|[[#D4 v F3|7–3]]|[[Yokohama F. Marinos]]|JPN
+|[[Shandong Taishan]]|CHN|[[#E3 v D2|<s>3–1</s>]]|[[Central Coast Mariners]]|AUS
+|[[Buriram United]]|THA|[[#E2 v F2|0–0]]|[[Vissel Kobe]]|JPN
+|'''[[Shanghai Shenhua]]'''|CHN|[[#E4 v D3|4–1]]|[[Pohang Steelers]]|KOR
+|[[Ulsan HD FC|Ulsan HD]]|KOR|[[#D1 v F4|0–1]]|'''[[Kawasaki Frontale]]'''|JPN
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|[[#E1 v F1|2–2]]|[[Johor Darul Ta'zim FC|Johor Darul Ta'zim]]|MAS
+}}
+{{column}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 2
+|[[Central Coast Mariners]]|AUS|[[#D2 v E2|1–2]]|[[Buriram United]]|THA
+|[[Kawasaki Frontale]]|JPN|[[#F4 v D4|0–1]]|[[Gwangju FC]]|KOR
+|[[Pohang Steelers]]|KOR|[[#D3 v E1|3–0]]|[[Shanghai Port F.C.|Shanghai Port]]|CHN
+|[[Johor Darul Ta'zim FC|Johor Darul Ta'zim]]|MAS|[[#F1 v E4|3-0]]|[[Shanghai Shenhua]]|CHN
+|[[Vissel Kobe]]|JPN|[[#F2 v E3|<s>2–1</s>]]|[[Shandong Taishan]]|CHN
+|[[Yokohama F. Marinos]]|JPN|[[#F3 v D1|4-0]]|[[Ulsan HD FC|Ulsan HD]]|KOR
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 3
+|[[Gwangju FC]]|KOR|[[#D4 v F1|3–1]]|[[Johor Darul Ta'zim FC|Johor Darul Ta'zim]]|MAS
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|[[#E1 v D2|3–2]]|[[Central Coast Mariners]]|AUS
+|[[Shandong Taishan]]|CHN|[[#E3 v F3|<s>2–2</s>]]|[[Yokohama F. Marinos]]|JPN
+|[[Buriram United]]|THA|[[#E2 v D3|1–0]]|[[Pohang Steelers]]|KOR
+|[[Ulsan HD FC|Ulsan HD]]|KOR|[[#D1 v F2|0-2]]|[[Vissel Kobe]]|JPN
+|[[Shanghai Shenhua]]|CHN|[[#E4 v F4|2-0]]|[[Kawasaki Frontale]]|JPN
+}}
+{{column}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 4
+|[[Central Coast Mariners]]|AUS|[[#D2 v E4|2-2]]|[[Shanghai Shenhua]]|CHN
+|[[Kawasaki Frontale]]|JPN|[[#F4 v E1|3–1]]|[[Shanghai Port F.C.|Shanghai Port]]|CHN
+|[[Vissel Kobe]]|JPN|[[#F2 v D4|2–0]]|[[Gwangju FC]]|KOR
+|[[Johor Darul Ta'zim FC|Johor Darul Ta'zim]]|MAS|[[#F1 v D1|3–0]]|[[Ulsan HD FC|Ulsan HD]]|KOR
+|[[Pohang Steelers]]|KOR|[[#D3 v E3|<s>4–2</s>]]|[[Shandong Taishan]]|CHN
+|[[Yokohama F. Marinos]]|JPN|[[#F3 v E2|5–0]]|[[Buriram United]]|THA
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 5
+|[[Vissel Kobe]]|JPN|[[#F2 v D2|3–2]]|[[Central Coast Mariners]]|AUS
+|[[Ulsan HD FC|Ulsan HD]]|KOR|[[#D1 v E1|1–3]]|[[Shanghai Port F.C.|Shanghai Port]]|CHN
+|[[Shandong Taishan]]|CHN|[[#E3 v F1|<s>1–0</s>]]|[[Johor Darul Ta'zim FC|Johor Darul Ta'zim]]|MAS
+|[[Buriram United]]|THA|[[#E2 v F4|0–3]]|[[Kawasaki Frontale]]|JPN
+|[[Gwangju FC]]|KOR|[[#D4 v E4|1-0]]|[[Shanghai Shenhua]]|CHN
+|[[Yokohama F. Marinos]]|JPN|[[#F3 v D3|2-0]]|[[Pohang Steelers]]|KOR
+}}
+{{column}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 6
+|[[Central Coast Mariners]]|AUS|[[#D2 v F3|0–4]]|[[Yokohama F. Marinos]]|JPN
+|[[Pohang Steelers]]|KOR|[[#D3 v F2|3–1]]|[[Vissel Kobe]]|JPN
+|[[Johor Darul Ta'zim FC|Johor Darul Ta'zim]]|MAS|[[#F1 v E2|0–0]]|[[Buriram United]]|THA
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|[[#E1 v D4|1–1]]|[[Gwangju FC]]|KOR
+|[[Kawasaki Frontale]]|JPN|[[#F4 v E3|<s>4–0</s>]]|[[Shandong Taishan]]|CHN
+|[[Shanghai Shenhua]]|CHN|[[#E4 v D1|1–2]]|[[Ulsan HD FC|Ulsan HD]]|KOR
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 7
+|[[Central Coast Mariners]]|AUS|[[#D2 v F1|1–2]]|[[Johor Darul Ta'zim FC|Johor Darul Ta'zim]]|MAS
+|[[Vissel Kobe]]|JPN|[[#F2 v E1|4–0]]|[[Shanghai Port F.C.|Shanghai Port]]|CHN
+|[[Pohang Steelers]]|KOR|[[#D3 v F4|0–4]]|[[Kawasaki Frontale]]|JPN
+|[[Shandong Taishan]]|CHN|[[#E3 v D4|<s>3–1</s>]]|[[Gwangju FC]]|KOR
+|[[Yokohama F. Marinos]]|JPN|[[#F3 v E4|1-0]]|[[Shanghai Shenhua]]|CHN
+|[[Buriram United]]|THA|[[#E2 v D1|2-1]]|[[Ulsan HD FC|Ulsan HD]]|KOR
+}}
+{{column}}
+{{#invoke:Sports series|main|legs=0|h_a=y|caption=Matchday 8
+|[[Gwangju FC]]|KOR|[[#D4 v E2|2–2]]|[[Buriram United]]|THA
+|[[Kawasaki Frontale]]|JPN|[[#F4 v D2|2–0]]|[[Central Coast Mariners]]|AUS
+|[[Shanghai Shenhua]]|CHN|[[#E4 v F2|4–2]]|[[Vissel Kobe]]|JPN
+|[[Johor Darul Ta'zim FC|Johor Darul Ta'zim]]|MAS|[[#F1 v D3|5–2]]|[[Pohang Steelers]]|KOR
+|[[Ulsan HD FC|Ulsan HD]]|KOR|[[#D1 v E3|<s>Canc.</s>]]|[[Shandong Taishan]]|CHN
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|[[#E1 v F3|0–2]]|[[Yokohama F. Marinos]]|JPN
+}}
+{{columns-end}}
+}}</onlyinclude>
+
+====Matches====
+=====Matchday 1=====
+{{Football box
+|id         = D4 v F3
+|date       = {{Start date|2024|9|17|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gwangju FC]] {{fbaicon|KOR}}
+|score      = 7–3
+|team2      = {{fbaicon|JPN}} [[Yokohama F. Marinos]]
+|goals1     = 
+*[[Jasir Asani|Asani]] {{goal|2||55||90+2}}
+*[[Oh Hu-seong]] {{goal|15}}
+*[[Beka Mikeltadze|Mikeltadze]] {{goal|69}}
+*[[Lee Heui-kyun]] {{goal|72}}
+*[[Gabriel Henrique de Souza de Oliveira|Gabriel Tigrão]] {{goal|75}}
+|goals2     = 
+*[[Élber (footballer, born 1992)|Élber]] {{goal|34||59}}
+*[[Takuma Nishimura (footballer)|Nishimura]] {{goal|85}}
+|stadium    = [[Gwangju World Cup Stadium]], [[Gwangju]]
+|referee    = [[Alireza Faghani]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 7,126
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482100
+}}
+-----
+{{Football box
+|id         = E3 v D2
+|date       = {{Start date|2024|9|17|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Shandong Taishan]] {{fbaicon|CHN}}
+|score      = Voided<br>(3–1)
+|team2      = {{fbaicon|AUS}} [[Central Coast Mariners]]
+|goals1     = 
+*[[Bi Jinhao]] {{goal|8}}
+*[[Valeri Qazaishvili|Qazaishvili]] {{goal|74||88}}
+|goals2     = 
+*[[Mikael Doka]] {{goal|45+9|pen.}}
+|stadium    = [[Jinan Olympic Sports Center]], [[Jinan]]
+|referee    = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 16,896
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482101
+}}
+----
+{{Football box
+|id         = E2 v F2
+|date       = {{Start date|2024|9|17|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Buriram United]] {{fbaicon|THA}}
+|score      = 0–0
+|team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
+|goals1     =
+|goals2     = 
+|stadium    = [[Chang Arena|Buriram Stadium]], [[Buriram]]
+|referee    = [[Muhammad Taqi (referee)|Muhammad Taqi]] ([[Football Association of Singapore|Singapore]])
+|attendance = 16,793
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482102
+}}
+----
+{{Football box
+|id         = E4 v D3
+|date       = {{Start date|2024|9|17|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Shanghai Shenhua]] {{fbaicon|CHN}}
+|score      = 4–1
+|team2      = {{fbaicon|KOR}} [[Pohang Steelers]]
+|goals1     =
+*[[André Luis (footballer, born 1994)|André Luis]] {{goal|64}}
+*[[Cephas Malele|Malele]] {{goal|71||82|pen.}}
+*[[Gao Tianyi]] {{goal|84}}
+|goals2     = 
+*[[Jorge Luiz (footballer, born 1999)|Jorge Luiz]] {{goal|53}}
+|stadium    = [[Shanghai Stadium]], [[Shanghai]]
+|referee    = Salman Falahi ([[Qatar Football Association|Qatar]])
+|attendance = 23,849
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482103
+}}
+----
+{{Football box
+|id         = D1 v F4
+|date       = {{Start date|2024|9|18|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Ulsan HD FC|Ulsan HD]] {{fbaicon|KOR}}
+|score      = 0–1
+|team2      = {{fbaicon|JPN}} [[Kawasaki Frontale]]
+|goals1     =
+|goals2     = 
+*[[Marcinho (footballer, born May 1995)|Marcio Augusto]] {{goal|54}}
+|stadium    = [[Ulsan Munsu Football Stadium]], [[Ulsan]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 9,673
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482104
+}}
+----
+{{Football box
+|id         = E1 v F1
+|date       = {{Start date|2024|9|18|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score      = 2–2
+|team2      = {{fbaicon|MAS}} [[Johor Darul Ta'zim FC|Johor Darul Ta'zim]]
+|goals1     =
+*[[Gustavo (footballer, born 1994)|Gustavo Henrique]] {{goal|48}}
+*[[Willian Popp|W. Popp]] {{goal|73}}
+|goals2     = 
+*[[Arif Aiman Hanapi|Arif Aiman]] {{goal|45||56}}
+|stadium    = [[Pudong Football Stadium]], [[Shanghai]]
+|referee    = [[Ahmed Al-Kaf]] ([[Oman Football Association|Oman]])
+|attendance = 12,533
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482105
+}}
+
+=====Matchday 2=====
+{{Football box
+| id = D2 v E2
+| date = {{Start date|2024|10|1|df=y}}
+| time = {{UTZ|18:00|10}}
+| team1 = [[Central Coast Mariners]] {{fbaicon|AUS}}
+| score = 1–2
+| team2 = {{fbaicon|THA}} [[Buriram United]]
+| goals1 = 
+*[[Lucas Mauragis|Mauragis]] {{goal|90+5}}
+| goals2 = 
+*[[Guilherme Bissoli]] {{goal|29}}
+*[[Curtis Good|Good]] {{goal|50}}
+| stadium = [[Central Coast Stadium]], [[Gosford]]
+| referee = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+| attendance = 3,483
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482112
+}}
+----
+{{Football box
+| id = F4 v D4
+| date = {{Start date|2024|10|1|df=y}}
+| time = {{UTZ|19:00|9}}
+| team1 = [[Kawasaki Frontale]] {{fbaicon|JPN}}
+| score = 0–1
+| team2 = {{fbaicon|KOR}} [[Gwangju FC]]
+| goals1 = 
+| goals2 = 
+*[[Jasir Asani|Asani]] {{goal|21|pen.}}
+| stadium = [[Kawasaki Todoroki Stadium]], [[Kawasaki, Kanagawa|Kawasaki]]
+| referee = [[Mohanad Qasim Sarray]] ([[Iraq Football Association|Iraq]])
+| attendance = 12,527
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482113
+}}
+----
+{{Football box
+| id = D3 v E1
+| date = {{Start date|2024|10|1|df=y}}
+| time = {{UTZ|19:00|9}}
+| team1 = [[Pohang Steelers]] {{fbaicon|KOR}}
+| score = 3–0
+| team2 = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+| goals1 = 
+*[[Wanderson (footballer, born 1989)|Wanderson Carvalho]] {{goal|51}}
+*[[Hong Yun-sang]] {{goal|64}}
+*[[Han Chan-hee]] {{goal|70}}
+| goals2 = 
+| stadium = [[Pohang Steel Yard]], [[Pohang]]
+| referee = [[Mooud Bonyadifard]] ([[Football Federation Islamic Republic of Iran|Iran]])
+| attendance = 5,309
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482114
+}}
+----
+{{Football box
+| id = F1 v E4
+| date = {{Start date|2024|10|1|df=y}}
+| time = {{UTZ|20:00|8}}
+| team1 = [[Johor Darul Ta'zim FC|Johor Darul Ta'zim]] {{fbaicon|MAS}}
+| score = 3–0
+| team2 = {{fbaicon|CHN}} [[Shanghai Shenhua]]
+| goals1 = 
+*[[Arif Aiman Hanapi|Arif Aiman]] {{goal|11}}
+*[[Jorge Obregón]] {{goal|25}}
+*[[Juan Muñiz (footballer, born 1992)|Juan Muñiz]] {{goal|79}}
+| goals2 = 
+| stadium = [[Sultan Ibrahim Stadium]], [[Johor Bahru]]
+| referee = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+| attendance = 31,386
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482115
+}}
+----
+{{Football box
+| id = F2 v E3
+| date = {{Start date|2024|10|2|df=y}}
+| time = {{UTZ|19:00|9}}
+| team1 = [[Vissel Kobe]] {{fbaicon|JPN}}
+| score = Voided<br>(2–1)
+| team2 = {{fbaicon|CHN}} [[Shandong Taishan]]
+| goals1 = 
+*[[Taisei Miyashiro|Miyashiro]] {{goal|13}}
+*[[Gotoku Sakai|Sakai]] {{goal|50}}
+| goals2 = 
+*[[Cryzan]] {{goal|28}}
+| stadium = [[Noevir Stadium Kobe|Kobe City Misaki Park Stadium]], [[Kobe]]
+| referee = [[Abdulrahman Al-Jassim]] ([[Qatar Football Association|Qatar]])
+| attendance = 6,045
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482116
+}}
+----
+{{Football box
+| id = F3 v D1
+| date = {{Start date|2024|10|2|df=y}}
+| time = {{UTZ|19:00|9}}
+| team1 = [[Yokohama F. Marinos]] {{fbaicon|JPN}}
+| score = 4–0
+| team2 = {{fbaicon|KOR}} [[Ulsan HD FC|Ulsan HD]]
+| goals1 = *[[Kōta Watanabe (footballer)|Watanabe]] {{goal|4}}
+*[[Takuma Nishimura (footballer)|Nishimura]] {{goal|44}}
+*[[Anderson Lopes]] {{goal|83}}
+*[[Kota Mizunuma|Mizunuma]] {{goal|90+2}}
+| goals2 = 
+| stadium = [[Nissan Stadium (Yokohama)|Nissan Stadium]], [[Yokohama]]
+| referee = Mohammed Al-Hoaish ([[Saudi Arabian Football Federation|Saudi Arabia]])
+| attendance = 8,153
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482117
+}}
+
+=====Matchday 3=====
+{{Football box
+|id         = D4 v F1
+|date       = {{Start date|2024|10|22|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gwangju FC]] {{fbaicon|KOR}}
+|score      = 3–1
+|team2      = {{fbaicon|MAS}} [[Johor Darul Ta'zim FC|Johor Darul Ta'zim]]
+|goals1     =
+*[[Jasir Asani|Asani]] {{goal|3||6}}
+*[[Park Jun-heong]] {{goal|88|o.g.}}
+|goals2     = 
+*[[Feroz Baharudin]] {{goal|28}}
+|stadium    = [[Yongin Mireu Stadium]], [[Yongin]]{{refn|group=note|name=Gwangju|[[Gwangju FC]] played their home matches at [[Yongin Mireu Stadium]], [[Yongin]], instead of their regular home stadium [[Gwangju World Cup Stadium]] or [[Gwangju Football Stadium]], [[Gwangju]].}}
+|referee    = Salman Falahi ([[Qatar Football Association|Qatar]])
+|attendance = 2,101
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482124
+}}
+----
+{{Football box
+|id         = E1 v D2
+|date       = {{Start date|2024|10|22|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score      = 3–2
+|team2      = {{fbaicon|AUS}} [[Central Coast Mariners]]
+|goals1     =
+*[[Li Ang (footballer)|Li Ang]] {{goal|2}}
+*[[Wu Lei]] {{goal|41}}
+*[[Matías Vargas (footballer, born 1997)|Matías Vargas]] {{goal|86}}
+|goals2     = 
+*[[Mikael Doka]] {{goal|60}}
+*[[Nicholas Recoba Duarte|Nicholas Duarte]] {{goal|90+3}}
+|stadium    = [[Pudong Football Stadium]], [[Shanghai]]
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 10,728
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482125
+}}
+----
+{{Football box
+|id         = E3 v F3
+|date       = {{Start date|2024|10|22|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Shandong Taishan]] {{fbaicon|CHN}}
+|score      = Voided<br>(2–2)
+|team2      = {{fbaicon|JPN}} [[Yokohama F. Marinos]]
+|goals1     =
+*[[Cryzan]] {{goal|43}}
+*[[Zheng Zheng]] {{goal|90+2}}
+|goals2     = 
+*[[Anderson Lopes]] {{goal|54}}
+*[[Yan Matheus]] {{goal|86}}
+|stadium    = [[Jinan Olympic Sports Center Stadium]], [[Jinan]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 24,796
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482126
+}}
+----
+{{Football box
+|id         = E2 v D3
+|date       = {{Start date|2024|10|22|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Buriram United]] {{fbaicon|THA}}
+|score      = 1–0
+|team2      = {{fbaicon|KOR}} [[Pohang Steelers]]
+|goals1     =
+*[[Guilherme Bissoli]] {{goal|55}}
+|goals2     = 
+|stadium    = [[Chang Arena|Buriram Stadium]], [[Buriram]]
+|referee    = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 25,206
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482127
+}}
+----
+{{Football box
+|id         = D1 v F2
+|date       = {{Start date|2024|10|23|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Ulsan HD FC|Ulsan HD]] {{fbaicon|KOR}}
+|score      = 0–2
+|team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
+|goals1     =
+|goals2     = 
+*[[Taisei Miyashiro|Miyashiro]] {{goal|47||73}}
+|stadium    = [[Ulsan Stadium]], [[Ulsan]]{{refn|group=note|name=Ulsan HD|[[Ulsan HD FC|Ulsan HD]] played their home matches at [[Ulsan Stadium]], [[Ulsan]], instead of their regular home stadium [[Ulsan Munsu Football Stadium]], [[Ulsan]].}}
+|referee    = [[Alireza Faghani]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 5,371
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482128
+}}
+----
+{{Football box
+|id         = E4 v F4
+|date       = {{Start date|2024|10|23|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Shanghai Shenhua]] {{fbaicon|CHN}}
+|score      = 2–0
+|team2      = {{fbaicon|JPN}} [[Kawasaki Frontale]]
+|goals1     =
+*[[Wang Haijian]] {{goal|24}}
+*[[André Luis (footballer, born 1994)|André Luis]] {{goal|90+2|pen.}}
+|goals2     = 
+|stadium    = [[Shanghai Stadium]], [[Shanghai]]
+|referee    = [[Muhammad Taqi (referee)|Muhammad Taqi]] ([[Football Association of Singapore|Singapore]])
+|attendance = 23,102
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482129
+}}
+
+=====Matchday 4=====
+{{Football box
+|id         = D2 v E4
+|date       = {{Start date|2024|11|5|df=y}}
+|time       = {{UTZ|19:00|11}}
+|team1      = [[Central Coast Mariners FC|Central Coast Mariners]] {{fbaicon|AUS}}
+|score      = 2–2
+|team2      = {{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|goals1     =
+*[[Sabit Ngor]] {{goal|74}}
+*[[Bailey Brandtman]] {{goal|90+5}}
+|goals2     = 
+*[[André Luis (footballer, born 1994)|André Luis]] {{goal|50}}
+*[[Yu Hanchao]] {{goal|64}}
+|stadium    = [[Central Coast Stadium]], [[Gosford]]
+|referee    = [[Mohanad Qasim Sarray]] ([[Iraq Football Association|Iraq]])
+|attendance = 3,080
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482136
+}}
+----
+{{Football box
+|id         = F4 v E1
+|date       = {{Start date|2024|11|5|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kawasaki Frontale]] {{fbaicon|JPN}}
+|score      = 3–1
+|team2      = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|goals1     =
+*[[Akihiro Ienaga|Ienaga]] {{goal|11}}
+*[[Yusuke Segawa|Segawa]] {{goal|13}}
+*[[Sai van Wermeskerken|Van Wermeskerken]] {{goal|33}}
+|goals2     = 
+*[[Matías Vargas (footballer, born 1997)|Matías Vargas]] {{goal|82}}
+|stadium    = [[Kawasaki Todoroki Stadium]], [[Kawasaki, Kanagawa|Kawasaki]]
+|referee    = Salman Falahi ([[Qatar Football Association|Qatar]])
+|attendance = 11,757
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482137
+}}
+----
+{{Football box
+|id         = F2 v D4
+|date       = {{Start date|2024|11|5|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Vissel Kobe]] {{fbaicon|JPN}}
+|score      = 2–0
+|team2      = {{fbaicon|KOR}} [[Gwangju FC]]
+|goals1     =
+*[[Taisei Miyashiro|Miyashiro]] {{goal|45+3|pen.}}
+*[[Daiju Sasaki|Sasaki]] {{goal|54}}
+|goals2     = 
+|stadium    = [[Noevir Stadium Kobe|Kobe City Misaki Park Stadium]], [[Kobe]]
+|referee    = Mohammed Al Hoaish ([[Saudi Arabian Football Federation|Saudi Arabia]]) 
+|attendance = 6,567
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482138
+}}
+----
+{{Football box
+|id         = F1 v D1
+|date       = {{Start date|2024|11|5|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Johor Darul Ta'zim FC|Johor Darul Ta'zim]] {{fbaicon|MAS}}
+|score      = 3–0
+|team2      = {{fbaicon|KOR}} [[Ulsan HD FC|Ulsan HD]]
+|goals1     =
+*[[Arif Aiman]] {{goal|7}}
+*[[Óscar Arribas|Óscar Pasero]] {{goal|67}}
+*[[Bérgson (footballer)|Bérgson]] {{goal|88}}
+|goals2     = 
+|stadium    = [[Sultan Ibrahim Stadium]], [[Johor Bahru]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 34,236
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482139
+}}
+----
+{{Football box
+|id         = D3 v E3
+|date       = {{Start date|2024|11|6|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Pohang Steelers]] {{fbaicon|KOR}}
+|score      = Voided<br>(4–2)
+|team2      = {{fbaicon|CHN}} [[Shandong Taishan]]
+|goals1     =
+*[[Jeong Jae-hee]] {{goal|30}}
+*[[Jorge Luiz (footballer, born 1999)|Jorge Luiz]] {{goal|63}}
+*[[Wanderson (footballer, born 1989)|Wanderson]] {{goal|68}}
+*[[Oberdan (footballer)|Oberdan]] {{goal|76}}
+|goals2     = 
+*[[Chen Pu]] {{goal|32}}
+*[[Bi Jinhao]] {{goal|90+3}}
+|stadium    = [[Pohang Steel Yard]], [[Pohang]]
+|referee    = [[Ahmed Al-Kaf]] ([[Oman Football Association|Oman]])
+|attendance = 4,620
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482140
+}}
+----
+{{Football box
+|id         = F3 v E2
+|date       = {{Start date|2024|11|6|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Yokohama F. Marinos]] {{fbaicon|JPN}}
+|score      = 5–0
+|team2      = {{fbaicon|THA}} [[Buriram United]]
+|goals1     =
+*[[Kenta Inoue|Inoue]] {{goal|10}}
+*[[Anderson Lopes]] {{goal|45+1|pen.|56}}
+*[[Neil Etheridge]] {{goal|45+3|o.g.}}
+*[[Asahi Uenaka|Uenaka]] {{goal|66}}
+|goals2     = 
+|stadium    = [[Nissan Stadium (Yokohama)|Nissan Stadium]], [[Yokohama]]
+|referee    = Ali Saeed Al Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 8,144
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482141
+}}
+
+=====Matchday 5=====
+{{Football box
+|id         = F2 v D2
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Vissel Kobe]] {{fbaicon|JPN}}
+|score      = 3–2
+|team2      = {{fbaicon|AUS}} [[Central Coast Mariners]]
+|goals1     =
+*[[Ryuho Kikuchi|Kikuchi]] {{goal|40}}
+*[[Storm Roux|Roux]] {{goal|49|o.g.}}
+*[[Daiju Sasaki|Sasaki]] {{goal|81}}
+|goals2     = 
+*[[Hotaru Yamaguchi|Yamaguchi]] {{goal|54|o.g.}}
+*[[Bailey Brandtman]] {{goal|74}}
+|stadium    = [[Noevir Stadium Kobe|Kobe City Misaki Park Stadium]], [[Kobe]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 6,009
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482148
+}}
+----
+{{Football box
+|id         = D1 v E1
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Ulsan HD FC|Ulsan HD]] {{fbaicon|KOR}}
+|score      = 1–3
+|team2      = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|goals1     =
+*[[Joo Min-kyu]] {{goal|73}}
+|goals2     = 
+*[[Matías Vargas (footballer, born 1997)|Matías Vargas]] {{goal|11||23||83}}
+|stadium    = [[Ulsan Munsu Football Stadium]], [[Ulsan]]
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 3,121
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482149
+}}
+----
+{{Football box
+|id         = E3 v F1
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Shandong Taishan]] {{fbaicon|CHN}}
+|score      = Voided<br>(1–0)
+|team2      = {{fbaicon|MAS}} [[Johor Darul Ta'zim FC|Johor Darul Ta'zim]]
+|goals1     =
+*[[Zeca (footballer, born 1997)|Zeca]] {{goal|68}}
+|goals2     = 
+|stadium    = [[Jinan Olympic Sports Center Stadium]], [[Jinan]]
+|referee    = [[Alireza Faghani]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 9,763
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482150
+}}
+----
+{{Football box
+|id         = E2 v F4
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Buriram United]] {{fbaicon|THA}}
+|score      = 0–3
+|team2      = {{fbaicon|JPN}} [[Kawasaki Frontale]]
+|goals1     =
+|goals2     = 
+*[[Sota Miura|Miura]] {{goal|79}}
+*[[Daiya Tono|Tono]] {{goal|90+4}}
+*[[Soma Kanda|Kanda]] {{goal|90+7}}
+|stadium    = [[Chang Arena|Buriram Stadium]], [[Buriram]]
+|referee    = Mohammed Al-Hoaish ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 16,902
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482151
+}}
+----
+{{Football box
+|id         = D4 v E4
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gwangju FC]] {{fbaicon|KOR}}
+|score      = 1–0
+|team2      = {{fbaicon|CHN}} [[Shanghai Shenhua]]
+|goals1     =
+*[[Jasir Asani|Asani]] {{goal|58}}
+|goals2     = 
+|stadium    = [[Gwangju World Cup Stadium]], [[Gwangju]]
+|referee    = Ahmad Al-Ali ([[Jordan Football Association|Jordan]])
+|attendance = 3,379
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482152
+}}
+----
+{{Football box
+|id         = F3 v D3
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Yokohama F. Marinos]] {{fbaicon|JPN}}
+|score      = 2–0
+|team2      = {{fbaicon|KOR}} [[Pohang Steelers]]
+|goals1     =
+*[[Yan Matheus]] {{goal|41}}
+*[[Anderson Lopes]] {{goal|90+5|pen.}}
+|goals2     = 
+|stadium    = [[Nissan Stadium (Yokohama)|Nissan Stadium]], [[Yokohama]]
+|referee    = [[Abdulrahman Al-Jassim]] ([[Qatar Football Association|Qatar]])
+|attendance = 8,932
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482153
+}}
+
+=====Matchday 6=====
+{{Football box
+|id         = D2 v F3
+|date       = {{Start date|2024|12|3|df=y}}
+|time       = {{UTZ|19:00|11}}
+|team1      = [[Central Coast Mariners]] {{fbaicon|AUS}}
+|score      = 0–4
+|team2      = {{fbaicon|JPN}} [[Yokohama F. Marinos]]
+|goals1     =
+|goals2     = 
+*[[Kenta Inoue|Inoue]] {{goal|6||30}}
+*[[Anderson Lopes]] {{goal|36}}
+*[[Jun Amano|Amano]] {{goal|70}}
+|stadium    = [[Central Coast Stadium]], [[Gosford]]
+|referee    = Rustam Luftullin ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 1,864
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482160
+}}
+----
+{{Football box
+|id         = D3 v F2
+|date       = {{Start date|2024|12|3|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Pohang Steelers]] {{fbaicon|KOR}}
+|score      = 3–1
+|team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
+|goals1     =
+*[[Han Chan-hee]] {{goal|13}}
+*[[Kim In-sung]] {{goal|20}}
+*[[Jeong Jae-hee]] {{goal|90+1}}
+|goals2     = 
+*[[Daiju Sasaki|Sasaki]] {{goal|34|pen.}}
+|stadium    = [[Pohang Steel Yard]], [[Pohang]]
+|referee    = [[Alireza Faghani]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 4,149
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482161
+}}
+----
+{{Football box
+|id         = F1 v E2
+|date       = {{Start date|2024|12|3|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Johor Darul Ta'zim FC|Johor Darul Ta'zim]] {{fbaicon|MAS}}
+|score      = 0–0
+|team2      = {{fbaicon|THA}} [[Buriram United]]
+|goals1     =
+|goals2     = 
+|stadium    = [[Sultan Ibrahim Stadium]], [[Johor Bahru]]
+|referee    = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 31,687
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482162
+}}
+-----
+{{Football box
+|id         = E1 v D4
+|date       = {{Start date|2024|12|3|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score      = 1–1
+|team2      = {{fbaicon|KOR}} [[Gwangju FC]]
+|goals1     =
+*[[Oscar (footballer, born 1991)|Oscar]] {{goal|76|pen.}}
+|goals2     = 
+*[[Heo Yool (footballer)|Heo Yool]] {{goal|38}}
+|stadium    = [[Pudong Football Stadium]], [[Shanghai]]
+|referee    = [[Ahmed Al-Kaf]] ([[Oman Football Association|Oman]])
+|attendance = 15,108
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482163
+}}
+----
+{{Football box
+|id         = F4 v E3
+|date       = {{Start date|2024|12|4|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kawasaki Frontale]] {{fbaicon|JPN}}
+|score      = Voided<br>(4–0)
+|team2      = {{fbaicon|CHN}} [[Shandong Taishan]]
+|goals1     =
+*[[Marcinho (footballer, born May 1995)|Marcinho]] {{goal|3}}
+*[[Yuki Yamamoto (footballer)|Yamamoto]] {{goal|41}}
+*[[Jesiel]] {{goal|65}}
+*[[Shin Yamada|Yamada]] {{goal|90}}
+|goals2     = 
+|stadium    = [[Kawasaki Todoroki Stadium]], [[Kawasaki, Kanagawa|Kawasaki]]
+|referee    = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 13,840
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482164
+}}
+----
+{{Football box
+|id         = E4 v D1
+|date       = {{Start date|2024|12|4|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Shanghai Shenhua]] {{fbaicon|CHN}}
+|score      = 1–2
+|team2      = {{fbaicon|KOR}} [[Ulsan HD FC|Ulsan HD]]
+|goals1     =
+*[[André Luis (footballer, born 1994)|André Luis]] {{goal|23}}
+|goals2     = 
+*[[Yago Cariello]] {{goal|58|pen.}}
+*[[Kang Min-woo (footballer, born 2006)|Kang Min-woo]] {{goal|66}}
+|stadium    = [[Shanghai Stadium]], [[Shanghai]]
+|referee    = Salman Falahi ([[Qatar Football Association|Qatar]])
+|attendance = 26,191
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482165
+}}
+
+=====Matchday 7=====
+{{Football box
+|id         = D2 v F1
+|date       = {{Start date|2025|2|11|df=y}}
+|time       = {{UTZ|19:00|11}}
+|team1      = [[Central Coast Mariners]] {{fbaicon|AUS}}
+|score      = 1–2
+|team2      = {{fbaicon|MAS}} [[Johor Darul Ta'zim FC|Johor Darul Ta'zim]]
+|goals1     =
+*[[Alou Kuol|Kuol]] {{goal|70}}
+|goals2     = 
+*[[Álvaro González (footballer, born 1990)|Álvaro]] {{goal|64||79}}
+|stadium    = [[Central Coast Stadium]], [[Gosford]]
+|referee    = [[Ko Hyung-jin]] ([[Korea Football Association|South Korea]])
+|attendance = 1,610
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482172
+}}
+----
+{{Football box
+|id         = F2 v E1
+|date       = {{Start date|2025|2|11|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Vissel Kobe]] {{fbaicon|JPN}}
+|score      = 4–0
+|team2      = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|goals1     =
+*[[Yoshinori Muto|Muto]] {{goal|11}}
+*[[Yuya Kuwasaki|Kuwasaki]] {{goal|54}}
+*[[Koya Yuruki|Yuruki]] {{goal|56}}
+*[[Yuya Osako|Osako]] {{goal|81}}
+|goals2     = 
+|stadium    = [[Noevir Stadium Kobe|Kobe City Misaki Park Stadium]], [[Kobe]]
+|referee    = [[Abdulrahman Al-Jassim]] ([[Qatar Football Association|Qatar]])
+|attendance = 5,800
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482173
+}}
+----
+{{Football box
+|id         = D3 v F4
+|date       = {{Start date|2025|2|11|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Pohang Steelers]] {{fbaicon|KOR}}
+|score      = 0–4
+|team2      = {{fbaicon|JPN}} [[Kawasaki Frontale]]
+|goals1     =
+|goals2     = 
+*[[Shin Yamada|Yamada]] {{goal|38}}
+*[[Yasuto Wakizaka|Wakizaka]] {{goal|71}}
+*[[So Kawahara|Kawahara]] {{goal|74}}
+*[[Erison (footballer)|Erison]] {{goal|88}}
+|stadium    = [[Pohang Steel Yard]], [[Pohang]]
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 4,007
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482174
+}}
+----
+{{Football box
+|id         = E3 v D4
+|date       = {{Start date|2025|2|11|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Shandong Taishan]] {{fbaicon|CHN}}
+|score      = Voided<br>(3–1)
+|team2      = {{fbaicon|KOR}} [[Gwangju FC]]
+|goals1     =
+*[[Valeri Qazaishvili|Qazaishvili]] {{goal|16}}
+*[[Zeca (footballer, born 1997)|Zeca]] {{goal|33}}
+*[[Cryzan]] {{goal|45+1}}
+|goals2     = 
+*[[Lee Min-ki (footballer)|Lee Min-ki]] {{goal|35}}
+|stadium    = [[Jinan Olympic Sports Center Stadium]], [[Jinan]]
+|referee    = Mohammed Al Hoaish ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 32,867
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482175
+}}
+----
+{{Football box
+|id         = F3 v E4
+|date       = {{Start date|2025|2|12|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Yokohama F. Marinos]] {{fbaicon|JPN}}
+|score      = 1–0
+|team2      = {{fbaicon|CHN}} [[Shanghai Shenhua]]
+|goals1     =
+*[[Yan Matheus|Matheus]] {{goal|20}}
+|goals2     = 
+|stadium    = [[Nissan Stadium (Yokohama)|Nissan Stadium]], [[Yokohama]]
+|referee    = [[Mooud Bonyadifard]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 11,626
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482176
+}}
+----
+{{Football box
+|id         = E2 v D1
+|date       = {{Start date|2025|2|12|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Buriram United]] {{fbaicon|THA}}
+|score      = 2–1
+|team2      = {{fbaicon|KOR}} [[Ulsan HD FC|Ulsan HD]]
+|goals1     =
+*[[Guilherme Bissoli|Bissoli]] {{goal|20}}
+*[[Suphanat Mueanta|Mueanta]] {{goal|90+3}}
+|goals2     = 
+*[[Jang Si-young]] {{goal|45+1}}
+|stadium    = [[Chang Arena|Buriram Stadium]], [[Buriram]]
+|referee    = [[Alireza Faghani]] ([[Football Australia|Australia]])
+|attendance = 16,068
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482177
+}}
+
+=====Matchday 8=====
+{{Football box
+|id         = D4 v E2
+|date       = {{Start date|2025|2|18|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gwangju FC]] {{fbaicon|KOR}}
+|score      = 2–2 
+|team2      = {{fbaicon|THA}} [[Buriram United]]
+|goals1     =
+*[[Oh Hu-seong]] {{goal|68||74}}
+|goals2     = 
+*[[Guilherme Bissoli|Bissoli]] {{goal|13}}
+*[[Martin Boakye|Boakye]] {{goal|35}}
+|stadium    = [[Gwangju World Cup Stadium]], [[Gwangju]]
+|referee    = Salman Ahmad Falahi ([[Qatar Football Association|Qatar]])
+|attendance = 2,688
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482184
+}}
+----
+{{Football box
+|id         = F4 v D2
+|date       = {{Start date|2025|2|18|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kawasaki Frontale]] {{fbaicon|JPN}}
+|score      = 2–0
+|team2      = {{fbaicon|AUS}} [[Central Coast Mariners]]
+|goals1     =
+*[[Erison (footballer)|Erison]] {{goal|36|pen.}}
+*[[Marcinho (footballer, born May 1995)|Marcinho]] {{goal|90+8}}
+|goals2     = 
+|stadium    = [[Kawasaki Todoroki Stadium]], [[Kawasaki, Kanagawa|Kawasaki]]
+|referee    = [[Sivakorn Pu-udom]] ([[Football Association of Thailand|Thailand]])
+|attendance = 11,013
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482185
+}}
+----
+{{Football box
+|id         = E4 v F2
+|date       = {{Start date|2025|2|18|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Shanghai Shenhua]] {{fbaicon|CHN}}
+|score      = 4–2
+|team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
+|goals1     =
+*[[Saulo Mineiro|Saulo]] {{goal|2||48||70|pen.}}
+*[[Shinichi Chan|Chan]] {{goal|45+3}}
+|goals2     = 
+*[[Niina Tominaga|Tominaga]] {{goal|87}}
+*[[Haruya Ide|Ide]] {{goal|90+3}}
+|stadium    = [[Shanghai Stadium]], [[Shanghai]]
+|referee    = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 20,972
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482186
+}}
+----
+{{Football box
+|id         = F1 v D3
+|date       = {{Start date|2025|2|18|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Johor Darul Ta'zim FC|Johor Darul Ta'zim]] {{fbaicon|MAS}}
+|score      = 5–2
+|team2      = {{fbaicon|KOR}} [[Pohang Steelers]]
+|goals1     =
+*[[Óscar Arribas|Arribas]] {{goal|37}}
+*[[Bérgson (footballer)|Bérgson]] {{goal|52}}
+*[[Arif Aiman Hanapi|Arif Aiman]] {{goal|56}}
+*[[Jesé]] {{goal|90+7}}
+*[[Jorge Obregón]] {{goal|90+15|pen.}}
+|goals2     = 
+*[[Lee Ho-jae (footballer)|Lee Ho-jae]] {{goal|27}}
+*[[Kang Hyeon-je]] {{goal|80}}
+|stadium    = [[Sultan Ibrahim Stadium]], [[Johor Bahru]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 34,590
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482187
+}}
+----
+{{Football box
+|id         = D1 v E3
+|date       = {{Start date|2025|2|19|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Ulsan HD FC|Ulsan HD]] {{fbaicon|KOR}}
+|score      = Cancelled{{refn|group=note|name=Shandong Taishan withdrawn|The match was cancelled when [[Shandong Taishan F.C.|Shandong Taishan]] did not report for the match.<ref name="Shandong Taishan"/>}}
+|team2      = {{fbaicon|CHN}} [[Shandong Taishan]]
+|goals1     =
+|goals2     = 
+|stadium    = [[Ulsan Munsu Football Stadium]], [[Ulsan]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{Football box
+|id         = E1 v F3
+|date       = {{Start date|2025|2|19|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score      = 0–2
+|team2      = {{fbaicon|JPN}} [[Yokohama F. Marinos]]
+|goals1     =
+|goals2     = 
+*[[Asahi Uenaka|Uenaka]] {{goal|64}}
+*[[Jun Amano|Amano]] {{goal|69}}
+|stadium    = [[Pudong Football Stadium]], [[Shanghai]]
+|referee    = Hanna Hattab ([[Syrian Football Association|Syria]])
+|attendance = 12,398
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2482189
+}}
+
+== Notes ==
+{{reflist|group=note}}
+
+==References==
+{{Reflist}}
+
+==External links==
+*{{Official website|https://www.the-afc.com/en/club/afc_champions_league_elite/home.html}}
+
+{{2024–25 in Asian football (AFC)}}
+
+{{DEFAULTSORT:Afc Champions League Elite League Stage 2024-25}}
+[[Category:2024–25 AFC Champions League Elite|*2]]
+[[Category:August 2024 sports events in Asia]]

@@ -1,0 +1,909 @@
+<!--2026-11-29T02:53:36Z-->
+{{Use dmy dates|date=February 2025}}
+{{Infobox international football competition
+| name           = AFC Champions League Two
+| year           = 2024–25
+| image          = Bishan Stadium, Singapore, during the 2010 Summer Youth Olympics - 20100816-02.JPG
+| image_size     = 300px
+| caption        = [[Bishan Stadium]] in Singapore hosted the final
+| dates          = ''Qualifying:'' <br> {{nowrap|14 August 2024}} <br> ''Competition proper:'' <br> {{nowrap|17 September 2024 – 18 May 2025}}
+| num_teams      = ''Competition proper:'' 31
+| associations   = 22
+| champions_other = {{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+| count          = 1
+| runner_up_other = {{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+| matches        = 119
+| goals          = 395
+| attendance     = {{#expr: <!--Group A-->+ 18908 + 3476 + 7643 + 4729 + 200 + 200 + 1037
+<!--Group B-->+ 948 + 10741 + 15500 + 5200 + 4172 + 3050 + 11000 + 437 + 11196 + 3968 + 65 + 750
+<!--Group C-->+ 5005 + 10250 + 6733 + 1874 + 1002 + 6745 + 1124 + 373 + 689 + 1598 + 1365 + 6750
+<!--Group D-->+ 2240 + 950 + 9537 + 2255 + 1193 + 1683 + 6785 + 437 + 5433 + 2214 + 936 + 300
+<!--Group E-->+ 6806 + 4021 + 372 + 4365 + 12209 + 138 + 3512 + 1953 + 1712 + 341 + 9694 + 2158
+<!--Group F-->+ 4204 + 2468 + 23931 + 1971 + 2111 + 1478 + 3152 + 16933 + 12836 + 1451 + 5707 + 2357
+<!--Group G-->+ 2147 + 899 + 11818 + 883 + 892 + 1017 + 9579 + 1241 + 8318 + 1026 + 669 + 1288
+<!--Group H-->+ 1366 + 417 + 6499 + 8158 + 7257 + 1465 + 168 + 3231 + 2031 + 7241 + 326 + 3125
+<!--Round of 16-->+ 2911 + 1186 + 367 + 50103 + 467 + 1175 + 1087 + 3345 + 10800 + 9471 + 5131 + 1819 + 1385 + 3487 + 3865 + 2749
+<!--Quarter-finals-->+ 25080 + 5689 + 5135 + 7681 + 6812 + 4193 + 2561 + 7039
+<!--Semi-finals-->+ 5730 + 9452 + 4213 + 10588
+<!--Final-->+ 9737}}
+| top_scorer     = {{Flagicon|IRN}} [[Sardar Azmoun]] (9 goals)
+| best_player    = {{flagicon|UAE}} [[Caio Lucas]]
+| prev_season    = [[2023–24 AFC Cup]]
+| next_season    = [[2025–26 AFC Champions League Two|2025–26]]
+}}
+
+The '''2024–25 AFC Champions League Two''' was the 21st edition of the Asia's second-tier club [[association football|football]] tournament, organized by the [[Asian Football Confederation]] (AFC) and the first since it was rebranded as the AFC Champions League Two.<ref>{{cite web|title=History beckons for AFC Cup 2023/24 contenders as final edition of popular competition kicks off|access-date=21 September 2023|date=15 September 2023|website=the-AFC.com|publisher=Asian Football Confederation|url=https://www.the-afc.com/en/club/afc_cup/news/history_beckons_for_afc_cup%E2%84%A2_202324_contenders_as_final_edition_of_popular_competition_kicks_off.html}}</ref> The competition featured a new format, which included a 32-team group stage, as well as increased prize money.<ref>{{Cite web|url=https://apnews.com/article/asian-champions-league-benzema-neymar-ec1c9da0e1d04ffdd3a6dcf52694b2c2|title=Asian Champions League to relaunch with fewer teams and more prize money in 2024-25 season|date=August 14, 2023|agency=[[Associated Press]]}}</ref><ref>{{Cite web|url=https://www.the-afc.com/en/about_afc/committees/executive_committee/news/afc_executive_committee_approves_biggest_prize_purse_in_asian_club_football_history_from_202425_announces_afc_women’s_champions_league.html|title=AFC Executive Committee approves biggest prize purse in Asian club football history from 2024/25; announces AFC Women's Champions League|website=the-AFC.com|publisher=Asian Football Confederation}}</ref>
+
+The [[2025 AFC Champions League Two final|final]] was held at [[Bishan Stadium]] in [[Singapore]], between [[Lion City Sailors]] and [[Sharjah FC|Sharjah]], with both clubs appearing in their first continental final. Sharjah won 2–1, with [[Marcus Meloni]] scoring the winner in the seventh minute of stoppage time. As Sharjah had already qualified for the league stage of the [[2025–26 AFC Champions League Elite]] via their league performance, the preliminary stage slot reserved for the Champions League Two winners in the Champions League Elite was vacated. 
+
+[[Central Coast Mariners FC|Central Coast Mariners]] were defending champions, but were unable to defend their title as they participated in the league stage of the [[2024–25 AFC Champions League Elite]].<ref>{{Cite web |title=Pivotal reforms approved by AFC Competitions Committee |url=https://www.the-afc.com/en/about_afc/cfed/news/pivotal_reforms_approved_by_afc_competitions_committee.html |access-date=24 May 2024|date=24 May 2024|website=the-AFC.com|publisher=Asian Football Confederation}}</ref>
+
+==Association team allocation==
+The associations were allocated slots according to their [[AFC Club Competitions Ranking#Format|club competitions ranking]],<ref name="slot">{{cite web|url=https://www.fas.org.sg/wp-content/uploads/2023/05/Encl-3-AFC-Club-Competitions-2024-25-Slot-Allocation.pdf|title=AFC Club Competitions 2024/25 Slot Allocation|website=fas.org.sg|publisher=[[Football Association of Singapore]]|date=10 May 2023|access-date=22 August 2023}}</ref> which was published after the 2022 competitions were completed.<ref name="ranking">{{cite web|url=https://www.the-afc.com/en/more/afc_ranking.html|title=AFC Club Competitions Ranking|website=the-AFC.com|publisher=Asian Football Confederation|date=24 November 2021|access-date=24 November 2021|archive-date=7 January 2022|archive-url=https://web.archive.org/web/20220107182849/https://www.the-afc.com/en/more/afc_ranking.html/|url-status=live}}</ref>
+
+{| class="wikitable"
+|-
+!bgcolor=#f7f8ff colspan=2|Participation for 2024–25 AFC Champions League Two
+|-
+|bgcolor=#90ee77 width=20| ||Participating
+|-
+|bgcolor=#ffcccc width=20| ||Not participating
+|}
+
+{{col-begin}}
+{{col-2}}
+{| class="wikitable" style="text-align:center"
+|-
+|+West Region (4 groups)
+|-
+!colspan=2 rowspan=2|[[AFC Club Competitions Ranking|Rank]]
+!rowspan=3 width=280|Member<br />association
+!rowspan=3|Points
+!colspan=2|Slots
+|-
+!rowspan=2|Group<br />stage
+!rowspan=2|Preliminary<br>stage
+|-
+!{{small|Region}}
+!{{small|AFC}}
+|-bgcolor=#90ee77
+| 1||1||align=left|{{fba|KSA}}
+|93.795||1||0
+|-bgcolor=#90ee77
+| 2||4||align=left|{{fba|QAT}}
+|79.950||1||0
+|-bgcolor=#90ee77
+| 3||5||align=left|{{fba|IRN}}
+|72.018||{{nowrap|1 {{small|([[2024–25 AFC Champions League Elite|+1 ACLE]])}}}}||0
+|-bgcolor=#90ee77
+| 4||6||align=left|{{fba|UAE}}
+|64.129||{{nowrap|1 {{small|([[2024–25 AFC Champions League Elite|+1 ACLE]])}}}}||0
+|-bgcolor=#90ee77
+| 5||9||align=left|{{fba|UZB}}
+|45.006||1||0
+|-bgcolor=#90ee77
+| 6||10||align=left|{{fba|IRQ}}
+|36.901||1||0
+|-bgcolor=#90ee77
+| 7||12||align=left|{{fba|JOR}}
+|30.161||2||0
+|-bgcolor=#90ee77
+| 8||16||align=left|{{fba|TJK}}
+|23.976||2||0
+|-bgcolor=#90ee77
+| 9||17||align=left|{{fba|IND}}
+|23.639||1||1
+|-bgcolor=#90ee77
+| 10||18||align=left|{{fba|BHR}}
+|20.681||1||1
+|-bgcolor=#90ee77
+| 11||19||align=left|{{fba|KUW}}
+|20.069||0||1
+|-bgcolor=#90ee77
+| 12||20||align=left|{{fba|TKM}}
+|19.464||0||1
+|-
+!colspan=2 rowspan=2|Total
+!colspan=2 rowspan=2|Participating associations: 12
+!14!!4<!--
+|-
+!colspan=3|5-->
+|-
+!colspan=2|18
+|}
+{{col-2}}
+{| class="wikitable" style="text-align:center"
+|-
+|+East Region (4 groups)
+|-
+!colspan=2 rowspan=2|[[AFC Club Competitions Ranking|Rank]]
+!rowspan=3 width=280|Member<br />association
+!rowspan=3|Points
+!colspan=3|Slots
+|-
+!rowspan=2|Group<br />stage
+!rowspan=2|Preliminary<br>stage
+|-
+!{{small|Region}}
+!{{small|AFC}}
+|-bgcolor=#90ee77
+| 1||2||align=left|{{fba|JPN}}
+|91.821||1||0
+|-bgcolor=#90ee77
+| 2||3||align=left|{{fba|KOR}}
+|88.295||1||0
+|-bgcolor=#90ee77
+| 3||7||align=left|{{fba|CHN}}
+|57.630||1||0
+|-bgcolor=#90ee77
+| 4||8||align=left|{{fba|THA}}
+|49.470||{{nowrap|<s>(1)</s> 2 {{small|([[2024–25 AFC Champions League Elite|+1 ACLE]])}}}}||0
+|-bgcolor=#90ee77
+| 5||11||align=left|{{fba|AUS}}
+|33.830||1||0
+|-bgcolor=#90ee77
+| 6||13||align=left|{{fba|MAS}}
+|29.951||1||0
+|-bgcolor=#90ee77
+| 7||14||align=left|{{fba|VIE}}
+|29.469||<s>(2)</s> 1||0
+|-bgcolor=#90ee77
+| 8||15||align=left|{{fba|HKG}}
+|27.450||2||0
+|-bgcolor=#90ee77
+| 9||21||align=left|{{fba|PHI}}
+|18.428||2||0
+|-bgcolor=#90ee77
+| 10||24||align=left|{{fba|SGP}}
+|16.824||2||0
+|-bgcolor=#ffcccc
+| 11||25||align=left|{{fba|PRK}}{{Cref2|AFC}}
+|16.117||0||0
+|-bgcolor=#90ee77
+| 12||26||align=left|{{fba|INA}}
+|15.083||1||0
+|-
+!colspan=2 rowspan=2|Total
+!colspan=2 rowspan=2|Participating associations: 11
+!16!!0
+|-
+!colspan=2|16
+|}
+{{col-end}}
+
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|AFC|'''AFC Licensing (AFC):''' Association did not have a licensed club.<ref name="licensing">{{cite web|url=https://assets.the-afc.com/downloads/club-licensing/List-of-Licensed-Clubs---AFC-Club-Competitions-2024-25.pdf|title=List of Licensed Clubs - AFC Club Competitions 2024/25|date=14 June 2024|access-date=20 June 2024|archive-url=https://web.archive.org/web/20240621224643/https://assets.the-afc.com/downloads/club-licensing/List-of-Licensed-Clubs---AFC-Club-Competitions-2024-25.pdf|archive-date=21 June 2024|url-status=dead}}</ref>}}
+{{Cnote2 End}}
+
+==Teams==
+''The number of appearances and last appearance include the AFC Cup as the predecessor of the AFC Champions League Two.''
+
+{| class="wikitable"
+!Entry round
+! colspan="3" |West Region
+! colspan="3" |East Region
+|-
+! rowspan="17" |[[2024–25 AFC Champions League Two group stage|Group stage]]
+! width="12%" |Team
+! width="30%" |Qualifying method
+! width="8%" |{{Tooltip|App.|Appearance}} {{small|(last)}}
+! width="13%" |Team
+! width="30%" |Qualifying method
+! width="8%" |{{Tooltip|App.|Appearance}} {{small|(last)}}
+|-
+|{{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al-Ahli]]
+| rowspan="2" |[[2024–25 AFC Champions League Elite]] preliminary stage losers
+|1st
+|{{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+|[[2024–25 AFC Champions League Elite]] preliminary stage losers
+|1st
+|-
+|{{fbaicon|IRN}} [[Sepahan S.C.|Sepahan]]
+|1st
+|{{fbaicon|JPN}} [[Sanfrecce Hiroshima]]
+|[[2023 J1 League]] third place
+|1st
+|-
+|{{fbaicon|KSA}} [[Al Taawoun FC|Al-Taawoun]]
+|[[2023–24 Saudi Pro League]] fourth place{{Cref2|Note KSA}}
+|1st
+|{{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]
+|[[2023 K League 1]] fourth place{{Cref2|Note KOR}}
+|1st
+|-
+|{{fbaicon|QAT}} [[Al-Wakrah SC|Al-Wakrah]]
+|[[2023–24 Qatar Stars League]] fourth place{{Cref2|Note QAT}}
+|1st
+|{{fbaicon|CHN}} [[Zhejiang Professional F.C.|Zhejiang]]
+|[[2023 Chinese Super League]] third place
+|1st
+|-
+|{{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|[[2023–24 Persian Gulf Pro League]] fourth place{{Cref2|Note IRN}}
+|1st
+|{{fbaicon|THA}} [[Port F.C.|Port]]
+|[[2023–24 Thai League 1]] third place{{Cref2|Note THA}}
+|2nd {{small|([[2010 AFC Cup|2010]])}}
+|-
+|{{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|[[2023–24 UAE Pro League]] fourth place{{Cref2|Note UAE}}
+|1st
+|{{fbaicon|THA}} [[Muangthong United F.C.|Muangthong United]]
+|[[2023–24 Thai League 1]] fifth place{{Cref2|Note THA}}
+|3rd {{small|([[2011 AFC Cup|2011]])}}
+|-
+|{{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|[[2023 Uzbekistan Cup]] winners
+|4th {{small|([[2021 AFC Cup|2021]])}}
+|{{fbaicon|AUS}} [[Sydney FC]]
+|[[2023 Australia Cup]] winners
+|1st
+|-
+|{{fbaicon|IRQ}} [[Al-Quwa Al-Jawiya]]
+|[[2023–24 Iraq Stars League]] runners-up{{Cref2|Note IRQ}}
+|4th {{small|([[2018 AFC Cup|2018]])}}
+|{{fbaicon|MAS}} [[Selangor F.C.|Selangor]]
+|[[2023 Malaysia Super League]] runners-up{{Cref2|Note MAS}}
+|6th {{small|([[2016 AFC Cup|2016]])}}
+|-
+|{{flagicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|[[2023–24 Jordanian Pro League]] champions
+|2nd {{small|([[2005 AFC Cup|2005]])}}
+|{{flagicon|VIE}} [[Thep Xanh Nam Dinh|Nam Định]]
+|[[2023–24 V.League 1]] champions
+|1st
+|-
+|{{flagicon|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+|[[2023–24 Jordan FA Cup]] winners
+|13th {{small|([[2023–24 AFC Cup|2023–24]])}}
+|{{fbaicon|HKG}} [[Lee Man FC|Lee Man]]
+|[[2023–24 Hong Kong Premier League]] champions
+|3rd {{small|([[2022 AFC Cup|2022]])}}
+|-
+|{{fbaicon|TJK}} [[FC Istiklol|Istiklol]]
+|[[2023 Tajikistan Higher League]] champions
+|7th {{small|([[2020 AFC Cup|2020]])}}
+|{{fbaicon|HKG}} [[Eastern Sports Club|Eastern]]
+|[[2023–24 Hong Kong FA Cup]] winners
+|4th {{small|([[2022 AFC Cup|2022]])}}
+|-
+|{{fbaicon|TJK}} [[Ravshan Kulob]]
+|[[2023 Tajikistan Higher League]] runners-up{{Cref2|Note TJK}}
+|5th {{small|([[2023–24 AFC Cup|2023–24]])}}
+|{{fbaicon|PHI}} [[Kaya F.C.–Iloilo|Kaya–Iloilo]]
+|[[2024 Philippines Football League]] champions and [[2023 Copa Paulino Alcantara]] winners
+|5th {{small|([[2022 AFC Cup|2022]])}}
+|-
+|{{fbaicon|IND}} [[Mohun Bagan Super Giant|Mohun Bagan SG]]
+|[[2023–24 Indian Super League]] league shield winners{{Cref2|Note IND}}
+|8th {{small|([[2023–24 AFC Cup|2023–24]])}}
+|{{fbaicon|PHI}} [[Cebu F.C.|DH Cebu]]
+|[[2024 Philippines Football League]] runners-up{{Cref2|Note PHI}}
+|2nd {{small|([[2023–24 AFC Cup|2023–24]])}}
+|-
+|{{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|[[2023–24 Bahraini Premier League]] champions
+|2nd {{small|([[2023–24 AFC Cup|2023–24]])}}
+|{{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|[[2023 Singapore Premier League]] runners-up{{Cref2|Note SGP}}
+|11th {{small|([[2019 AFC Cup|2019]])}}
+|-
+| colspan="3" rowspan="2" |
+|{{fbaicon|SGP}} [[Tampines Rovers]]
+|[[2023 Singapore Premier League]] third place{{Cref2|Note SGP}}
+|15th {{small|([[2023–24 AFC Cup|2023–24]])}}
+|-
+|{{fbaicon|IDN}} [[Persib Bandung|Persib]]
+|[[2023–24 Liga 1 (Indonesia)|2023–24 Liga 1]] champions
+|2nd {{small|([[2015 AFC Cup|2015]])}}
+|-
+! colspan="7" |
+|-
+! rowspan="4" |[[2024–25 AFC Champions League Two#Preliminary stage|Preliminary stage]]
+|{{fbaicon|IND}} [[East Bengal FC|East Bengal]]
+|[[2024 Super Cup (India)|2024 Super Cup]] winners
+|9th {{small|([[2015 AFC Cup|2015]])}}
+| colspan="3" rowspan="4" |
+|-
+|{{fbaicon|BHR}} [[Al-Ahli Club (Manama)|Al-Ahli]]
+|[[2023–24 Bahraini King's Cup]] winners
+|1st
+|-
+|{{fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]
+|[[2023–24 Kuwaiti Premier League]] champions
+|13th {{small|([[2023–24 AFC Cup|2023–24]])}}
+|-
+|{{fbaicon|TKM}} [[FC Altyn Asyr|Altyn Asyr]]
+|[[2023 Ýokary Liga]] runners-up{{Cref2|Note TKM}}
+|10th {{small|([[2023–24 AFC Cup|2023–24]])}}
+|}
+;Notes
+{{notelist}}
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|Note IND|'''India (IND):''' On 7 October 2024, AFC announced that Mohun Bagan SG were considered to have withdrawn from the competition after they failed to appear for their fixture against [[Tractor S.C.|Tractor]] in [[Tabriz]] due to safety concerns arising from the [[October 2024 Iranian strikes against Israel]]. Their single match was expunged.}}
+{{Cnote2|Note IRN|'''Iran (IRN):''' As [[2023–24 Hazfi Cup]] winners [[Sepahan S.C.|Sepahan]] qualified for the Champions League Elite via their league position, the spot reserved for the Hazfi Cup winners was transferred to the fourth-placed team in the [[2023–24 Persian Gulf Pro League]].}}
+{{Cnote2|Note IRQ|'''Iraq (IRQ):''' As [[2023–24 Iraq FA Cup]] winners [[Al-Shorta SC|Al-Shorta]] qualified for the Champions League Elite via their league position, the spot reserved for the Iraq FA Cup winners was transferred to the runners-up of the [[2023–24 Iraq Stars League]].}} 
+{{Cnote2|Note MAS|'''Malaysia (MAS):''' As [[2023 Malaysia FA Cup]] winners [[Johor Darul Ta'zim FC|Johor Darul Ta'zim]] qualified for the Champions League Elite via their league position, the spot reserved for the Malaysia FA Cup winners was transferred to the runners-up of the [[2023 Malaysia Super League]].}} 
+{{Cnote2|Note PHI|'''Philippines (PHI):''' As [[2023 Copa Paulino Alcantara]] winners [[Kaya F.C.–Iloilo|Kaya–Iloilo]] qualified for the Champions League Two via their league position, the spot reserved for the Copa Paulino Alcantara winners was transferred to the runners-up of the [[2024 Philippines Football League]].}} 
+{{Cnote2|Note QAT|'''Qatar (QAT):''' As [[2024 Emir of Qatar Cup]] winners [[Al Sadd SC|Al-Sadd]] qualified for the Champions League Elite via their league position, the spot reserved for the Emir of Qatar Cup winners was transferred to the fourth-placed team in the [[2023-24 Qatar Stars League]].}}
+{{Cnote2|Note KSA|'''Saudi Arabia (KSA):''' As [[2023–24 King Cup]] winners [[Al Hilal SFC|Al Hilal]] qualified for the Champions League Elite via their league position, the spot reserved for the King Cup winners was transferred to the fourth-placed team in the [[2023–24 Saudi Pro League]].<ref>{{Cite web |last=Sportstar |first=Team |date=2024-05-01 |title=Al Nassr vs Al Khaleej Highlights, King’s Cup Semifinal: Ronaldo scores twice to help Al Nassr beat Al Khaleej 3–1 |url=https://sportstar.thehindu.com/football/al-nassr-vs-al-khaleej-live-score-updates-highlights-kings-cup-of-champions-semifinal-nas-v-klj-cristiano-ronaldo-streaming-info-news/article68128901.ece |access-date=2024-05-02 |website=Sportstar |language=en}}</ref>}}
+{{Cnote2|Note SGP|'''Singapore (SGP):''' As [[2023 Singapore Premier League]] winners [[Albirex Niigata Singapore FC|Albirex Niigata (S)]] are a Japanese team and therefore ineligible to represent Singapore in AFC club competitions, and league runners-up [[Lion City Sailors FC|Lion City Sailors]] qualified for the Champions League Two as [[2023 Singapore Cup]] winners, the spot reserved for the Singapore Premier League winners was transferred to the third-placed team in the league.}}
+{{Cnote2|Note KOR|'''South Korea (KOR):''' As [[2023 Korean FA Cup]] winners [[Pohang Steelers]] qualified for the Champions League Elite via their league position, the spot reserved for the Korean FA Cup winners was transferred to the fourth-placed team in the [[2023 K League 1]].}}
+{{Cnote2|Note TJK|'''Tajikistan (TJK):''' As 2023 Tajikistan Cup winners [[FC Istiklol|Istiklol]] qualified for the Champions League Two via their league position, the spot reserved for the Tajikistan Cup winners was transferred to the runners-up of the [[2023 Tajikistan Higher League]].}}
+{{Cnote2|Note THA|'''Thailand (THA):''' As [[2023–24 Thai League 1]] runners-up [[Bangkok United F.C.|Bangkok United]] qualified for the Champions League Elite as [[2023–24 Thai FA Cup]] winners, the spot reserved for the Thai League 1 runners-up was transferred to the third-placed team in the league.<br/>Fifth-placed [[Muangthong United]] qualified for the Group stage as [[Dong A Thanh Hoa|Thanh Hóa]] withdrew from the competition and fourth-placed [[BG Pathum United F.C.|BG Pathum United]] declined to participate due to logistical issues.<ref>{{Cite web |last=ดำหริ |first=วิสูตร |date=2024-07-30 |title=เมืองทองส้มหล่น ได้ไป ACL2 เหตุ บีจี ไม่ขอรับโควตา|url=https://thinkcurve.co/emuue-ngth-ngsmhln-aidaip-acl2-esiiybokhwtaathiimewiiydnaam/ |access-date=2024-07-30 |website=thinkcurve |language=th}}</ref>}}
+{{Cnote2|Note TKM|'''Turkmenistan (TKM):''' [[FC Arkadag|Arkadag]], winners of the [[2023 Ýokary Liga]] and 2023 Turkmenistan Cup would have qualified for the qualifying play-off, but were only awarded an AFC Challenge League license. As a result, the berth was given to [[Altyn Asyr FK|Altyn Asyr]], the runners-up of the [[2023 Ýokary Liga]].<ref name="licensing"/>}}
+{{Cnote2|Note UAE|'''United Arab Emirates (UAE):''' As [[2023–24 UAE President's Cup]] winners [[Al Wasl F.C.|Al-Wasl]] qualified for the Champions League Elite via their league position, and third-placed team of the [[2023–24 UAE Pro League]] team [[Al Ain F.C.|Al Ain]] qualified for the Champions League Elite as [[2023–24 AFC Champions League]] winners, the spot reserved for the UAE President's Cup winners was transferred to the fourth-placed team in the league.}}
+{{Cnote2 End}}
+
+==Schedule==
+The schedule of the competition is as follows.<ref>{{Cite web |date=1 July 2023 |title=AFC Competitions Committee approves key decisions on reformatted competitions |url=https://www.the-afc.com/en/more/afc_competitions/news/afc_competitions_committee_approves_key_decisions_on_reformatted_competitions_1.html |website=the-AFC.com|publisher=Asian Football Confederation}}</ref> All matches were played on Tuesdays, Wednesdays and Thursdays, apart from the final which took place on a Sunday.
+
+{| class="wikitable" style="text-align:center"
+|-
+!Stage
+!Round
+!Draw date
+!West region
+!East region
+|-
+| colspan="2" |Preliminary stage 
+|No draw{{efn|pre-determined format}}
+|colspan=2|14 August 2024
+|-
+|rowspan=6|Group stage
+|Matchday 1
+| rowspan="6" |16 August 2024
+|17–18 September 2024
+|18–19 September 2024
+|-
+|Matchday 2
+|1–2 October 2024
+|2–3 October 2024
+|-
+|Matchday 3
+|22–23 October 2024
+|23–24 October 2024 
+|-
+|Matchday 4
+|5–6 November 2024
+|6–7 November 2024
+|-
+|Matchday 5
+|26–27 November 2024
+|27–28 November 2024
+|-
+|Matchday 6
+|3–4 December 2024
+|4–5 December 2024
+|-
+|rowspan=4|Knockout stage
+|Round of 16
+| rowspan="4" |12 December 2024
+|11–12 and 18–19 February 2025
+|12–13 and 19–20 February 2025
+|-
+|Quarter-finals
+|4–5 and 11–12 March 2025
+|5–6 and 12–13 March 2025
+|-
+|Semi-finals
+|8 and 15 April 2025
+|9 and 16 April 2025
+|-
+|Final
+|colspan=2|18 May 2025 at [[Bishan Stadium]], [[Bishan, Singapore|Bishan]]
+|}
+{{notelist}}
+
+==Preliminary stage==
+The bracket of the preliminary stage was determined based on each team's [[2023-24 AFC Cup#Association ranking|association ranking]] and their seeding within their association, with the team from the higher-ranked association hosting the match. Teams from the same association could not be placed into the same tie. The two winners of the play-off round (two from West Region) advanced to the [[2024–25 AFC Champions League Two group stage|group stage]] to join the 30 direct entrants, while losers of the qualifying play-offs entered the group stage of the [[2024–25 AFC Challenge League]].
+
+{{#invoke:Sports series|main|legs=1
+|[[East Bengal FC|East Bengal]]|IND|2–3|[[FC Altyn Asyr|Altyn Asyr]]|TKM
+|[[Al Ahli Club (Manama)|Al-Ahli]]|BHR|0–1|[[Kuwait SC|Al-Kuwait]]|KUW
+}}
+
+{{Football box
+| date = {{Start date|2024|8|14|df=y}}
+| time = {{UTZ|19:00|5:30}}
+| team1 = [[East Bengal FC|East Bengal]] {{Fbaicon|IND}}
+| score1 = 2
+| team2 = {{Fbaicon|TKM}} [[FC Altyn Asyr|Altyn Asyr]]
+| score2 = 3
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2455048
+| goals1 = 
+*[[David Lalhlansanga|Lalhlansanga]] {{goal|7}}
+*[[Saúl Crespo|Crespo]] {{goal|59}}
+| goals2 = 
+*[[Myrat Annaýew|M. Annaýew]] {{goal|18}}
+*S. Nurmuradov {{goal|28}}
+*[[Mihail Titow|M. Titow]] {{goal|52}}
+| stadium = [[Vivekananda Yuba Bharati Krirangan|Salt Lake Stadium]]
+| location = [[Kolkata]]
+| attendance = 27,892
+| referee = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+| event = 
+| round = 
+}}
+----
+{{Football box
+| date = {{Start date|2024|8|14|df=y}}
+| time = {{UTZ|19:15|3}}
+| team1 = [[Al-Ahli Club (Manama)|Al-Ahli]] {{Fbaicon|BHR}}
+| score1 = 0
+| team2 = {{Fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]
+| score2 = 1
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2455049
+| goals1 = 
+| goals2 = 
+*[[Mohamed Marhoon|Marhoon]] {{goal|83}}
+| stadium = [[Khalifa Sports City Stadium]]
+| location = [[Isa Town]]
+| attendance = 1,396
+| referee = Qasim Matar Al-Hatmi ([[Oman Football Association|Oman]])
+| event = 
+| round = 
+}}
+
+==Group stage==
+{{main|2024–25 AFC Champions League Two group stage}}
+{{#lst:2024–25 AFC Champions League Two group stage|Draw}}
+
+{{Location map+|AFC|width=900|float=center|caption=Location of the '''2024–25 AFC Champions League Two''' group stage teams <br />  [[File:Brown pog.svg|8px]] Brown: Group A; [[File:Cyan pog.svg|8px]] Cyan: Group B; [[File:Orange pog.svg|8px]] Orange: Group C; [[File:Yellow pog.svg|8px]] Yellow: Group D; [[File:Pink pog.svg|8px]] Pink: Group E;<br />[[File:Green pog.svg|8px]] Green: Group F; [[File:Blue pog.svg|8px]] Blue: Group G; [[File:Red pog.svg|8px]] Red: Group H
+|places=<!--Saudi Arabia-->
+{{Location map~ |AFC |lat=26.378889 |long=43.947778 |label_size=90 
+|label=[[Al Taawoun FC|Al-Taawoun]]
+|mark=Cyan pog.svg |position=left}}
+
+<!--Qatar-->
+{{Location map~ |AFC |lat=25.104906 |long=51.354748 |label_size=90 
+|label=[[Al-Wakrah SC|Al-Wakrah]]
+|mark=Brown pog.svg |position=bottom}}
+
+<!--IR Iran-->
+{{Location map~|AFC|lat=38.026256|long=46.295895 |label_size=90 
+|label=[[Tractor S.C.|Tractor]]
+|mark=Brown pog.svg |position=right}}
+{{Location map~ |AFC |lat=32.743017 |long=51.686087 |label_size=90 |label=[[Sepahan S.C.|Sepahan]] |mark=Orange pog.svg |position=right}}
+
+<!--Iraq-->
+{{Location map~|AFC|lat=33.21158|long=44.27201 |label_size=90 
+|label={{nowrap|[[Al-Quwa Al-Jawiya]]}}
+|mark=Cyan pog.svg |position=top}}
+
+<!--UAE-->
+{{Location map~ |AFC |lat=25.2000 |long=55.2511 |label_size=90
+|label='''UAE'''
+|mark=Black pog.svg |position=right}}
+
+<!--Uzbekistan-->
+{{Location map~ |AFC |lat=38.838063 |long=65.813507 |label_size=90
+|label=[[FC Nasaf|Nasaf]]
+|mark=Yellow pog.svg |position=left}}
+
+<!--Jordan-->
+{{Location map~ |AFC |lat=32.537439 |long=35.860192  |label_size=90
+|label=<div style="font-size:100%;position:relative;bottom:-6px;">[[Al-Hussein SC (Irbid)|{{nowrap|Al-Hussein (Irbid)}}]]</div>
+|mark=Yellow pog.svg |position=right}}
+{{Location map~ |AFC |lat=31.55409 |long=35.57117  |label_size=90
+|label=<div style="font-size:100%;position:relative;bottom:-9px;">[[Al-Wehdat SC|Al-Wehdat]]</div>
+|mark=Orange pog.svg |position=right}}
+
+<!--Tajikistan-->
+{{Location map~ |AFC |lat=38.35926 |long=68.461024 |label_size=90 |label=[[FC Istiklol|Istiklol]]
+|mark=Orange pog.svg |position=top}}
+{{Location map~ |AFC |lat=37.915 |long=69.801135|label_size=90 |label=[[Ravshan Kulob]]
+|mark=Brown pog.svg |position=right}}
+
+<!--India-->
+{{Location map~ |AFC |lat=22.568938 |long=88.409071 |label_size=90|label=[[Mohun Bagan Super Giant|Mohun Bagan SG]]|mark=Brown pog.svg|position=bottom}}
+
+<!--Bahrain-->
+{{Location map~ |AFC |lat=26.153592 |long=50.543573 |label_size=90 
+|label=[[Al-Khaldiya SC|Al-Khaldiya]] |mark=Cyan pog.svg |position=top}}
+
+<!--Turkmenistan-->
+{{Location map~ |AFC |lat=38.046041 |long=58.196654 |label_size=90 
+|label=[[FC Altyn Asyr|Altyn Asyr]] |mark=Cyan pog.svg |position=bottom}}
+
+<!--Kuwait-->
+{{Location map~ |AFC |lat=29.342539 |long=47.952196 |label_size=90 
+|label=[[Kuwait SC|Al-Kuwait]] |mark=Yellow pog.svg |position=right}}
+
+<!--Japan-->
+{{Location map~ |AFC |lat=34.246 |long=132.2714 |label_size=90 
+|label=[[Sanfrecce Hiroshima]] |mark=Pink pog.svg |position=right}}
+
+<!--South korea-->
+{{Location map~ |AFC |lat=35.868111 |long=127.064444 |label_size=90 
+|label=[[Jeonbuk Hyundai Motors]] |mark=Red pog.svg |position=top}}
+
+<!--China-->
+{{Location map~ |AFC |lat=30.2683 |long=120.1290 |label_size=90 
+|label=[[Zhejiang Professional F.C.|Zhejiang]] |mark=Green pog.svg |position=bottom}}
+
+<!--Thailand-->
+{{Location map~|AFC|lat=13.917863 |long=100.547309|label_size=90|label={{nowrap|'''Greater Bangkok'''}}  |mark=Black pog.svg |position=top}}
+
+<!--Australia-->
+{{Location map~ |AFC |lat=-33.5321 |long=151.1331 |label_size=90 
+|label=[[Sydney FC]] |mark=Pink pog.svg |position=left}}
+
+<!--Malaysia-->
+{{Location map~ |AFC |lat=3.4561 |long=101.32418 |label_size=90 
+|label=[[Selangor F.C.|Selangor]] |mark=Red pog.svg |position=top}}
+
+<!--Vietnam-->
+{{location map~ |AFC |lat=20.4358 |long=106.1800 |label_size=90|label={{nowrap|[[Thep Xanh Nam Dinh|Nam Định]]}}|mark=Blue pog.svg |position=top}}
+
+<!--Hong Kong-->
+{{Location map~ |AFC |lat=22.311886 |long=114.263940 |label_size=90 
+|label='''Hong Kong'''  |mark=Black pog.svg |position=top}}
+
+<!--Philippines-->
+{{Location map~ |AFC |lat=10.711990 |long=122.562510 |label_size=90 
+|label=[[Kaya F.C.–Iloilo|Kaya–Iloilo]] |mark=Pink pog.svg |position=left}}
+{{Location map~ |AFC |lat=10.15361 |long=123.51457 |label_size=90 
+|label=[[Cebu F.C.|DH Cebu]] |mark=Red pog.svg |position=right}}
+
+<!--Singapore-->
+{{Location map~ |AFC |lat=1.1836 |long=103.5137 |label_size=90 
+|label='''Singapore'''|mark=Black pog.svg |position=bottom}}
+
+<!--Indonesia-->
+{{Location map~ |AFC |lat=-6.9965840 |long=107.5274614 |label_size=90 
+|label=[[Persib Bandung|Persib]]|mark=Green pog.svg |position=bottom}}
+
+{{Location map~ |AFC|mark=TransparentPlaceholder.png|marksize=1|lat=-5|long=55|label_size=95|label=
+{{nowrap|'''[[United Arab Emirates|UAE]] teams'''}}<br />
+{{nowrap| [[File:Yellow pog.svg|8px]] [[Shabab Al Ahli Club|Shabab Al-Ahli]]<br />
+[[File:Orange pog.svg|8px]] [[Sharjah FC|Sharjah]]}}
+|position=right}}
+
+{{Location map~ |AFC|mark=TransparentPlaceholder.png|marksize=1|lat=25|long=132|label_size=95|label=
+{{nowrap|'''[[Hong Kong]] teams'''}}<br />
+{{nowrap|[[File:Pink pog.svg|8px]] [[Eastern Sports Club|Eastern]]<br />
+[[File:Blue pog.svg|8px]] [[Lee Man FC|Lee Man]]}}<br /><br />
+
+{{nowrap|'''[[Singapore]] teams'''}}<br />
+{{nowrap|[[File:Green pog.svg|8px]] [[Lion City Sailors FC|Lion City Sailors]]<br />
+[[File:Blue pog.svg|8px]] [[Tampines Rovers]]}}<br /><br />
+
+{{nowrap|'''[[Bangkok Metropolitan Region|Greater Bangkok]] teams'''}}<br />
+{{nowrap|[[File:Blue pog.svg|8px]] [[Bangkok United FC|Bangkok United]]<br />
+[[File:Red pog.svg|8px]] [[Muangthong United F.C.|Muangthong United]]<br />
+[[File:Green pog.svg|8px]] [[Port F.C.|Port]]}}|position=right}}}}
+
+===West Region===
+
+====Group A====
+{{2024–25 AFC Champions League Two group tables|Group A|show_matches=yes|teamwidth=240}}
+
+====Group B====
+{{2024–25 AFC Champions League Two group tables|Group B|show_matches=yes|teamwidth=240}}
+
+====Group C====
+{{2024–25 AFC Champions League Two group tables|Group C|show_matches=yes|teamwidth=240}}
+
+====Group D====
+{{2024–25 AFC Champions League Two group tables|Group D|show_matches=yes|teamwidth=240}}
+
+===East Region===
+
+====Group E====
+{{2024–25 AFC Champions League Two group tables|Group E|show_matches=yes|teamwidth=240}}
+
+====Group F====
+{{2024–25 AFC Champions League Two group tables|Group F|show_matches=yes|teamwidth=240}}
+
+====Group G====
+{{2024–25 AFC Champions League Two group tables|Group G|show_matches=yes|teamwidth=240}}
+
+====Group H====
+{{2024–25 AFC Champions League Two group tables|Group H|show_matches=yes|teamwidth=240}}
+
+==Knockout stage==
+{{main|2024–25 AFC Champions League Two knockout stage}}
+{{#section:2024–25 AFC Champions League Two knockout stage|Format}}
+
+===Bracket===
+{{#section:2024–25 AFC Champions League Two knockout stage|KSBracket}}
+
+===Round of 16===
+{{#lst:2024–25 AFC Champions League Two knockout stage|R16}}
+
+===Quarter-finals===
+{{#lst:2024–25 AFC Champions League Two knockout stage|QF}}
+
+===Semi-finals===
+{{#lst:2024–25 AFC Champions League Two knockout stage|SF}}
+
+===Final===
+{{#lst:2024–25 AFC Champions League Two knockout stage|F}}
+
+==Top scorers==
+{{smalldiv|{{legend|silver|Team eliminated / inactive for this round / matches voided by AFC}}}}
+{{smalldiv|{{legend|#DDDDDD|Player is not in the team but the team is still active for this round.}}}}
+{| class="wikitable" style="text-align:center"
+!Rank!!Player!!Team
+!{{Tooltip|MD1|League stage Matchday 1}}!!{{Tooltip|MD2|League stage Matchday 2}}!!{{Tooltip|MD3|League stage Matchday 3}}!!{{Tooltip|MD4|League stage Matchday 4}}!!{{Tooltip|MD5|League stage Matchday 5}}!!{{Tooltip|MD6|League stage Matchday 6}}
+!{{Tooltip|R16-1|Round of 16 1st leg}}!!{{Tooltip|R16-2|Round of 16 2nd leg}}!!{{Tooltip|QF1|Quarter-finals 1st leg}}!!{{Tooltip|QF2|Quarter-finals 2nd leg}}!!{{Tooltip|SF1|Semi-finals 1st leg}}!!{{Tooltip|SF2|Semi-finals 2nd leg}}!!{{Tooltip|F|Final}}
+!Total
+|-
+!1
+| align="left" |{{Flagicon|IRN}} [[Sardar Azmoun]]
+| align="left" |{{Fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al-Ahli]]
+|1
+|
+|
+|
+|1
+|2
+|2
+|2
+|1
+|
+| colspan="3" style="background:silver;" |
+!9
+|-
+!2
+| align="left" |{{flagicon|SIN}} [[Shawal Anuar]]
+| align="left" |{{flagicon|SIN}} [[Lion City Sailors FC|Lion City Sailors]]
+|
+|2
+|
+|1
+|
+|1
+|1
+|2
+|1
+|
+|
+|
+| 
+! rowspan="1" |8
+|-
+!3
+| align="left" |{{flagicon|IRN}} [[Amirhossein Hosseinzadeh]]
+| align="left" |{{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|
+| style="background-color: silver" |
+|2
+|2
+|1
+| style="background-color: silver" |
+|1
+|1
+|
+|
+| colspan="3" style="background-color:silver" |
+! rowspan="1" |7
+|-
+!4
+| align="left" |{{Flagicon|POL}} [[Patryk Klimala]]
+| align="left" |{{Fbaicon|AUS}} [[Sydney FC]]
+|
+|2
+|
+|
+|1
+|
+|
+|
+|2
+|1
+|
+|
+| style="background-color: silver" |
+!6
+|-
+! rowspan="13" |5
+| align="left" |{{Flagicon|BHR}} [[Kamil Al-Aswad]]
+| align="left" |{{Fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|
+|
+|1
+|3
+|1
+|
+| colspan="2" style="background-color:#DDDDDD" |
+| colspan="5" style="background-color:silver" |
+! rowspan="13" |5
+|-
+| align="left" |{{Flagicon|OMA}} [[Muhsen Al-Ghassani]]
+| align="left" |{{Fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+|2
+|
+|
+|1
+|
+|1
+|
+|1
+| colspan="5" style="background-color:silver" |
+|-
+| align="left" |{{Flagicon|GAM}} [[Musa Barrow]]
+| align="left" |{{Fbaicon|KSA}} [[Al Taawoun FC|Al-Taawoun]]
+|2
+|
+|
+|2
+|
+|
+|
+|
+|
+|1
+|
+|
+| style="background-color: silver" |
+|-
+| align="left" |{{Flagicon|ANG}} [[Gelson Dala]]
+| align="left" |{{Fbaicon|QAT}} [[Al-Wakrah SC|Al-Wakrah]]
+|
+|1
+| style="background-color: silver" |
+| style="background-color: silver" |
+|1
+|
+|1
+|2
+| colspan="5" style="background-color:silver" |
+|-
+| align="left" |{{Flagicon|SEN}} Ousseynou Gueye
+| align="left" |{{Fbaicon|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+|1
+|2
+|
+|1
+|
+|
+|
+|1
+| colspan="5" style="background-color:silver" |
+|-
+| align="left" |{{Flagicon|BRA}} [[Luanzinho]]
+| align="left" |{{Fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|
+|
+|1
+|1
+|1
+|2
+|
+|
+|
+|
+|
+|
+|
+|-
+| align="left" |{{Flagicon|BRA}} [[Caio Lucas]]
+| align="left" |{{Fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|
+|
+|1
+|
+|1
+|1
+|1
+|
+|1
+|
+|
+|
+|
+|-
+| align="left" |{{Flagicon|BRA}} [[Mateusão]]
+| align="left" |{{Flagicon|UAE}} [[Shabab Al Ahli Club|Shabab Al-Ahli]]
+|1
+|1
+|1
+|
+|
+|1
+|
+|1
+|
+|
+| colspan="3" style="background:silver;" |
+|-
+| align="left" |{{Flagicon|MAR}} [[Anas Ouahim]]
+| align="left" |{{Fbaicon|AUS}} [[Sydney FC]]
+|2
+|
+|
+|
+|3
+|
+|
+|
+|
+|
+|
+|
+| style="background-color: silver" |
+|-
+| align="left" |{{Flagicon|BRA}} [[Rafaelson]]
+| align="left" |{{Fbaicon|VIE}} [[Thep Xanh Nam Dinh F.C.|Nam Định]]
+|1
+|
+|1
+|
+|1
+|2
+|
+|
+| colspan="5" style="background-color:silver" |
+|-
+| align="left" |{{Flagicon|AUS}} [[Adrian Segecic]]
+| align="left" |{{Flagicon|AUS}} [[Sydney FC]]
+|
+|
+|1
+|
+|
+|1
+|2
+|1
+|
+|
+|
+|
+| style="background-color: silver" |
+|-
+| align="left" |{{Flagicon|SIN}} [[Song Ui-young]]
+| align="left" |{{Flagicon|SIN}} [[Lion City Sailors FC|Lion City Sailors]]
+|
+|1
+|
+|
+|1
+|3
+|
+|
+|
+|
+|
+|
+|
+|-
+| align="left" |{{Flagicon|BEL}} [[Maxime Lestienne]]
+| align="left" |{{Flagicon|SIN}} [[Lion City Sailors FC|Lion City Sailors]]
+|1
+|
+|
+|1
+|
+|
+|1
+|1
+|
+|
+|
+|
+|1
+|}
+;Note 
+* Goals scored in the qualifying play-offs and matches voided by AFC are not counted when determining top scorer (Regulations Article 64.4)
+
+==See also==
+*[[2024–25 AFC Champions League Elite]]
+*[[2024–25 AFC Challenge League]]
+*[[2024–25 AFC Women's Champions League]]
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+{{AFC Cup seasons}}
+{{2024–25 in Asian football (AFC)}}
+
+{{DEFAULTSORT:AFC Champions League Two}}
+[[Category:2024–25 AFC Champions League Two| ]]
+[[Category:AFC Champions League Two seasons|2024–25]]
+[[Category:2024–25 in Asian men's continental football|2]]

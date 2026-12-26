@@ -1,0 +1,439 @@
+<!--2026-11-29T03:08:03Z-->
+{{Short description|International football competition in Africa}}
+{{Infobox international football competition
+|name         = CAF Confederation Cup knockout stage
+|year         = 2024–25
+|dates        = {{nowrap|2 April – 25 May 2025}}
+|matches      = 14
+|goals        = 21
+|prev_season  = [[2023–24 CAF Confederation Cup knockout stage|2023–24]]
+|next_season  = [[2025–26 CAF Confederation Cup knockout stage|2025–26]]
+}}
+The '''2024–25 CAF Confederation Cup knockout stage''' started on 2 April with the quarter-finals and ended on 25 May 2025 with the [[2025 CAF Confederation Cup final#Second leg|second leg]] of the [[2025 CAF Confederation Cup final|final]] to decide the champions of the [[2024–25 CAF Confederation Cup]]. 8 teams competed in the knockout stage.
+
+Times are local.
+
+==Round and draw dates==
+The schedule was as follows.<ref>{{cite web |url=https://www.cafonline.com/media/0uwfhl1r/2025-comp-calendar.pdf |title=CAF Competitions Calendar 2025 |website=Confederation of African Football |date=19 December 2024 |language=ar}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|Quarter-finals
+|rowspan=3|20 February 2025
+|2 April 2025
+|9 April 2025
+|-
+|Semi-finals
+|20 April 2025
+|27 April 2025
+|-
+|Final
+|17 May 2025
+|25 May 2025
+|}
+
+==Format==
+Each tie in the [[single-elimination tournament|knockout phase]] was played over [[two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score is level, the [[away goals rule]] was applied, i.e. the team that scored more goals away from home over the two legs advanced. If away goals were also equal, then [[Overtime (sports)#Association football|extra time]] was not played and the winners were decided by a [[Penalty shoot-out (association football)|penalty shoot-out]] (Regulations III. 26 & 27).
+<section begin=Format />
+The mechanism of the draws for each round was as follows:
+*In the draw for the quarter-finals, the four group winners were seeded, and the four group runners-up were unseeded. The seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same group could not be drawn against each other, while teams from the same association could be drawn against each other.
+*In the draws for the semi-finals, there were no seedings, and teams from the same group or the same association could be drawn against each other. As the draws for the quarter-finals and semi-finals were held together before the quarter-finals were played, the identity of the quarter-final winners was not known at the time of the semi-final draw.<section end=Format />
+
+==Qualified teams==
+The knockout stage involved the 8 teams qualifying as winners and runners-up of each of the eight groups in the [[2024–25 CAF Confederation Cup group stage|group stage]].
+<section begin=Qualified teams />
+{| class="wikitable"
+|-
+!Group
+!width=200|Winners
+!width=200|Runners-up
+|-
+![[2024–25 CAF Confederation Cup group stage#Group A|A]]
+|{{fbaicon|TAN}} [[Simba S.C.|Simba]]
+|{{fbaicon|ALG}} [[CS Constantine]]
+|-
+![[2024–25 CAF Confederation Cup group stage#Group B|B]]
+|{{fbaicon|MAR}} [[RS Berkane]]
+|{{fbaicon|RSA}} [[Stellenbosch F.C.|Stellenbosch]]
+|-
+![[2024–25 CAF Confederation Cup group stage#Group C|C]]
+|{{fbaicon|ALG}} [[USM Alger]]
+|{{fbaicon|CIV}} [[ASEC Mimosas]]
+|-
+![[2024–25 CAF Confederation Cup group stage#Group D|D]]
+|{{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+|{{fbaicon|EGY}} [[Al Masry SC|Al Masry]]
+|}<section end=Qualified teams />
+
+==Bracket==
+The bracket of the knockout stage was determined as follows:
+
+{| class=wikitable
+|-
+!Round
+!Matchups
+|-
+!Quarter-finals
+|(Group winners hosted the second leg, matchups decided by draw, teams from same group cannot play each other)
+*QF1
+*QF2
+*QF3
+*QF4
+|-
+!Semi-finals
+|(Matchups and order of legs decided by draw, between winners QF1, QF2, QF3, QF4)
+*SF1
+*SF2
+|-
+!Final
+|Winners SF1 and SF2 faced each other in two legs to decide the champions
+|}
+<section begin=Bracket />
+The bracket was decided after the draw for the knockout stage, which was held on 20 February 2025, 17:00 [[UTC+03:00#Arabia Standard Time|AST]] ([[UTC+03:00|UTC+3]]) at the [[beIN Sports]] headquarters in [[Doha]], [[Qatar]].<ref>{{cite web |url=https://www.cafonline.com/news/caf-announces-quarter-finals-draw-dates-for-totalenergies-caf-champions-league-and-totalenergies-caf-confederation-cup/ |title=CAF announces Quarter-Finals Draw Dates for TotalEnergies CAF Champions League and TotalEnergies CAF Confederation Cup |website=Confederation of African Football |date=5 February 2025 |language=en}}</ref>
+
+{{8TeamBracket-2Leg |noseeds=y
+| team-width = 220
+| RD1 = [[2024–25 CAF Confederation Cup knockout stage#Quarter-finals|Quarter-finals]]
+| RD2 = [[2024–25 CAF Confederation Cup knockout stage#Semi-finals|Semi-finals]]
+| RD3 = [[2025 CAF Confederation Cup final|Final]]
+
+| RD1-team1      = {{fbaicon|CIV}} [[ASEC Mimosas]]
+| RD1-score1-1   = 0
+| RD1-score1-2   = 0
+| RD1-score1-agg = '''0'''
+| RD1-team2      = {{fbaicon|MAR}} '''[[RS Berkane]]'''
+| RD1-score2-1   = 1
+| RD1-score2-2   = 1
+| RD1-score2-agg = '''2'''
+
+| RD1-team3      = {{fbaicon|ALG}} '''[[CS Constantine]]''' {{pso}}
+| RD1-score3-1   = 1
+| RD1-score3-2   = 1
+| RD1-score3-agg = '''{{nowrap|2 (4)}}'''
+| RD1-team4      = {{fbaicon|ALG}} [[USM Alger]]
+| RD1-score4-1   = 1
+| RD1-score4-2   = 1
+| RD1-score4-agg = '''{{nowrap|2 (3)}}'''
+
+| RD1-team5      = {{fbaicon|EGY}} [[Al Masry SC|Al Masry]]
+| RD1-score5-1   = 2
+| RD1-score5-2   = 0
+| RD1-score5-agg = '''{{nowrap|2 (1)}}'''
+| RD1-team6      = {{fbaicon|TAN}} '''[[Simba S.C.|Simba]]''' {{pso}}
+| RD1-score6-1   = 0
+| RD1-score6-2   = 2
+| RD1-score6-agg = '''{{nowrap|2 (4)}}'''
+
+| RD1-team7      = {{fbaicon|RSA}} '''[[Stellenbosch F.C.|Stellenbosch]]'''
+| RD1-score7-1   = 0
+| RD1-score7-2   = 1
+| RD1-score7-agg = '''1'''
+| RD1-team8      = {{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+| RD1-score8-1   = 0
+| RD1-score8-2   = 0
+| RD1-score8-agg = '''0'''
+
+| RD2-team1      = {{fbaicon|MAR}} '''[[RS Berkane]]'''
+| RD2-score1-1   = 4
+| RD2-score1-2   = 0
+| RD2-score1-agg = '''4'''
+| RD2-team2      = {{fbaicon|ALG}} [[CS Constantine]]
+| RD2-score2-1   = 0
+| RD2-score2-2   = 1
+| RD2-score2-agg = '''1'''
+
+| RD2-team3      = {{fbaicon|TAN}} '''[[Simba S.C.|Simba]]'''
+| RD2-score3-1   = 1
+| RD2-score3-2   = 0
+| RD2-score3-agg = '''1'''
+| RD2-team4      = {{fbaicon|RSA}} [[Stellenbosch F.C.|Stellenbosch]]
+| RD2-score4-1   = 0
+| RD2-score4-2   = 0
+| RD2-score4-agg = '''0'''
+
+| RD3-team1      = {{fbaicon|MAR}} '''[[RS Berkane]]'''
+| RD3-score1-1   = 2
+| RD3-score1-2   = 1
+| RD3-score1-agg = '''3'''
+| RD3-team2      = {{fbaicon|TAN}} [[Simba S.C.|Simba]]
+| RD3-score2-1   = 0
+| RD3-score2-2   = 1
+| RD3-score2-agg = '''1'''
+}}<section end=Bracket />
+
+==Quarter-finals==
+The draw for the quarter-finals was held on 20 February 2025.
+
+===Summary===
+The first legs were played on 2 April, and the second legs were played on 9 April 2025.
+<section begin=QF />
+{{#invoke:Sports series|main
+|[[Stellenbosch F.C.|Stellenbosch]]|RSA|1–0|[[Zamalek SC|Zamalek]]|EGY|[[2024–25 CAF Confederation Cup knockout stage#Stellenbosch v Zamalek|0–0]]|[[2024–25 CAF Confederation Cup knockout stage#Zamalek v Stellenbosch|1–0]]
+|[[ASEC Mimosas]]|CIV|0–2|[[RS Berkane]]|MAR|[[2024–25 CAF Confederation Cup knockout stage#ASEC Mimosas v RS Berkane|0–1]]|[[2024–25 CAF Confederation Cup knockout stage#RS Berkane v ASEC Mimosas|0–1]]
+|[[CS Constantine]]|ALG|2–2 {{pso|4–3}}|[[USM Alger]]|ALG|[[2024–25 CAF Confederation Cup knockout stage#CS Constantine v USM Alger|1–1]]|[[2024–25 CAF Confederation Cup knockout stage#USM Alger v CS Constantine|1–1]]
+|[[Al Masry SC|Al Masry]]|EGY|2–2 {{pso|1–4}}|[[Simba S.C.|Simba]]|TAN|[[2024–25 CAF Confederation Cup knockout stage#Al Masry v Simba|2–0]]|[[2024–25 CAF Confederation Cup knockout stage#Simba v Al Masry|0–2]]
+}}<section end=QF />
+
+===Matches===
+{{Football box
+|id         = Stellenbosch v Zamalek
+|date       = {{Start date|2025|4|2|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Stellenbosch F.C.|Stellenbosch]] {{fbaicon|RSA}}
+|score      = 0–0
+|team2      = {{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+|goals1     =
+|goals2     =
+|stadium    = [[Cape Town Stadium]], [[Cape Town]]
+|attendance =
+|referee    = [[Tanguy Mebiame]] ([[Gabonese Football Federation|Gabon]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2511634
+}}
+{{Football box
+|id         = Zamalek v Stellenbosch
+|date       = {{Start date|2025|4|9|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = Zamalek {{fbaicon|EGY}}
+|score      = 0–1
+|team2      = {{fbaicon|RSA}} Stellenbosch
+|goals1     =
+|goals2     =
+*[[Sihle Nduli|Nduli]] {{goal|79}}
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Bamlak Tessema Weyesa]] ([[Ethiopian Football Federation|Ethiopia]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2511698
+}}
+''Stellenbosch won 1–0 on aggregate.''
+----
+{{Football box
+|id         = ASEC Mimosas v RS Berkane
+|date       = {{Start date|2025|4|2|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[ASEC Mimosas]] {{fbaicon|CIV}}
+|score      = 0–1
+|team2      = {{fbaicon|MAR}} [[RS Berkane]]
+|goals1     =
+|goals2     =
+*[[Imed Riahi|Riahi]] {{goal|75}}
+|stadium    = [[Felix Houphouet Boigny Stadium]], [[Abidjan]]
+|attendance =
+|referee    = [[Pacifique Ndabihawenimana]] ([[Football Federation of Burundi|Burundi]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2511635
+}}
+{{Football box
+|id         = RS Berkane v ASEC Mimosas
+|date       = {{Start date|2025|4|9|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = RS Berkane {{fbaicon|MAR}}
+|score      = 1–0
+|team2      = {{fbaicon|CIV}} ASEC Mimosas
+|goals1     =
+*[[Oussama Lamlioui|Lamlioui]] {{goal|76}}
+|goals2     =
+|stadium    = [[Berkane Municipal Stadium]], [[Berkane]]
+|attendance =
+|referee    = [[Abongile Tom]] ([[South African Football Association|South&nbsp;Africa]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2511699
+}}
+''RS Berkane won 2–0 on aggregate.''
+----
+{{Football box
+|id         = CS Constantine v USM Alger
+|date       = {{Start date|2025|4|2|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[CS Constantine]] {{fbaicon|ALG}}
+|score      = 1–1
+|team2      = {{fbaicon|ALG}} [[USM Alger]]
+|goals1     =
+*[[Mounder Temine|Temine]] {{goal|29}}
+|goals2     =
+*[[Kévin Mondeko|Mondeko]] {{goal|73}}
+|stadium    = [[Chahid Hamlaoui Stadium]], [[Constantine, Algeria|Constantine]]
+|attendance =
+|referee    = [[Dahane Beida]] ([[Football Federation of the Islamic Republic of Mauritania|Mauritania]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2511696
+}}
+{{Football box
+|id         = USM Alger v CS Constantine
+|date       = {{Start date|2025|4|9|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = USM Alger {{fbaicon|ALG}}
+|score      = 1–1
+|penaltyscore = 3–4
+|team2      = {{fbaicon|ALG}} CS Constantine
+|goals1     =
+*[[Adam Alilet|Alilet]] {{goal|25|pen.}}
+|goals2     =
+*[[Abdennour Belhocini|Belhocini]] {{goal|56}}
+|penalties1 =
+*[[Adam Alilet|Alilet]] {{penmiss}}
+*[[Kévin Mondeko|Mondeko]] {{pengoal}}
+*[[Rayane Mahrouz|Mahrouz]] {{penmiss}}
+*[[Adalid Terrazas|Terrazas]] {{pengoal}}
+*[[Houssam Ghacha|Ghacha]] {{pengoal}}
+|penalties2 =
+*{{pengoal}} [[Brahim Dib|Dib]]
+*{{pengoal}} [[Achraf Boudrama|Boudrama]]
+*{{penmiss}} [[Messala Merbah|Merbah]]
+*{{pengoal}} [[Mounder Temine|Temine]]
+*{{pengoal}} [[Aimen Bouguerra|Bouguerra]]
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]]
+|attendance =
+|referee    = [[Amin Omar]] ([[Egyptian Football Association|Egypt]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2511700
+}}
+''2–2 on aggregate. CS Constantine won 4–3 on penalties.''
+----
+{{Football box
+|id         = Al Masry v Simba
+|date       = {{Start date|2025|4|2|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Al Masry SC|Al Masry]] {{fbaicon|EGY}}
+|score      = 2–0
+|team2      = {{fbaicon|TAN}} [[Simba S.C.|Simba]]
+|goals1     =
+*[[Abderrahim Deghmoum|Deghmoum]] {{goal|16}}
+*[[John Okoye Ebuka|Ebuka]] {{goal|89}}
+|goals2     =
+|stadium    = [[Suez Stadium]], [[Suez]]
+|attendance =
+|referee    = [[Boubou Traoré]] ([[Malian Football Federation|Mali]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2511697
+}}
+{{Football box
+|id         = Simba v Al Masry
+|date       = {{Start date|2025|4|9|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = Simba {{fbaicon|TAN}}
+|score      = 2–0
+|penaltyscore = 4–1
+|team2      = {{fbaicon|EGY}} Al Masry
+|goals1     =
+*[[Elie Mpanzu|Mpanzu]] {{goal|22}}
+*[[Steven Mukwala|Mukwala]] {{goal|32}}
+|goals2     =
+|penalties1 =
+*[[Jean Charles Ahoua|Ahoua]] {{pengoal}}
+*[[Steven Mukwala|Mukwala]] {{pengoal}}
+*[[Kibu Denis|Denis]] {{pengoal}}
+*[[Shomari Kapombe|Kapombe]] {{pengoal}}
+|penalties2 =
+*{{penmiss}} [[Mido Gaber|Gaber]]
+*{{pengoal}} [[Fakhreddine Ben Youssef|Ben Youssef]]
+*{{penmiss}} [[Mahmoud Hamada|Hamada]]
+|stadium    = [[Benjamin Mkapa Stadium]], [[Dar es Salaam]]
+|attendance =
+|referee    = [[Djindo Louis Houngnandande]] ([[Benin Football Federation|Benin]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2511701
+}}
+''2–2 on aggregate. Simba won 4–1 on penalties.''
+
+==Semi-finals==
+The draw for the semi-finals was held on 20 February 2025 (after the quarter-finals draw).
+
+===Summary===
+The first legs were played on 20 April, and the second legs were played on 27 April 2025.
+<section begin=SF />
+{{#invoke:Sports series|main
+|[[RS Berkane]]|MAR|4–1|[[CS Constantine]]|ALG|[[2024–25 CAF Confederation Cup knockout stage#RS Berkane v CS Constantine|4–0]]|[[2024–25 CAF Confederation Cup knockout stage#CS Constantine v RS Berkane|0–1]]
+|[[Simba S.C.|Simba]]|TAN|1–0|[[Stellenbosch F.C.|Stellenbosch]]|RSA|[[2024–25 CAF Confederation Cup knockout stage#Simba v Stellenbosch|1–0]]|[[2024–25 CAF Confederation Cup knockout stage#Stellenbosch v Simba|0–0]]
+}}<section end=SF />
+
+===Matches===
+{{Football box
+|id         = RS Berkane v CS Constantine
+|date       = {{Start date|2025|4|20|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[RS Berkane]] {{fbaicon|MAR}}
+|score      = 4–0
+|team2      = {{fbaicon|ALG}} [[CS Constantine]]
+|goals1     =
+*[[Youssef Mehri|Mehri]] {{goal|1}}
+*[[Paul Bassène|Bassène]] {{goal|21}}
+*[[Oussama Lamlioui|Lamlioui]] {{goal|54||90+2}}
+|goals2     =
+|stadium    = [[Berkane Municipal Stadium]], [[Berkane]]
+|attendance =
+|referee    = [[Mutaz Ibrahim]] ([[Libyan Football Federation|Libya]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2553149
+}}
+{{Football box
+|id         = CS Constantine v RS Berkane
+|date       = {{Start date|2025|4|27|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = CS Constantine {{fbaicon|ALG}}
+|score      = 1–0
+|team2      = {{fbaicon|MAR}} RS Berkane
+|goals1     =
+*[[Abdennour Belhocini|Belhocini]] {{goal|47}}
+|goals2     =
+|stadium    = [[Chahid Hamlaoui Stadium]], [[Constantine, Algeria|Constantine]]
+|attendance =
+|referee    = [[Mahmood Ismail]] ([[Sudan Football Association|Sudan]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2553150
+}}
+''RS Berkane won 4–1 on aggregate.''
+----
+{{Football box
+|id         = Simba v Stellenbosch
+|date       = {{Start date|2025|4|20|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Simba S.C.|Simba]] {{fbaicon|TAN}}
+|score      = 1–0
+|team2      = {{fbaicon|RSA}} [[Stellenbosch F.C.|Stellenbosch]]
+|goals1     =
+*[[Jean Charles Ahoua|Ahoua]] {{goal|45+2}}
+|goals2     =
+|stadium    = [[Amaan Stadium]], [[Zanzibar City]] ([[Zanzibar]])
+|attendance =
+|referee    = [[Jean-Jacques Ndala Ngambo]] ([[Congolese Association Football Federation|DR&nbsp;Congo]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2553147
+}}
+{{Football box
+|id         = Stellenbosch v Simba
+|date       = {{Start date|2025|4|27|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = Stellenbosch {{fbaicon|RSA}}
+|score      = 0–0
+|team2      = {{fbaicon|TAN}} Simba
+|goals1     =
+|goals2     =
+|stadium    = [[Moses Mabhida Stadium]], [[Durban]]
+|attendance =
+|referee    = [[Mohamed Maarouf]] ([[Egyptian Football Association|Egypt]]) 
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2553148
+}}
+''Simba won 1–0 on aggregate.''
+
+==Final==
+{{main|2025 CAF Confederation Cup final}}
+<section begin=F />
+The first leg was played on 17 May, and the second leg was played on 25 May 2025.
+
+{{#invoke:Sports series|main
+|[[RS Berkane]]|MAR|3–1|[[Simba S.C.|Simba]]|TAN|[[2025 CAF Confederation Cup final#First leg|2–0]]|[[2025 CAF Confederation Cup final#Second leg|1–1]]
+}}
+
+{{#lst:2025 CAF Confederation Cup final}}<section end=F />
+
+==See also==
+*[[2024–25 CAF Champions League knockout stage]]
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.cafonline.com/caf-confederation-cup/ TotalEnergies CAF Confederation Cup], CAFonline.com
+
+{{2024–25 in African football (CAF)}}
+
+{{DEFAULTSORT:Caf Confederation Cup Knockout Stage 2024-25}}
+[[Category:2024–25 CAF Confederation Cup]]
+[[Category:April 2025 sports events in Africa]]
+[[Category:May 2025 sports events in Africa]]

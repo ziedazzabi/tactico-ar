@@ -1,0 +1,1762 @@
+<!--2026-12-10T02:46:32Z-->
+{{Short description|Football tournament group stage}}
+
+The '''2026–27 AFC Champions League Two group stage''' began on 15 September and ended on 9 December 2026.<ref name="calendar">{{cite web|url=https://assets.the-afc.com/downloads/calendars/AFC-Competitions-Calendar-(Jul-2026-Jun-2027)-upd-29Jul.pdf|title=AFC Competitions Calendar (Jul 2026 - Jun 2027)|website=the-AFC.com|publisher=Asian Football Confederation|access-date=30 July 2026}}</ref> The top two teams from each group advanced to the [[2026–27 AFC Champions League Two knockout stage|knockout stage]].
+
+==Draw==
+The draw for the group stage was held on 18 August 2026 in [[Kuala Lumpur]], Malaysia. The 32 teams were drawn into eight groups of four: four groups each in the West Region (Groups A–D) and the East Region (Groups E–H).<ref>{{cite web|url=https://www.the-afc.com/en/more/afc_competitions.html/news/202627-line-ups-confirmed-for-afc-men%E2%80%99s-club-competitions|title=2026/27 line-ups confirmed for AFC men’s club competitions|website=the-AFC.com|publisher=Asian Football Confederation|date=10 June 2026|access-date=30 July 2026}}</ref>
+
+===Seeding===
+For each region, teams were seeded into four pots and drawn into the relevant positions within each group, based on their [[2026–27 AFC Champions League Two#Association ranking|association ranking]] and their seeding within their association. Teams from the same association could not be drawn into the same group.
+
+{|class="wikitable"
+!width="12%"|Region
+!width="8%"|Groups
+!width="20%"|Pot 1
+!width="20%"|Pot 2
+!width="20%"|Pot 3
+!width="20%"|Pot 4
+|-
+!rowspan="4"|West Region
+!rowspan="4"|A–D
+|{{fbaicon|UAE}} '''[[Al Jazira Club|Al Jazira]]'''<sup>[[2026–27 AFC Champions League Elite#Qualifying play-offs|ACLE]]</sup>
+|{{fbaicon|QAT}} '''[[Al-Rayyan SC|Al-Rayyan]]'''
+|{{fbaicon|JOR}} [[Al-Faisaly SC|Al-Faisaly]]
+|{{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|-
+|{{fbaicon|JOR}} '''[[Al-Hussein SC (Irbid)|Al-Hussein]]'''<sup>[[2026–27 AFC Champions League Elite#Qualifying play-offs|ACLE]]</sup>
+|{{fbaicon|IRN}} [[Gol Gohar Sirjan F.C.|Gol Gohar]]
+|{{fbaicon|BHR}} [[Al-Muharraq SC|Al-Muharraq]]
+|{{fbaicon|OMA}} [[Al-Nahda Club (Oman)|Al-Nahda]]
+|-
+|{{fbaicon|KSA}} '''[[Al Taawoun FC|Al Taawoun]]'''
+|{{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|{{fbaicon|OMA}} [[Al-Seeb Club|Al-Seeb]]
+|{{fbaicon|IND}} [[East Bengal FC|East Bengal]]<sup>[[2026–27_AFC_Champions_League_Two#Qualifying play-offs|PS]]</sup>
+|-
+|{{fbaicon|UAE}} '''[[Al Wahda FC|Al Wahda]]'''
+|{{fbaicon|IRQ}} '''[[Al-Shorta SC|Al-Shorta]]'''
+|{{fbaicon|KUW}} '''[[Kuwait SC|Al-Kuwait]]'''
+|{{fbaicon|TKM}} '''[[FK Arkadag|Arkadag]]'''<sup>[[2026–27_AFC_Champions_League_Two#Preliminary stage|PS]]</sup>
+|-
+|colspan=6|
+|-
+!rowspan="4"|East Region
+!rowspan="4"|E–H
+|{{fbaicon|KOR}} '''[[Gangwon FC]]'''<sup>[[2026–27 AFC Champions League Elite#Qualifying play-offs|ACLE]]</sup>
+|{{fbaicon|THA}} '''[[BG Pathum United F.C.|BG Pathum United]]'''
+|{{nowrap|{{fbaicon|VIE}} [[Thể Công–Viettel FC|Thể Công–Viettel]]}}
+|{{fbaicon|SGP}} [[Tampines Rovers FC|Tampines Rovers]]
+|-
+|{{nowrap|{{fbaicon|AUS}} [[Adelaide United FC|Adelaide United]]<sup>[[2026–27 AFC Champions League Elite#Qualifying play-offs|ACLE]]</sup>}}
+|{{nowrap|{{fbaicon|CHN}} '''[[Shanghai Shenhua F.C.|Shanghai Shenhua]]'''}}
+|{{fbaicon|SGP}} '''[[Lion City Sailors FC|Lion City Sailors]]'''
+|{{fbaicon|HKG}} [[Tai Po F.C.|Tai Po]]
+|-
+|{{fbaicon|JPN}} '''[[FC Machida Zelvia|Machida Zelvia]]'''
+|{{fbaicon|AUS}} [[Melbourne Victory FC|Melbourne Victory]]
+|{{fbaicon|HKG}} [[Kitchee SC|Kitchee]]
+|{{fbaicon|CAM}} '''[[Phnom Penh Crown FC|Phnom Penh Crown]]'''
+|-
+|{{fbaicon|KOR}} '''[[FC Seoul]]'''
+|{{fbaicon|MAS}} [[Kuching City F.C.|Kuching City]]
+|{{fbaicon|CAM}} [[Preah Khan Reach Svay Rieng FC|PKR Svay Rieng]]
+|{{nowrap|{{fbaicon|IDN}} '''[[Persib Bandung|Persib]]'''<sup>[[2026–27_AFC_Champions_League_Two#Preliminary_stage|PS]]</sup>}}
+|}
+
+Teams in '''bold''' advanced to the knockout stage.
+;Legend
+* '''ACLE''': AFC Champions League Elite qualifying play-off losers
+* '''PS''': Preliminary stage winners
+
+==Schedule==
+The schedule of the group stage was as follows:
+
+{|class="wikitable" style="text-align:center;white-space:nowrap;
+!Round
+!Dates (West region)
+!Dates (East region)
+|-
+|Matchday 1
+|15–16 September 2026
+|16–17 September 2026
+|-
+|Matchday 2
+|13–14 October 2026
+|14–15 October 2026
+|-
+|Matchday 3
+|27–28 October 2026
+|28–29 October 2026
+|-
+|Matchday 4
+|3–4 November 2026
+|4–5 November 2026
+|-
+|Matchday 5
+|24–25 November 2026
+|25–26 November 2026
+|-
+|Matchday 6
+|8–9 December 2026
+|2–3 December 2026
+|}
+
+==Groups==
+===West Region===
+====Group A====
+{{2026–27 AFC Champions League Two group tables|Group A|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = WAH v KSC
+|date       = {{Start date|2026|9|16|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wahda FC|Al Wahda]] {{fbaicon|UAE}}
+|score      = 3–2
+|team2      = {{fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]
+|goals1     =
+*[[Brahima Diarra|B. Diarra]] {{goal|23}}
+*[[Renné Rivas|Rivas]] {{goal|87}}
+*[[Christian Benteke|Benteke]] {{goal|90+7}}
+|goals2     =
+*[[Taha Yassine Khenissi|Khenissi]] {{goal|5}}
+*[[Oumar Gonzalez|O. Gonzalez]] {{goal|8}}
+|stadium    = [[Al Nahyan Stadium]], [[Abu Dhabi]]
+|referee    = Ryo Tanimoto ([[Japan Football Association|Japan]])
+|attendance = 608
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683693
+}}
+{{Football box
+|id         = KHA v NAS
+|date       = {{Start date|2026|9|16|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Khaldiya SC|Al-Khaldiya]] {{fbaicon|BHR}}
+|score      = 0–0
+|team2      = {{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|goals1     =
+|goals2     =
+|stadium    = [[Bahrain National Stadium]], [[Riffa]]
+|referee    = Wiwat Jumpaoon ([[Football Association of Thailand|Thailand]])
+|attendance = 540
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683694
+}}
+----
+{{Football box
+|id         = NAS v WAH
+|date       = {{Start date|2026|10|14|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Nasaf|Nasaf]] {{fbaicon|UZB}}
+|score      = 1–2
+|team2      = {{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+|goals1     =
+*[[Bobur Abdikholikov|Abdikholikov]] {{goal|47}}
+|goals2     =
+*[[Facundo Kruspzky|Kruspzky]] {{goal|23||39}}
+|stadium    = [[Markaziy Stadium (Qarshi)|Markaziy Stadium]], [[Qarshi]]
+|referee    = Ahmad Yacoub Ibrahim ([[Jordan Football Association|Jordan]])
+|attendance = 12,210
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683695
+}}
+{{Football box
+|id         = KSC v KHA
+|date       = {{Start date|2026|10|14|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Kuwait SC|Al-Kuwait]] {{fbaicon|KUW}}
+|score      = 3–1
+|team2      = {{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|goals1     =
+*[[Faisal Zayid|Zayid]] {{goal|45+1}}
+*[[Yousef Nasser|Nasser]] {{goal|65|pen.|90+6}}
+|goals2     =
+*[[Gleison (footballer, born 1995)|Gleison]] {{goal|80}}
+|stadium    = [[Jaber Al-Mubarak Al-Hamad Stadium]], [[Sulaibikhat]]
+|referee    = [[Thoriq Alkatiri]] ([[Football Association of Indonesia|Indonesia]])
+|attendance = 920
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683696
+}}
+----
+{{Football box
+|id         = NAS v KSC
+|date       = {{Start date|2026|10|28|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Nasaf|Nasaf]] {{fbaicon|UZB}}
+|score      = 0–1
+|team2      = {{fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]
+|goals1     =
+|goals2     =
+*[[Mohammad Daham|Daham]] {{goal|40}}
+|stadium    = [[Markaziy Stadium (Qarshi)|Markaziy Stadium]], [[Qarshi]]
+|referee    = Abdulhadi Al-Ruaile ([[Qatar Football Association|Qatar]]) 
+|attendance = 4,610
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683697
+}}
+{{Football box
+|id         = KHA v WAH
+|date       = {{Start date|2026|10|28|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Khaldiya SC|Al-Khaldiya]] {{fbaicon|BHR}}
+|score      = 1–2
+|team2      = {{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+|goals1     =
+*[[Gleison (footballer, born 1995)|Gleison]] {{goal|65}}
+|goals2     =
+*[[Facundo Kruspzky|Kruspzky]] {{goal|43}}
+*[[Ala Zhir|Zhir]] {{goal|74}}
+|stadium    = [[Bahrain National Stadium]], [[Riffa]]
+|referee    = [[Shen Yinhao]] ([[Chinese Football Association|China]])
+|attendance = 327
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683698
+}}
+----
+{{Football box
+|id         = WAH v KHA
+|date       = {{Start date|2026|11|4|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wahda FC|Al Wahda]] {{fbaicon|UAE}}
+|score      = 1–2
+|team2      = {{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|goals1     =
+*[[Christian Benteke|Benteke]] {{goal|55}}
+|goals2     =
+*[[Gleison (footballer, born 1995)|Gleison]] {{goal|67}}
+*[[Saifeddine Bouhra|Bouhra]] {{goal|72}}
+|stadium    = [[Al Nahyan Stadium]], [[Abu Dhabi]]
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 334
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683699
+}}
+{{Football box
+|id         = KSC v NAS
+|date       = {{Start date|2026|11|4|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Kuwait SC|Al-Kuwait]] {{fbaicon|KUW}}
+|score      = 2–3
+|team2      = {{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|goals1     =
+*[[Taha Yassine Khenissi|Khenissi]] {{goal|31|pen.}}
+*[[Mohammad Frieh|Frieh]] {{goal|34}}
+|goals2     =
+*[[Bobur Abdikholikov|Abdikholikov]] {{goal|57||67}}
+*[[Oybek Rustamov|Rustamov]] {{goal|81}}
+|stadium    = [[Jaber Al-Mubarak Al-Hamad Stadium]], [[Sulaibikhat]]
+|referee    = Resul Mämmedow ([[Football Federation of Turkmenistan|Turkmenistan]])
+|attendance = 800
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683700
+}}
+----
+{{Football box
+|id         = NAS v KHA
+|date       = {{Start date|2026|11|25|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Nasaf|Nasaf]] {{fbaicon|UZB}}
+|score      = 1–0
+|team2      = {{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|goals1     =
+*[[Abbos Gulomov|Gulomov]] {{goal|51}}
+|goals2     =
+|stadium    = [[Markaziy Stadium (Qarshi)|Markaziy Stadium]], [[Qarshi]]
+|referee    = Nurzatbek Abdıkadırov ([[Kyrgyz Football Union|Kyrgyzstan]])
+|attendance = 10,251
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683701
+}}
+{{Football box
+|id         = KSC v WAH
+|date       = {{Start date|2026|11|25|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Kuwait SC|Al-Kuwait]] {{fbaicon|KUW}}
+|score      = 1–2
+|team2      = {{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+|goals1     =
+*[[Ebrahim Kameel|Kameel]] {{goal|59}}
+|goals2     =
+*[[Facundo Kruspzky|Kruspzky]] {{goal|63}}
+*[[Abdulla Hamad|A. Hamad]] {{goal|82}}
+|stadium    = [[Jaber Al-Ahmad International Stadium]], [[Ardiya]] 
+|referee    = [[Omar Al-Yaqoubi]] ([[Oman Football Association|Oman]])
+|attendance = 350
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683702
+}}
+----
+{{Football box
+|id         = KHA v KSC
+|date       = {{Start date|2026|12|9|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Khaldiya SC|Al-Khaldiya]] {{fbaicon|BHR}}
+|score      = 0–0
+|team2      = {{fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]
+|goals1     =
+|goals2     =
+|stadium    = [[Bahrain National Stadium]], [[Riffa]]
+|referee    = [[Shen Yinhao]] ([[Chinese Football Association|China]])
+|attendance = 291
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683703
+}}
+{{Football box
+|id         = WAH v NAS
+|date       = {{Start date|2026|12|9|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wahda FC|Al Wahda]] {{fbaicon|UAE}}
+|score      = 2–1
+|team2      = {{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|goals1     =
+*[[Christian Benteke|Benteke]] {{goal|21}}
+*[[Arnau Pradas|Pradas]] {{goal|52}}
+|goals2     =
+*[[Bobur Abdikholikov|Abdikholikov]] {{goal|80|pen.}}
+|stadium    = [[Al Nahyan Stadium]], [[Abu Dhabi]]
+|referee    = Ko Hyung-jin ([[Korea Football Association|South Korea]])
+|attendance = 435
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683704
+}}
+
+====Group B====
+{{2026–27 AFC Champions League Two group tables|Group B|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = GOL v JAZ
+|date       = {{Start date|2026|9|15|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[Gol Gohar Sirjan F.C.|Gol Gohar]] {{fbaicon|IRN}}
+|score      = 0–0
+|team2      = {{fbaicon|UAE}} [[Al Jazira Club|Al Jazira]]
+|goals1     = 
+|goals2     = 
+|stadium    = [[Hisor Central Stadium]], [[Hisor, Tajikistan|Hisor]] (Tajikistan){{refn|group=note|name=Gol Gohar|Gol Gohar played their home matches at the [[Hisor Central Stadium]] in [[Hisor, Tajikistan|Hisor]], Tajikistan, instead of their regular home ground, the [[Gol Gohar Sport Complex]] in [[Sirjan]], Iran, due to the [[2025–2026 Iran massacres|2025–2026 Iranian protesters massacres]] and [[2026 Iran war]].}}
+|referee    = Rustam Lutfullin ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 740
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683705
+}}
+{{Football box
+|id         = ARK v MUH
+|date       = {{Start date|2026|9|15|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FK Arkadag|Arkadag]] {{fbaicon|TKM}}
+|score      = 1–0
+|team2      = {{fbaicon|BHR}} [[Al-Muharraq SC|Al-Muharraq]]
+|goals1     =
+*[[Mekan Saparow|Saparow]] {{goal|52}}
+|goals2     =
+|stadium    = [[Arkadag Stadium]], [[Arkadag]]
+|referee    = Nivon Robesh Gamini ([[Football Federation of Sri Lanka|Sri Lanka]])
+|attendance = 10,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683706
+}}
+----
+{{Football box
+|id         = JAZ v ARK
+|date       = {{Start date|2026|10|14|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Jazira Club|Al Jazira]] {{fbaicon|UAE}}
+|score      = 2–1
+|team2      = {{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|goals1     =
+*[[Malcom (footballer)|Malcom]] {{goal|55|pen.}}
+*[[Nermin Mujkić|Mujkić]] {{goal|90+6}}
+|goals2     =
+*[[Abdy Bäşimow|Bäşimow]] {{goal|66}}
+|stadium    = [[Mohammed bin Zayed Stadium]], [[Abu Dhabi]]
+|referee    = Abdullah Jamali ([[Kuwait Football Association|Kuwait]])
+|attendance = 1,620
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683707
+}}
+{{Football box
+|id         = MUH v GOL
+|date       = {{Start date|2026|10|14|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Muharraq SC|Al-Muharraq]] {{fbaicon|BHR}}
+|score      = 2–0
+|team2      = {{fbaicon|IRN}} [[Gol Gohar Sirjan F.C.|Gol Gohar]]
+|goals1     = 
+*[[Arthur Rezende|Rezende]] {{goal|48|pen.}}
+*[[Facundo Tobares|Tobares]] {{goal|90+4}}
+|goals2     = 
+|stadium    = [[Al-Seeb Stadium]], [[Seeb]] (Oman){{refn|group=note|name=Iran–Bahrain relations|Due to the [[Bahrain–Iran relations|ban on Iranian citizens entering Bahrain]], [[Al-Muharraq SC|Al-Muharraq]] played their home match at [[Al-Seeb Stadium]], [[Seeb]] (Oman) instead of [[Bahrain National Stadium]], [[Riffa]]}}
+|referee    = Ngô Duy Lân ([[Vietnam Football Federation|Vietnam]])
+|attendance = 300
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683708
+}}
+----
+{{Football box
+|id         = GOL v ARK
+|date       = {{Start date|2026|10|28|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[Gol Gohar Sirjan F.C.|Gol Gohar]] {{fbaicon|IRN}}
+|score      = 0–0
+|team2      = {{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|goals1     =
+|goals2     =
+|stadium    = [[Hisor Central Stadium]], [[Hisor, Tajikistan|Hisor]] (Tajikistan){{refn|group=note|name=Gol Gohar}}
+|referee    = Nasrullo Kabirov ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 250
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683709
+}}
+{{Football box
+|id         = JAZ v MUH
+|date       = {{Start date|2026|10|28|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Jazira Club|Al Jazira]] {{fbaicon|UAE}}
+|score      = 4–2
+|team2      = {{fbaicon|BHR}} [[Al-Muharraq SC|Al-Muharraq]]
+|goals1     =
+*[[Malcom (footballer)|Malcom]] {{goal|52|pen.|56||72}}
+*[[Bruno (footballer, born 2001)|Bruno]] {{goal|68}}
+|goals2     =
+*[[Abdulwahab Al-Malood|Al-Malood]] {{goal|3||33}}
+|stadium    = [[Mohammed bin Zayed Stadium]], [[Abu Dhabi]]
+|referee    = Mohammed Al-Hoish ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 1,860
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683710
+}}
+----
+{{Football box
+|id         = ARK v GOL
+|date       = {{Start date|2026|11|4|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FK Arkadag|Arkadag]] {{fbaicon|TKM}}
+|score      = 1–0
+|team2      = {{fbaicon|IRN}} [[Gol Gohar Sirjan F.C.|Gol Gohar]]
+|goals1     =
+*[[Ahmet Ataýew|Ataýew]] {{goal|77}}
+|goals2     =
+|stadium    = [[Arkadag Stadium]], [[Arkadag]]
+|referee    = [[Razlan Joffri Ali]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 10,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683711
+}}
+{{Football box
+|id         = MUH v JAZ
+|date       = {{Start date|2026|11|4|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Muharraq SC|Al-Muharraq]] {{fbaicon|BHR}}
+|score      = 0–3
+|team2      = {{fbaicon|UAE}} [[Al Jazira Club|Al Jazira]]
+|goals1     =
+|goals2     =
+*[[Vinicius Mello|Mello]] {{goal|63}}
+*[[Bruno (footballer, born 2001)|Bruno]] {{goal|69}}
+*[[Igor Serrote|Serrote]] {{goal|90+4}}
+|stadium    = [[Bahrain National Stadium]], [[Riffa]]
+|referee    = Ryo Tanimoto ([[Japan Football Association|Japan]])
+|attendance = 3,167
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683712
+}}
+----
+{{Football box
+|id         = JAZ v GOL
+|date       = {{Start date|2026|11|25|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Jazira Club|Al Jazira]] {{fbaicon|UAE}}
+|score      = 1–0
+|team2      = {{fbaicon|IRN}} [[Gol Gohar Sirjan F.C.|Gol Gohar]]
+|goals1     =
+*[[Talisca]] {{goal|40}}
+|goals2     =
+|stadium    = [[Mohammed bin Zayed Stadium]], [[Abu Dhabi]]
+|referee    = Hanna Hattab ([[Syrian Football Association|Syria]]) (1st half)<br /> Ammar Abo Alo ([[Syria Football Association|Syria]]) (2nd half)
+|attendance = 1,600
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683713
+}}
+{{Football box
+|id         = MUH v ARK
+|date       = {{Start date|2026|11|25|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Muharraq SC|Al-Muharraq]] {{fbaicon|BHR}}
+|score      = 2–4
+|team2      = {{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|goals1     =
+*[[Elliot Simões|Simões]] {{goal|10}}
+*[[Arthur Rezende|Rezende]] {{goal|63}}
+|goals2     =
+*[[Ahmet Ataýew|Ataýew]] {{goal|6}}
+*[[Daýanç Meredow|Meredow]] {{goal|15||50}}
+*[[Mekan Saparow|Saparow]] {{goal|69}}
+|stadium    = [[Bahrain National Stadium]], [[Riffa]]
+|referee    = [[Mohanad Qasim Sarray]] ([[Iraq Football Association|Iraq]])
+|attendance = 2,127
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683714
+}}
+----
+{{Football box
+|id         = GOL v MUH
+|date       = {{Start date|2026|12|9|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[Gol Gohar Sirjan F.C.|Gol Gohar]] {{fbaicon|IRN}}
+|score      = 0–0
+|team2      = {{fbaicon|BHR}} [[Al-Muharraq SC|Al-Muharraq]]
+|goals1     =
+|goals2     =
+|stadium    = [[Hisor Central Stadium]], [[Hisor, Tajikistan|Hisor]] (Tajikistan){{refn|group=note|name=Gol Gohar}}
+|referee    = Faisal Al-Balawi ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 100
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683715
+}}
+{{Football box
+|id         = ARK v JAZ
+|date       = {{Start date|2026|12|9|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FK Arkadag|Arkadag]] {{fbaicon|TKM}}
+|score      = 1–2
+|team2      = {{fbaicon|UAE}} [[Al Jazira Club|Al Jazira]]
+|goals1     =
+*[[Mekan Saparow|Saparow]] {{goal|77}}
+|goals2     =
+*[[Vinicius Mello|Mello]] {{goal|44}}
+*[[Talisca]] {{goal|45+1}}
+|stadium    = [[Arkadag Stadium]], [[Arkadag]]
+|referee    = [[Hiroki Kasahara (referee)|Hiroki Kasahara]] ([[Japan Football Association|Japan]])
+|attendance = 10,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683716
+}}
+
+====Group C====
+{{2026–27 AFC Champions League Two group tables|Group C|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = NAH v TAW
+|date       = {{Start date|2026|9|16|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al-Nahda Club (Oman)|Al-Nahda]] {{fbaicon|OMA}}
+|score      = 1–1
+|team2      = {{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]]
+|goals1     =
+*[[Petrus Boumal|Boumal]] {{goal|81}}
+|goals2     =
+*[[Rakan Al-Tulayhi|Al-Tulayhi]] {{goal|60}}
+|stadium    = [[Sultan Qaboos Sports Complex]], [[Muscat]]
+|referee    = Clifford Daypuyat ([[Philippine Football Federation|Philippines]])
+|attendance = 1,087
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683717
+}}
+{{Football box
+|id         = RAY v FAI
+|date       = {{Start date|2026|9|16|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Rayyan SC|Al-Rayyan]] {{fbaicon|QAT}}
+|score      = 4–3
+|team2      = {{fbaicon|JOR}} [[Al-Faisaly SC|Al-Faisaly]]
+|goals1     =
+*[[David García (footballer, born 1994)|D. García]] {{goal|6}}
+*[[Róger Guedes|Guedes]] {{goal|22}}
+*[[Ahmed Alaaeldin|Alaaeldin]] {{goal|41}}
+*[[Hazem Shehata|Shehata]] {{goal|73}}
+|goals2     =
+*[[Saïdou Simporé|Simporé]] {{goal|45+1}}
+*[[Mohammad Haddad|M. Haddad]] {{goal|78}}
+*[[Ahmad Ersan|Ersan]] {{goal|84}}
+|stadium    = [[Ahmad bin Ali Stadium]], [[Al Rayyan]]
+|referee    = Yahya Al-Mulla ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 4,312
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683718
+}}
+----
+{{Football box
+|id         = TAW v RAY
+|date       = {{Start date|2026|10|14|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Taawoun FC|Al Taawoun]] {{fbaicon|KSA}}
+|score      = 2–1
+|team2      = {{fbaicon|QAT}} [[Al-Rayyan SC|Al-Rayyan]]
+|goals1     =
+*[[Mohammed Al-Kuwaykibi|Al-Kuwaykibi]] {{goal|19}}
+*[[Younes El Bahraoui|El Bahraoui]] {{goal|38}}
+|goals2     =
+*[[Ahmed Al-Ganehi|Al-Ganehi]] {{goal|32}}
+|stadium    = [[Al-Taawoun Stadium]], [[Buraydah, Saudi Arabia|Buraydah]]
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 2,573
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683719
+}}
+{{Football box
+|id         = FAI v NAH
+|date       = {{Start date|2026|10|14|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Faisaly SC|Al-Faisaly]] {{fbaicon|JOR}}
+|score      = 2–0
+|team2      = {{fbaicon|OMA}} [[Al-Nahda Club (Oman)|Al-Nahda]]
+|goals1     =
+*[[Jean Charles Ahoua|Ahoua]] {{goal|30}}
+*[[Ahmad Ersan|Ersan]] {{goal|76}}
+|goals2     =
+|stadium    = [[Amman International Stadium]], [[Amman]]
+|referee    = Venkatesh Ramachandran ([[All India Football Federation|India]])
+|attendance = 6,995
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683720
+}}
+----
+{{Football box
+|id         = NAH v RAY
+|date       = {{Start date|2026|10|28|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al-Nahda Club (Oman)|Al-Nahda]] {{fbaicon|OMA}}
+|score      = 1–4
+|team2      = {{fbaicon|QAT}} [[Al-Rayyan SC|Al-Rayyan]]
+|goals1     =
+*[[Mohammed Al-Ghafri|Al-Ghafri]] {{goal|59|pen.}}
+|goals2     =
+*[[Wesley (footballer, born 1999)|Wesley]] {{goal|3}}
+*[[Yousef Aymen|Aymen]] {{goal|19}}
+*[[Gabriel Pereira (footballer, born 2001)|G. Pereira]] {{goal|64}}
+*[[Ibrahim Al-Hassan|Al-Hassan]] {{goal|87}}
+|stadium    = [[Sultan Qaboos Sports Complex]], [[Muscat]]
+|referee    = Ahmad Alaeddin ([[Lebanese Football Association|Lebanon]])
+|attendance = 686
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683721
+}}
+{{Football box
+|id         = FAI v TAW
+|date       = {{Start date|2026|10|28|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Faisaly SC|Al-Faisaly]] {{fbaicon|JOR}}
+|score      = 0–2
+|team2      = {{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]]
+|goals1     =
+|goals2     =
+*[[Parfait Guiagon|Guiagon]] {{goal|52}}
+*[[Fares Al-Ghamdi|F. Al-Ghamdi]] {{goal|77}}
+|stadium    = [[Amman International Stadium]], [[Amman]]
+|referee    = Ahmed Eisa Darwish ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 8,087
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683722
+}}
+----
+{{Football box
+|id         = RAY v NAH
+|date       = {{Start date|2026|11|4|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Rayyan SC|Al-Rayyan]] {{fbaicon|QAT}}
+|score      = 2–0
+|team2      = {{fbaicon|OMA}} [[Al-Nahda Club (Oman)|Al-Nahda]]
+|goals1     =
+*[[Aleksandar Mitrović|Mitrović]] {{goal|78}}
+*[[Róger Guedes|Guedes]] {{goal|86}}
+|goals2     =
+|stadium    = [[Ahmad bin Ali Stadium]], [[Al Rayyan]]
+|referee    = Zaid Thamer Mohammed ([[Iraq Football Association|Iraq]])
+|attendance = 1,013
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683723
+}}
+{{Football box
+|id         = TAW v FAI
+|date       = {{Start date|2026|11|4|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al Taawoun FC|Al Taawoun]] {{fbaicon|KSA}}
+|score      = 3–1
+|team2      = {{fbaicon|JOR}} [[Al-Faisaly SC|Al-Faisaly]]
+|goals1     =
+*[[Parfait Guiagon|Guiagon]] {{goal|43}}
+*[[Abderrazak Hamdallah|Hamdallah]] {{goal|48|pen.|70}}
+|goals2     =
+*[[Mohammed Al-Saedi|M. Al-Saedi]] {{goal|58|o.g.}}
+|stadium    = [[Al-Taawoun Stadium]], [[Buraydah, Saudi Arabia|Buraydah]]
+|referee    = [[Mooud Bonyadifard]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 3,338
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683724
+}}
+----
+{{Football box
+|id         = FAI v RAY
+|date       = {{Start date|2026|11|25|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Faisaly SC|Al-Faisaly]] {{fbaicon|JOR}}
+|score      = 0–1
+|team2      = {{fbaicon|QAT}} [[Al-Rayyan SC|Al-Rayyan]]
+|goals1     =
+|goals2     =
+*[[Aleksandar Mitrović|Mitrović]] {{goal|37}}
+|stadium    = [[Amman International Stadium]], [[Amman]]
+|referee    = Daniel Elder ([[Football Australia|Australia]])
+|attendance = 1,432
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683725
+}}
+{{Football box
+|id         = TAW v NAH
+|date       = {{Start date|2026|11|25|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al Taawoun FC|Al Taawoun]] {{fbaicon|KSA}}
+|score      = 0–0
+|team2      = {{fbaicon|OMA}} [[Al-Nahda Club (Oman)|Al-Nahda]]
+|goals1     =
+|goals2     =
+|stadium    = [[King Abdullah Sports City Stadium Buraydah|Buraydah Stadium]], [[Buraydah, Saudi Arabia|Buraydah]]
+|referee    = Nasrullo Kabirov ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 4,024
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683726
+}}
+----
+{{Football box
+|id         = NAH v FAI
+|date       = {{Start date|2026|12|9|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al-Nahda Club (Oman)|Al-Nahda]] {{fbaicon|OMA}}
+|score      = 3–2
+|team2      = {{fbaicon|JOR}} [[Al-Faisaly SC|Al-Faisaly]]
+|goals1     =
+*[[Ahad Al Mashaikhi|Al Mashaikhi]] {{goal|38}}
+*[[Petrus Boumal|Boumal]] {{goal|74}}
+*[[Ahmad Abd Rabbo|Abd Rabbo]] {{goal|85|o.g.}}
+|goals2     =
+*[[Anas Al-Awadat|Al-Awadat]] {{goal|19||35}}
+|stadium    = [[Sultan Qaboos Sports Complex]], [[Muscat]]
+|referee    = Rustam Lutfullin ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 482
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683727
+}}
+{{Football box
+|id         = RAY v TAW
+|date       = {{Start date|2026|12|9|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Rayyan SC|Al-Rayyan]] {{fbaicon|QAT}}
+|score      = 1–3
+|team2      = {{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]]
+|goals1     =
+*[[Mailson (footballer, born 1996)|Mailson]] {{goal|80|o.g.}}
+|goals2     =
+*[[Parfait Guiagon|Guiagon]] {{goal|16}}
+*[[Marin Petkov (footballer)|Petkov]] {{goal|23}}
+*[[Younes El Bahraoui|El Bahraoui]] {{goal|51}}
+|stadium    = [[Ahmad bin Ali Stadium]], [[Al Rayyan]]
+|referee    = [[Kim Hee-gon]] ([[Korea Football Association|South Korea]])
+|attendance = 421
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683728
+}}
+
+====Group D====
+{{2026–27 AFC Champions League Two group tables|Group D|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = HUS v EBG
+|date       = {{Start date|2026|9|16|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Hussein SC (Irbid)|Al-Hussein]] {{fbaicon|JOR}}
+|score      = 2–2
+|team2      = {{fbaicon|IND}} [[East Bengal FC|East Bengal]]
+|goals1     =
+*[[Mahmoud Al-Mardi|Al-Mardi]] {{goal|61}}
+*[[Ahmad Assaf|Assaf]] {{goal|87}}
+|goals2     =
+*[[Dani Ramírez|Ramírez]] {{goal|9}}
+*[[Anwar Ali (footballer, born 2000)|A. Ali]] {{goal|40}}
+|stadium    = [[Amman International Stadium]], [[Amman]]
+|referee    = Ahmad Alaeddin ([[Lebanese Football Association|Lebanon]])
+|attendance = 1,645
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683729
+}}
+{{Football box
+|id         = SHO v SEE
+|date       = {{Start date|2026|9|16|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Shorta SC|Al-Shorta]] {{fbaicon|IRQ}}
+|score      = 1–0
+|team2      = {{fbaicon|OMA}} [[Al-Seeb Club|Al-Seeb]]
+|goals1     =
+*[[Hussein Ali Al-Saedi|Al-Saedi]] {{goal|51}}
+|goals2     =
+|stadium    = [[Al-Zawraa Stadium]], [[Baghdad]]
+|referee    = Zayniddin Alimov ([[Kyrgyz Football Union|Kyrgyzstan]])
+|attendance = 3,723
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683730
+}}
+----
+{{Football box
+|id         = EBG v SHO
+|date       = {{Start date|2026|10|13|df=y}}
+|time       = {{UTZ|19:15|5:30}}
+|team1      = [[East Bengal FC|East Bengal]] {{fbaicon|IND}}
+|score      = 2–3
+|team2      = {{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|goals1     =
+*[[David Lalhlansanga|Lalhlansanga]] {{goal|8||40}}
+|goals2     =
+*[[Ahmed Yahya|Yahya]] {{goal|14}}
+*[[Hussein Ali Al-Saedi|Al-Saedi]] {{goal|51}}
+*[[Kingsley Fidelis Kuku|Kuku]] {{goal|53}}
+|stadium    = [[Salt Lake Stadium]], [[Kolkata]]
+|referee    = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 12,765
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683731
+}}
+{{Football box
+|id         = SEE v HUS
+|date       = {{Start date|2026|10|13|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al-Seeb Club|Al-Seeb]] {{fbaicon|OMA}}
+|score      = 0–3
+|team2      = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|goals1     =
+|goals2     =
+*[[Aref Al-Haj|Al-Haj]] {{goal|42|55||82}}
+|stadium    = [[Al-Seeb Stadium]], [[Seeb]]
+|referee    = Ahmad A'Qashah ([[Football Association of Singapore|Singapore]])
+|attendance = 2,350
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683732
+}}
+----
+{{Football box
+|id         = SEE v EBG
+|date       = {{Start date|2026|10|27|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al-Seeb Club|Al-Seeb]] {{fbaicon|OMA}}
+|score      = 0–0
+|team2      = {{fbaicon|IND}} [[East Bengal FC|East Bengal]]
+|goals1     =
+|goals2     =
+|stadium    = [[Al-Seeb Stadium]], [[Seeb]]
+|referee    = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+|attendance = 1,120
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683733
+}}
+{{Football box
+|id         = SHO v HUS
+|date       = {{Start date|2026|10|27|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Shorta SC|Al-Shorta]] {{fbaicon|IRQ}}
+|score      = 1–1
+|team2      = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|goals1     =
+*[[Cristian Barco|Barco]] {{goal|90+5|pen.}}
+|goals2     =
+*[[Abdallah Nasib|Nasib]] {{goal|29}}
+|stadium    = [[Al-Zawraa Stadium]], [[Baghdad]]
+|referee    = Asker Nadjafaliev ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 4,137
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683734
+}}
+----
+{{Football box
+|id         = EBG v SEE
+|date       = {{Start date|2026|11|3|df=y}}
+|time       = {{UTZ|19:15|5:30}}
+|team1      = [[East Bengal FC|East Bengal]] {{fbaicon|IND}}
+|score      = 0–2
+|team2      = {{fbaicon|OMA}} [[Al-Seeb Club|Al-Seeb]]
+|goals1     =
+|goals2     =
+*[[Axel Méyé|Méyé]] {{goal|85}}
+*[[Zahir Al-Aghbari|Al-Aghbari]] {{goal|90+1}}
+|stadium    = [[Salt Lake Stadium]], [[Kolkata]]
+|referee    = [[Thoriq Alkatiri]] ([[Football Association of Indonesia|Indonesia]])
+|attendance = 11,735
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683735
+}}
+{{Football box
+|id         = HUS v SHO
+|date       = {{Start date|2026|11|3|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Hussein SC (Irbid)|Al-Hussein]] {{fbaicon|JOR}}
+|score      = 0–3
+|team2      = {{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|goals1     =
+|goals2     =
+*[[Kingsley Fidelis Kuku|Kuku]] {{goal|14||59}}
+*[[Mohanad Ali|M. Ali]] {{goal|90+3}}
+|stadium    = [[Amman International Stadium]], [[Amman]]
+|referee    = Yahya Al-Mulla ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 2,113
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683736
+}}
+----
+{{Football box
+|id         = EBG v HUS
+|date       = {{Start date|2026|11|24|df=y}}
+|time       = {{UTZ|19:15|5:30}}
+|team1      = [[East Bengal FC|East Bengal]] {{fbaicon|IND}}
+|score      = 1–0
+|team2      = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|goals1     =
+*[[Jeakson Singh Thounaojam|Thounaojam]] {{goal|87}}
+|goals2     =
+|stadium    = [[Salt Lake Stadium]], [[Kolkata]]
+|referee    = Payam Heydari ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 3,751
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683737
+}}
+{{Football box
+|id         = SEE v SHO
+|date       = {{Start date|2026|11|24|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al-Seeb Club|Al-Seeb]] {{fbaicon|OMA}}
+|score      = 2–0
+|team2      = {{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|goals1     =
+*[[Ahmed Al-Riyami|Al-Riyami]] {{goal|36}}
+*[[Ali Al-Busaidi|Al-Busaidi]] {{goal|85}}
+|goals2     =
+|stadium    = [[Al-Seeb Stadium]], [[Seeb]]
+|referee    = Ahmed Khalil ([[Bahrain Football Association|Bahrain]])
+|attendance = 1,320
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683738
+}}
+----
+{{Football box
+|id         = HUS v SEE
+|date       = {{Start date|2026|12|8|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Hussein SC (Irbid)|Al-Hussein]] {{fbaicon|JOR}}
+|score      = 2–0
+|team2      = {{fbaicon|OMA}} [[Al-Seeb Club|Al-Seeb]]
+|goals1     =
+*[[Masoud Juma|Juma]] {{goal|35}}
+*[[Aref Al-Haj|Al-Haj]] {{goal|51}}
+|goals2     =
+|stadium    = [[Amman International Stadium]], [[Amman]]
+|referee    = Adam Kersey ([[Football Australia|Australia]])
+|attendance = 975
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683739
+}}
+{{Football box
+|id         = SHO v EBG
+|date       = {{Start date|2026|12|8|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Shorta SC|Al-Shorta]] {{fbaicon|IRQ}}
+|score      = 3–0
+|team2      = {{fbaicon|IND}} [[East Bengal FC|East Bengal]]
+|goals1     =
+*[[Leonel Ateba|Ateba]] {{goal|61}}
+*[[Ahmed Zero|A. Zero]] {{goal|77}}
+*[[Mohanad Ali|M. Ali]] {{goal|88}}
+|goals2     =
+|stadium    = [[Al-Zawraa Stadium]], [[Baghdad]]
+|referee    = Tuan Yaasin ([[Football Association of Malaysia|Malaysia]])
+|attendance = 1,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683740
+}}
+
+===East Region===
+====Group E====
+{{2026–27 AFC Champions League Two group tables|Group E|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = SEO v SIB
+|date       = {{Start date|2026|9|16|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Seoul]] {{fbaicon|KOR}}
+|score      = 0–1
+|team2      = {{fbaicon|IDN}} [[Persib Bandung|Persib]]
+|goals1     =
+|goals2     =
+*[[Júlio César (footballer, born March 1995)|César]] {{goal|5}}
+|stadium    = [[Seoul World Cup Stadium]], [[Seoul]]
+|referee    = Faisal Al-Balawi ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 5,385
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683741
+}}
+{{Football box
+|id         = TCV v MVC
+|date       = {{Start date|2026|9|16|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Thể Công–Viettel FC|Thể Công–Viettel]] {{fbaicon|VIE}}
+|score      = 1–1
+|team2      = {{fbaicon|AUS}} [[Melbourne Victory FC|Melbourne Victory]]
+|goals1     =
+*[[Ribamar]] {{goal|62}}
+|goals2     =
+*[[Clarismario Santos|Santos]] {{goal|58}}
+|stadium    = [[Hàng Đẫy Stadium]], [[Hanoi]]{{refn|group=note|name=Viettel|Thể Công–Viettel played their home match at the [[Hàng Đẫy Stadium]] in [[Hanoi]], instead of their regular home ground, the [[Mỹ Đình National Stadium|Mỹ Đình Stadium]] in Hanoi.}}
+|referee    = Ismaeel Habib Ali ([[Bahrain Football Association|Bahrain]])
+|attendance = 4,800
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683742
+}}
+----
+{{Football box
+|id         = MVC v SEO
+|date       = {{Start date|2026|10|14|df=y}}
+|time       = {{UTZ|18:45|11}}
+|team1      = [[Melbourne Victory FC|Melbourne Victory]] {{fbaicon|AUS}}
+|score      = 3–0
+|team2      = {{fbaicon|KOR}} [[FC Seoul]]
+|goals1     =
+*[[Guillermo May|May]] {{goal|63}}
+*[[Clarismario Santos|Santos]] {{goal|73}}
+*[[Jordi Valadon|Valadon]] {{goal|84}}
+|goals2     =
+|stadium    = [[Melbourne Rectangular Stadium]], [[Melbourne]]
+|referee    = Clifford Daypuyat ([[Philippine Football Federation|Philippines]])
+|attendance = 2,198
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683743
+}}
+{{Football box
+|id         = SIB v TCV
+|date       = {{Start date|2026|10|14|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Persib Bandung|Persib]] {{fbaicon|IDN}}
+|score      = 1–0
+|team2      = {{fbaicon|VIE}} [[Thể Công–Viettel FC|Thể Công–Viettel]]
+|goals1     =
+*[[Mariano Peralta|Peralta]] {{goal|45|pen.}}
+|goals2     =
+|stadium    = [[Si Jalak Harupat Stadium]], [[Soreang]]
+|referee    = Ahmed Eisa Darwish ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 12,739
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683744
+}}
+----
+{{Football box
+|id         = TCV v SEO
+|date       = {{Start date|2026|10|28|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Thể Công–Viettel FC|Thể Công–Viettel]] {{fbaicon|VIE}}
+|score      = 0–5
+|team2      = {{fbaicon|KOR}} [[FC Seoul]]
+|goals1     =
+|goals2     =
+*[[Moon Seon-min]] {{goal|8}}
+*[[Anderson Oliveira (footballer, born 1998)|A. Oliveira]] {{goal|21}}
+*[[Hwang Do-yun]] {{goal|29}}
+*[[Cho Young-wook]] {{goal|34}}
+*[[Leonardo Acevedo|Acevedo]] {{goal|54}}
+|stadium    = [[Hàng Đẫy Stadium]], [[Hanoi]]{{refn|group=note|name=Viettel}}
+|referee    = [[Yoshimi Yamashita]] ([[Japan Football Association|Japan]])
+|attendance = 6,200
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683745
+}}
+{{Football box
+|id         = SIB v MVC
+|date       = {{Start date|2026|10|28|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Persib Bandung|Persib]] {{fbaicon|IDN}}
+|score      = 2–0
+|team2      = {{fbaicon|AUS}} [[Melbourne Victory FC|Melbourne Victory]]
+|goals1     =
+*[[Balša Sekulić|Sekulić]] {{goal|47||67}}
+|goals2     =
+|stadium    = [[Si Jalak Harupat Stadium]], [[Soreang]]
+|referee    = Sami Al-Ismail ([[Saudi Arabia Football Federation|Saudi Arabia]])
+|attendance = 15,496
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683746
+}}
+----
+{{Football box
+|id         = MVC v SIB
+|date       = {{Start date|2026|11|4|df=y}}
+|time       = {{UTZ|18:45|11}}
+|team1      = [[Melbourne Victory FC|Melbourne Victory]] {{fbaicon|AUS}}
+|score      = 1–2
+|team2      = {{fbaicon|IDN}} [[Persib Bandung|Persib]]
+|goals1     = 
+*[[Júlio César (footballer, born March 1995)|César]] {{goal|71|o.g.}}
+|goals2     =
+*[[Luka Menalo|Menalo]] {{goal|85}}
+*[[Balša Sekulić|Sekulić]] {{goal|90}}
+|stadium    = [[Melbourne Rectangular Stadium]], [[Melbourne]]
+|referee    = Clifford Daypuyat ([[Philippine Football Federation|Philippines]])
+|attendance = 3,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683747
+}}
+{{Football box
+|id         = SEO v TCV
+|date       = {{Start date|2026|11|4|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Seoul]] {{fbaicon|KOR}}
+|score      = 3–0
+|team2      = {{fbaicon|VIE}} [[Thể Công–Viettel FC|Thể Công–Viettel]]
+|goals1     =
+*[[Moon Seon-min]] {{goal|68}}
+*[[Anderson Oliveira (footballer, born 1998)|A. Oliveira]] {{goal|79}}
+*[[Lucas Alves (footballer, born 1992)|L. Alves]] {{goal|90|o.g.}}
+|goals2     =
+|stadium    = [[Seoul World Cup Stadium]], [[Seoul]]
+|referee    = Ammar Abo Alo ([[Syria Football Association|Syria]])
+|attendance = 3,504
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683748
+}}
+----
+{{Football box
+|id         = MVC v TCV
+|date       = {{Start date|2026|11|25|df=y}}
+|time       = {{UTZ|18:45|11}}
+|team1      = [[Melbourne Victory FC|Melbourne Victory]] {{fbaicon|AUS}}
+|score      = 0–0
+|team2      = {{fbaicon|VIE}} [[Thể Công–Viettel FC|Thể Công–Viettel]]
+|goals1     =
+|goals2     =
+|stadium    = [[Kardinia Park (stadium)|Kardinia Park]], [[Geelong]]{{refn|group=note|name=Victory|Melbourne Victory played their Matchday 5 game at the [[Kardinia Park (stadium)|Kardinia Park]] in [[Geelong]], instead of their regular home ground, the [[Melbourne Rectangular Stadium]] in [[Melbourne]].}}
+|referee    = Koki Nagamine ([[Japan Football Association|Japan]])
+|attendance = 1,651
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683749
+}}
+{{Football box
+|id         = SIB v SEO
+|date       = {{Start date|2026|11|25|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Persib Bandung|Persib]] {{fbaicon|IDN}}
+|score      = 3–1
+|team2      = {{fbaicon|KOR}} [[FC Seoul]]
+|goals1     =
+*[[Mariano Peralta|Peralta]] {{goal|6}}
+*[[Luka Menalo|Menalo]] {{goal|41}}
+*[[Beckham Putra|Putra]] {{goal|78}}
+|goals2     =
+*[[Leonardo Acevedo|Acevedo]] {{goal|37}}
+|stadium    = [[Gelora Bandung Lautan Api Stadium]], [[Bandung]]
+|referee    = Meder Tayçiev ([[Kyrgyz Football Union|Kyrgyzstan]])
+|attendance = 20,108
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683750
+}}
+----
+{{Football box
+|id         = TCV v SIB
+|date       = {{Start date|2026|12|2|df=y}}
+|time       = {{UTZ|17:00|7}}
+|team1      = [[Thể Công–Viettel FC|Thể Công–Viettel]] {{fbaicon|VIE}}
+|score      = 0–1
+|team2      = {{fbaicon|IDN}} [[Persib Bandung|Persib]]
+|goals1     =
+|goals2     =
+*[[Uilliam Barros|Barros]] {{goal|30}}
+|stadium    = [[Hàng Đẫy Stadium]], [[Hanoi]]{{refn|group=note|name=Viettel}}
+|referee    = Suhail Al-Mulla ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 5,800
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683751
+}}
+{{Football box
+|id         = SEO v MVC
+|date       = {{Start date|2026|12|2|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Seoul]] {{fbaicon|KOR}}
+|score      = 2–2
+|team2      = {{fbaicon|AUS}} [[Melbourne Victory FC|Melbourne Victory]]
+|goals1     =
+*[[Yazan Al-Arab|Al-Arab]] {{goal|21}}
+*[[Jeong Hyun-woo (footballer, born 2004)|Jeong Hyun-woo]] {{goal|27}}
+|goals2     =
+*[[Guillermo May|May]] {{goal|8}}
+*[[Matthew Grimaldi|Grimaldi]] {{goal|61}}
+|stadium    = [[Seoul World Cup Stadium]], [[Seoul]]
+|referee    = Nivon Robesh Gamini ([[Football Federation of Sri Lanka|Sri Lanka]])
+|attendance = 3,223
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683752
+}}
+
+====Group F====
+{{2026–27 AFC Champions League Two group tables|Group F|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = LCS v BGP
+|date       = {{Start date|2026|9|17|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Lion City Sailors FC|Lion City Sailors]] {{fbaicon|SGP}}
+|score      = 1–1
+|team2      = {{fbaicon|THA}} [[BG Pathum United F.C.|BG Pathum United]]
+|goals1     =
+*[[Marko Nikolić (footballer, born 1998)|Nikolić]] {{goal|25|o.g.}}
+|goals2     =
+*[[Patrik Gustavsson|Gustavsson]] {{goal|51}}
+|stadium    = [[Jalan Besar Stadium]], [[Singapore]]
+|referee    = Resul Mämmedow ([[Football Federation of Turkmenistan|Turkmenistan]])
+|attendance = 1,853
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683753
+}}
+{{Football box
+|id         = ADE v TPF
+|date       = {{Start date|2026|9|17|df=y}}
+|time       = {{UTZ|19:30|9:30}}
+|team1      = [[Adelaide United FC|Adelaide United]] {{fbaicon|AUS}}
+|score      = 3–0
+|team2      = {{fbaicon|HKG}} [[Tai Po F.C.|Tai Po]]
+|goals1     =
+*[[Ethan Alagich|Alagich]] {{goal|19}}
+*[[Juan Muñiz (footballer, born 1992)|Muñiz]] {{goal|48}}
+*[[Craig Goodwin|Goodwin]] {{goal|75}}
+|goals2     =
+|stadium    = [[Hindmarsh Stadium]], [[Adelaide]]
+|referee    = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|attendance = 3,417
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683754
+}}
+----
+{{Football box
+|id         = TPF v LCS
+|date       = {{Start date|2026|10|15|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Tai Po F.C.|Tai Po]] {{fbaicon|HKG}}
+|score      = 0–1
+|team2      = {{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|goals1     =
+|goals2     =
+*[[Matthias Phaëton|Phaëton]] {{goal|48}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Chae Sang-hyeop ([[Korea Football Association|South Korea]])
+|attendance = 976
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683755
+}}
+{{Football box
+|id         = BGP v ADE
+|date       = {{Start date|2026|10|15|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[BG Pathum United F.C.|BG Pathum United]] {{fbaicon|THA}}
+|score      = 1–2
+|team2      = {{fbaicon|AUS}} [[Adelaide United FC|Adelaide United]]
+|goals1     =
+*[[Marin Jurina|Jurina]] {{goal|2}}
+|goals2     =
+*[[Craig Goodwin|Goodwin]] {{goal|10}}
+*[[Ethan Alagich|Alagich]] {{goal|77}}
+|stadium    = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani province|Pathum Thani]]
+|referee    = Mohammed Al-Shammari ([[Qatar Football Association|Qatar]])
+|attendance = 4,317
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683756
+}}
+----
+{{Football box
+|id         = ADE v LCS
+|date       = {{Start date|2026|10|29|df=y}}
+|time       = {{UTZ|18:15|10:30}}
+|team1      = [[Adelaide United FC|Adelaide United]] {{fbaicon|AUS}}
+|score      = 0–2
+|team2      = {{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|goals1     =
+|goals2     =
+*[[Hugo Gomes (footballer, born 1995)|Gomes]] {{goal|80}}
+*[[Lennart Thy|L. Thy]] {{goal|90+3}}
+|stadium    = [[Hindmarsh Stadium]], [[Adelaide]]
+|referee    = Clifford Daypuyat ([[Philippine Football Federation|Philippines]])
+|attendance = 3,762
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683757
+}}
+{{Football box
+|id         = TPF v BGP
+|date       = {{Start date|2026|10|29|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Tai Po F.C.|Tai Po]] {{fbaicon|HKG}}
+|score      = 0–3
+|team2      = {{fbaicon|THA}} [[BG Pathum United F.C.|BG Pathum United]]
+|goals1     =
+|goals2     =
+*[[Anthony Belmonte|Belmonte]] {{goal|27}}
+*[[Hugo Rama|Rama]] {{goal|32}}
+*[[Ratthasat Buaban|Ratthasat]] {{goal|42}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Meder Tayçiev ([[Kyrgyz Football Union|Kyrgyzstan]])
+|attendance = 1,502
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683758
+}}
+----
+{{Football box
+|id         = LCS v ADE
+|date       = {{Start date|2026|11|5|df=y}}
+|time       = {{UTZ|19:30|8}}
+|team1      = [[Lion City Sailors FC|Lion City Sailors]] {{fbaicon|SGP}}
+|score      = 5–0
+|team2      = {{fbaicon|AUS}} [[Adelaide United FC|Adelaide United]]
+|goals1     =
+*[[Matthias Phaëton|Phaëton]] {{goal|8||75}}
+*[[Bailey Wright|Wright]] {{goal|17}}
+*[[Kyoga Nakamura|Nakamura]] {{goal|41}}
+*[[Ilhan Fandi|Ilhan]] {{goal|71}}
+|goals2     =
+|stadium    = [[Jalan Besar Stadium]], [[Singapore]]
+|referee    = Sanzhar Zhakypbekov ([[Kyrgyz Football Union|Kyrgyzstan]])
+|attendance = 1,847
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683759
+}}
+{{Football box
+|id         = BGP v TPF
+|date       = {{Start date|2026|11|5|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[BG Pathum United F.C.|BG Pathum United]] {{fbaicon|THA}}
+|score      = 4–1
+|team2      = {{fbaicon|HKG}} [[Tai Po F.C.|Tai Po]]
+|goals1     =
+*[[Marin Jurina|Jurina]] {{goal|14||37||57}}
+*[[Matheus Costa (footballer, born 1999|M. Costa]] {{goal|63}}
+|goals2     =
+*[[Wallisson Bahia|Wallisson]] {{goal|70}}
+|stadium    = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani province|Pathum Thani]]
+|referee    = Baraa Aisha ([[Palestine Football Association|Palestine]])
+|attendance = 4,963
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683760
+}}
+----
+{{Football box
+|id         = BGP v LCS
+|date       = {{Start date|2026|11|26|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[BG Pathum United F.C.|BG Pathum United]] {{fbaicon|THA}}
+|score      = 0–3
+|team2      = {{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|goals1     =
+|goals2     =
+*[[Ilhan Fandi|Ilhan]] {{goal|5}}
+*[[Hugo Gomes (footballer, born 1995)|H. Gomes]] {{goal|72}}
+*[[Matthias Phaëton|Phaëton]] {{goal|90}}
+|stadium    = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani province|Pathum Thani]]
+|referee    = Mohamad Issa ([[Lebanese Football Association|Lebanon]])
+|attendance = 5,517
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683761
+}}
+{{Football box
+|id         = TPF v ADE
+|date       = {{Start date|2026|11|26|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Tai Po F.C.|Tai Po]] {{fbaicon|HKG}}
+|score      = 1–7
+|team2      = {{fbaicon|AUS}} [[Adelaide United FC|Adelaide United]]
+|goals1     =
+*[[Fabian Talladira|Talladira]] {{goal|52|o.g.}}
+|goals2     =
+*[[Jay Barnett|Barnett]] {{goal|3}}
+*[[Brody Burkitt|Burkitt]] {{goal|5||22||78||89}}
+*[[Mitchell Smith (soccer)|M. Smith]] {{goal|68}}
+*[[Jonny Yull|Yull]] {{goal|71}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Tuan Yaasin ([[Football Association of Malaysia|Malaysia]])
+|attendance = 1,007
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683762
+}}
+----
+{{Football box
+|id         = LCS v TPF
+|date       = {{Start date|2026|12|3|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Lion City Sailors FC|Lion City Sailors]] {{fbaicon|SGP}}
+|score      = 3–0
+|team2      = {{fbaicon|HKG}} [[Tai Po F.C.|Tai Po]]
+|goals1     =
+*[[Toni Datković|Datković]] {{goal|34}}
+*[[Matthias Phaëton|Phaëton]] {{goal|41}}
+*[[Bailey Wright|Wright]] {{goal|90+2}}
+|goals2     =
+|stadium    = [[Jalan Besar Stadium]], [[Singapore]]
+|referee    = Amirçon Horkašev ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 1,345
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683763
+}}
+{{Football box
+|id         = ADE v BGP
+|date       = {{Start date|2026|12|3|df=y}}
+|time       = {{UTZ|20:30|10:30}}
+|team1      = [[Adelaide United FC|Adelaide United]] {{fbaicon|AUS}}
+|score      = 1–2
+|team2      = {{fbaicon|THA}} [[BG Pathum United F.C.|BG Pathum United]]
+|goals1     =
+*[[Jay Barnett|Barnett]] {{goal|48}}
+|goals2     =
+*[[Chanathip Songkrasin|Chanathip]] {{goal|9}}
+*[[Marin Jurina|Jurina]] {{goal|24}}
+|stadium    = [[Hindmarsh Stadium]], [[Adelaide]]
+|referee    = Kim Yu-jeong ([[Korea Football Association|South Korea]])
+|attendance = 3,101
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683764
+}}
+
+====Group G====
+{{2026–27 AFC Champions League Two group tables|Group G|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = MCZ v PKR
+|date       = {{Start date|2026|9|17|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Machida Zelvia|Machida Zelvia]] {{fbaicon|JPN}}
+|score      = 2–0
+|team2      = {{fbaicon|CAM}} [[Preah Khan Reach Svay Rieng FC|PKR Svay Rieng]]
+|goals1     =
+*[[Mitch Duke|Duke]] {{goal|21}}
+*[[Tete Yengi|T. Yengi]] {{goal|60}}
+|goals2     =
+|stadium    = [[Machida GION Stadium]], [[Machida, Tokyo|Machida]]
+|referee    = Ammar Abo Alo ([[Syria Football Association|Syria]])
+|attendance = 2,753
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683765
+}}
+{{Football box
+|id         = SHS v TAM
+|date       = {{Start date|2026|9|17|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Shanghai Shenhua F.C.|Shanghai Shenhua]] {{fbaicon|CHN}}
+|score      = 2–1
+|team2      = {{fbaicon|SGP}} [[Tampines Rovers FC|Tampines Rovers]]
+|goals1     =
+*[[Xu Haoyang]] {{goal|19}}
+*[[Yang Shuai (footballer)|Yang Shuai]] {{goal|62}}
+|goals2     =
+*[[Faris Ramli|F. Ramli]] {{goal|33}}
+|stadium    = [[Shanghai Stadium]], [[Shanghai]]
+|referee    = [[Mooud Bonyadifard]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 24,024
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683766
+}}
+----
+{{Football box
+|id         = PKR v SHS
+|date       = {{Start date|2026|10|15|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Preah Khan Reach Svay Rieng FC|PKR Svay Rieng]] {{fbaicon|CAM}}
+|score      = 0–0
+|team2      = {{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|goals1     =
+|goals2     =
+|stadium    = [[Morodok Techo National Stadium]], [[Phnom Penh]]{{refn|group=note|name=Svay Rieng|Svay Rieng played their home match at the [[Morodok Techo National Stadium]] in [[Phnom Penh]], instead of their regular home ground, the [[Svay Rieng Stadium]] in [[Svay Rieng Province|Svay Rieng]], which was undergoing major renovations.}}
+|referee    = Ali Al Ashkar ([[Lebanese Football Association|Lebanon]])
+|attendance = 6,274
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683767
+}}
+{{Football box
+|id         = TAM v MCZ
+|date       = {{Start date|2026|10|15|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Tampines Rovers FC|Tampines Rovers]] {{fbaicon|SGP}}
+|score      = 0–1
+|team2      = {{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]]
+|goals1     =
+|goals2     =
+*[[Henry Heroki Mochizuki|Mochizuki]] {{goal|90+4}}
+|stadium    = [[Jalan Besar Stadium]], [[Singapore]]{{refn|group=note|name=Tampines|Tampines Rovers played their home match at the [[Jalan Besar Stadium]] in [[Singapore]], instead of their regular home ground, the [[Our Tampines Hub]] in Singapore, which did not meet AFC requirements.}}
+|referee    = Hussain Al-Showaikh ([[Bahrain Football Association|Bahrain]])
+|attendance = 947
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683768
+}}
+----
+{{Football box
+|id         = TAM v PKR
+|date       = {{Start date|2026|10|29|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Tampines Rovers FC|Tampines Rovers]] {{fbaicon|SGP}}
+|score      = 1–5
+|team2      = {{fbaicon|CAM}} [[Preah Khan Reach Svay Rieng FC|PKR Svay Rieng]]
+|goals1     =
+*[[Raoul Suhaimi|R. Suhaimi]] {{goal|90}}
+|goals2     =
+*[[Martins Júnior (footballer)|M. Júnior]] {{goal|9}}
+*[[Tiago Alves (footballer, born 1996)|Alves]] {{goal|15||24}}
+*[[Kwame Peprah|Peprah]] {{goal|42}}
+*[[Ofufu Ibeh|Ibeh]] {{goal|69}}
+|stadium    = [[Jalan Besar Stadium]], [[Singapore]]{{refn|group=note|name=Tampines}}
+|referee    = Yahya Al-Mulla ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 573
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683769
+}}
+{{Football box
+|id         = SHS v MCZ
+|date       = {{Start date|2026|10|29|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Shanghai Shenhua F.C.|Shanghai Shenhua]] {{fbaicon|CHN}}
+|score      = 0–1
+|team2      = {{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]]
+|goals1     =
+|goals2     =
+*[[Ryōhei Shirasaki|Shirasaki]] {{goal|28}}
+|stadium    = [[Shanghai Stadium]], [[Shanghai]]
+|referee    = Payam Heydari ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 20,698
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683770
+}}
+----
+{{Football box
+|id         = MCZ v SHS
+|date       = {{Start date|2026|11|5|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Machida Zelvia|Machida Zelvia]] {{fbaicon|JPN}}
+|score      = 2–1
+|team2      = {{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|goals1     =
+*[[Hokuto Shimoda|Shimoda]] {{goal|29}}
+*[[Keiya Sento|Sento]] {{goal|78}}
+|goals2     =
+*[[Rafael Ratão|Ratão]] {{goal|59}}
+|stadium    = [[Machida GION Stadium]], [[Machida, Tokyo|Machida]]
+|referee    = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+|attendance = 3,474
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683771
+}}
+{{Football box
+|id         = PKR v TAM
+|date       = {{Start date|2026|11|5|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Preah Khan Reach Svay Rieng FC|PKR Svay Rieng]] {{fbaicon|CAM}}
+|score      = 2–0
+|team2      = {{fbaicon|SGP}} [[Tampines Rovers FC|Tampines Rovers]]
+|goals1     = 
+*[[Tiago Alves (footballer, born 1996)|Alves]] {{goal|32}}
+*[[Johannes Tartarotti|Tartarotti]] {{goal|78}}
+|goals2     =
+|stadium    = [[Morodok Techo National Stadium]], [[Phnom Penh]]{{refn|group=note|name=Svay Rieng}}
+|referee    = Sami Al-Ismail ([[Saudi Arabia Football Federation|Saudi Arabia]])
+|attendance = 4,669
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683772
+}}
+----
+{{Football box
+|id         = TAM v SHS
+|date       = {{Start date|2026|11|26|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Tampines Rovers FC|Tampines Rovers]] {{fbaicon|SGP}}
+|score      = 1–7
+|team2      = {{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|goals1     =
+*[[Seiga Sumi|Sumi]] {{goal|45+2}}
+|goals2     =
+*[[Xie Pengfei]] {{goal|9||23||77}}
+*[[Rafael Ratão|Ratão]] {{goal|37||74}}
+*[[Luís Asué|Asué]] {{goal|48||90}}
+|stadium    = [[Jalan Besar Stadium]], [[Singapore]]{{refn|group=note|name=Tampines}}
+|referee    = Wael Haidar ([[Lebanese Football Association|Lebanon]])
+|attendance = 1,037
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683773
+}}
+{{Football box
+|id         = PKR v MCZ
+|date       = {{Start date|2026|11|26|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Preah Khan Reach Svay Rieng FC|PKR Svay Rieng]] {{fbaicon|CAM}}
+|score      = 2–0
+|team2      = {{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]]
+|goals1     =
+*[[Martins Júnior (footballer)|M. Júnior]] {{goal|59}}
+*[[Tiago Alves (footballer, born 1996)|Alves]] {{goal|72}}
+|goals2     =
+|stadium    = [[Morodok Techo National Stadium]], [[Phnom Penh]]{{refn|group=note|name=Svay Rieng}}
+|referee    = Wong Wai Lun ([[Hong Kong Football Association|Hong Kong]])
+|attendance = 7,857
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683774
+}}
+----
+{{Football box
+|id         = MCZ v TAM
+|date       = {{Start date|2026|12|3|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[FC Machida Zelvia|Machida Zelvia]] {{fbaicon|JPN}}
+|score      = 2–1
+|team2      = {{fbaicon|SGP}} [[Tampines Rovers FC|Tampines Rovers]]
+|goals1     =
+*[[Tete Yengi|T. Yengi]] {{goal|87}}
+*[[Takuma Nishimura (footballer)|Nishimura]] {{goal|90}}
+|goals2     =
+*[[Yuki Kobayashi (footballer, born 1992)|Y. Kobayashi]] {{goal|19}}
+|stadium    = [[Machida GION Stadium]], [[Machida, Tokyo|Machida]]
+|referee    = Saud Al-Samhan ([[Kuwait national football team|Kuwait]])
+|attendance = 2,273
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683775
+}}
+{{Football box
+|id         = SHS v PKR
+|date       = {{Start date|2026|12|3|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Shanghai Shenhua F.C.|Shanghai Shenhua]] {{fbaicon|CHN}}
+|score      = 1–0
+|team2      = {{fbaicon|CAM}} [[Preah Khan Reach Svay Rieng FC|PKR Svay Rieng]]
+|goals1     =
+*[[Han Jiawen]] {{goal|82}}
+|goals2     =
+|stadium    = [[Kunshan Olympic Sports Center|Kunshan Olympic Sports Centre Stadium]], [[Kunshan]]
+|referee    = Daniel Elder ([[Football Australia|Australia]])
+|attendance = 12,558
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683776
+}}
+
+====Group H====
+{{2026–27 AFC Champions League Two group tables|Group H|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = KIT v GWN
+|date       = {{Start date|2026|9|17|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Kitchee SC|Kitchee]] {{fbaicon|HKG}}
+|score      = 0–0
+|team2      = {{fbaicon|KOR}} [[Gangwon FC]]
+|goals1     =
+|goals2     =
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Ahmad Yacoub Ibrahim ([[Jordan Football Association|Jordan]])
+|attendance = 2,899
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683777
+}}
+{{Football box
+|id         = PPC v KUC
+|date       = {{Start date|2026|9|17|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Phnom Penh Crown FC|Phnom Penh Crown]] {{fbaicon|CAM}}
+|score      = 2–1
+|team2      = {{fbaicon|MAS}} [[Kuching City F.C.|Kuching City]]
+|goals1     =
+*[[Moses Dyer|Dyer]] {{goal|55||90+1}}
+|goals2     =
+*[[Ajdin Mujagić|Mujagić]] {{goal|73}}
+|stadium    = [[Morodok Techo National Stadium]], [[Phnom Penh]]{{refn|group=note|name=PPC|Phnom Penh Crown played their home match at the [[Morodok Techo National Stadium]] in [[Phnom Penh]], instead of their regular home ground, the [[RSN Stadium|Phnom Penh Crown Stadium]] in Phnom Penh, which did not meet AFC requirements.}}
+|referee    = Baraa Aisha ([[Palestine Football Association|Palestine]])
+|attendance = 6,378
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683778
+}}
+----
+{{Football box
+|id         = GWN v PPC
+|date       = {{Start date|2026|10|15|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gangwon FC]] {{fbaicon|KOR}}
+|score      = 1–2
+|team2      = {{fbaicon|CAM}} [[Phnom Penh Crown FC|Phnom Penh Crown]]
+|goals1     =
+*[[Abdallah Hleihel|Hleihel]] {{goal|61|pen.}}
+|goals2     =
+*[[Guytho Mijland|Mijland]] {{goal|44}}
+*[[Moses Dyer|Dyer]] {{goal|78|pen.}}
+|stadium    = [[Gangneung HIGH1 ARENA]], [[Gangneung]]
+|referee    = Zaid Thamer Mohammed ([[Iraq Football Association|Iraq]])
+|attendance = 2,207
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683779
+}}
+{{Football box
+|id         = KUC v KIT
+|date       = {{Start date|2026|10|15|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Kuching City F.C.|Kuching City]] {{fbaicon|MAS}}
+|score      = 1–1
+|team2      = {{fbaicon|HKG}} [[Kitchee SC|Kitchee]]
+|goals1     =
+*[[Pong Cheuk Hei|Pong]] {{goal|2|o.g.}}
+|goals2     =
+*[[Everton Camargo|Camargo]] {{goal|14}}
+|stadium    = [[Taha Ariffin Stadium]], [[Kuching]]
+|referee    = Ahmed Kadhim Gatea ([[Iraq Football Association|Iraq]])
+|attendance = 5,545
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683780
+}}
+----
+{{Football box
+|id         = GWN v KUC
+|date       = {{Start date|2026|10|29|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gangwon FC]] {{fbaicon|KOR}}
+|score      = 1–0
+|team2      = {{fbaicon|MAS}} [[Kuching City F.C.|Kuching City]]
+|goals1     =
+*[[Choe Byeong-chan]] {{goal|28}}
+|goals2     =
+|stadium    = [[Gangneung HIGH1 ARENA]], [[Gangneung]]
+|referee    = Du Jianxin ([[Chinese Football Association|China]])
+|attendance = 1,517
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683781
+}}
+{{Football box
+|id         = PPC v KIT
+|date       = {{Start date|2026|10|29|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Phnom Penh Crown FC|Phnom Penh Crown]] {{fbaicon|CAM}}
+|score      = 2–0
+|team2      = {{fbaicon|HKG}} [[Kitchee SC|Kitchee]]
+|goals1     =
+*[[Sa Ty|Ty]] {{goal|89}}
+*[[Daniel Bareš|Bareš]] {{goal|90+3}}
+|goals2     =
+|stadium    = [[Morodok Techo National Stadium]], [[Phnom Penh]]{{refn|group=note|name=PPC}}
+|referee    = Naufal Adya Fairuski ([[Football Association of Indonesia|Indonesia]])
+|attendance = 3,948
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683782
+}}
+----
+{{Football box
+|id         = KIT v PPC
+|date       = {{Start date|2026|11|5|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Kitchee SC|Kitchee]] {{fbaicon|HKG}}
+|score      = 2–1
+|team2      = {{fbaicon|CAM}} [[Phnom Penh Crown FC|Phnom Penh Crown]]
+|goals1     =
+*[[Ruslan Mingazow|Mingazow]] {{goal|2}}
+*[[Kendy (footballer, born 1999)|Kendy]] {{goal|90+1}}
+|goals2     =
+*[[Guytho Mijland|Mijland]] {{goal|86}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Wiwat Jumpaoon ([[Football Association of Thailand|Thailand]])
+|attendance = 1,542
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683783
+}}
+{{Football box
+|id         = KUC v GWN
+|date       = {{Start date|2026|11|5|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Kuching City F.C.|Kuching City]] {{fbaicon|MAS}}
+|score      = 2–0
+|team2      = {{fbaicon|KOR}} [[Gangwon FC]]
+|goals1     = 
+*[[Safawi Rasid|Safawi]] {{goal|13||20}}
+|goals2     =
+|stadium    = [[Taha Ariffin Stadium]], [[Kuching]]
+|referee    = Mahmoud Al-Sawalmeh ([[Jordan Football Association|Jordan]])
+|attendance = 3,216
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683784
+}}
+----
+{{Football box
+|id         = GWN v KIT
+|date       = {{Start date|2026|11|26|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gangwon FC]] {{fbaicon|KOR}}
+|score      = 3–2
+|team2      = {{fbaicon|HKG}} [[Kitchee SC|Kitchee]]
+|goals1     =
+*[[Kim Dae-won (footballer, born 1997)|Kim Dae-won]] {{goal|44||58}}
+*[[Shin Min-ha]] {{goal|90+2}}
+|goals2     =
+*[[Everton Camargo|Camargo]] {{goal|1}}
+*[[Asier Illarramendi|Illarramendi]] {{goal|50}}
+|stadium    = [[Gangneung HIGH1 ARENA]], [[Gangneung]]
+|referee    = Sultan Al-Hammadi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 1,217
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683785
+}}
+{{Football box
+|id         = KUC v PPC
+|date       = {{Start date|2026|11|26|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Kuching City F.C.|Kuching City]] {{fbaicon|MAS}}
+|score      = 3–0
+|team2      = {{fbaicon|CAM}} [[Phnom Penh Crown FC|Phnom Penh Crown]]
+|goals1     =
+*[[Safawi Rasid|Safawi]] {{goal|32}}
+*[[Jerome Mpacko|Mpacko]] {{goal|75}}
+*[[Dylan Wenzel-Halls|Wenzel-Halls]] {{goal|90+2}}
+|goals2     =
+|stadium    = [[Taha Ariffin Stadium]], [[Kuching]]
+|referee    = Mohammed Al-Shammari ([[Qatar Football Association|Qatar]])
+|attendance = 2,684
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683786
+}}
+----
+{{Football box
+|id         = KIT v KUC
+|date       = {{Start date|2026|12|3|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Kitchee SC|Kitchee]] {{fbaicon|HKG}}
+|score      = 2–0
+|team2      = {{fbaicon|MAS}} [[Kuching City F.C.|Kuching City]]
+|goals1     =
+*[[Koldo Obieta|Obieta]] {{goal|45+2||57}}
+|goals2     =
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Resul Mämmedow ([[Football Federation of Turkmenistan|Turkmenistan]])
+|attendance = 2,218
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683787
+}}
+{{Football box
+|id         = PPC v GWN
+|date       = {{Start date|2026|12|3|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Phnom Penh Crown FC|Phnom Penh Crown]] {{fbaicon|CAM}}
+|score      = 0–2
+|team2      = {{fbaicon|KOR}} [[Gangwon FC]]
+|goals1     =
+|goals2     =
+*[[Shin Min-ha]] {{goal|24}}
+*[[Choe Byeong-chan]] {{goal|54}}
+|stadium    = [[Morodok Techo National Stadium]], [[Phnom Penh]]{{refn|group=note|name=PPC}}
+|referee    = Shukri Al-Hunfush ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 3,948
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20262027/2683788
+}}
+
+==See also==
+*[[2026–27 AFC Champions League Elite league stage]]
+*[[2026–27 AFC Challenge League group stage]]
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{Reflist}}
+
+==External links==
+*{{Official website|https://www.the-afc.com/en/club/afc_champions_league_two/home.html}}
+
+{{2026–27 in Asian football (AFC)}}
+
+[[Category:2026–27 AFC Champions League Two]]

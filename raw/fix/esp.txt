@@ -1,0 +1,380 @@
+2026-08-15|19:30|Deportivo Alavés|Getafe CF|Matchday 1
+2026-08-15|21:30|Sevilla FC|Rayo Vallecano de Madrid|Matchday 1
+2026-08-16|17:00|Real Racing Club de Santander|Villarreal CF|Matchday 1
+2026-08-16|19:00|RCD Espanyol de Barcelona|Levante UD|Matchday 1
+2026-08-17|21:00|RC Deportivo La Coruña|Elche CF|Matchday 1
+2026-08-19|21:00|Club Atlético de Madrid|Málaga CF|Matchday 1
+2026-08-20|21:00|Rayo Vallecano de Madrid|Deportivo Alavés|Matchday 2
+2026-08-21|21:00|Real Betis Balompié|Real Sociedad de Fútbol|Matchday 2
+2026-08-22|17:00|Athletic Club|Sevilla FC|Matchday 2
+2026-08-22|19:30|Valencia CF|RC Celta de Vigo|Matchday 2
+2026-08-22|21:30|RCD Espanyol de Barcelona|Real Madrid CF|Matchday 2
+2026-08-23|17:00|Club Atlético de Madrid|Villarreal CF|Matchday 2
+2026-08-23|19:30|Getafe CF|Real Racing Club de Santander|Matchday 2
+2026-08-23|21:30|Elche CF|FC Barcelona|Matchday 2
+2026-08-24|19:30|CA Osasuna|Levante UD|Matchday 2
+2026-08-24|21:30|Málaga CF|RC Deportivo La Coruña|Matchday 2
+2026-08-25|21:00|Valencia CF|Real Betis Balompié|Matchday 1
+2026-08-26|21:00|Real Madrid CF|Real Sociedad de Fútbol|Matchday 1
+2026-08-27|20:30|RC Celta de Vigo|CA Osasuna|Matchday 1
+2026-08-27|21:00|FC Barcelona|Athletic Club|Matchday 1
+2026-08-28|19:00|Real Racing Club de Santander|Elche CF|Matchday 3
+2026-08-28|21:30|Deportivo Alavés|Villarreal CF|Matchday 3
+2026-08-29|17:00|Levante UD|Real Betis Balompié|Matchday 3
+2026-08-29|19:00|Real Sociedad de Fútbol|RCD Espanyol de Barcelona|Matchday 3
+2026-08-29|21:30|Sevilla FC|Club Atlético de Madrid|Matchday 3
+2026-08-30|17:00|Real Madrid CF|Málaga CF|Matchday 3
+2026-08-30|19:30|RC Deportivo La Coruña|Valencia CF|Matchday 3
+2026-08-30|21:30|RC Celta de Vigo|Athletic Club|Matchday 3
+2026-08-31|19:30|CA Osasuna|Getafe CF|Matchday 3
+2026-08-31|21:30|FC Barcelona|Rayo Vallecano de Madrid|Matchday 3
+2026-09-03|21:00|Real Sociedad de Fútbol|RC Celta de Vigo|Matchday 6
+2026-09-04|21:00|Real Betis Balompié|Real Madrid CF|Matchday 4
+2026-09-05|16:15|Athletic Club|Club Atlético de Madrid|Matchday 4
+2026-09-05|18:30|Rayo Vallecano de Madrid|Real Racing Club de Santander|Matchday 4
+2026-09-05|21:00|Villarreal CF|RC Deportivo La Coruña|Matchday 4
+2026-09-06|16:15|Valencia CF|FC Barcelona|Matchday 4
+2026-09-06|18:30|Deportivo Alavés|CA Osasuna|Matchday 4
+2026-09-06|18:30|Málaga CF|Levante UD|Matchday 4
+2026-09-06|21:00|RCD Espanyol de Barcelona|Sevilla FC|Matchday 4
+2026-09-07|19:00|Getafe CF|RC Celta de Vigo|Matchday 4
+2026-09-07|21:30|Elche CF|Real Sociedad de Fútbol|Matchday 4
+2026-09-11|21:00|Sevilla FC|Valencia CF|Matchday 5
+2026-09-12|14:00|Real Racing Club de Santander|Deportivo Alavés|Matchday 5
+2026-09-12|16:15|CA Osasuna|RCD Espanyol de Barcelona|Matchday 5
+2026-09-12|18:30|Athletic Club|Elche CF|Matchday 5
+2026-09-12|21:00|Real Madrid CF|Rayo Vallecano de Madrid|Matchday 5
+2026-09-13|14:00|RC Celta de Vigo|Málaga CF|Matchday 5
+2026-09-13|16:15|Levante UD|FC Barcelona|Matchday 5
+2026-09-13|18:30|Getafe CF|RC Deportivo La Coruña|Matchday 5
+2026-09-13|21:00|Real Sociedad de Fútbol|Club Atlético de Madrid|Matchday 5
+2026-09-14|21:00|Villarreal CF|Real Betis Balompié|Matchday 5
+2026-09-15|19:00|Rayo Vallecano de Madrid|RCD Espanyol de Barcelona|Matchday 6
+2026-09-15|20:00|Deportivo Alavés|Valencia CF|Matchday 6
+2026-09-15|21:30|Elche CF|Real Madrid CF|Matchday 6
+2026-09-16|19:00|RC Deportivo La Coruña|Sevilla FC|Matchday 6
+2026-09-16|19:00|Club Atlético de Madrid|CA Osasuna|Matchday 6
+2026-09-16|21:30|FC Barcelona|Real Racing Club de Santander|Matchday 6
+2026-09-17|19:00|Real Betis Balompié|Getafe CF|Matchday 6
+2026-09-17|21:30|Málaga CF|Villarreal CF|Matchday 6
+2026-09-18|21:00|RCD Espanyol de Barcelona|Elche CF|Matchday 7
+2026-09-19|14:00|CA Osasuna|Rayo Vallecano de Madrid|Matchday 7
+2026-09-19|16:15|Athletic Club|Deportivo Alavés|Matchday 7
+2026-09-19|18:30|RC Celta de Vigo|Real Racing Club de Santander|Matchday 7
+2026-09-19|21:00|Sevilla FC|FC Barcelona|Matchday 7
+2026-09-20|14:00|Getafe CF|Málaga CF|Matchday 7
+2026-09-20|16:15|Club Atlético de Madrid|Real Madrid CF|Matchday 7
+2026-09-20|18:30|RC Deportivo La Coruña|Real Betis Balompié|Matchday 7
+2026-09-20|18:30|Villarreal CF|Levante UD|Matchday 7
+2026-09-20|21:00|Valencia CF|Real Sociedad de Fútbol|Matchday 7
+2026-10-09|21:00|Málaga CF|RCD Espanyol de Barcelona|Matchday 8
+2026-10-10|14:00|Rayo Vallecano de Madrid|Athletic Club|Matchday 8
+2026-10-10|16:15|Deportivo Alavés|Club Atlético de Madrid|Matchday 8
+2026-10-10|18:30|FC Barcelona|Getafe CF|Matchday 8
+2026-10-10|21:00|Real Madrid CF|Villarreal CF|Matchday 8
+2026-10-11|14:00|Elche CF|RC Celta de Vigo|Matchday 8
+2026-10-11|16:15|Real Sociedad de Fútbol|RC Deportivo La Coruña|Matchday 8
+2026-10-11|18:30|Real Betis Balompié|CA Osasuna|Matchday 8
+2026-10-11|21:00|Real Racing Club de Santander|Valencia CF|Matchday 8
+2026-10-12|21:00|Levante UD|Sevilla FC|Matchday 8
+2026-10-16|21:00|RC Deportivo La Coruña|Levante UD|Matchday 9
+2026-10-17|14:00|RCD Espanyol de Barcelona|Club Atlético de Madrid|Matchday 9
+2026-10-17|16:15|Villarreal CF|Elche CF|Matchday 9
+2026-10-17|18:30|Real Betis Balompié|FC Barcelona|Matchday 9
+2026-10-17|21:00|Valencia CF|Athletic Club|Matchday 9
+2026-10-18|14:00|CA Osasuna|Real Racing Club de Santander|Matchday 9
+2026-10-18|16:15|RC Celta de Vigo|Deportivo Alavés|Matchday 9
+2026-10-18|18:30|Málaga CF|Real Sociedad de Fútbol|Matchday 9
+2026-10-18|21:00|Real Madrid CF|Sevilla FC|Matchday 9
+2026-10-19|21:00|Getafe CF|Rayo Vallecano de Madrid|Matchday 9
+2026-10-21|20:00|Levante UD|Athletic Club|Matchday 6
+2026-10-25||Rayo Vallecano de Madrid|Elche CF|Matchday 10
+2026-10-25||Deportivo Alavés|Málaga CF|Matchday 10
+2026-10-25||Athletic Club|Getafe CF|Matchday 10
+2026-10-25||Sevilla FC|CA Osasuna|Matchday 10
+2026-10-25||Valencia CF|Villarreal CF|Matchday 10
+2026-10-25||FC Barcelona|Real Madrid CF|Matchday 10
+2026-10-25||Club Atlético de Madrid|RC Deportivo La Coruña|Matchday 10
+2026-10-25||RC Celta de Vigo|Real Betis Balompié|Matchday 10
+2026-10-25||Real Sociedad de Fútbol|Levante UD|Matchday 10
+2026-10-25||Real Racing Club de Santander|RCD Espanyol de Barcelona|Matchday 10
+2026-11-01||Real Betis Balompié|Málaga CF|Matchday 11
+2026-11-01||Villarreal CF|RCD Espanyol de Barcelona|Matchday 11
+2026-11-01||Elche CF|Valencia CF|Matchday 11
+2026-11-01||Athletic Club|Real Sociedad de Fútbol|Matchday 11
+2026-11-01||Levante UD|Club Atlético de Madrid|Matchday 11
+2026-11-01||RC Deportivo La Coruña|CA Osasuna|Matchday 11
+2026-11-01||FC Barcelona|Deportivo Alavés|Matchday 11
+2026-11-01||Getafe CF|Sevilla FC|Matchday 11
+2026-11-01||Real Racing Club de Santander|Real Madrid CF|Matchday 11
+2026-11-01||Rayo Vallecano de Madrid|RC Celta de Vigo|Matchday 11
+2026-11-08||Elche CF|Real Betis Balompié|Matchday 12
+2026-11-08||CA Osasuna|Athletic Club|Matchday 12
+2026-11-08||Sevilla FC|Deportivo Alavés|Matchday 12
+2026-11-08||Valencia CF|Real Madrid CF|Matchday 12
+2026-11-08||RC Celta de Vigo|Levante UD|Matchday 12
+2026-11-08||Real Sociedad de Fútbol|Rayo Vallecano de Madrid|Matchday 12
+2026-11-08||Málaga CF|Real Racing Club de Santander|Matchday 12
+2026-11-08||RCD Espanyol de Barcelona|RC Deportivo La Coruña|Matchday 12
+2026-11-08||Club Atlético de Madrid|FC Barcelona|Matchday 12
+2026-11-08||Villarreal CF|Getafe CF|Matchday 12
+2026-11-22||Athletic Club|RCD Espanyol de Barcelona|Matchday 13
+2026-11-22||FC Barcelona|Villarreal CF|Matchday 13
+2026-11-22||Real Racing Club de Santander|Real Sociedad de Fútbol|Matchday 13
+2026-11-22||Rayo Vallecano de Madrid|Valencia CF|Matchday 13
+2026-11-22||CA Osasuna|Málaga CF|Matchday 13
+2026-11-22||Getafe CF|Club Atlético de Madrid|Matchday 13
+2026-11-22||Real Madrid CF|RC Celta de Vigo|Matchday 13
+2026-11-22||Deportivo Alavés|RC Deportivo La Coruña|Matchday 13
+2026-11-22||Sevilla FC|Real Betis Balompié|Matchday 13
+2026-11-22||Levante UD|Elche CF|Matchday 13
+2026-11-29||RC Celta de Vigo|Villarreal CF|Matchday 14
+2026-11-29||Elche CF|Club Atlético de Madrid|Matchday 14
+2026-11-29||Real Betis Balompié|Rayo Vallecano de Madrid|Matchday 14
+2026-11-29||Valencia CF|CA Osasuna|Matchday 14
+2026-11-29||Real Madrid CF|Deportivo Alavés|Matchday 14
+2026-11-29||RCD Espanyol de Barcelona|Getafe CF|Matchday 14
+2026-11-29||Real Sociedad de Fútbol|Sevilla FC|Matchday 14
+2026-11-29||Levante UD|Real Racing Club de Santander|Matchday 14
+2026-11-29||RC Deportivo La Coruña|FC Barcelona|Matchday 14
+2026-11-29||Málaga CF|Athletic Club|Matchday 14
+2026-12-06||CA Osasuna|Elche CF|Matchday 15
+2026-12-06||Sevilla FC|Málaga CF|Matchday 15
+2026-12-06||Deportivo Alavés|RCD Espanyol de Barcelona|Matchday 15
+2026-12-06||Club Atlético de Madrid|Real Betis Balompié|Matchday 15
+2026-12-06||Real Racing Club de Santander|RC Deportivo La Coruña|Matchday 15
+2026-12-06||FC Barcelona|RC Celta de Vigo|Matchday 15
+2026-12-06||Getafe CF|Valencia CF|Matchday 15
+2026-12-06||Athletic Club|Real Madrid CF|Matchday 15
+2026-12-06||Villarreal CF|Real Sociedad de Fútbol|Matchday 15
+2026-12-06||Rayo Vallecano de Madrid|Levante UD|Matchday 15
+2026-12-13||RCD Espanyol de Barcelona|RC Celta de Vigo|Matchday 16
+2026-12-13||Málaga CF|FC Barcelona|Matchday 16
+2026-12-13||Real Madrid CF|CA Osasuna|Matchday 16
+2026-12-13||RC Deportivo La Coruña|Athletic Club|Matchday 16
+2026-12-13||Levante UD|Deportivo Alavés|Matchday 16
+2026-12-13||Elche CF|Sevilla FC|Matchday 16
+2026-12-13||Villarreal CF|Rayo Vallecano de Madrid|Matchday 16
+2026-12-13||Real Betis Balompié|Real Racing Club de Santander|Matchday 16
+2026-12-13||Real Sociedad de Fútbol|Getafe CF|Matchday 16
+2026-12-13||Club Atlético de Madrid|Valencia CF|Matchday 16
+2026-12-20||Athletic Club|Real Betis Balompié|Matchday 17
+2026-12-20||Getafe CF|Levante UD|Matchday 17
+2026-12-20||Deportivo Alavés|Elche CF|Matchday 17
+2026-12-20||Valencia CF|RCD Espanyol de Barcelona|Matchday 17
+2026-12-20||CA Osasuna|Villarreal CF|Matchday 17
+2026-12-20||FC Barcelona|Real Sociedad de Fútbol|Matchday 17
+2026-12-20||RC Celta de Vigo|Club Atlético de Madrid|Matchday 17
+2026-12-20||Rayo Vallecano de Madrid|Málaga CF|Matchday 17
+2026-12-20||RC Deportivo La Coruña|Real Madrid CF|Matchday 17
+2026-12-20||Sevilla FC|Real Racing Club de Santander|Matchday 17
+2027-01-03||Real Madrid CF|Getafe CF|Matchday 18
+2027-01-03||Real Sociedad de Fútbol|CA Osasuna|Matchday 18
+2027-01-03||Levante UD|Valencia CF|Matchday 18
+2027-01-03||Real Racing Club de Santander|Athletic Club|Matchday 18
+2027-01-03||Málaga CF|Elche CF|Matchday 18
+2027-01-03||Real Betis Balompié|Deportivo Alavés|Matchday 18
+2027-01-03||RC Celta de Vigo|RC Deportivo La Coruña|Matchday 18
+2027-01-03||RCD Espanyol de Barcelona|FC Barcelona|Matchday 18
+2027-01-03||Villarreal CF|Sevilla FC|Matchday 18
+2027-01-03||Rayo Vallecano de Madrid|Club Atlético de Madrid|Matchday 18
+2027-01-10||Athletic Club|Villarreal CF|Matchday 19
+2027-01-10||Elche CF|Getafe CF|Matchday 19
+2027-01-10||Real Madrid CF|Levante UD|Matchday 19
+2027-01-10||CA Osasuna|FC Barcelona|Matchday 19
+2027-01-10||RC Deportivo La Coruña|Rayo Vallecano de Madrid|Matchday 19
+2027-01-10||Club Atlético de Madrid|Real Racing Club de Santander|Matchday 19
+2027-01-10||Deportivo Alavés|Real Sociedad de Fútbol|Matchday 19
+2027-01-10||Sevilla FC|RC Celta de Vigo|Matchday 19
+2027-01-10||RCD Espanyol de Barcelona|Real Betis Balompié|Matchday 19
+2027-01-10||Valencia CF|Málaga CF|Matchday 19
+2027-01-17||Málaga CF|Real Madrid CF|Matchday 20
+2027-01-17||FC Barcelona|Elche CF|Matchday 20
+2027-01-17||Villarreal CF|Deportivo Alavés|Matchday 20
+2027-01-17||Real Racing Club de Santander|CA Osasuna|Matchday 20
+2027-01-17||Levante UD|RCD Espanyol de Barcelona|Matchday 20
+2027-01-17||RC Celta de Vigo|Valencia CF|Matchday 20
+2027-01-17||Getafe CF|Athletic Club|Matchday 20
+2027-01-17||Rayo Vallecano de Madrid|Sevilla FC|Matchday 20
+2027-01-17||Real Betis Balompié|RC Deportivo La Coruña|Matchday 20
+2027-01-17||Club Atlético de Madrid|Real Sociedad de Fútbol|Matchday 20
+2027-01-24||Real Madrid CF|Real Betis Balompié|Matchday 21
+2027-01-24||Getafe CF|CA Osasuna|Matchday 21
+2027-01-24||Valencia CF|Sevilla FC|Matchday 21
+2027-01-24||Elche CF|Rayo Vallecano de Madrid|Matchday 21
+2027-01-24||Deportivo Alavés|FC Barcelona|Matchday 21
+2027-01-24||Real Sociedad de Fútbol|Málaga CF|Matchday 21
+2027-01-24||Real Racing Club de Santander|RC Celta de Vigo|Matchday 21
+2027-01-24||Athletic Club|Levante UD|Matchday 21
+2027-01-24||RCD Espanyol de Barcelona|Villarreal CF|Matchday 21
+2027-01-24||RC Deportivo La Coruña|Club Atlético de Madrid|Matchday 21
+2027-01-31||Real Betis Balompié|Elche CF|Matchday 22
+2027-01-31||Rayo Vallecano de Madrid|Real Madrid CF|Matchday 22
+2027-01-31||Club Atlético de Madrid|RCD Espanyol de Barcelona|Matchday 22
+2027-01-31||RC Celta de Vigo|Getafe CF|Matchday 22
+2027-01-31||Villarreal CF|Real Racing Club de Santander|Matchday 22
+2027-01-31||Levante UD|Real Sociedad de Fútbol|Matchday 22
+2027-01-31||FC Barcelona|Valencia CF|Matchday 22
+2027-01-31||Sevilla FC|Athletic Club|Matchday 22
+2027-01-31||CA Osasuna|RC Deportivo La Coruña|Matchday 22
+2027-01-31||Málaga CF|Deportivo Alavés|Matchday 22
+2027-02-07||Athletic Club|CA Osasuna|Matchday 23
+2027-02-07||Deportivo Alavés|RC Celta de Vigo|Matchday 23
+2027-02-07||Real Betis Balompié|Sevilla FC|Matchday 23
+2027-02-07||Elche CF|Levante UD|Matchday 23
+2027-02-07||RCD Espanyol de Barcelona|Rayo Vallecano de Madrid|Matchday 23
+2027-02-07||Getafe CF|Villarreal CF|Matchday 23
+2027-02-07||RC Deportivo La Coruña|Málaga CF|Matchday 23
+2027-02-07||Real Sociedad de Fútbol|Real Madrid CF|Matchday 23
+2027-02-07||Valencia CF|Real Racing Club de Santander|Matchday 23
+2027-02-07||FC Barcelona|Club Atlético de Madrid|Matchday 23
+2027-02-14||Sevilla FC|RCD Espanyol de Barcelona|Matchday 24
+2027-02-14||CA Osasuna|Club Atlético de Madrid|Matchday 24
+2027-02-14||RC Celta de Vigo|Rayo Vallecano de Madrid|Matchday 24
+2027-02-14||Villarreal CF|FC Barcelona|Matchday 24
+2027-02-14||Real Sociedad de Fútbol|Real Betis Balompié|Matchday 24
+2027-02-14||Elche CF|RC Deportivo La Coruña|Matchday 24
+2027-02-14||Valencia CF|Deportivo Alavés|Matchday 24
+2027-02-14||Levante UD|Málaga CF|Matchday 24
+2027-02-14||Real Racing Club de Santander|Getafe CF|Matchday 24
+2027-02-14||Real Madrid CF|Athletic Club|Matchday 24
+2027-02-21||Deportivo Alavés|Real Racing Club de Santander|Matchday 25
+2027-02-21||Málaga CF|Real Betis Balompié|Matchday 25
+2027-02-21||Villarreal CF|Valencia CF|Matchday 25
+2027-02-21||FC Barcelona|Levante UD|Matchday 25
+2027-02-21||Athletic Club|RC Celta de Vigo|Matchday 25
+2027-02-21||RCD Espanyol de Barcelona|CA Osasuna|Matchday 25
+2027-02-21||Sevilla FC|Real Madrid CF|Matchday 25
+2027-02-21||Club Atlético de Madrid|Elche CF|Matchday 25
+2027-02-21||RC Deportivo La Coruña|Real Sociedad de Fútbol|Matchday 25
+2027-02-21||Rayo Vallecano de Madrid|Getafe CF|Matchday 25
+2027-02-28||RC Celta de Vigo|RCD Espanyol de Barcelona|Matchday 26
+2027-02-28||Levante UD|RC Deportivo La Coruña|Matchday 26
+2027-02-28||Málaga CF|Club Atlético de Madrid|Matchday 26
+2027-02-28||CA Osasuna|Sevilla FC|Matchday 26
+2027-02-28||Real Madrid CF|Valencia CF|Matchday 26
+2027-02-28||Getafe CF|Deportivo Alavés|Matchday 26
+2027-02-28||Athletic Club|FC Barcelona|Matchday 26
+2027-02-28||Real Racing Club de Santander|Rayo Vallecano de Madrid|Matchday 26
+2027-02-28||Real Betis Balompié|Villarreal CF|Matchday 26
+2027-02-28||Real Sociedad de Fútbol|Elche CF|Matchday 26
+2027-03-07||FC Barcelona|Real Betis Balompié|Matchday 27
+2027-03-07||Elche CF|Málaga CF|Matchday 27
+2027-03-07||Deportivo Alavés|Athletic Club|Matchday 27
+2027-03-07||Rayo Vallecano de Madrid|CA Osasuna|Matchday 27
+2027-03-07||Sevilla FC|Real Sociedad de Fútbol|Matchday 27
+2027-03-07||Club Atlético de Madrid|RC Celta de Vigo|Matchday 27
+2027-03-07||Villarreal CF|Real Madrid CF|Matchday 27
+2027-03-07||Valencia CF|Levante UD|Matchday 27
+2027-03-07||RC Deportivo La Coruña|Getafe CF|Matchday 27
+2027-03-07||RCD Espanyol de Barcelona|Real Racing Club de Santander|Matchday 27
+2027-03-14||CA Osasuna|RC Celta de Vigo|Matchday 28
+2027-03-14||Elche CF|Villarreal CF|Matchday 28
+2027-03-14||Deportivo Alavés|Sevilla FC|Matchday 28
+2027-03-14||Athletic Club|Valencia CF|Matchday 28
+2027-03-14||Real Betis Balompié|Levante UD|Matchday 28
+2027-03-14||Real Racing Club de Santander|Club Atlético de Madrid|Matchday 28
+2027-03-14||Málaga CF|Rayo Vallecano de Madrid|Matchday 28
+2027-03-14||Getafe CF|Real Sociedad de Fútbol|Matchday 28
+2027-03-14||FC Barcelona|RC Deportivo La Coruña|Matchday 28
+2027-03-14||Real Madrid CF|RCD Espanyol de Barcelona|Matchday 28
+2027-03-21||Villarreal CF|Málaga CF|Matchday 29
+2027-03-21||Sevilla FC|Elche CF|Matchday 29
+2027-03-21||Levante UD|CA Osasuna|Matchday 29
+2027-03-21||RC Celta de Vigo|Real Madrid CF|Matchday 29
+2027-03-21||Rayo Vallecano de Madrid|FC Barcelona|Matchday 29
+2027-03-21||Real Sociedad de Fútbol|Deportivo Alavés|Matchday 29
+2027-03-21||RCD Espanyol de Barcelona|Athletic Club|Matchday 29
+2027-03-21||Real Racing Club de Santander|Real Betis Balompié|Matchday 29
+2027-03-21||Valencia CF|RC Deportivo La Coruña|Matchday 29
+2027-03-21||Club Atlético de Madrid|Getafe CF|Matchday 29
+2027-04-04||Levante UD|Rayo Vallecano de Madrid|Matchday 30
+2027-04-04||FC Barcelona|Sevilla FC|Matchday 30
+2027-04-04||Málaga CF|CA Osasuna|Matchday 30
+2027-04-04||Athletic Club|Real Racing Club de Santander|Matchday 30
+2027-04-04||RC Deportivo La Coruña|Villarreal CF|Matchday 30
+2027-04-04||Real Sociedad de Fútbol|Valencia CF|Matchday 30
+2027-04-04||Elche CF|Deportivo Alavés|Matchday 30
+2027-04-04||Real Madrid CF|Club Atlético de Madrid|Matchday 30
+2027-04-04||Getafe CF|RCD Espanyol de Barcelona|Matchday 30
+2027-04-04||Real Betis Balompié|RC Celta de Vigo|Matchday 30
+2027-04-11||Rayo Vallecano de Madrid|Real Sociedad de Fútbol|Matchday 31
+2027-04-11||RCD Espanyol de Barcelona|Málaga CF|Matchday 31
+2027-04-11||Villarreal CF|Athletic Club|Matchday 31
+2027-04-11||Deportivo Alavés|Real Betis Balompié|Matchday 31
+2027-04-11||Valencia CF|Getafe CF|Matchday 31
+2027-04-11||Sevilla FC|RC Deportivo La Coruña|Matchday 31
+2027-04-11||RC Celta de Vigo|Elche CF|Matchday 31
+2027-04-11||Real Racing Club de Santander|FC Barcelona|Matchday 31
+2027-04-11||CA Osasuna|Real Madrid CF|Matchday 31
+2027-04-11||Club Atlético de Madrid|Levante UD|Matchday 31
+2027-04-18||Club Atlético de Madrid|Sevilla FC|Matchday 32
+2027-04-18||FC Barcelona|RCD Espanyol de Barcelona|Matchday 32
+2027-04-18||Levante UD|Villarreal CF|Matchday 32
+2027-04-18||Real Sociedad de Fútbol|Real Racing Club de Santander|Matchday 32
+2027-04-18||Málaga CF|Valencia CF|Matchday 32
+2027-04-18||RC Deportivo La Coruña|RC Celta de Vigo|Matchday 32
+2027-04-18||Elche CF|CA Osasuna|Matchday 32
+2027-04-18||Deportivo Alavés|Rayo Vallecano de Madrid|Matchday 32
+2027-04-18||Real Betis Balompié|Athletic Club|Matchday 32
+2027-04-18||Getafe CF|Real Madrid CF|Matchday 32
+2027-04-21||Getafe CF|Real Betis Balompié|Matchday 33
+2027-04-21||Valencia CF|Rayo Vallecano de Madrid|Matchday 33
+2027-04-21||RC Celta de Vigo|FC Barcelona|Matchday 33
+2027-04-21||CA Osasuna|Deportivo Alavés|Matchday 33
+2027-04-21||Real Madrid CF|Elche CF|Matchday 33
+2027-04-21||Athletic Club|RC Deportivo La Coruña|Matchday 33
+2027-04-21||Real Racing Club de Santander|Málaga CF|Matchday 33
+2027-04-21||Villarreal CF|Club Atlético de Madrid|Matchday 33
+2027-04-21||Sevilla FC|Levante UD|Matchday 33
+2027-04-21||RCD Espanyol de Barcelona|Real Sociedad de Fútbol|Matchday 33
+2027-05-02||RC Deportivo La Coruña|Real Racing Club de Santander|Matchday 34
+2027-05-02||RC Celta de Vigo|Sevilla FC|Matchday 34
+2027-05-02||Real Sociedad de Fútbol|Athletic Club|Matchday 34
+2027-05-02||FC Barcelona|CA Osasuna|Matchday 34
+2027-05-02||Rayo Vallecano de Madrid|Villarreal CF|Matchday 34
+2027-05-02||Málaga CF|Getafe CF|Matchday 34
+2027-05-02||Real Betis Balompié|Valencia CF|Matchday 34
+2027-05-02||Elche CF|RCD Espanyol de Barcelona|Matchday 34
+2027-05-02||Levante UD|Real Madrid CF|Matchday 34
+2027-05-02||Club Atlético de Madrid|Deportivo Alavés|Matchday 34
+2027-05-09||Valencia CF|Club Atlético de Madrid|Matchday 35
+2027-05-09||CA Osasuna|Real Sociedad de Fútbol|Matchday 35
+2027-05-09||Deportivo Alavés|Levante UD|Matchday 35
+2027-05-09||Athletic Club|Málaga CF|Matchday 35
+2027-05-09||Real Racing Club de Santander|Sevilla FC|Matchday 35
+2027-05-09||Rayo Vallecano de Madrid|RC Deportivo La Coruña|Matchday 35
+2027-05-09||Real Betis Balompié|RCD Espanyol de Barcelona|Matchday 35
+2027-05-09||Real Madrid CF|FC Barcelona|Matchday 35
+2027-05-09||Getafe CF|Elche CF|Matchday 35
+2027-05-09||Villarreal CF|RC Celta de Vigo|Matchday 35
+2027-05-16||Club Atlético de Madrid|Rayo Vallecano de Madrid|Matchday 36
+2027-05-16||Sevilla FC|Villarreal CF|Matchday 36
+2027-05-16||Real Sociedad de Fútbol|FC Barcelona|Matchday 36
+2027-05-16||Elche CF|Athletic Club|Matchday 36
+2027-05-16||Málaga CF|RC Celta de Vigo|Matchday 36
+2027-05-16||RC Deportivo La Coruña|Deportivo Alavés|Matchday 36
+2027-05-16||Levante UD|Getafe CF|Matchday 36
+2027-05-16||RCD Espanyol de Barcelona|Valencia CF|Matchday 36
+2027-05-16||Real Madrid CF|Real Racing Club de Santander|Matchday 36
+2027-05-16||CA Osasuna|Real Betis Balompié|Matchday 36
+2027-05-23||Club Atlético de Madrid|Athletic Club|Matchday 37
+2027-05-23||Deportivo Alavés|Real Madrid CF|Matchday 37
+2027-05-23||Sevilla FC|Getafe CF|Matchday 37
+2027-05-23||Villarreal CF|CA Osasuna|Matchday 37
+2027-05-23||Real Racing Club de Santander|Levante UD|Matchday 37
+2027-05-23||RC Deportivo La Coruña|RCD Espanyol de Barcelona|Matchday 37
+2027-05-23||Rayo Vallecano de Madrid|Real Betis Balompié|Matchday 37
+2027-05-23||FC Barcelona|Málaga CF|Matchday 37
+2027-05-23||Valencia CF|Elche CF|Matchday 37
+2027-05-23||RC Celta de Vigo|Real Sociedad de Fútbol|Matchday 37
+2027-05-30||Levante UD|RC Celta de Vigo|Matchday 38
+2027-05-30||Real Madrid CF|RC Deportivo La Coruña|Matchday 38
+2027-05-30||Real Betis Balompié|Club Atlético de Madrid|Matchday 38
+2027-05-30||Real Sociedad de Fútbol|Villarreal CF|Matchday 38
+2027-05-30||Málaga CF|Sevilla FC|Matchday 38
+2027-05-30||Elche CF|Real Racing Club de Santander|Matchday 38
+2027-05-30||Athletic Club|Rayo Vallecano de Madrid|Matchday 38
+2027-05-30||RCD Espanyol de Barcelona|Deportivo Alavés|Matchday 38
+2027-05-30||Getafe CF|FC Barcelona|Matchday 38
+2027-05-30||CA Osasuna|Valencia CF|Matchday 38

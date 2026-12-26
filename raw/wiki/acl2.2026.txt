@@ -1,0 +1,1517 @@
+<!--2026-12-10T09:32:00Z-->
+ 
+{{Infobox international football competition
+| name           = AFC Champions League Two
+| year           = 2026–27
+| image          =
+| image_size     =
+| caption        =
+| dates          = ''Qualifying:'' <br> {{nowrap|12–31 August 2026}} <br> ''Competition proper:'' <br> {{nowrap|15 September 2026 – 15 May 2027}}
+| num_teams      = ''Competition proper:'' 32<br />''Total:'' 35
+| associations   = 24
+| champions_other =
+| count          =
+| runner_up_other =
+| matches        = 96
+| goals          = 252
+| attendance     = {{#expr: <!--Group A-->+ 608 + 540 + 12210 + 920 + 4610 + 327 + 334 + 800 + 10251 + 350 + 291 + 435
+<!--Group B-->+ 740 + 10000 + 1620 + 300 + 250 + 1860 + 10000 + 3167 + 1600 + 2127 + 100 + 10000
+<!--Group C-->+ 1087 + 4312 + 2573 + 6995 + 686 + 8087 + 1013 + 3338 + 1432 + 4024 + 482 + 421
+<!--Group D-->+ 1645 + 3723 + 12765 + 2350 + 1120 + 4137 + 11735 + 2113 + 3751 + 1320 + 975 + 1000
+<!--Group E-->+ 5385 + 4800 + 2198 + 12739 + 6200 + 15496 + 3000 + 3504 + 1651 + 20108 + 5800 + 3223
+<!--Group F-->+ 1853 + 3417 + 976 + 4317 + 3762 + 1502 + 1847 + 4963 + 5517 + 1007 + 1345 + 3101
+<!--Group G-->+ 2753 + 24024 + 6274 + 947 + 573 + 20698 + 3474 + 4669 + 1037 + 7857 + 2273 + 12558
+<!--Group H-->+ 2889 + 6378 + 2207 + 5545 + 1517 + 3948 + 1542 + 3216 + 1217 + 2684 + 
+2218 + 3948 
+<!--Round of 16-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0 
+<!--Quarter-finals-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0
+<!--Semi-finals-->+ 0 + 0 + 0 + 0
+<!--Final-->+ 0}}
+| top_scorer     = {{Flagicon|BIH}} [[Marin Jurina]]<br/>{{Fbicon|GLP}} [[Matthias Phaëton]]<br/>{{nowrap|(5 goals each)}}
+| best_player    =
+| updated        = 9 December 2026
+| prev_season    = [[2025–26 AFC Champions League Two|2025–26]]
+| next_season    = [[2027–28 AFC Champions League Two|2027–28]]
+}}
+
+The '''2026–27 AFC Champions League Two''' is the 23rd edition of the Asia's second-tier club [[association football|football]] tournament, organized by the [[Asian Football Confederation]] (AFC), and the third under the [[AFC Champions League Two]] title.<ref>{{Cite web|url=https://apnews.com/article/asian-champions-league-benzema-neymar-ec1c9da0e1d04ffdd3a6dcf52694b2c2|title=Asian Champions League to relaunch with fewer teams and more prize money in 2024–25 season|date=August 14, 2023|website=AP News}}</ref><ref>{{cite web|title=History beckons for AFC Cup 2023/24 contenders as final edition of popular competition kicks off|access-date=13 October 2023|date=15 September 2023|website=the-AFC.com|publisher=Asian Football Confederation|url=https://www.the-afc.com/en/club/afc_cup/news/history_beckons_for_afc_cup%E2%84%A2_202324_contenders_as_final_edition_of_popular_competition_kicks_off.html}}</ref> 
+
+The tournament features 32 teams in the group stage.<ref>{{Cite web|url=https://www.the-afc.com/en/about_afc/committees/executive_committee/news/afc_executive_committee_approves_biggest_prize_purse_in_asian_club_football_history_from_202425_announces_afc_women’s_champions_league.html|title=AFC Executive Committee approves biggest prize purse in Asian club football history from 2024/25; announces AFC Women's Champions League|website=the-AFC}}</ref> The winner will qualify for the preliminary stage of the [[2027–28 AFC Champions League Elite]], if they have not already qualified through their domestic performance.<ref>{{cite web|url=https://www.the-afc.com/competitions/afc-champions-league/latest/news/more-member-associations-to-benefit-from-inclusive-afc-champions-league|title=More Member Associations to benefit from inclusive AFC Champions League|website=the-afc.com|publisher=Asian Football Confederation|date=23 November 2019|access-date=12 October 2024|archive-date=27 November 2019|archive-url=https://web.archive.org/web/20191127192216/https://www.the-afc.com/competitions/afc-champions-league/latest/news/more-member-associations-to-benefit-from-inclusive-afc-champions-league|url-status=live}}</ref>
+
+[[Gamba Osaka]] were the reigning champions. They were unable to defend their title as they advanced to participate in the AFC Champions League Elite league stage.
+
+== Association team allocation ==
+The associations are allocated slots according to their [[AFC Club Competitions Ranking#Format|club competitions ranking]] which was published after the 2024–25 competitions were completed.<ref>{{cite web|url=https://assets.the-afc.com/Ranking/2024-25/Men/AFC-Men%E2%80%99s-Club-Competitions-Ranking-2024-25.pdf|title=AFC Men’s Club Competitions Ranking 2024/25|website=the-afc.com|publisher=Asian Football Confederation|access-date=4 October 2025}}</ref><ref>{{cite web|url=https://assets.the-afc.com/downloads/tournament-regulations/AFC-Club-Competitions-2026-27_Slot-Allocation_24-April-2026.pdf|title=AFC Club Competitions 2026/27 Slot Allocation|website=the-afc.com|publisher=Asian Football Confederation|access-date=24 April 2026|archive-url=https://web.archive.org/web/20260514054027/https://assets.the-afc.com/downloads/tournament-regulations/AFC-Club-Competitions-2026-27_Slot-Allocation_24-April-2026.pdf|archive-date=14 May 2026|url-status=dead}}</ref><ref>{{cite web|url=https://assets.the-afc.com/downloads/miscellaneous-regulations/AFC-Club-Competitions---Entry-Regulations-(Edition-2025)Apr30upd.pdf|title=AFC Club Competitions - Entry Regulations (Edition 2025)|website=the-AFC.com|publisher=Asian Football Confederation|access-date=30 April 2026}}</ref>
+
+{| class="wikitable"
+|-
+!bgcolor=#f7f8ff colspan=2|Participation for 2025–2026 AFC Champions League Two
+|-
+|bgcolor=#90ee77 width=20| ||Participating
+|-
+|bgcolor=#ffcccc width=20| ||Not participating
+|}
+{{col-begin}}
+{{col-2}}
+{| class="wikitable" style="text-align:center"
+|-
+|+West Region (4 groups)
+|-
+!colspan=2 rowspan=2|[[AFC Club Competitions Ranking|Rank]]
+!rowspan=3 width=250|Member association
+!rowspan=3|Points
+!colspan=2|Slots
+|-
+!rowspan=2|Group<br>stage
+!rowspan=2|Preliminary<br>stage
+|-
+!{{small|Zone}}
+!{{small|AFC}}<!--
+!{{small|{{nowrap|Play-off}}<br />round}}
+!{{small|Prelim.<br />{{nowrap|round 2}}}}
+!{{small|Prelim.<br />{{nowrap|round 1}}}}-->
+|-
+|-bgcolor=#90ee77
+| 1||1||align=left|{{fba|KSA}}
+|119.957||1||0
+|-
+|-bgcolor=#90ee77
+| 2||4||align=left|{{fba|UAE}}
+|74.466||1 {{small|([[2026–27 AFC Champions League Elite|+1 ACLE]])}}||0
+|-
+|-bgcolor=#90ee77
+| 3||5||align=left|{{fba|QAT}}
+|69.326||1||0
+|-
+|-bgcolor=#90ee77
+| 4||6||align=left|{{fba|IRN}}
+|68.907||1||0
+|-
+|-bgcolor=#90ee77
+| 5||9||align=left|{{fba|UZB}}
+|49.821||1||0
+|-
+|-bgcolor=#90ee77
+| 6||12||align=left|{{fba|IRQ}}
+|39.280||1||0
+|-
+|-bgcolor=#90ee77
+| 7||13||align=left|{{fba|JOR}}
+|36.905||1 {{small|([[2026–27 AFC Champions League Elite|+1 ACLE]])}}||0
+|-
+|-bgcolor=#90ee77
+| 8||16||align=left|{{fba|BHR}}{{Cref2|AFC}}
+|27.233||2||0
+|-
+|-bgcolor=#90ee77
+| 9||17||align=left|{{fba|OMA}}{{Cref2|AFC}}
+|26.069||2||0
+|-
+|-bgcolor=#90ee77
+| 10||18||align=left|{{fba|IND}}{{Cref2|IND}}
+|24.958||0||2
+|-
+|-bgcolor=#90ee77
+| 11||20||align=left|{{fba|TKM}}
+|24.211||0||1
+|-
+|-bgcolor=#90ee77
+| 12||21||align=left|{{fba|KUW}}
+|21.260||{{nowrap|0 {{small|([[2025–26 AFC Challenge League|+1 ACGL]])}}}}||1
+|-
+!colspan=2 rowspan=2|Total
+!colspan=2 rowspan=2|Participating associations: 12
+!14!!4
+|-
+!colspan=2|18
+|}
+{{col-2}}
+{| class="wikitable" style="text-align:center"
+|-
+|+East Region (4 groups)
+|-
+!colspan=2 rowspan=2|[[AFC Club Competitions Ranking|Rank]]
+!rowspan=3 width=250|Member<br />association
+!rowspan=3|Points
+!colspan=3|Slots
+|-
+!rowspan=2|Group<br>stage
+!rowspan=2|Preliminary<br>stage
+|-
+!{{small|Zone}}
+!{{small|AFC}}<!--
+!{{small|{{nowrap|Play-off}}<br />round}}
+!{{small|Prelim.<br />{{nowrap|round 2}}}}
+!{{small|Prelim.<br />{{nowrap|round 1}}}}-->
+|-
+|-bgcolor=#90ee77
+| 1||2||align=left|{{fba|JPN}}
+|107.663||1||0
+|-
+|-bgcolor=#90ee77
+| 2||3||align=left|{{fba|KOR}}
+|90.982||{{nobr|1 {{small|([[2026–27 AFC Champions League Elite|+1 ACLE]])}}}}||0
+|-
+|-bgcolor=#90ee77
+| 3||7||align=left|{{fba|THA}}
+|54.873||1||0
+|-
+|-bgcolor=#90ee77
+| 4||8||align=left|{{fba|CHN}}
+|54.682||1||0
+|-
+|-bgcolor=#90ee77
+| 5||10||align=left|{{fba|AUS}}
+|40.420||1 {{small|([[2026–27 AFC Champions League Elite|+1 ACLE]])}}||0
+|-
+|-bgcolor=#90ee77
+| 6||11||align=left|{{fba|MAS}}
+|40.039||1||0
+|-
+|-bgcolor=#90ee77
+| 7||14||align=left|{{fba|VIE}}
+|35.038||1||0
+|-
+|-bgcolor=#90ee77
+| 8||15||align=left|{{fba|SGP}}{{Cref2|AFC}}
+|29.405||2||0
+|-
+|-bgcolor=#90ee77
+| 9||19||align=left|{{fba|HKG}}{{Cref2|AFC}}
+|24.436||2||0
+|-
+|-bgcolor=#90ee77
+| 10||23||align=left|{{fba|CAM}}{{Cref2|AFC}}
+|20.112||2||0
+|-
+|-bgcolor=#90ee77
+| 11||25||align=left|{{fba|INA}}
+|18.653||0||1
+|-
+|-bgcolor=#90ee77
+| 12||27||align=left|{{fba|PHI}}
+|16.706||0||1
+|-
+!colspan=2 rowspan=2|Total
+!colspan=2 rowspan=2|Participating associations: 12
+!15!!2
+|-
+!colspan=2|17
+|}
+{{col-end}}
+
+;Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|IND|'''India (IND):''' The [[Asian Football Confederation|AFC]] granted India a one-season exemption from the mandatory 24-match league requirement for play-off slot.<ref>{{Cite web |date=15 January 2025 |title=AFC grants one-season exemption to India; ISL champions set to participate in ACL 2 qualifiers|url=https://khelnow.com/football/indian-football-isl-afc-grants-one-season-exemption-202601|access-date=19 March 2026|website=Khel Now|language=en}}</ref>}}
+{{Cnote2|AFC|'''AFC Slots (AFC):''' The indirect slot received a bye to the Group Stage in accordance with the relevant Competition Regulations.}}
+{{Cnote2 End}}
+
+== Teams ==
+{{hatnote|The number of appearances and last appearance include the AFC Cup as the predecessor of the AFC Champions League Two.}}
+
+{|class="wikitable"
+|+Qualified teams for the 2026'''–'''27 AFC Champions League Two
+!Entry round
+! colspan="3" |West Region
+! colspan="3" |East Region
+|-
+! rowspan="16" |Group stage
+! width="12%" |Team
+! width="30%" |Qualifying method
+! width="8%" |{{Tooltip|App.|Appearance}} {{small|(last)}}
+! width="13%" |Team
+! width="30%" |Qualifying method
+! width="8%" |{{Tooltip|App.|Appearance}} {{small|(last)}}
+|-
+|{{fbaicon|UAE}} [[Al-Jazira Club|Al-Jazira]]
+| rowspan="2" |[[2026–27 AFC Champions League Elite]] preliminary stage losers
+|1st
+|{{fbaicon|AUS}} [[Adelaide United FC|Adelaide United]]
+| rowspan="2" |[[2026–27 AFC Champions League Elite]] preliminary stage losers
+|1st
+|-
+|{{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|4th {{small|([[2025–26 AFC Champions League Two|2025–26]])}}
+|{{fbaicon|KOR}} [[Gangwon FC]]
+|1st
+|-
+|{{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]]
+|[[2025–26 Saudi Pro League]] sixth place{{Cref2|Note KSA}}
+|2nd {{small|([[2024–25 AFC Champions League Two|2024–25]])}}
+|{{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]]
+|[[2025 Emperor's Cup]] winners
+|1st
+|-
+|{{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+|[[2025–26 UAE Pro League]] fifth place{{Cref2|Note UAE}}
+|1st
+|{{fbaicon|KOR}} [[FC Seoul]]
+|[[2025 K League 1]] sixth place
+|1st
+|-
+|{{fbaicon|QAT}} [[Al-Rayyan SC|Al-Rayyan]]
+|[[2025–26 Qatar Stars League]] third place
+|2nd {{small|([[2010 AFC Cup|2010]])}}
+|{{fbaicon|THA}} [[BG Pathum United F.C.|BG Pathum United]]
+|[[2025–26 Thai League 1]] fourth place
+|2nd {{small|([[2025–26 AFC Champions League Two|2025–26]])}}
+|-
+|{{fbaicon|IRN}} [[Gol Gohar Sirjan F.C.|Gol Gohar]]
+|[[2025-26 Persian Gulf Pro League]] fourth place{{Cref2|Note IRN}}
+|1st
+|{{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|[[2025 Chinese Super League]] runners-up
+|1st
+|-
+|{{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|[[2025 Uzbekistan Super League]] third place
+|5th {{Small|([[2024–25 AFC Champions League Two|2024–25]])}}
+|{{fbaicon|AUS}} [[Melbourne Victory FC|Melbourne Victory]]
+|[[2025–26 A-League Men]] fourth place{{Cref2|Note AUS}}
+|1st
+|-
+|{{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|[[2025–26 Iraq Stars League]] runners-up{{Cref2|Note IRQ}}
+|3rd {{Small|([[2015 AFC Cup|2015]])}}
+|{{fbaicon|MAS}} [[Kuching City F.C.|Kuching City]]
+|[[2025–26 Malaysia Super League]] runners-up{{Cref2|Note MAS}}
+|1st
+|-
+|{{fbaicon|JOR}} [[Al-Faisaly SC|Al-Faisaly]]
+|[[2025–26 Jordanian Pro League|2025–26 Jordanian Pro League]] runners-up{{Cref2|Note JOR}}
+|12th {{small|([[2021 AFC Cup|2021]])}}
+|{{fbaicon|VIE}} [[Thể Công–Viettel FC|Thể Công–Viettel]]
+|[[2025–26 V.League 1]] runners-up
+|2nd {{small|([[2022 AFC Cup|2022]])}}
+|-
+|{{nowrap|{{fbaicon|BHR}} [[Al-Muharraq SC|Al-Muharraq]]}}
+|[[2025–26 Bahraini Premier League]] champions{{Cref2|Note BHR}}
+|9th {{Small|([[2025–26 AFC Champions League Two|2025–26]])}}
+|{{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|[[2025–26 Singapore Premier League]] champions
+|13th {{small|([[2025–26 AFC Champions League Two|2025–26]])}}
+|-
+|{{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|[[2025–26 Bahraini Premier League]] runners-up{{Cref2|Note BYE}}
+|4th {{small|([[2025–26 AFC Champions League Two|2025–26]])}}
+|{{fbaicon|SGP}} [[Tampines Rovers FC|Tampines Rovers]]
+|[[2025–26 Singapore Premier League]] runners-up{{Cref2|Note SGP}}{{Cref2|Note BYE}}
+|17th {{small|([[2025–26 AFC Champions League Two|2025–26]])}}
+|-
+|{{fbaicon|OMA}} [[Al-Seeb Club|Al-Seeb]]
+|[[2025–26 Oman Professional League]] champions
+|3rd {{small|([[2025–26 AFC Champions League Two|2025–26]])}}
+|{{fbaicon|HKG}} [[Kitchee SC|Kitchee]]
+|[[2025–26 Hong Kong Premier League]] champions
+|9th {{small|([[2020 AFC Cup|2020]])}}
+|-
+|{{fbaicon|OMA}} [[Al-Nahda Club (Oman)|Al-Nahda]]
+|[[2025–26 Sultan Qaboos Cup]] winners{{Cref2|Note BYE}}
+|5th {{Small|([[2023–24 AFC Cup|2023–24]])}}
+|{{fbaicon|HKG}} [[Tai Po F.C.|Tai Po]]
+|[[2025–26 Hong Kong FA Cup]] winners{{Cref2|Note BYE}}
+|4th {{small|([[2025–26 AFC Champions League Two|2025–26]])}}
+|-
+|{{fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]
+|[[2025–26 AFC Challenge League]] winners
+|14th {{small|([[2024–25 AFC Champions League Two|2024–25]])}}
+|{{fbaicon|CAM}} [[Preah Khan Reach Svay Rieng FC|PKR Svay Rieng]]
+|[[2025–26 Cambodian Premier League]] champions
+|2nd {{small|([[2020 AFC Cup|2020]])}}
+|-
+|colspan=3|
+|{{nowrap|{{fbaicon|CAM}} [[Phnom Penh Crown FC|Phnom Penh Crown]]}}
+|[[2025–26 Cambodian Premier League]] runners-up{{Cref2|Note BYE}}
+|4th {{small|([[2023–24 AFC Cup|2023–24)]]}}
+|-
+! colspan="7" |
+|-
+! rowspan="4" |Preliminary stage
+|{{fbaicon|IND}} [[East Bengal FC|East Bengal]]
+|[[2025–26 Indian Super League]] champions
+|10th {{small|([[2024–25 AFC Champions League Two|2024–25]])}}
+
+|{{fbaicon|IDN}} [[Persib Bandung|Persib]]
+|[[2025–26 Indonesia Super League]] champions
+|4th {{nowrap|{{small|([[2025–26 AFC Champions League Two|2025–26]])}}}}
+|-
+|{{fbaicon|IND}} [[FC Goa|Goa]]
+|[[2025–26 AIFF Super Cup]] winners
+|2nd {{Small|([[2025–26 AFC Champions League Two|2025–26]])}}
+|{{fbaicon|PHI}} [[Manila Digger F.C.|Manila Digger]]
+|[[2025–26 Philippines Football League]] champions
+|2nd {{nowrap|{{small|([[2025–26 AFC Champions League Two|2025–26]])}}}}
+|-
+|{{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|[[2025 Ýokary Liga]] champions
+|2nd {{Small|([[2025–26 AFC Champions League Two|2025–26]])}}
+|colspan=3 rowspan=2|
+|-
+|{{fbaicon|KUW}} [[Al-Arabi SC (Kuwait)|Al-Arabi]]
+|[[2025–26 Kuwaiti Premier League]] runners-up{{Cref2|Note KUW}}
+|4th {{Small|([[2023 AFC Cup|2023]])}}
+|}
+
+; Notes
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|Note AUS|'''Australia (AUS):''' As [[2025 Australia Cup]] winners [[Newcastle Jets FC|Newcastle Jets]] qualified for the Champions League Elite via their league position, the spot reserved for the Australia Cup winners was transferred to the next highest Australian team in the [[2025–26 A-League Men]] not already qualified for continental football.<ref>{{cite web|url=https://footballaustralia.com.au/news/asian-football-confederation-afc-provides-update-australias-acl-two-slot|title=Asian Football Confederation (AFC) provides update on Australia's ACL Two slot|access-date=19 May 2026|date=19 May 2026|website=footballaustralia.com.au|publisher=Football Australia Media}}</ref>}}
+{{Cnote2|Note BHR|'''Bahrain (BHR):''' [[Al-Muharraq SC|Al-Muharraq]] qualified as the [[2025–26 Bahraini King's Cup]] winners.}}
+{{Cnote2|Note IRN|'''Iran (IRN):''' The [[2025–26 Persian Gulf Pro League]] was left unfinished due to the [[2026 Iran war]], as well as the presence of the [[Iran national football team|Iran national team]] at the [[2026 FIFA World Cup|2026 World Cup]], and most teams opposed continuing the league.<ref>{{cite web |title=مخالفت ۱۲ باشگاه با ادامه لیگ برتر فوتبال |url=https://tasnimnews.ir/3557554 |website=Tasnim News Agency |date=5 April 2026 |language=fa}}</ref> Also, continuing the 2025–26 [[Hazfi Cup|Hazfi Cup]], which had previously been supposed to determine Iran's representative in the AFC Champions League Two, was not possible. Therefore, the [[Football Federation Islamic Republic of Iran|Football Federation of Iran]] had to choose Iran's representative from the unfinished league table. [[Sepahan S.C.|Sepahan]] (the third-placed team) did not qualify due to failing to obtain a professional license, and another team had to be substituted.<ref>{{cite web |title=دلیل حذف سپاهان از آسیا مشخص شد |url=https://www.varzesh3.com/news/2364897 |website=Varzesh 3 |date=2 June 2026 |language=fa}}</ref> Before any final decision, the Secretary General of the Football Federation introduced [[Gol Gohar Sirjan F.C.|Gol Gohar]] as Iran's representative to the [[Asian Football Confederation|AFC]], and this selection was registered. However, Gol Gohar had played one more match than its rivals, and the small points difference between the fourth to sixth teams caused the Football Federation to stipulate that if Gol Gohar's complaint case against [[Chadormalou Ardakan S.C.|Chadormalu]] was handled by June 21, this selection would be final. But due to [[Persepolis F.C.|Persepolis]]'s objection and the failure to issue a ruling within the stipulated deadline, a three-team playoff tournament was held to determine Iran's representative in Asia among Gol Gohar, Chadormalu, and Persepolis, in which Chadormalu emerged victorious.<ref>{{cite web |title=صدور رای استیناف به امروز نرسید/ قطعی شدن تورنمنت ۳ جانبه بین گل‌گهر، پرسپولیس و چادرملو |url=https://isna.ir/xdWBQk |website=ISNA |date=21 June 2026 |language=fa}}</ref><ref>{{cite web |title=گل‌گهر 0 (6)- چادرملو 0 (7): ما که رفتیم آسیا! |url=https://www.varzesh3.com/news/2391773 |website=Varzesh 3 |date=29 June 2026 |language=fa}}</ref> After the playoff, the Football Federation, through numerous follow-ups, sought to replace Gol Gohar with Chadormalu, but the AFC opposed this replacement, citing the Secretary General's initial letter.<ref>{{cite web |title=فاجعه مدیران فدراسیون: چادرملو به آسیا نمی‌رود! |url=https://www.varzesh3.com/news/2395489 |website=Varzesh 3 |date=15 July 2026 |language=fa}}</ref> Subsequently, the Disciplinary Committee confirmed the presence of an ineligible player in Chadormalu's lineup in the previous match (which Chadormalu had won 5–1) and changed the result to a 3–0 victory for Gol Gohar, which, after being upheld on appeal, confirmed Gol Gohar's fourth-place position<ref>{{cite web |title=استیناف برد ۳-هیچ گل‌گهر را تایید کرد |url=https://www.varzesh3.com/news/2409435 |website=Varzesh 3 |date=3 August 2026 |language=fa}}</ref> and selection.<ref>{{cite web |title=چادرملو برد، گل‌گهر آسیایی شد؛ اردکانی‌ها میهمان ناخوانده سه‌جانبه دبیرکل! |url=https://football360.ir/post/202609013/چادرملو-برد،-گل‌گهر-آسیایی-شد؛-اردکانی‌ها-میهمان-ناخوانده--سه‌جانبه-دبیرکل! |website=Football360 |date=1 September 2026 |language=fa}}</ref>}}
+{{Cnote2|Note IRQ|'''Iraq (IRQ):''' As the [[2025–26 Iraq FA Cup]] was cancelled due to scheduling constraints,<ref>{{cite web|url=https://ina.iq/ar/sport/264341-.html|title=اتحاد الكرة يقرر إلغاء ما تبقى من منافسات بطولة كأس العراق|language=ar|publisher=Iraqi News Agency|date=28 May 2026}}</ref> their AFC Champions League Two group stage spot was passed to the [[2025–26 Iraq Stars League]] runners-up.}}
+{{Cnote2|Note JOR|'''Jordan (JOR):''' [[Al-Faisaly SC|Al-Faisaly]] qualified as the [[2025–26 Jordanian Pro League|2025–26 Jordanian Pro League runners-up]] because both finalists of the [[2025–26 Jordan FA Cup]] could not take the reserved spot: [[Al-Hussein SC (Irbid)|Al-Hussein]] already qualified for the [[2026–27 AFC Champions League Elite]], and [[Al-Ramtha SC|Al-Ramtha]] failed to obtain an AFC license.}}
+{{Cnote2|Note KUW|'''Kuwait (KUW):'''  As [[Kuwait SC|Al-Kuwait]] won the [[2025–26 Kuwaiti Premier League]] main league and qualified to group stage as 2025–26 AFC Challenge League champions, the spot reserved for the league champions was transferred to the second-placed team in the league.}}
+{{Cnote2|Note MAS|'''Malaysia (MAS):'''  As [[2025 Malaysia FA Cup]] winners [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] qualified for the Champions League Elite via their league position, the spot reserved for the Malaysia FA Cup winners was transferred to the runners-up of the [[2025–26 Malaysia Super League]].}}
+{{Cnote2|Note KSA|'''Saudi Arabia (KSA):''' As the [[2025–26 King's Cup (Saudi Arabia)|2025–26 Saudi King's Cup]] winners [[Al Hilal SFC|Al Hilal]] qualified for the AFC Champions League Elite via league position, the spot reserved for the King's Cup was transferred to the 6th place team.}}
+{{Cnote2|Note SGP|'''Singapore (SGP):''' As [[2025–26 Singapore Cup]] winners Lion City Sailors qualified for the Champions League Two via their league position, the spot reserved for the Singapore Cup winners was transferred to the runners-up in the [[2025–26 Singapore Premier League]].}}
+{{Cnote2|Note UAE|'''United Arab Emirates (UAE):'''  As [[Al Ain FC|Al Ain]] won the [[2025–26 UAE President's Cup]] final, the spot reserved for the UAE fourth placed team was transferred to the fifth placed team in the league.}}
+{{Cnote2|Note BYE|'''BYE:''' Received a bye to the Group Stage in accordance with the relevant Competition Regulations<ref>{{cite web |title=2026/27 line-ups confirmed for AFC men’s club competitions |url=https://www.the-afc.com/en/more/afc_competitions.html/news/202627-line-ups-confirmed-for-afc-men%E2%80%99s-club-competitions |publisher=AFC |access-date=10 June 2026}}</ref>}}
+{{Cnote2 End}}
+
+== Schedule ==
+The schedule of the competition is expected to be as follows.<ref name="calendar">{{cite web |date=29 April 2026 |title=AFC Competitions Calendar (Jul 2026 - Jun 2027) |url=https://assets.the-afc.com/downloads/calendars/AFC-Competitions-Calendar-(Jul-2026-Jun-2027)-upd29Apr.pdf |url-status=live |archive-url=https://web.archive.org/web/20260507014558/https://assets.the-afc.com/downloads/calendars/AFC-Competitions-Calendar-(Jul-2026-Jun-2027)-upd29Apr.pdf |archive-date=7 May 2026 |access-date=7 May 2026 |publisher=Asian Football Confederation}}</ref>
+
+{|class="wikitable" style="text-align:center;white-space:nowrap"
+|+Schedule for 2026–27 AFC Champions League Two
+!Stage
+!Round
+!Draw date
+!West region
+!East region
+|-
+| colspan="2" |Preliminary stage
+|No draw{{refn|group=note|name = "AFC"|Pre-determined format}}
+|12 August 2026
+|31 August 2026
+|-
+| rowspan="6" |Group stage
+|Matchday 1
+| rowspan="6" |18 August 2026
+|15–16 September 2026
+|16–17 September 2026
+|-
+|Matchday 2
+|13–14 October 2026
+|14–15 October 2026
+|-
+|Matchday 3
+|27–28 October 2026
+|28–29 October 2026
+|-
+|Matchday 4
+|3–4 November 2026
+|4–5 November 2026
+|-
+|Matchday 5
+|24–25 November 2026
+|25–26 November 2026
+|-
+|Matchday 6
+|8–9 December 2026
+|2–3 December 2026
+|-
+| rowspan="4" |Knockout stage
+|Round of 16
+| rowspan="4" |17 December 2026
+|9–10 and 16–17 February 2027
+|10–11 and 17–18 February 2027
+|-
+|Quarter-finals
+|2–3 and 16–17 March 2027
+|10–11 and 17–18 March 2027
+|-
+|Semi-finals
+|6 and 13 April 2027
+|7 and 14 April 2027
+|-
+|Final
+| colspan="2" |15 May 2027
+|}
+
+== Preliminary stage ==
+The three winners of the preliminary stage (two from West Region and one from East Region) advanced to the [[#Group stage|group stage]] to join the 29 direct entrants. The losers of the qualifying play-offs will enter the [[2026–27 AFC Challenge League#Group stage|group stage]] of the [[2026–27 AFC Challenge League]].<ref name="calendar" />
+
+{{#invoke:Sports series|main|legs=1|nowrap=y|heading1=West Region|heading3=East Region
+|[[East Bengal FC|East Bengal]]|IND|[[#West Q1|4–1]]<br>{{aet}}|[[Al-Arabi SC (Kuwait)|Al-Arabi]]|KUW
+|[[FK Arkadag|Arkadag]]|TKM|[[#West Q2|3–0]]|[[FC Goa|Goa]]|IND
+|[[Persib Bandung|Persib]]|IDN|[[#East Q1|1–0]]|[[Manila Digger F.C.|Manila Digger]]|PHI
+}}
+
+=== West Region ===
+{{Football box
+| id         = West Q1
+| date       = 12 August 2026
+| time       = {{UTZ|19:00|5:30}}
+| team1      = [[East Bengal FC|East Bengal]] {{fbaicon|IND}}
+| score1     = 4
+| goals1     = 
+*[[Jay Gupta|Gupta]] {{gol|90}}
+*[[Mohammed Rashid|Rashid]] {{gol|108}}
+*[[David Lalhlansanga|Lalhlansanga]] {{gol|117}}
+*[[Rohit Danu|Danu]] {{gol|120}}
+| team2      = {{fbicon|KUW}} [[Al-Arabi SC (Kuwait)|Al-Arabi]]
+| score2     = 1<br> 
+| goals2     = 
+*[[Anayo Iwuala|Iwuala]] {{gol|76|pen.}}
+| aet        = yes
+| stadium    = [[Vivekananda Yuba Bharati Krirangan|Salt Lake Stadium]] 
+| location   = [[Kolkata]]
+| attendance = 17,567
+| referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+| report     = [https://www.the-afc.com/en/club/afc_champions_league_two.html/news/ps-east-bengal-fc-ind-x-x-al-arabi-sc-kuw-1 AFC Report]<br>[https://globalsportsarchive.com/en/soccer/match/2026-08-12/east-bengal-fc-vs-al-arabi-sc/4391934 {{nowrap|GSA Report}}] 
+}}
+--------
+{{Football box
+| id         = West Q2
+| date       = 12 August 2026
+| time       = {{UTZ|20:00|5}}
+| team1      = [[FK Arkadag|Arkadag]] {{fbaicon|TKM}}
+| score1     = 3
+| goals1     = 
+*[[Meýlis Diniýew|Diniýew]] {{gol|61}}
+*[[Rahman Myratberdiýew|Myratberdiýew]] {{gol|65}}
+*[[Arzuwguly Sapargulýyew|Sapargulýyew]] {{gol|75}}
+| team2      = {{fbaicon|IND}} [[FC Goa|Goa]]
+| score2     = 0
+| goals2     = 
+| stadium    = [[Arkadag Stadium]]
+| location   = [[Arkadag]]
+| attendance = 10,000
+| referee    = Abdullah Jamali ([[Kuwait Football Association|Kuwait]])
+| report     = [https://www.the-afc.com/en/club/afc_champions_league_two.html/news/ps-fc-arkadag-tkm-3-0-fc-goa-ind AFC Report]<br>[https://globalsportsarchive.com/en/soccer/match/2026-08-12/arkadag-fk-vs-fc-goa/4391935 {{nowrap|GSA Report}}] 
+}}
+
+=== East Region ===
+{{Football box
+| id         = East Q1
+| date       = 31 August 2026
+| time       = {{UTZ|19:00|7}}
+| team1      = [[Persib Bandung|Persib]] {{fbaicon|IDN}}
+| score1     = 1
+| goals1     =
+*[[Mariano Peralta|Peralta]] {{gol|89}}
+| team2      = {{fbaicon|PHI}} [[Manila Digger F.C.|Manila Digger]]
+| score2     = 0
+| goals2     = 
+| stadium    = [[Si Jalak Harupat Stadium]], [[Soreang]]{{refn|group=note|Persib played their preliminary stage match at the [[Si Jalak Harupat Stadium]] in [[Soreang]], instead of their regular home ground, [[Gelora Bandung Lautan Api Stadium]] in [[Bandung]], which was undergoing major pitch works.<ref>{{cite news |title=Persib Bandung Pindahkan Laga ACL 2 Ke Si Jalak Harupat|work= Suara Garut |date=24 August 2026 |url=https://suaragarut.id/persib-bandung-pindahkan-laga-acl |access-date=25 August 2026|language=id}}</ref>}}
+| location   =
+| attendance = 30
+| referee    = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+| report     = [https://www.the-afc.com/en/club/afc_champions_league_two.html/news/ps-persib-bandung-idn-1-0-manila-digger-fc-phi AFC Report]<br>[https://globalsportsarchive.com/en/soccer/match/2026-08-31/persib-bandung-vs-manila-digger-fc/4391936 {{nowrap|GSA Report}}] 
+}}
+
+==Group stage==
+{{main|2026–27 AFC Champions League Two group stage}}
+
+{{Location map+|AFC|width=1000|float=left|caption=Location of the clubs participating in the group stage.<br />  [[File:Brown pog.svg|8px]] Brown: Group A; [[File:Cyan pog.svg|8px]] Cyan: Group B; [[File:Orange pog.svg|8px]] Orange: Group C; [[File:Yellow pog.svg|8px]] Yellow: Group D; [[File:Pink pog.svg|8px]] Pink: Group E;<br/>[[File:Green pog.svg|8px]] Green: Group F; [[File:Blue pog.svg|8px]] Blue: Group G; [[File:Red pog.svg|8px]] Red: Group H |places=
+<!--Saudi Arabia-->
+{{Location map~|AFC|lat=21.763183|long=39.164281|label='''<small>[[Al Taawoun FC|Al Taawoun]]</small>'''|position=bottom|mark=Orange pog.svg}}
+<!--United Arab Emirates-->
+{{Location map~|AFC|lat=24.469311|long=54.375328|label='''Abu Dhabi'''|position=bottom|mark=Black pog.svg}}
+<!--Qatar-->
+{{Location map~|AFC|lat=25.288816649158647|long=51.414840577961854|label='''<small>[[Al-Rayyan Sports Club|Al-Rayyan]]</small>'''|position=right|mark=Orange pog.svg}}
+<!--Iran-->
+{{Location map~|AFC|lat=29.427733|long=55.672178|label='''<small>[[Gol Gohar Sirjan F.C.|Gol Gohar]]</small>'''|position=top|mark=Cyan pog.svg}}
+<!--Uzbekistan-->
+{{Location map~|AFC|lat=38.8557|long=65.7968|label='''<small>[[FC Nasaf|Nasaf]]</small>'''|position=top|mark=Brown pog.svg}}
+<!--Iraq-->
+{{Location map~|AFC|lat=33.339554|long=44.435700|label='''<small>[[Al-Shorta SC|Al-Shorta]]</small>'''|position=top|mark=Yellow pog.svg}}
+<!--Jordan-->
+{{Location map~|AFC|lat=32.537657|long=35.860120|label='''<small>[[Al-Hussein SC (Irbid)|Al-Hussein]]</small>'''|position=right|mark=Yellow pog.svg}}
+{{Location map~|AFC|lat=31.985067|long=35.902847|label='''<small>[[Al-Faisaly SC|Al-Faisaly]]</small>'''|position=bottom|mark=Orange pog.svg}}
+<!--Bahrain-->
+{{Location map~|AFC|lat=26.153580|long=50.543616|label='''Bahrain'''|position=left|mark=Black pog.svg}}
+<!--Oman-->
+{{Location map~|AFC|lat=24.25614|long=55.811834|label='''<small>[[Al-Nahda Club (Oman)|Al-Nahda]]</small>'''|position=right|mark=Orange pog.svg}}
+{{Location map~|AFC|lat=23.618764|long=58.216631|label='''<small>[[Al-Seeb Club|Al-Seeb]]</small>'''|position=right|mark=Yellow pog.svg}}
+<!--India-->
+{{Location map~ |AFC |lat=22.568810 |long=88.409219 |label_size=90|label='''<small>[[East Bengal FC|East Bengal]]
+</small>'''|position=left|mark=Yellow pog.svg}}
+<!--Turkmenistan-->
+{{Location map~ |AFC |lat=38.060106 |long=58.081019 |label_size=90 |label='''<small>{{nowrap|[[FK Arkadag|Arkadag]]}} </small>'''|position=top|mark=Cyan pog.svg}}
+<!--Kuwait-->
+{{Location map~|AFC|lat=29.3425|long=47.951944|label='''<small> [[Kuwait SC|Al-Kuwait]]</small>'''|position=top|mark=Brown pog.svg}}
+<!--Japan-->
+{{Location map~ |AFC|lat=35.548156|long=139.438959|label={{nobr|'''<small>[[FC Machida Zelvia|Machida Zelvia]]</small>'''}}|position=right|mark=Blue pog.svg}}
+{{Location map~|AFC|lat=37.5657|long=126.978|label='''<small>[[FC Seoul]]</small>'''|position=bottom|mark=Pink pog.svg}}
+{{Location map~|AFC|lat=37.773561|long=128.897503|label='''<small>[[Gangwon FC|Gangwon]]</small>'''|position=right|mark=Red pog.svg}}
+<!--Thailand-->
+{{Location map~|AFC|lat=14.000649|long=100.679028|label='''<small>[[BG Pathum United F.C.|BG Pathum United]]</small>'''|position=top|mark=Green pog.svg}}
+<!--China-->
+{{Location map~|AFC|lat=31.232327|long=121.469095|label={{nobr|<small>'''[[Shanghai Shenhua F.C.|Shanghai Shenhua]]'''</small>}}|position=top|mark=Blue pog.svg}}
+<!--Australia-->
+{{Location map~|AFC|lat=-37.825278|long=144.983889|label={{nobr|<small>'''[[Melbourne Victory FC|Melbourne Victory]]'''</small>}}|position=bottom|mark=Pink pog.svg}}
+{{Location map~|AFC|lat=-34.907413|long=138.568896|label={{nobr|<small>'''[[Adelaide United FC|Adelaide United]]'''</small>}}|position=bottom|mark=Green pog.svg}}
+<!--Malaysia-->
+{{Location map~|AFC|lat=1.5535|long=110.3593|label={{nobr|<small>'''[[Kuching City F.C.|Kuching City]]'''</small>}}|position=top|mark=Red pog.svg}}
+<!--Singapore-->
+{{Location map~ |AFC |lat=1.309904 |long=103.860451 |label_size=90 
+|label='''Singapore'''|mark=Black pog.svg |position=bottom}}
+<!--Indonesia-->
+{{Location map~ |AFC |lat=-6.9965840 |long=107.5274614 |label_size=90 
+|label='''[[Persib Bandung|Persib]]'''|mark=Pink pog.svg |position=right }}
+
+{{Location map~ |AFC|mark=TransparentPlaceholder.png|marksize=1|lat=-5|long=80|label_size=95|label=
+{{nowrap|'''[[Singapore]] teams'''}}<br />
+{{nowrap|[[File:Green pog.svg|8px]] [[Lion City Sailors FC|Lion City Sailors]]<br />
+[[File:Blue pog.svg|8px]] [[Tampines Rovers FC|Tampines Rovers]]}}|position=right}}
+<!--Hong Kong-->
+{{Location map~ |AFC |lat=22.326061 |long=114.172921 |label_size=90 
+|label='''Hong Kong'''|mark=Black pog.svg |position=right}}
+{{Location map~ |AFC|mark=TransparentPlaceholder.png|marksize=1|lat=23|long=132|label_size=95|label=
+{{nowrap|'''[[Hong Kong]] teams'''}}<br />
+{{nowrap|[[File:Red pog.svg|8px]] [[Kitchee SC|Kitchee]]<br />
+[[File:Green pog.svg|8px]] [[Tai Po FC|Tai Po]]}}|position=right}}
+<!--Vietnam-->
+{{Location map~|AFC|lat=21.030320 |long=105.832370 |label={{nobr|<small>'''[[Thể Công–Viettel FC|Thể Công–Viettel]]'''</small>}}|position=top|mark=Pink pog.svg}}
+<!--Cambodia-->
+{{Location map~|AFC|lat=11.08 |long=105.8 |label={{nobr|<small>'''[[Preah Khan Reach Svay Rieng FC
+|PKR Svay Rieng]]'''</small>}}|position=bottom|mark=Blue pog.svg}}
+{{Location map~|AFC|lat=11.56 |long=104.88 |label={{nobr|<small>'''[[Phnom Penh Crown FC|Phnom Penh Crown]]'''</small>}}|position=top|mark=Red pog.svg}}
+
+{{Location map~ |AFC|mark=TransparentPlaceholder.png|marksize=1|lat=16|long=55|label_size=80|label=
+
+{{nowrap|'''[[Abu Dhabi]] teams'''}}<br />
+{{nowrap|[[File:Cyan pog.svg|8px]] [[Al Jazira Club|Al Jazira]]<br />
+[[File:Brown pog.svg|8px]] [[Al Wahda FC|Al Wahda]]}}|position=right}}
+
+{{Location map~ |AFC|mark=TransparentPlaceholder.png|marksize=1|lat=10|long=55|label_size=80|label=
+{{nowrap|'''[[Bahrain]] teams'''}}<br />
+{{nowrap|[[File:Brown pog.svg|8px]] [[Al-Khaldiya SC|Al-Khaldiya]]<br />
+[[File:Cyan pog.svg|8px]] [[Al-Muharraq SC|Al-Muharraq]]}}|position=right}}
+}}
+{{Location map+|Persian Gulf
+|width=400|float=left
+|caption=Location of the 2026–27 AFC Champions League Two group stage teams in the Persian Gulf area and surrounding region.
+|places=
+<!--Bahrain-->
+{{Location map~|Persian Gulf|lat=26.257811|long=50.627669|label='''<small>{{nobr|[[Al-Muharraq SC|Al-Muharraq]]}}</small>'''|position=top|mark=Cyan pog.svg}}
+{{Location map~|Persian Gulf|lat=26.153580|long=50.543616|label='''<small>{{nobr|[[Al-Khaldiya SC|Al-Khaldiya]]}}</small>'''|position=left|mark=Brown pog.svg}}
+<!--United Arab Emirates-->
+{{Location map~|Persian Gulf|lat=24.465006|long=54.365878|label='''<small>{{0}}[[Al Wahda FC|Al-Wahda]]</small>'''|position=top|mark=Brown pog.svg}}
+{{Location map~|Persian Gulf|lat=24.452728|long=54.392132|label='''<small>[[Al Jazira Club|Al Jazira]]</small>'''|position=bottom|mark=Cyan pog.svg}}
+<!--Qatar-->
+{{Location map~|Persian Gulf|lat=25.288816649158647|long=51.414840577961854|label='''<small>[[Al-Rayyan Sports Club|Al-Rayyan]]</small>'''|position=bottom|mark=Orange pog.svg}}
+<!--Iran-->
+{{Location map~|Persian Gulf|lat=29.427733|long=55.672178|label='''<small>[[Gol Gohar Sirjan F.C.|Gol Gohar]]</small>'''|position=top|mark=Cyan pog.svg}}
+<!--Kuwait-->
+{{Location map~|Persian Gulf|lat=29.3425|long=47.951944|label='''<small> [[Kuwait SC|Al-Kuwait]]</small>'''|position=top|mark=Brown pog.svg}}
+<!--Oman-->
+{{Location map~|Persian Gulf|lat=24.25614|long=55.811834|label='''<small>[[Al-Nahda Club (Oman)|Al-Nahda]]</small>'''|position=right|mark=Orange pog.svg}}
+{{Location map~|Persian Gulf|lat=23.618764|long=58.216631|label='''<small>[[Al-Seeb Club|Al-Seeb]]</small>'''|position=right|mark=Yellow pog.svg}}
+}}
+
+{{OSM Location map|coord={{coord|35|126.94}}|zoom=4|float=right|nolabels=1|width=350|height=250|caption=Locations of the 2026–27 AFC Champions League Two teams in China, Japan and South Korea.|scalemark=1|shapeD=circle|shape-colorD=red|label-colorD=dark blue|shape-outlineD=white|label-sizeD=10|label-posD=left|mark-sizeD=8|label2=[[FC Seoul|Seoul]]|mark-coord2={{coord|37.568222 |126.897361}}|mark-title2=[[Seoul World Cup Stadium]]|label1='''Shanghai'''|mark-coord1={{coord|31.183365 |121.437488}}|mark-title1=|label3=[[Gangwon FC|Gangwon]]<br/>||mark-coord3={{coord|37.773561 |128.897503}}|mark-title3=|label-pos3=right|label4={{nowrap|[[FC Machida Zelvia|Machida Zelvia]]}}|mark-coord4={{coord|35.592548|139.438909}}|mark-title4=|label-pos4=top}}
+
+{{clear}}
+
+===West Region===
+====Group A====
+{{2026–27 AFC Champions League Two group tables|Group A|show_matches=yes|teamwidth=240}}
+====Group B====
+{{2026–27 AFC Champions League Two group tables|Group B|show_matches=yes|teamwidth=240}}
+====Group C====
+{{2026–27 AFC Champions League Two group tables|Group C|show_matches=yes|teamwidth=240}}
+====Group D====
+{{2026–27 AFC Champions League Two group tables|Group D|show_matches=yes|teamwidth=240}}
+
+===East Region===
+====Group E====
+{{2026–27 AFC Champions League Two group tables|Group E|show_matches=yes|teamwidth=240}}
+====Group F====
+{{2026–27 AFC Champions League Two group tables|Group F|show_matches=yes|teamwidth=240}}
+====Group G====
+{{2026–27 AFC Champions League Two group tables|Group G|show_matches=yes|teamwidth=240}}
+====Group H====
+{{2026–27 AFC Champions League Two group tables|Group H|show_matches=yes|teamwidth=240}}
+
+== Knockout stage == 
+{{main|2026–27 AFC Champions League Two knockout stage}}
+{{#section:2026–27 AFC Champions League Two knockout stage|Format}}
+
+=== Bracket ===
+{{#section:2026–27 AFC Champions League Two knockout stage|KSBracket}}
+
+=== Round of 16 ===
+{{#section:2026–27 AFC Champions League Two knockout stage|R16}}
+
+== Top scorers ==
+{{smalldiv|{{legend|silver|Team eliminated for this round / inactive for this round / Matches voided by AFC / Player left the team}}}}
+{| class="wikitable" style="text-align:center;white-space:nowrap"
+!Rank<ref>{{cite web|url=https://www.the-afc.com/en/club/afc_champions_league_two/statistics.html|title=AFC Champions League Two – Top Scorers|website=the-afc.com|access-date=15 September 2026}}</ref>
+!Player
+!Team
+!{{Tooltip|MD1|League stage Matchday 1}}
+!{{Tooltip|MD2|League stage Matchday 2}}
+!{{Tooltip|MD3|League stage Matchday 3}}
+!{{Tooltip|MD4|League stage Matchday 4}}
+!{{Tooltip|MD5|League stage Matchday 5}}
+!{{Tooltip|MD6|League stage Matchday 6}}
+!{{Tooltip|R16-1|Round of 16 1st leg}}
+!{{Tooltip|R16-2|Round of 16 2nd leg}}
+!{{Tooltip|QF1|Quarter-finals 1st leg}}
+!{{Tooltip|QF2|Quarter-finals 2nd leg}}
+!{{Tooltip|SF1|Semi-finals 1st leg}}
+!{{Tooltip|SF2|Semi-finals 2nd leg}}
+!{{Tooltip|F|Final}}
+!Total
+|-
+! rowspan="2" |1
+| align="left" |{{flagicon|BIH}} [[Marin Jurina]]
+| align="left" |{{fbaicon|THA}} [[BG Pathum United F.C.|BG Pathum United]]
+|style="background:silver;" |
+|1
+|
+|3
+|
+|1
+|
+|
+|
+|
+| 
+|
+|
+! rowspan="2" |5
+|-
+| align="left" |{{fbicon|GLP}} [[Matthias Phaëton]]
+| align="left" |{{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|
+|1
+|
+|2
+|1
+|1
+|
+|
+|
+|
+| 
+|
+|
+|-
+! rowspan="6" |3
+| align="left" |{{flagicon|BRA}} [[Malcom (footballer)|Malcom]]
+| align="left" |{{fbaicon|UAE}} [[Al Jazira Club|Al Jazira]]
+|
+|1
+|3
+|
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+! rowspan="6" |4
+|-
+| align="left" |{{flagicon|ARG}} [[Facundo Kruspzky]]
+| align="left" |{{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+|
+|2
+|1
+|
+|1
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|AUS}} [[Brody Burkitt]]
+| align="left" |{{fbaicon|AUS}} [[Adelaide United FC|Adelaide United]]
+|
+|
+|
+|
+|4
+|
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|POR}} [[Tiago Alves (footballer, born 1996)|Tiago Alves]]
+| align="left" |{{fbaicon|CAM}} [[Preah Khan Reach Svay Rieng FC|PKR Svay Rieng]]
+|
+|
+|2
+|1
+|1
+|
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|JOR}} [[Aref Al-Haj]]
+| align="left" |{{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|
+|3
+|
+|
+|
+|1
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|UZB}} [[Bobur Abdikholikov]]
+| align="left" |{{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|
+|1
+|
+|2
+|
+|1
+| colspan="7" style="background:silver;" |
+|-
+! rowspan="10" |9
+| align="left" |{{flagicon|NZL}} [[Moses Dyer]]
+| align="left" |{{fbaicon|CAM}} [[Phnom Penh Crown FC|Phnom Penh Crown]]
+|2
+|1
+|
+|
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+! rowspan="10" |3
+|-
+| align="left" |{{flagicon|NGR}} [[Kingsley Fidelis Kuku|Kingsley Kuku]]
+| align="left" |{{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|
+|1
+|
+|2
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|MNE}} [[Balša Sekulić]]
+| align="left" |{{fbaicon|IDN}} [[Persib Bandung|Persib]]
+|
+|
+|2
+|1
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|BRA}} [[Gleison (footballer, born 1995)|Gleison]]
+| align="left" |{{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|
+|1
+|1
+|1
+|
+|
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|MAS}} [[Safawi Rasid]]
+| align="left" |{{fbaicon|MAS}} [[Kuching City F.C.|Kuching City]]
+|
+|
+|
+|2
+|1
+|
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|CHN}} [[Xie Pengfei]]
+| align="left" |{{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|
+|
+|
+|
+|3
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|BRA}} [[Rafael Ratão]]
+| align="left" |{{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|style="background:silver;" |
+|
+|
+|1
+|2
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|TKM}} [[Mekan Saparow]]
+| align="left" |{{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|1
+|
+|
+|
+|1
+|1
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|BEL}} [[Christian Benteke]]
+| align="left" |{{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+|1
+|
+|
+|1
+|style="background:silver;" |
+|1
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|CIV}} [[Parfait Guiagon]]
+| align="left" |{{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]]
+|style="background:silver;" |
+|
+|1
+|1
+|
+|1
+|
+|
+|
+|
+| 
+|
+|
+|}
+<!--hide scorers outside the top ten
+! rowspan="70" |19
+| align="left" |{{flagicon|IND}} [[David Lalhlansanga]]
+| align="left" |{{fbaicon|IND}} [[East Bengal FC|East Bengal]]
+|
+|2
+|
+|
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+! rowspan="70" |2
+|-
+| align="left" |{{flagicon|BRA}} [[Clarismario Santos]]
+| align="left" |{{fbaicon|AUS}} [[Melbourne Victory FC|Melbourne Victory]]
+|1
+|1
+|
+|
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|KUW}} [[Yousef Nasser]]
+| align="left" |{{fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]
+|
+|2
+|
+|
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|JOR}} [[Ahmad Ersan]]
+| align="left" |{{fbaicon|JOR}} [[Al-Faisaly SC|Al-Faisaly]]
+|1
+|1
+|
+|
+|style="background:silver;" |
+|
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|IRQ}} [[Hussein Ali Al-Saedi]]
+| align="left" |{{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|1
+|1
+|
+|
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|AUS}} [[Craig Goodwin]]
+| align="left" |{{fbaicon|AUS}} [[Adelaide United FC|Adelaide United]]
+|1
+|1
+|
+|style="background:silver;" |
+|
+|
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|AUS}} [[Ethan Alagich]]
+| align="left" |{{fbaicon|AUS}} [[Adelaide United FC|Adelaide United]]
+|1
+|1
+|
+|
+|
+|
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|AUS}} [[Jay Barnett]]
+| align="left" |{{fbaicon|AUS}} [[Adelaide United FC|Adelaide United]]
+|
+|
+|
+|
+|1
+|1
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|BHR}} [[Abdulwahab Al Malood]]
+| align="left" |{{fbaicon|BHR}} [[Al-Muharraq SC|Al-Muharraq]]
+|style="background:silver;" |
+|
+|2
+|
+|
+|
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|BRA}} [[Arthur Rezende]]
+| align="left" |{{fbaicon|BHR}} [[Al-Muharraq SC|Al-Muharraq]]
+|
+|1
+|
+|
+|1
+| colspan="8" style="background:silver;" |
+|-
+| align="left" |{{flagicon|UAE}} [[Bruno (footballer, born 2001)|Bruno]]
+| align="left" |{{fbaicon|UAE}} [[Al Jazira Club|Al Jazira]]
+|
+|
+|1
+|1
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|BRA}} [[Talisca]]
+| align="left" |{{fbaicon|UAE}} [[Al Jazira Club|Al Jazira]]
+|
+|style="background:silver;" |
+|style="background:silver;" |
+|style="background:silver;" |
+|1
+|1
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|BRA}} [[Vinicius Mello]]
+| align="left" |{{fbaicon|UAE}} [[Al Jazira Club|Al Jazira]]
+|
+|
+|
+|1
+|
+|1
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|BRA}} [[Anderson Oliveira (footballer, born 1998)|Anderson Oliveira]]
+| align="left" |{{fbaicon|KOR}} [[FC Seoul]]
+|style="background:silver;" |
+|style="background:silver;" |
+|1
+|1
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|KOR}} [[Moon Seon-min]]
+| align="left" |{{fbaicon|KOR}} [[FC Seoul]]
+|style="background:silver;" |
+|style="background:silver;" |
+|1
+|1
+|
+|style="background:silver;" |
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|MAR}} [[Abderrazak Hamdallah]]
+| align="left" |{{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]]
+|style="background:silver;" |
+|style="background:silver;" |
+|style="background:silver;" |
+|2
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|NED}} [[Guytho Mijland]]
+| align="left" |{{fbaicon|CAM}} [[Phnom Penh Crown FC|Phnom Penh Crown]]
+|style="background:silver;" |
+|1
+|
+|1
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|COL}} [[Leonardo Acevedo]]
+| align="left" |{{fbaicon|KOR}} [[FC Seoul]]
+|
+|
+|1
+|
+|1
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|ARG}} [[Mariano Peralta]]
+| align="left" |{{fbaicon|IDN}} [[Persib Bandung|Persib]]
+|
+|1
+|
+|
+|1
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|BIH}} [[Luka Menalo]]
+| align="left" |{{fbaicon|IDN}} [[Persib Bandung|Persib]]
+|
+|
+|style="background:silver;" |
+|1
+|1
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|SER}} [[Aleksandar Mitrović]]
+| align="left" |{{fbaicon|QAT}} [[Al-Rayyan SC|Al-Rayyan]]
+|style="background:silver;" |
+|
+|
+|1
+|1
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|BRA}} [[Róger Guedes]]
+| align="left" |{{fbaicon|QAT}} [[Al-Rayyan SC|Al-Rayyan]]
+|1
+|
+|
+|1
+|
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|TKM}} [[Ahmet Ataýew]]
+| align="left" |{{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|
+|
+|
+|1
+|1
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|UAE}} [[Daýanç Meredow]]
+| align="left" |{{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|
+|
+|
+|
+|2
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|KOR}} [[Kim Dae-won (footballer, born 1997)|Kim Dae-won]]
+| align="left" |{{fbaicon|KOR}} [[Gangwon FC]]
+|style="background:silver;" |
+|style="background:silver;" |
+|
+|style="background:silver;" |
+|2
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|EQG}} [[Luis Asué]]
+| align="left" |{{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|
+|
+|
+|
+|2
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|HKG}} [[Everton Camargo]]
+| align="left" |{{fbaicon|HKG}} [[Kitchee SC|Kitchee]]
+|
+|1
+|
+|
+|1
+|
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|SGP}} [[Ilhan Fandi]]
+| align="left" |{{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|
+|
+|
+|1
+|1
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|SGP}} [[Hugo Gomes (footballer, born 1995)|Hugo Gomes]]
+| align="left" |{{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|
+|
+|1
+|
+|1
+|
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|BRA}} [[Martins Júnior (footballer)|Martins Júnior]]
+| align="left" |{{fbaicon|CAM}} [[Preah Khan Reach Svay Rieng FC|PKR Svay Rieng]]
+|
+|
+|1
+|
+|1
+|
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|URU}} [[Guillermo May]]
+| align="left" |{{fbaicon|AUS}} [[Melbourne Victory FC|Melbourne Victory]]
+|style="background:silver;" |
+|1
+|style="background:silver;" |
+|
+|
+|1
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|AUS}} [[Tete Yengi]]
+| align="left" |{{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]]
+|1
+|
+|style="background:silver;" |
+|
+|
+|1
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|AUS}} [[Bailey Wright]]
+| align="left" |{{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|style="background:silver;" |
+|
+|
+|1
+|
+|1
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|KOR}} [[Shin Min-ha]]
+| align="left" |{{fbaicon|KOR}} [[Gangwon FC]]
+|style="background:silver;" |
+|style="background:silver;" |
+|
+|style="background:silver;" |
+|1
+|1
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|KOR}} [[Choe Byeong-chan]]
+| align="left" |{{fbaicon|KOR}} [[Gangwon FC]]
+|style="background:silver;" |
+|style="background:silver;" |
+|1
+|style="background:silver;" |
+|
+|1
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|SPA}} [[Koldo Obieta]]
+| align="left" |{{fbaicon|HKG}} [[Kitchee SC|Kitchee]]
+|
+|
+|
+|
+|
+|2
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|IRQ}} [[Mohanad Ali]]
+| align="left" |{{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|style="background:silver;" |
+|
+|
+|1
+|
+|1
+|
+|
+|
+|
+| 
+|
+|
+|-
+| align="left" |{{flagicon|JOR}} [[Anas Al-Awadat]]
+| align="left" |{{fbaicon|JOR}} [[Al-Faisaly SC|Al-Faisaly]]
+|
+|
+|
+|style="background:silver;" |
+|style="background:silver;" |
+|2
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|CMR}} [[Petrus Boumal]]
+| align="left" |{{fbaicon|OMA}} [[Al-Nahda Club (Oman)|Al-Nahda]]
+|1
+|
+|style="background:silver;" |
+|style="background:silver;" |
+|
+|1
+| colspan="7" style="background:silver;" |
+|-
+| align="left" |{{flagicon|MAR}} [[Younes El Bahraoui]]
+| align="left" |{{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]]
+|
+|1
+|
+|
+|
+|1
+|
+|
+|
+|
+| 
+|
+|
+|-
+|}
+-->
+; Note
+
+* Goals scored in the qualifying play-offs and matches voided by AFC are not counted when determining top scorer (Regulations Article 64.4)
+
+== See also ==
+* [[2026–27 AFC Champions League Elite]]
+* [[2026–27 AFC Challenge League]]
+* [[2026–27 AFC Women's Champions League]]
+
+== Notes ==
+{{reflist|group=note}}
+
+== References ==
+{{Reflist}}
+
+==External links==
+*{{Official website|https://www.the-afc.com/en/club/afc_champions_league_two/home.html}}
+{{AFC Champions League Two seasons}}
+{{2026–27 in Asian football (AFC)}}
+
+{{DEFAULTSORT:AFC Champions League 2}}
+[[Category:AFC Champions League Two seasons|2026–27]]
+[[Category:2026–27 in Asian men's continental football|2]]
+[[Category:Current association football seasons]]

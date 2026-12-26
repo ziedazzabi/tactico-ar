@@ -1,100 +1,96 @@
-2026-12-26T09:38:00.412Z
-خطأ eng.1: HTTP 400
-خطأ esp.1: HTTP 400
-خطأ ita.1: HTTP 400
-خطأ ger.1: HTTP 400
-خطأ fra.1: HTTP 400
-خطأ por.1: HTTP 400
-خطأ ned.1: HTTP 400
-خطأ tur.1: HTTP 400
-خطأ ksa.1: HTTP 400
-خطأ uefa.champions: HTTP 400
-خطأ uefa.europa: HTTP 400
-خطأ uefa.europa.conf: HTTP 400
-خطأ afc.champions: HTTP 400
-خطأ afc.cup: HTTP 400
-خطأ caf.champions: HTTP 400
-خطأ caf.confed: HTTP 400
-خطأ bel.1: HTTP 400
-خطأ gre.1: HTTP 400
-خطأ sco.1: HTTP 400
-خطأ aut.1: HTTP 400
-خطأ den.1: HTTP 400
-خطأ nor.1: HTTP 400
-خطأ jpn.1: HTTP 400
-خطأ chn.1: HTTP 400
-خطأ aus.1: HTTP 400
-خطأ rsa.1: HTTP 400
-خطأ afc.asian.cup: HTTP 400
-خطأ caf.nations: HTTP 400
-خطأ caf.nations_qual: HTTP 400
-خطأ eng.12025: HTTP 400
-خطأ esp.12025: HTTP 400
-خطأ ita.12025: HTTP 400
-خطأ ger.12025: HTTP 400
-خطأ fra.12025: HTTP 400
-خطأ por.12025: HTTP 400
-خطأ ned.12025: HTTP 400
-خطأ tur.12025: HTTP 400
-خطأ ksa.12025: HTTP 400
-خطأ uefa.champions2025: HTTP 400
-خطأ uefa.champions2024: HTTP 400
-خطأ uefa.champions2023: HTTP 400
-خطأ uefa.europa2025: HTTP 400
-خطأ uefa.europa2024: HTTP 400
-خطأ uefa.europa2023: HTTP 400
-خطأ uefa.europa.conf2025: HTTP 400
-خطأ uefa.europa.conf2024: HTTP 400
-خطأ uefa.europa.conf2023: HTTP 400
-خطأ afc.champions2025: HTTP 400
-خطأ afc.champions2024: HTTP 400
-خطأ afc.champions2023: HTTP 400
-خطأ afc.cup2025: HTTP 400
-خطأ afc.cup2024: HTTP 400
-خطأ afc.cup2023: HTTP 400
-خطأ caf.champions2025: HTTP 400
-خطأ caf.champions2024: HTTP 400
-خطأ caf.champions2023: HTTP 400
-خطأ caf.confed2025: HTTP 400
-خطأ caf.confed2024: HTTP 400
-خطأ caf.confed2023: HTTP 400
-خطأ bel.12025: HTTP 400
-خطأ gre.12025: HTTP 400
-خطأ sco.12025: HTTP 400
-خطأ aut.12025: HTTP 400
-خطأ den.12025: HTTP 400
-خطأ nor.12025: HTTP 400
-خطأ jpn.12025: HTTP 400
-خطأ chn.12025: HTTP 400
-خطأ aus.12025: HTTP 400
-خطأ rsa.12025: HTTP 400
-wiki acle: 2026-12-09T21:26:04Z
-wiki acle_ls: 2026-12-24T15:48:52Z
-wiki acle_ko: 2026-12-09T21:26:04Z
-wiki cafcl: 2026-12-22T15:24:10Z
-wiki cafcl_gs: 2026-12-24T12:38:33Z
-wiki cafcl_ko: لا صفحة
-wiki ucl: 2026-12-15T17:33:18Z
-wiki ucl_lp: 2026-12-25T06:51:19Z
-wiki ucl_ko: 2026-12-17T13:35:43Z
-wiki uel: 2026-12-12T15:14:11Z
-wiki uel_lp: 2026-12-24T21:12:40Z
-wiki asiancup: 2026-12-24T12:04:32Z
-wiki asiancup_ko: لا صفحة
-wiki afcon: 2026-12-15T02:41:21Z
-wiki afcon_q: 2026-11-29T03:19:25Z
-wiki uae.2026: 2026-12-24T00:44:28Z
-wiki uae.2025: 2026-12-13T14:48:54Z
-wiki egy.2026: 2026-12-24T21:09:53Z
-wiki egy.2025: 2026-12-22T13:28:15Z
-wiki qat.2026: 2026-12-13T15:05:40Z
-wiki qat.2025: 2026-12-13T14:45:51Z
-wiki mar.2026: 2026-12-23T04:12:01Z
-wiki mar.2025: 2026-12-13T14:40:02Z
-wiki tun.2026: 2026-12-25T15:39:46Z
-wiki tun.2025: 2026-12-13T14:34:22Z
-wiki alg.2026: 2026-12-25T20:47:52Z
-wiki alg.2025: 2026-12-13T14:30:27Z
-wiki ksa.2026: 2026-12-25T02:21:57Z
-wiki ksa.2025: 2026-12-23T00:11:50Z
+2026-12-26T09:39:08.557Z
+eng.2026: 2026-12-23T22:51:39Z
+eng.2025: 2026-12-23T03:03:18Z
+esp.2026: 2026-12-24T03:00:03Z
+esp.2025: 2026-12-24T22:58:21Z
+ita.2026: 2026-12-23T15:40:29Z
+ita.2025: 2026-12-13T14:27:01Z
+ger.2026: 2026-12-21T15:42:45Z
+ger.2025: 2026-12-13T13:52:55Z
+fra.2026: 2026-12-18T08:48:05Z
+fra.2025: 2026-12-13T14:25:45Z
+por.2026: 2026-12-25T01:19:02Z
+por.2025: 2026-12-13T14:23:38Z
+ned.2026: 2026-12-25T22:40:13Z
+ned.2025: 2026-12-13T14:32:34Z
+tur.2026: 2026-12-26T00:02:18Z
+tur.2025: 2026-12-13T13:55:05Z
+ksa.2026: 2026-12-25T02:21:57Z
+uae.2026: 2026-12-24T00:44:28Z
+qat.2026: 2026-12-13T15:05:40Z
+egy.2026: 2026-12-24T21:09:53Z
+mar.2026: 2026-12-23T04:12:01Z
+tun.2026: 2026-12-25T15:39:46Z
+alg.2026: 2026-12-25T20:47:52Z
+ucl_lp.2026: 2026-12-25T06:51:19Z
+ucl_lp.2025: 2026-12-09T07:41:09Z
+ucl_lp.2024: 2026-12-08T07:59:57Z
+ucl_ko.2026: 2026-12-17T13:35:43Z
+ucl_ko.2025: 2026-10-27T21:06:58Z
+ucl_ko.2024: 2026-12-08T07:56:46Z
+uel_lp.2026: 2026-12-24T21:12:40Z
+uel_lp.2025: 2026-10-12T03:08:19Z
+uel_lp.2024: 2026-12-08T19:22:44Z
+uel_ko.2026: تحويل إلى 2026–27 UEFA Europa League
+uel_ko.2025: 2026-12-09T06:51:16Z
+uel_ko.2024: 2026-12-08T19:24:21Z
+uecl_lp.2026: 2026-12-23T03:05:47Z
+uecl_lp.2025: 2026-12-15T14:39:43Z
+uecl_lp.2024: 2026-12-15T14:29:55Z
+uecl_ko.2026: 2026-12-26T00:33:42Z
+uecl_ko.2025: 2026-12-09T07:14:46Z
+uecl_ko.2024: 2026-12-08T16:08:15Z
+acle_ls.2026: 2026-12-24T15:48:52Z
+acle_ls.2025: 2026-10-31T00:08:53Z
+acle_ls.2024: 2026-10-02T11:35:12Z
+acle_ko.2026: تحويل إلى 2026–27 AFC Champions League Elite
+acle_ko.2025: 2026-07-07T17:44:21Z
+acle_ko.2024: 2026-11-07T14:20:30Z
+acl2_gs.2026: 2026-12-10T02:46:32Z
+acl2_gs.2025: 2026-10-29T10:25:58Z
+acl2_gs.2024: 2026-10-29T10:25:33Z
+acl2_ko.2026: 2026-12-19T06:47:35Z
+acl2_ko.2025: 2026-12-19T06:49:51Z
+acl2_ko.2024: 2026-10-02T11:35:36Z
+cafcl_gs.2026: 2026-12-24T12:38:33Z
+cafcl_gs.2025: 2026-12-03T16:34:22Z
+cafcl_gs.2024: 2026-11-29T03:03:26Z
+cafcl_ko.2026: لا صفحة
+cafcl_ko.2025: 2026-12-13T08:29:08Z
+cafcl_ko.2024: 2026-11-29T03:08:25Z
+cafcc_gs.2026: 2026-12-24T12:46:17Z
+cafcc_gs.2025: 2026-11-29T03:18:34Z
+cafcc_gs.2024: 2026-11-29T03:03:28Z
+cafcc_ko.2026: لا صفحة
+cafcc_ko.2025: 2026-11-29T03:18:46Z
+cafcc_ko.2024: 2026-11-29T03:08:03Z
+ucl.2026: 2026-12-15T17:33:18Z
+ucl.2025: 2026-12-15T17:36:21Z
+ucl.2024: 2026-11-29T09:07:13Z
+uel.2026: 2026-12-12T15:14:11Z
+uel.2025: 2026-11-29T03:06:09Z
+uel.2024: 2026-11-29T02:40:07Z
+acle.2026: 2026-12-09T21:26:04Z
+acle.2025: 2026-11-29T03:00:50Z
+acle.2024: 2026-11-29T02:49:06Z
+acl2.2026: 2026-12-10T09:32:00Z
+acl2.2025: 2026-12-07T05:54:37Z
+acl2.2024: 2026-11-29T02:53:36Z
+cafcl.2026: 2026-12-22T15:24:10Z
+cafcl.2025: 2026-12-13T10:56:24Z
+cafcl.2024: 2026-11-29T02:58:26Z
+cafcc.2026: 2026-12-24T12:14:37Z
+cafcc.2025: 2026-11-29T03:11:28Z
+cafcc.2024: 2026-11-29T03:02:21Z
+asiancup: 2026-12-24T12:04:32Z
+asiancup_ko: لا صفحة
+afcon: 2026-12-15T02:41:21Z
+afcon_q: 2026-11-29T03:19:25Z
+fix eng: 380
+fix esp: 380
+fix ita: 380
+fix ger: 306
+fix fra: 306
+fix por: 306
+fix ned: 306
 intl 50095

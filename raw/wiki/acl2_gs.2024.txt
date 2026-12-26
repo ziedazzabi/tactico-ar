@@ -1,0 +1,1829 @@
+<!--2026-10-29T10:25:33Z-->
+{{Short description|Asia secondary club football tournament}}
+
+The '''[[2024–25 AFC Champions League Two]] group stage''' was played from 17 September to 5 December 2024. The top two teams from each group qualified for the [[2024–25 AFC Champions League Two knockout stage|knockout stage]].<ref name="calendar">{{cite web|url=https://assets.the-afc.com/downloads/calendars/AFC-Calendar_Jul-2024-Jun-2025_upd-(20-May-2024).pdf|title=AFC Competitions Calendar (Jul 2024 - Jun 2025)|website=the-AFC.com|publisher=Asian Football Confederation|date=20 June 2024|access-date=13 August 2024|archive-url=https://web.archive.org/web/20240817084137/https://assets.the-afc.com/downloads/calendars/AFC-Calendar_Jul-2024-Jun-2025_upd-(20-May-2024).pdf|archive-date=17 August 2024|url-status=dead}}</ref>
+
+==Draw==
+<section begin=Draw />
+The draw for the group stage took place on 16 August at the [[InterContinental]] [[Kuala Lumpur]], [[Malaysia]].<ref>{{Cite web |title=AFC Champions League Two: #ACLTwo contenders to discover Group Stage fate |url=https://www.the-afc.com/en/club/afc_champions_league_two/news/acltwo_contenders_to_discover_group_stage_fate.html |date=12 August 2024 |website=the-AFC |language=en}}</ref> The 32 teams were drawn into eight groups of four: four groups each in the West Region (Groups A–D) and the East Region (Groups E–H).<ref name=draw>{{cite web |title=#ACLTwo group stage draw finalised |url=https://www.the-afc.com/en/club/afc_champions_league_two/news/acltwo_group_stage_draw_finalised.html |website=Asian Football Confederation |access-date=17 August 2024 |date=16 August 2024}}</ref> For each region, teams were seeded into four pots and drawn into the relevant positions within each group, based on their [[2024-25 AFC Champions League Two#Association ranking|association ranking]] and their seeding within their association. Teams from the same association could not be drawn into the same group.<section end=Draw />
+
+The following 32 teams entered the group-stage draw, which included the 27 direct entrants, three losers from the [[2024–25 AFC Champions League Elite qualifying play-offs|AFC Champions League Elite qualifying play-offs]] and the two winners of the [[2024–25 AFC Champions League Two#Qualifying play-offs|preliminary stage]].
+
+{| class="wikitable"
+! width="12%" |Region
+! width="8%" |Groups
+! width="20%" |Pot 1
+! width="20%" |Pot 2
+! width="20%" |Pot 3
+! width="20%" |Pot 4
+|-
+! rowspan="4" |{{nowrap|West Region}}
+! rowspan="4" |A–D
+|{{Flagicon|IRN}} [[Sepahan S.C.|Sepahan]]<sup>[[2024–25_AFC_Champions_League_Elite_qualifying_play-offs#West_1|ACLE]]</sup>
+|{{Flagicon|IRN}} [[Tractor S.C.|Tractor]]
+|{{Flagicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|{{flagicon|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+|-
+|{{Flagicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]<sup>[[2024–25_AFC_Champions_League_Elite_qualifying_play-offs#PO West|ACLE]]</sup>
+|{{Flagicon|UAE}} [[Sharjah FC|Sharjah]]
+|{{Flagicon|TJK}} [[FC Istiklol|Istiklol]]
+|{{fbaicon|TJK}} [[Ravshan Kulob]]
+|-
+|{{Flagicon|KSA}} [[Al Taawoun FC|Al Taawoun]]
+|{{Flagicon|UZB}} [[FC Nasaf|Nasaf]]
+|{{fbaicon|IND}} [[Mohun Bagan Super Giant|Mohun Bagan SG]]
+|{{Fbaicon|TKM}} [[Altyn Asyr FK|Altyn Asyr]]<sup>[[2024–25_AFC_Champions_League_Two#Qualifying_play-offs|PS]]</sup>
+|-
+|{{Flagicon|QAT}} [[Al-Wakrah SC|Al-Wakrah]]
+|{{Flagicon|IRQ}} [[Al-Quwa Al-Jawiya]]
+|{{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|{{Fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]<sup>[[2024–25_AFC_Champions_League_Two#Qualifying_play-offs|PS]]</sup>
+|-
+|colspan=6|
+|-
+! rowspan="4" |{{nowrap|East Region}}
+! rowspan="4" |E–H
+|{{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]<sup>[[2024–25_AFC_Champions_League_Elite_qualifying_play-offs#PO East|ACLE]]</sup>
+|{{fbaicon|THA}} [[Port F.C.|Port]]
+|{{fbaicon|HKG}} [[Lee Man FC|Lee Man]]
+|{{fbaicon|HKG}} [[Eastern Sports Club|Eastern]]
+|-
+|{{fbaicon|JPN}} [[Sanfrecce Hiroshima]]
+|{{fbaicon|AUS}} [[Sydney FC]]
+|{{fbaicon|PHI}} [[Kaya F.C.–Iloilo|Kaya–Iloilo]]
+|{{fbaicon|PHI}} [[Cebu F.C.|DH Cebu]]
+|-
+|{{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]
+|{{fbaicon|MAS}} [[Selangor F.C.|Selangor]]
+|{{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|{{fbaicon|SGP}} [[Tampines Rovers]]
+|-
+|{{fbaicon|CHN}} [[Zhejiang Professional F.C.|Zhejiang]]
+|{{flagicon|VIE}} [[Thep Xanh Nam Dinh|Nam Định]]
+|{{fbaicon|THA}} [[Muangthong United F.C.|Muangthong United]]
+|{{fbaicon|IDN}} [[Persib Bandung|Persib]]
+|}
+;Legend
+* '''ACLE''': AFC Champions League Elite qualifying play-off losers
+* '''PS''': Preliminary stage winners
+
+==Format==
+In the group stage, each group was played in a double [[round-robin tournament|round-robin]] format on home and away basis. The winners and runners-up of each group advanced to the [[2024-25 AFC Champions League Two knockout stage#Round of 16|round of 16]] of the knockout stage.<section end=Format />
+
+===Tiebreakers===
+<section begin=Tiebreakers />
+The teams were ranked according to [[Three points for a win|points]] (3 points for a win, 1 point for a draw, 0 points for a loss). If tied on points, tiebreakers were applied in the following order (Regulations Article 8.3):<ref name="regulations">{{cite web|title=AFC Champions League Two 2024/25 Competition Regulations|url=https://assets.the-afc.com/downloads/tournament-regulations/AFC-Champions-League-Two-2024_25-Competition-Regulations.pdf|publisher=Asian Football Confederation|access-date=16 August 2024|archive-url=https://web.archive.org/web/20240923220025/https://assets.the-afc.com/downloads/tournament-regulations/AFC-Champions-League-Two-2024_25-Competition-Regulations.pdf|archive-date=23 September 2024|url-status=dead}}</ref>
+# Points in head-to-head matches among tied teams;
+# [[Goal difference]] in head-to-head matches among tied teams;
+# Goals scored in head-to-head matches among tied teams;
+# If more than two teams were tied, and after applying all head-to-head criteria above, a subset of teams were still tied, all head-to-head criteria above were reapplied exclusively to this subset of teams;
+# Goal difference in all group matches;
+# Goals scored in all group matches;
+# [[Penalty shoot-out (association football)|Penalty shoot-out]] if only two teams playing each other in the last round of the group are tied;
+# Disciplinary points (yellow card = 1 point, red card as a result of two yellow cards = 3 points, direct red card = 3 points, yellow card followed by direct red card = 4 points);
+# Drawing of lots.<section end=Tiebreakers />
+
+==Schedule==
+The schedule of the group stage was as follows.<ref name="calendar"/>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Dates (West region)
+!Dates (East region)
+|-
+|Matchday 1
+|17–18 September 2024
+|18–19 September 2024
+|-
+|Matchday 2
+|1–2 October 2024
+|2–3 October 2024
+|-
+|Matchday 3
+|22–23 October 2024
+|23–24 October 2024
+|-
+|Matchday 4
+|5–6 November 2024
+|6–7 November 2024
+|-
+|Matchday 5
+|26–27 November 2024
+|27–28 November 2024
+|-
+|Matchday 6
+|3–4 December 2024
+|4–5 December 2024
+|}
+
+==Groups==
+The detailed schedule was announced on 16 August 2024 after the draw ceremony.<ref>{{cite web |title=2024–25 AFC Champions League Two Group Stage Draw Results & Match Schedule |url=https://assets.the-afc.com/2024-25_ACL_Two/Draw/ACL-Two-Group-Stage---Draw-Results-&-Match-Schedule.pdf |website=Asian Football Confederation |access-date=17 August 2024 |date=16 August 2024}}</ref><ref name=draw />
+
+===West Region===
+====Group A====
+{{2024–25 AFC Champions League Two group tables|Group A|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|date       = {{Start date|2024|09|18|df=y}}
+|id         = A3 v A4
+|time       = {{UTZ|19:30|5:30}}
+|team1      = [[Mohun Bagan Super Giant|Mohun Bagan SG]] {{fbaicon|IND}}
+|score      = Voided<br />(0–0)
+|team2      = {{fbaicon|TJK}} [[Ravshan Kulob]]
+|goals1     =
+|goals2     = 
+|stadium    = [[Salt Lake Stadium|Vivekananda Yuba Bharati Krirangan Stadium]], [[Kolkata]]
+|referee    = Ahmed Issa ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 18,908
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482190
+}}
+{{Football box
+|date       = {{Start date|2024|09|18|df=y}}
+|id         = A1 v A2
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Wakrah SC|Al-Wakrah]] {{fbaicon|QAT}}
+|score      = 0–3 (Awarded){{refn|group=note|name=Al-Wakrah forfeit|On 25 September 2024, the match was declared as a forfeit by the same scoreline after Al-Wakrah fielded an ineligible player currently serving a suspension.<ref>{{cite web|title=List of the AFC DEC decisions 25 September 2024|url=https://assets.the-afc.com/downloads/disciplinary-matters/List-of-the-AFC-DEC-decisions-25-September-2024.pdf|website=the-afc.com|publisher=Asian Football Confederation|access-date=27 September 2024|date=25 September 2024}}</ref>}}
+|team2      = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|goals1     =
+|goals2     = 
+|stadium    = [[Al Janoub Stadium]], [[Al Wakrah]]
+|referee    = Rustam Lutfullin ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 3,476
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482191
+}}
+----
+{{Football box
+|date       = {{Start date|2024|10|2|df=y}}
+|id         = A4 v A1
+|time       = {{UTZ|19:00|5}}
+|team1      = [[Ravshan Kulob]] {{fbaicon|TJK}}
+|score      = 0–1
+|team2      = {{fbaicon|QAT}} [[Al-Wakrah SC|Al-Wakrah]]
+|goals1     =
+|goals2     = [[Gelson Dala|Dala]] {{Goal|45}}
+|stadium    = [[Pamir Stadium|Central Republican Stadium]], [[Dushanbe]]{{refn|group=note|name=Ravshan Kulob|[[Ravshan Kulob]] played their home matches at [[Pamir Stadium|Central Republican Stadium]], [[Dushanbe]], instead of their regular home stadium [[Langari Langarieva Stadium|Kulob Markazii Stadium]], [[Kulob]], which did not meet AFC requirements.}}
+|referee    = Majed Al-Shamrani ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 7,643
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482192
+}}
+{{Football box
+| date = {{Start date|2024|10|02|df=y}}
+| id = A2 v A3
+| time = {{UTZ|19:30|3:30}}
+| team1 = [[Tractor S.C.|Tractor]] {{fbaicon|IRN}}
+| score = Cancelled{{refn|group=note|name=Mohan Bagan withdrawn|The match was cancelled by [[Asian Football Confederation]] (AFC) as [[Mohun Bagan Super Giant|Mohan Bagan SG]] refused to travel to [[Tabriz]], [[Iran]] citing security reasons followed by the current advisory by the Embassy of [[India|The Republic of India]] in [[Tehran]], [[Iran]] due to the State mourning for [[Hezbollah]] leader [[Hassan Nasrallah]].<ref>{{Cite web |title=Mohun Bagan skips AFC Champions League Two match vs Tractor SC in Iran over safety concerns |url=https://olympics.com/en/news/afc-champions-league-two-2024-25-mohun-bagan-iran-travel |website=Olympics}}</ref><ref>{{Cite news |title=Travel Advisory for Indian nationals regarding Iran |url=https://www.mea.gov.in/press-releases.htm?dtl/38360/Travel+Advisory+for+Indian+nationals+regarding+Iran |work=Ministry of External Affairs, India}}</ref> Consequently on 7 October, AFC announced that Mohun Bagan SG were considered to have withdrawn from the AFC Champions League Two.<ref>{{Cite web |title=Latest update on AFC Champions League Two™|url=https://www.the-afc.com/en/more/afc_news/news/latest_update_on_afc_champions_league_two_1.html |website=Asian Football Confederation|date=7 October 2024}}</ref>}}
+| team2 = {{fbaicon|IND}} [[Mohun Bagan Super Giant|Mohun Bagan SG]]
+| goals1 = 
+| goals2 = 
+| stadium = [[Yadegar-e Emam Stadium (Tabriz)|Sahand Stadium]], [[Tabriz]]
+| referee = Mahmood Al-Majarafi ([[Oman Football Association|Oman]])
+| attendance = 
+| report = 
+| event = 
+| round = 
+| score1 = 
+| score2 = 
+}}
+----
+{{Football box
+|date       = {{Start date|2024|10|23|df=y}}
+|id         = A3 v A1
+|time       = {{UTZ|19:30|5:30}}
+|team1      = [[Mohun Bagan Super Giant|Mohun Bagan SG]] {{fbaicon|IND}}
+|score      = Cancelled
+|team2      = {{fbaicon|QAT}} [[Al-Wakrah SC|Al-Wakrah]]
+|goals1     =
+|goals2     = 
+|stadium    = [[Salt Lake Stadium|Vivekananda Yuba Bharati
+Krirangan Stadium]], [[Kolkata]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+{{Football box
+|date       = {{Start date|2024|10|23|df=y}}
+|id         = A4 v A2
+|time       = {{UTZ|19:00|5}}
+|team1      = [[Ravshan Kulob]] {{fbaicon|TJK}}
+|score      = 1–3
+|team2      = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|goals1     =
+*[[David Mawutor|Mawutor]] {{goal|90+2}}
+|goals2     =
+*[[Amirhossein Hosseinzadeh|Hosseinzadeh]] {{goal|26||32}}
+*[[Tomislav Štrkalj|Štrkalj]] {{goal|80}} 
+|stadium    = [[Pamir Stadium|Central Republican Stadium]], [[Dushanbe]]{{refn|group=note|name=Ravshan Kulob}}
+|referee    = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+|attendance = 4,729
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482196
+}}
+----
+{{Football box
+|date       = {{Start date|2024|11|6|df=y}}
+|id         = A2 v A4
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Tractor S.C.|Tractor]] {{fbaicon|IRN}}
+|score      = 7–0
+|team2      = {{fbaicon|TJK}} [[Ravshan Kulob]]
+|goals1     =
+*[[Kholmurod Nazarov|Nazarov]] {{goal|4|o.g.}} 
+*[[Sokol Çikalleshi|Çikalleshi]] {{goal|14||25||27}} 
+*[[Amirhossein Hosseinzadeh|Hosseinzadeh]] {{goal|45+2||69}} 
+*[[Ricardo Alves (footballer, born 1993)|Alves]] {{goal|49}} 
+|goals2     = 
+|stadium    = [[Thani bin Jassim Stadium]], [[Al Rayyan (city)|Al Rayyan]] (Qatar){{refn|group="note"|name="israelistrikes"}}
+|referee    = Ahmad Ibrahim ([[Jordan Football Association|Jordan]])
+|attendance = 200
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482195
+}}
+{{Football box
+| date = {{Start date|2024|11|6|df=y}}
+| id = A1 v A3
+| time = {{UTZ|19:00|3}}
+| team1 = [[Al-Wakrah SC|Al-Wakrah]] {{fbaicon|QAT}}
+| score = Cancelled
+| team2 = {{fbaicon|IND}} [[Mohun Bagan Super Giant|Mohun Bagan SG]]
+| goals1 = 
+| goals2 = 
+| stadium = [[Al Janoub Stadium]], [[Al Wakrah]]
+| referee = 
+| attendance = 
+| report = 
+| event = 
+| round = 
+| score1 = 
+| score2 = 
+}}
+----
+{{Football box
+|date       = {{Start date|2024|11|27|df=y}}
+|id         = A4 v A3
+|time       = {{UTZ|19:00|5}}
+|team1      = [[Ravshan Kulob]] {{fbaicon|TJK}}
+|score      = Cancelled
+|team2      = {{fbaicon|IND}} [[Mohun Bagan Super Giant|Mohun Bagan SG]]
+|goals1     =
+|goals2     = 
+|stadium    = [[Pamir Stadium|Central Republican Stadium]], [[Dushanbe]]{{refn|group=note|name=Ravshan Kulob}}
+|referee    = 
+|attendance = 
+|report     = 
+}}
+{{Football box
+| date = {{Start date|2024|11|27|df=y}}
+| id = A2 v A1
+| time = {{UTZ|19:30|3:30}}
+| team1 = [[Tractor S.C.|Tractor]] {{fbaicon|IRN}}
+| score = 3–3
+| team2 = {{fbaicon|QAT}} [[Al-Wakrah SC|Al-Wakrah]]
+| goals1 = 
+*[[Amirhossein Hosseinzadeh|Hosseinzadeh]] {{goal|45}}
+*[[Mehdi Hashemnejad|Hashemnejad]] {{goal|75||87}}
+| goals2 = 
+*[[Ricardo Gomes (Cape Verdean footballer)|Gomes]] {{goal|4}}
+*[[Al-Mahdi Ali Mukhtar|Ali Mukhtar]] {{goal|51}}
+*[[Gelson Dala|Dala]] {{goal|69}}
+| stadium = [[Rashid Stadium]], [[Dubai]] (United Arab Emirates){{refn|group="note"|name="israelistrikes"|Iranian clubs are required to play their home matches at neutral venues due to security concerns relating to the [[October 2024 Israeli strikes on Iran]].}}
+| referee = [[Ryo Tanimoto]] ([[Japan Football Association|Japan]])
+| attendance = 200
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482199
+}}
+----
+{{Football box
+|date       = {{Start date|2024|12|4|df=y}}
+|id         = A3 v A2
+|time       = {{UTZ|21:30|5:30}}
+|team1      = [[Mohun Bagan Super Giant|Mohun Bagan SG]] {{fbaicon|IND}}
+|score      = Cancelled
+|team2      = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|goals1     =
+|goals2     = 
+|stadium    = [[Salt Lake Stadium|Vivekananda Yuba Bharati
+Krirangan Stadium]], [[Kolkata]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+{{Football box
+|date       = {{Start date|2024|12|4|df=y}}
+|id         = A1 v A4
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Wakrah SC|Al-Wakrah]] {{fbaicon|QAT}}
+|score      = 0–2
+|team2      = {{fbaicon|TJK}} [[Ravshan Kulob]]
+|goals1     =
+|goals2     = 
+*[[Azizbek Khaitov|Khaitov]] {{goal|55}}
+*[[Amirdzhon Safarov|Safarov]] {{goal|81}}
+|stadium    = [[Al Janoub Stadium]], [[Al Wakrah]]
+|referee    = [[Kim Hee-gon]] ([[Korea Football Association|South Korea]])
+|attendance = 1,037
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482201
+}}
+
+====Group B====
+{{2024–25 AFC Champions League Two group tables|Group B|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = B3 v B1
+|date       = {{Start date|2024|09|18|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Khaldiya SC|Al-Khaldiya]] {{fbaicon|BHR}}
+|score      = 2–3
+|team2      = {{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]] 
+|goals1     =
+* [[Kamil Al-Aswad|Al-Aswad]] {{goal|33}}
+* [[Mahdi Abduljabbar|Abduljabbar]] {{goal|79}}
+|goals2     = 
+* [[Musa Barrow|Barrow]] {{goal|1||29}}
+* [[Flávio Medeiros|Flávio]] {{goal|51}}
+|stadium    = [[Bahrain National Stadium]], [[Riffa]]
+|referee    = Nasrullo Kabirov ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 948
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482202
+}}
+{{Football box
+|id         = B2 v B4
+|date       = {{Start date|2024|09|18|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al-Quwa Al-Jawiya]] {{fbaicon|IRQ}} 
+|score      = 2–1
+|team2      = {{fbaicon|TKM}} [[Altyn Asyr FK|Altyn Asyr]]
+|goals1     =
+* C. Salazar {{goal|50}}
+* [[Hiran Ahmed|Ahmed]] {{goal|88}}
+|goals2     = 
+* [[Myrat Annaýew|Annaýew]] {{goal|70}}
+|stadium    = [[Al-Madina Stadium|Al-Madina International Stadium]], [[Baghdad]]
+|referee    = Ahmed Faisal Al-Ali ([[Jordan Football Association|Jordan]])
+|attendance = 10,741
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482203
+}}
+----
+{{Football box
+|id         = B4 v B3
+|date       = {{Start date|2024|10|2|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[Altyn Asyr FK|Altyn Asyr]] {{fbaicon|TKM}}
+|score      = 0–1
+|team2      = {{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|goals1     =
+|goals2     = [[Oussama Bellatreche|Bellatreche]] {{Goal|45+4}}
+|stadium    = [[Ashgabat Stadium]], [[Ashgabat]]{{refn|group=note|name=Altyn Asyr|[[Altyn Asyr FK|Altyn Asyr]] played their home matches at [[Ashgabat Stadium]], [[Ashgabat]], instead of their regular home stadium [[Sport toplumy (Abadan)|Büzmeýin Sport Topulmy]], [[Büzmeýin, Turkmenistan|Büzmeýin]], which did not meet AFC requirements.}}
+|referee    = Ahmad Ibrahim ([[Jordan Football Association|Jordan]])
+|attendance = 15,500
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482204
+}}
+{{Football box
+|id         = B1 v B2
+|date       = {{Start date|2024|10|2|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al Taawoun FC|Al Taawoun]] {{fbaicon|KSA}}
+|score      = 1–2
+|team2      = {{fbaicon|IRQ}} [[Al-Quwa Al-Jawiya]]
+|goals1     = [[João Pedro (footballer, born 22 April 1993)|João Pedro]] {{Goal|62}}
+|goals2     = 
+*[[Ahmed Isaiah|Isaiah]] {{Goal|45+1}}
+*[[Saad Abdul-Amir|Abdul Ameer]] {{Goal|48}}
+|stadium    = Al-Taawoun Club Stadium, [[Buraidah]]
+|referee    = Shen Yinhao ([[Chinese Football Association|China]])
+|attendance = 5,200
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482205
+}}
+----
+{{Football box
+|id         = B1 v B4
+|date       = {{Start date|2024|10|23|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al Taawoun FC|Al Taawoun]] {{fbaicon|KSA}}
+|score      = 2–1
+|team2      = {{fbaicon|TKM}} [[FC Altyn Asyr|Altyn Asyr]]
+|goals1     =
+*[[João Pedro (footballer, born 22 April 1993)|Pedro]] {{goal|45+2}}
+*[[Sultan Mandash|Mandash]] {{goal|47}}
+|goals2     = 
+*[[Rahman Myratberdiyýew|Myratberdiyýew]] {{goal|58}}
+|stadium    = Al-Taawoun Club Stadium, [[Buraidah]] 
+|referee    = [[Jumpei Iida]] ([[Japan Football Association|Japan]])
+|attendance = 4,172
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482206
+}}
+{{Football box
+|id         = B2 v B3
+|date       = {{Start date|2024|10|23|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al-Quwa Al-Jawiya]] {{fbaicon|IRQ}}
+|score      = 1–2
+|team2      = {{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|goals1     = 
+*[[Alaa Abbas|Abbas]] {{goal|90+6|pen.}}
+|goals2     = 
+*[[Mahdi Al-Humaidan|Al-Humaidan]] {{goal|31||74}}
+|stadium    = [[Al-Madina Stadium|Al-Madina International Stadium]], [[Baghdad]]
+|referee    = Rustam Lutfullin ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 3,050
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482207
+}}
+----
+{{Football box
+|id         = B4 v B1
+|date       = {{Start date|2024|11|6|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[Altyn Asyr FK|Altyn Asyr]] {{fbaicon|TKM}}
+|score      = 0–4
+|team2      = {{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]]
+|goals1     =
+|goals2     = 
+*[[Musa Barrow|Barrow]] {{goal|36||67}}
+*[[Sultan Mandash|Mandash]] {{goal|40}}
+*[[Ahmed Bahusayn|Bahusayn]] {{goal|88}}
+|stadium    = [[Ashgabat Stadium]], [[Ashgabat]]{{refn|group=note|name=Altyn Asyr}}
+|referee    = [[Pranjal Banerjee]] ([[All India Football Federation|India]])
+|attendance = 11,000
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482208
+}}
+{{Football box
+|id         = B3 v B2
+|date       = {{Start date|2024|11|6|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Khaldiya SC|Al-Khaldiya]] {{fbaicon|BHR}}
+|score      = 4–1
+|team2      = {{fbaicon|IRQ}} [[Al-Quwa Al-Jawiya]]
+|goals1     =
+*[[Kamil Al-Aswad|Al-Aswad]] {{goal|4||56||90}}
+*[[Dhurgham Ismail|Ismail]] {{goal|52}}
+|goals2     = 
+*[[Alaa Abbas|Abbas]] {{goal|79}}
+|stadium    = [[Bahrain National Stadium]], [[Riffa]]
+|referee    = Ammar Ashkanani ([[Kuwait Football Association|Kuwait]]) 
+|attendance = 437
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482209
+}}
+----
+{{Football box
+|id         = B4 v B2
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[Altyn Asyr FK|Altyn Asyr]] {{fbaicon|TKM}}
+|score      = 0–2
+|team2      = {{fbaicon|IRQ}} [[Al-Quwa Al-Jawiya]]
+|goals1     =
+|goals2     = 
+*[[Ahmet Ataýew|Ataýew]] {{goal|7|o.g.}}
+*[[Hiran Ahmed|Ahmed]] {{goal|31}}
+|stadium    = [[Ashgabat Stadium]], [[Ashgabat]]{{refn|group=note|name=Altyn Asyr}}
+|referee    = [[Ko Hyung-jin]] ([[Korea Football Association|South Korea]])
+|attendance = 11,196
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482210
+}}
+{{Football box
+|id         = B1 v B3
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Al Taawoun FC|Al Taawoun]] {{fbaicon|KSA}}
+|score      = 2–1
+|team2      = {{fbaicon|BHR}} [[Al-Khaldiya SC|Al-Khaldiya]]
+|goals1     =
+*[[Abdulfattah Adam|Adam]] {{goal|31}}
+*[[Sultan Mandash|Mandash]] {{goal|55}}
+|goals2     = 
+*[[Kamil Al-Aswad|Al-Aswad]] {{goal|39}}
+|stadium    = Al-Taawoun Club Stadium, [[Buraidah]]
+|referee    = [[Sadullo Gulmurodi]] ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 3,968
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482211
+}}
+----
+{{Football box
+|id         = B3 v B4
+|date       = {{Start date|2024|12|4|df=y}}
+|time       = {{UTZ|17:00|3}}
+|team1      = [[Al-Khaldiya SC|Al-Khaldiya]] {{fbaicon|BHR}}
+|score      = 4–0
+|team2      = {{fbaicon|TKM}} [[Altyn Asyr FK|Altyn Asyr]]
+|goals1     =
+* [[Mahdi Abduljabbar|Abduljabbar]] {{goal|10}}
+* [[Oussama Bellatreche|Bellatreche]] {{goal|47||54||89}}
+|goals2     = 
+|stadium    = [[Bahrain National Stadium]], [[Riffa]]
+|referee    = [[Razlan Joffri Ali]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 65
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482212
+}}
+{{Football box
+|id         = B2 v B1
+|date       = {{Start date|2024|12|4|df=y}}
+|time       = {{UTZ|17:00|3}}
+|team1      = [[Al-Quwa Al-Jawiya]] {{fbaicon|IRQ}}
+|score      = 0–1
+|team2      = {{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]]
+|goals1     =
+|goals2     = 
+* [[Andrei Girotto|Girotto]] {{goal|48}}
+|stadium    = [[Al-Madina Stadium|Al-Madina International Stadium]], [[Baghdad]]
+|referee    = Nasrullo Kabirov ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 750
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482213
+}}
+
+====Group C====
+{{2024–25 AFC Champions League Two group tables|Group C|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = C4 v C1
+|date       = {{Start date|2024|09|17|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Wehdat SC|Al-Wehdat]] {{fbaicon|JOR}}
+|score      = 2–1
+|team2      = {{fbaicon|IRN}} [[Sepahan S.C.|Sepahan]]
+|goals1     =
+*[[Ousseynou Gueye|Gueye]] {{goal|22}} 
+*[[Ibrahim Sabra|Sabra]] {{goal|55}} 
+|goals2     = 
+*[[Vahdat Hanonov|Hanonov]] {{goal|9}} 
+|stadium    = [[Amman International Stadium]], [[Amman]]{{refn|group=note|name=Al-Wehdat|[[Al-Wehdat SC|Al-Wehdat]] played their home matches at [[Amman International Stadium]], [[Amman]], instead of their regular home stadium [[King Abdullah II Stadium]], [[Amman]].}}
+|referee    = Hanna Hattab ([[Syrian Football Association|Syria]])
+|attendance = 5,005
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482214
+}}
+{{Football box
+|id         = C3 v C2
+|date       = {{Start date|2024|09|17|df=y}}
+|time       = {{UTZ|21:00|5}}
+|team1      = [[FC Istiklol|Istiklol]] {{fbaicon|TJK}}
+|score      = 0–1
+|team2      = {{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|goals1     =
+|goals2     = 
+*[[Firas Ben Larbi|Firas]] {{goal|72}} 
+|stadium    = [[Pamir Stadium|Central Republican Stadium]], [[Dushanbe]]
+|referee    = Ammar Ebrahim Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|attendance = 10,250
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482215
+}}
+----
+{{Football box
+|id         = C1 v C3
+|date       = {{Start date|2024|10|1|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Sepahan S.C.|Sepahan]] {{fbaicon|IRN}}
+|score      = 4–0
+|team2      = {{fbaicon|TJK}} [[FC Istiklol|Istiklol]]
+|goals1     =
+*[[Aboubakar Kamara|Kamara]] {{goal|40}}
+*[[Javad Aghaeipour|Aghaeipour]] {{goal|43||46}}
+*[[Bryan Dabo|Dabo]] {{goal|76}}
+|goals2     = 
+|stadium    = [[Fuladshahr Stadium]], [[Fuladshahr]]
+|referee    = Ryo Tanimoto ([[Japan Football Association|Japan]])
+|attendance = 6,733
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482216
+}}
+{{Football box
+|id         = C2 v C4
+|date       = {{Start date|2024|10|1|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Sharjah FC|Sharjah]] {{fbaicon|UAE}}
+|score      = 2–2
+|team2      = {{fbaicon|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+|goals1     =
+*[[Paco Alcácer|Alcácer]] {{goal|9}}
+*[[Darko Nejašmić|Nejašmić]] {{goal|66}}
+|goals2     = 
+*[[Ousseynou Gueye (footballer)|Gueye]] {{goal|28||62}}
+|stadium    = [[Khalid bin Mohammed Stadium]], [[Sharjah]]
+|referee    = Ammar Ashkanani ([[Kuwait Football Association|Kuwait]])
+|attendance = 1,874
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482217
+}}
+----
+{{Football box
+|id         = C2 v C1
+|date       = {{Start date|2024|10|22|df=y}}
+|time       = {{UTZ|18:00|4}}
+|team1      = [[Sharjah FC|Sharjah]] {{fbaicon|UAE}}
+|score      = 3–1
+|team2      = {{fbaicon|IRN}} [[Sepahan S.C.|Sepahan]]
+|goals1     =
+*[[Ousmane Camara (footballer, born January 2001)|Camara]] {{goal|26}}
+*[[Luanzinho]] {{goal|70}}
+*[[Caio Lucas|Caio]] {{goal|90}}
+|goals2     = 
+*[[Mehdi Limouchi|Limouchi]] {{goal|51}}
+|stadium    = [[Khalid bin Mohammed Stadium]], [[Sharjah]]
+|referee    = Kim Dae-yong ([[Korea Football Association|South Korea]])
+|attendance = 1,002
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482218
+}}
+{{Football box
+|id         = C3 v C4
+|date       = {{Start date|2024|10|22|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[FC Istiklol|Istiklol]] {{fbaicon|TJK}}
+|score      = 0–1
+|team2      = {{fbaicon|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+|goals1     =
+|goals2     =
+*[[Baha' Faisal|Faisal]] {{goal|51}} 
+|stadium    = [[Pamir Stadium|Central Republican Stadium]], [[Dushanbe]]
+|referee    = [[Mohanad Qasim Sarray]] ([[Iraq Football Association|Iraq]])
+|attendance = 6,745
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482219
+}}
+----
+{{Football box
+|id         = C4 v C3
+|date       = {{Start date|2024|11|5|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Wehdat SC|Al-Wehdat]] {{fbaicon|JOR}}
+|score      = 1–0
+|team2      = {{fbaicon|TJK}} [[FC Istiklol|Istiklol]]
+|goals1     =
+*[[Ousseynou Gueye (footballer)|Gueye]] {{goal|77}}
+|goals2     = 
+|stadium    = [[Amman International Stadium]], [[Amman]]{{refn|group=note|name=Al-Wehdat}}
+|referee    = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 1,124
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482221
+}}
+{{Football box
+|id         = C1 v C2
+|date       = {{Start date|2024|11|5|df=y}}
+|time       = {{UTZ|21:00|3}}
+|team1      = [[Sepahan S.C.|Sepahan]] {{fbaicon|IRN}}
+|score      = 3–1
+|team2      = {{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|goals1     =
+*[[Amin Hazbavi|Hazbavi]] {{goal|12}}
+*[[Arya Yousefi|Yousefi]] {{goal|45+3}}
+*[[Javad Aghaeipour|Aghaeipour]] {{goal|90+1}}
+|goals2     = 
+*[[Luanzinho]] {{goal|61}}
+|stadium    = [[Hamad bin Khalifa Stadium]], [[Doha]] (Qatar){{refn|group="note"|name="israelistrikes"}}
+|referee    = Shen Yinhao ([[Chinese Football Association|China]])
+|attendance = 373
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482220
+}}
+----
+{{Football box
+|id         = C2 v C3
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|18:00|4}}
+|team1      = [[Sharjah FC|Sharjah]] {{fbaicon|UAE}}
+|score      = 3–1
+|team2      = {{fbaicon|TJK}} [[FC Istiklol|Istiklol]]
+|goals1     =
+*[[Luanzinho]] {{Goal|21}}
+*[[Ousmane Camara (footballer, born January 2001)|Camara]] {{goal|30}}
+*[[Caio Lucas|Caio]] {{Goal|58|pen.}}
+|goals2     = 
+*[[Adel Al-Hosani|Al-Hosani]] {{Goal|24|o.g.}}
+|stadium    = [[Sharjah Stadium (football)|Sharjah Stadium]], [[Sharjah]]
+|referee    = Kim Woo-sung ([[Korea Football Association|South Korea]])
+|attendance = 689
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482222
+}}
+{{Football box
+|id         = C1 v C4
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|19:30|3:30}}
+|team1      = [[Sepahan S.C.|Sepahan]] {{fbaicon|IRN}}
+|score      = 1–1
+|team2      = {{fbaicon|JOR}} [[Al-Wehdat SC|Al-Wehdat]]
+|goals1     =
+*[[Steven Nzonzi|N'Zonzi]] {{Goal|64}}
+|goals2     = 
+*[[Feras Shelbaieh|Shelbaieh]] {{Goal|44|pen.}}
+|stadium    = [[Grand Hamad Stadium]], [[Doha]] (Qatar){{refn|group="note"|name="israelistrikes"}}
+|referee    = Rustam Lutfullin ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 1,598
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482223
+}}
+----
+{{Football box
+|id         = C4 v C2
+|date       = {{Start date|2024|12|3|df=y}}
+|time       = {{UTZ|17:00|3}}
+|team1      = [[Al-Wehdat SC|Al-Wehdat]] {{fbaicon|JOR}}
+|score      = 1–3
+|team2      = {{fbaicon|UAE}} [[Sharjah FC|Sharjah]]
+|goals1     =
+*[[Danial Afaneh|Afaneh]] {{goal|38}}
+|goals2     = 
+*[[Caio Lucas|Caio]] {{goal|31}}
+*[[Luanzinho]] {{goal|47||67}}
+|stadium    = [[Amman International Stadium]], [[Amman]]{{refn|group=note|name=Al-Wehdat}}
+|referee    = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+|attendance = 1,365
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482224
+}}
+{{Football box
+|id         = C3 v C1
+|date       = {{Start date|2024|12|3|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[FC Istiklol|Istiklol]] {{fbaicon|TJK}}
+|score      = 0–2
+|team2      = {{fbaicon|IRN}} [[Sepahan S.C.|Sepahan]]
+|goals1     =
+|goals2     = 
+*[[Mohammad Karimi|Karimi]] {{goal|55|pen.}} 
+*[[Aboubakar Kamara|Kamara]] {{goal|80}}
+|stadium    = [[Pamir Stadium|Central Republican Stadium]], [[Dushanbe]]
+|referee    = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+|attendance = 6,750
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482225
+}}
+
+====Group D====
+{{2024–25 AFC Champions League Two group tables|Group D|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = D1 v D4
+|date       = {{Start date|2024|09|18|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}}
+|score      = 3–1
+|team2      = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|goals1     =
+*[[Saeid Ezatolahi|Ezatolahi]] {{goal|20}} 
+*[[Sardar Azmoun|Azmoun]] {{goal|45}} 
+*[[Mateusão]] {{goal|87}}
+|goals2     =  
+*[[Abdallah Nasib|Nasib]] {{goal|90+5}} 
+|stadium    = [[Rashid Stadium]], [[Dubai]]
+|referee    = [[Shen Yinhao]] ([[Chinese Football Association|China]])
+|attendance = 2,240
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482226
+}}
+{{Football box
+|id         = D3 v D2
+|date       = {{Start date|2024|09|18|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Kuwait SC|Al-Kuwait]] {{fbaicon|KUW}}
+|score      = 0–0
+|team2      = {{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|goals1     =
+|goals2     = 
+|stadium    = [[Jaber Al-Ahmad International Stadium]], [[Kuwait City]]{{refn|group=note|name=Al-Kuwait|[[Kuwait SC|Al-Kuwait]] played their home matches at [[Jaber Al-Ahmad International Stadium]], [[Kuwait City]], instead of their regular home stadium [[Al Kuwait Sports Club Stadium]], [[Kuwait City]].}}
+|referee    = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 950
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482227
+}}
+----
+{{Football box
+|id         = D2 v D1
+|date       = {{Start date|2024|10|2|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[FC Nasaf|Nasaf]] {{fbaicon|UZB}}
+|score      = 2–1
+|team2      = {{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|goals1     = [[Zoran Marušić|Marušić]] {{Goal|83||90+2}}
+|goals2     = [[Mateusão]] {{Goal|19}}
+|stadium    = [[Markaziy Stadium (Qarshi)|Markaziy Stadium]], [[Qarshi]]
+|referee    = Payam Heidari ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 9,537
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482228
+}}
+{{Football box
+|id         = D4 v D3
+|date       = {{Start date|2024|10|2|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Hussein SC (Irbid)|Al-Hussein]] {{fbaicon|JOR}}
+|score      = 2–1
+|team2      = {{fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]
+|goals1     =
+*[[Abdou Aziz Ndiaye|Ndiaye]] {{Goal|32}}
+*[[Aref Al-Haj|Al-Haj]] {{Goal|74}}
+|goals2     = [[Mohamed Marhoon|Marhoon]] {{Goal|6}}
+|stadium    = [[Amman International Stadium]], [[Amman]]{{refn|group=note|name=Al-Hussein|[[Al-Hussein SC (Irbid)|Al-Hussein]] played their home matches at [[Amman International Stadium]], [[Amman]], instead of their regular home stadium [[Al-Hassan Stadium]], [[Irbid]], which did not meet AFC requirements.}}
+|referee    = Ammar Ebrahim Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|attendance = 2,255
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482229
+}}
+----
+{{Football box
+|id         = D4 v D2
+|date       = {{Start date|2024|10|23|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}}
+|score      = 4–1
+|team2      = {{fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]
+|goals1     =
+*[[Mu'nas Dabbur|Dabbur]] {{goal|9}}
+*[[Mateusão]] {{goal|45+3|pen.}}
+*[[Harib Abdalla|Abdalla]] {{goal|61}}
+*[[Eid Khamis|Khamis]] {{goal|65}}
+|goals2     = 
+*[[Yousef Nasser|Nasser]] {{goal|85}}
+|stadium    = [[Rashid Stadium]], [[Dubai]]
+|referee    = Shukri Al-Hanfosh ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 1,193
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482230
+}}
+{{Football box
+|id         = D1 v D3
+|date       = {{Start date|2024|10|23|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Hussein SC (Irbid)|Al-Hussein]] {{fbaicon|JOR}}
+|score      = 2–1
+|team2      = {{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|goals1     =
+*[[Aref Al-Haj|Al-Haj]] {{goal|87||90+1}}
+|goals2     = 
+*[[Victor da Silva (footballer, born 1995)|da Silva]] {{goal|90+5}}
+|stadium    = [[Amman International Stadium]], [[Amman]]{{refn|group=note|name=Al-Hussein}}
+|referee    = [[Pranjal Banerjee]] ([[All India Football Federation|India]])
+|attendance = 1,683
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482231
+}}
+----
+{{Football box
+|id         = D2 v D4
+|date       = {{Start date|2024|11|6|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[FC Nasaf|Nasaf]] {{fbaicon|UZB}}
+|score      = 1–2
+|team2      = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|goals1     =
+*[[Sharof Mukhiddinov|Mukhiddinov]] {{goal|23}}
+|goals2     = 
+*[[Reziq Bani Hani|Bani Hani]] {{goal|31||45+3}}
+|stadium    = [[Markaziy Stadium (Qarshi)|Markaziy Stadium]], [[Qarshi]]
+|referee    = Hanna Hattab ([[Syrian Football Association|Syria]])
+|attendance = 6,785
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482232
+}}
+{{Football box
+|id         = D3 v D1
+|date       = {{Start date|2024|11|6|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Kuwait SC|Al-Kuwait]] {{fbaicon|KUW}}
+|score      = 3–3
+|team2      = {{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|goals1     =
+*[[Arsène Zola|Zola]] {{goal|38}}
+*[[Mohamed Marhoon|Marhoon]] {{goal|42}}
+*[[Amr Abdel Fattah|Fattah]] {{goal|71}}
+|goals2     = 
+*[[Federico Cartabia|Cartabia]] {{goal|34}}
+*[[Guilherme Bala|Bala]] {{goal|68}}
+*[[Luka Milivojević|Milivojević]] {{goal|90+1}}
+|stadium    = [[Al Kuwait Sports Club Stadium]], [[Kuwait City]]
+|referee    = Abdulla Al-Marri ([[Qatar Football Association|Qatar]])
+|attendance = 437
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482233
+}}
+----
+{{Football box
+|id         = D2 v D3
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|19:00|5}}
+|team1      = [[FC Nasaf|Nasaf]] {{fbaicon|UZB}}
+|score      = 1–2
+|team2      = {{fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]
+|goals1     =
+*[[Zoran Marušić|Marušić]] {{goal|43}}
+|goals2     = 
+*[[Yahya Jabrane|Jabrane]] {{goal|47|pen.}}
+*[[Amoory]] {{goal|55}}
+|stadium    = [[Markaziy Stadium (Qarshi)|Markaziy Stadium]], [[Qarshi]]
+|referee    = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 5,433
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482234
+}}
+{{Football box
+|id         = D4 v D1
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Hussein SC (Irbid)|Al-Hussein]] {{fbaicon|JOR}}
+|score      = 2–3
+|team2      = {{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|goals1     =
+*[[Yousef Abu Jalboush|Abu Jalboush]] {{goal|5}}
+*[[Mahmoud Al-Mardi|Al-Mardi]] {{goal|15}}
+|goals2     = 
+*[[Sardar Azmoun|Azmoun]] {{goal|42}}
+*[[Renan (footballer, born 2002)|Renan]] {{goal|87}}
+*[[Mu'nas Dabbur|Dabbur]] {{goal|90+1}}
+|stadium    = [[Amman International Stadium]], [[Amman]]{{refn|group=note|name=Al-Hussein}}
+|referee    = [[Nasrullo Kabirov]] ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 2,214
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482235
+}}
+----
+{{Football box
+|id         = D1 v D2
+|date       = {{Start date|2024|12|4|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}}
+|score      = 3–2
+|team2      = {{fbaicon|UZB}} [[FC Nasaf|Nasaf]]
+|goals1     =
+*[[Mateusão]] {{goal|23}}
+*[[Sardar Azmoun|Azmoun]] {{goal|32||34}}
+|goals2     = 
+*[[Akmal Mozgovoy|Mozgovoy]] {{goal|30}}
+*[[Zoran Marušić|Marušić]] {{goal|45}}
+|stadium    = [[Rashid Stadium]], [[Dubai]]
+|referee    = [[Mooud Bonyadifard]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 936
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482236
+}}
+{{Football box
+|id         = D3 v D4
+|date       = {{Start date|2024|12|4|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Kuwait SC|Al-Kuwait]] {{fbaicon|KUW}}
+|score      = 2–2
+|team2      = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|goals1     =
+*[[Taha Yassine Khenissi|Khenissi]] {{goal|56}}
+*[[Khaled Al-Kharqawi|Al-Kharqawi]] {{goal|89}}
+|goals2     = 
+*[[Ihsan Haddad|Haddad]] {{goal|23}}
+*[[Ali Pour Dara|Dara]] {{goal|66|o.g.}}
+|stadium    = [[Al Kuwait Sports Club Stadium]], [[Kuwait City]]
+|referee    = [[Shen Yinhao]] ([[Chinese Football Association|China]])
+|attendance = 300
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482237
+}}
+
+===East Region===
+====Group E====
+{{2024–25 AFC Champions League Two group tables|Group E|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = E1 v E3
+|date       = {{Start date|2024|09|19|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Sanfrecce Hiroshima]] {{fbaicon|JPN}}
+|score      = 3–0
+|team2      = {{fbaicon|PHI}} [[Kaya F.C.–Iloilo|Kaya–Iloilo]] 
+|goals1     =
+*[[Douglas Vieira (footballer)|Douglas Vieira]] {{goal|37}}
+*[[Gonçalo Paciência|Paciência]] {{goal|54}}
+*[[Osamu Henry Iyoha|O. Iyoha]] {{goal|64}}
+|goals2     = 
+|stadium    = [[Edion Peace Wing Hiroshima]], [[Hiroshima]]
+|referee    = [[Razlan Joffri Ali]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 6,806
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482238
+}}
+{{Football box
+|id         = E2 v E4
+|date       = {{Start date|2024|09|19|df=y}}
+|time       = {{UTZ|20:00|10}}
+|team1      = [[Sydney FC]] {{fbaicon|AUS}} 
+|score      = 5–0
+|team2      = {{fbaicon|HKG}} [[Eastern Sports Club|Eastern]]
+|goals1     =
+*[[Anas Ouahim|Ouahim]] {{goal|32||54}}
+*[[Rhyan Grant|Grant]] {{goal|43}}
+*[[Daniel Almazan Vera|Daniel Vera]] {{goal|63|o.g.}}
+*[[Leung Chun Pong]] {{goal|71|o.g.}}
+|goals2     = 
+|stadium    = [[Jubilee Oval]], [[Sydney]]{{refn|group=note|name=Sydney FC|[[Sydney FC]] played their home matches at [[Jubilee Oval]], [[Sydney]], instead of their regular home stadium [[Sydney Football Stadium (2022)|Sydney Football Stadium]], [[Sydney]].}}
+|referee    = [[Thoriq Alkatiri]] ([[Football Association of Indonesia|Indonesia]])
+|attendance = 4,021
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482239
+}}
+----
+{{Football box
+| id = E3 v E2
+| date = {{Start date|2024|10|3|df=y}}
+| time = {{UTZ|18:00|8}}
+| team1 = [[Kaya F.C.–Iloilo|Kaya–Iloilo]] {{fbaicon|PHI}}
+| score = 1–4
+| team2 = {{fbaicon|AUS}} [[Sydney FC]]
+| goals1 = [[Daizo Horikoshi|Horikoshi]] {{goal|3}}
+| goals2 = 
+*[[Joe Lolley|Lolley]] {{goal|26}}
+*[[Patryk Klimala|Klimala]] {{goal|58||63}}
+*[[Nathan Amanatidis|Amanatidis]] {{goal|90+5}}
+| stadium = [[Rizal Memorial Stadium]], [[Manila]]{{refn|group=note|name=Filipino team|[[Kaya F.C.–Iloilo|Kaya–Iloilo]] and [[Cebu F.C.|DH Cebu]] played their home matches at [[Rizal Memorial Stadium]], [[Manila]], instead of their regular home stadium Campo Alcantara Stadium, [[Iloilo City]] and [[Dynamic Herb Sports Complex]], [[Talisay, Cebu|Talisay]] respectively, which did not meet AFC requirements.<ref>{{cite news |last1=Rosal |first1=Glendale |title=Cebu FC 'forced' to play ACL 2 home games in Manila |url=https://cebudailynews.inquirer.net/595225/cebu-fc-forced-to-play-acl-2-home-games-in-manila |access-date=17 September 2024 |work=Cebu Daily News |publisher=Philippine Daily Inquirer |date=14 September 2024 |language=en}}</ref>{{verification failed|reason=No citation for Kaya-Iloilo's case|date=September 2024}}
+}}
+| referee = [[Hassan Akrami]] ([[Football Federation Islamic Republic of Iran|Iran]])
+| attendance = 372
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482240
+}}
+{{Football box
+|id         = E4 v E1
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Eastern Sports Club|Eastern]] {{fbaicon|HKG}}
+|score      = 2–3
+|team2      = {{fbaicon|JPN}} [[Sanfrecce Hiroshima]]
+|goals1     =
+*[[Daniel Almazan Vera|Daniel Vera]] {{goal|6}}
+*[[Noah Baffoe]] {{goal|46}}
+|goals2     = 
+*[[Hiroya Matsumoto (footballer)|Matsumoto]] {{goal|40}}
+*[[Yotaro Nakajima|Nakajima]] {{goal|41}}
+*[[Hayato Araki|Araki]] {{goal|90+5}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = [[Wiwat Jumpaoon]] ([[Football Association of Thailand|Thailand]])
+|attendance = 4,365
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482241
+}}
+----
+{{Football box
+|id         = E1 v E2
+|date       = {{Start date|2024|10|23|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Sanfrecce Hiroshima]] {{fbaicon|JPN}} 
+|score      = 2–1
+|team2      = {{fbaicon|AUS}} [[Sydney FC]]
+|goals1     =
+*[[Shunki Higashi|Higashi]] {{goal|19}}
+*[[Pieros Sotiriou|Sotiriou]] {{goal|55}}
+|goals2     = 
+*[[Adrian Segecic|Segecic]] {{goal|90}}
+|stadium    = [[Edion Peace Wing Hiroshima]], [[Hiroshima]]
+|referee    = Yahya Al-Mulla ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 12,209
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482242
+}}
+----
+{{Football box
+|id         = E3 v E4
+|date       = {{Start date|2024|10|25|df=y}}{{refn|group=note|name=Kaya vs. Lion City|The match was delayed a day due to adverse weather conditions and safety reasons,<ref>{{Cite web |title=Latest update on AFC Champions League Two™ 2024/25 
+|url=https://www.the-afc.com/en/club/afc_champions_league_two.html/news/latest-update-on-afc-champions-league-two%E2%84%A2-202425 |website=the-AFC.com |publisher=Asian Football Confederation |access-date=24 October 2024 |date=24 October 2024}}</ref> associated with the impacts from [[Tropical Storm Trami (2024)|Tropical Storm Trami]].<ref>{{cite news |last1=Saldajeno |first1=Ivan Stewart |title=Kaya Iloilo-HK Eastern match washed out by 'Kristine' |url=https://www.pna.gov.ph/articles/1236357 |access-date=25 October 2024 |work=Philippine News Agency |date=24 October 2024}}</ref>}}
+|time       = {{UTZ|12:00|8}}
+|team1      = [[Kaya F.C.–Iloilo|Kaya–Iloilo]] {{fbaicon|PHI}}
+|score      = 1–2
+|team2      = {{fbaicon|HKG}} [[Eastern Sports Club|Eastern]] 
+|goals1     =
+* [[Kaishu Yamazaki|Yamazaki]] {{goal|45+3|pen.}}
+|goals2     = 
+* [[Marcos Gondra]] {{goal|28}}
+* [[Noah Baffoe]] {{goal|78}}
+|stadium    = [[Rizal Memorial Stadium]], [[Manila]]{{refn|group=note|name=Filipino team}}
+|referee    = Zaid Thamer Mohammed ([[Iraq Football Association|Iraq]])
+|attendance = 138
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482243
+}}
+----
+{{Football box
+|id         = E2 v E1
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = {{UTZ|19:00|11}}
+|team1      = [[Sydney FC]] {{fbaicon|AUS}}
+|score      = 0–1
+|team2      = {{fbaicon|JPN}} [[Sanfrecce Hiroshima]]
+|goals1     =
+|goals2     = 
+*[[Mutsuki Kato|Kato]] {{goal|60}}
+|stadium    = [[Jubilee Oval]], [[Sydney]]{{refn|group=note|name=Sydney FC|[[Sydney FC]] played their home matches at [[Jubilee Oval]], [[Sydney]], instead of their regular home stadium [[Sydney Football Stadium (2022)|Sydney Football Stadium]], [[Sydney]].}}
+|referee    = [[Ammar Ebrahim Mahfoodh]] ([[Bahrain Football Association|Bahrain]])
+|attendance = 3,512
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482244
+}}
+{{Football box
+|id         = E4 v E3
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Eastern Sports Club|Eastern]] {{fbaicon|HKG}}  
+|score      = 1–2
+|team2      = {{fbaicon|PHI}} [[Kaya F.C.–Iloilo|Kaya–Iloilo]]
+|goals1     =
+*[[Marcos Gondra]] {{goal|70}}
+|goals2     =
+*[[Daizo Horikoshi|Horikoshi]] {{goal|31|pen.}}
+*[[Robert Lopez Mendy|Robert Mendy]] {{goal|86|pen.}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = [[Yousif Saeed Hasan]] ([[Iraq Football Association|Iraq]])
+|attendance = 1,953
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482245
+}}
+----
+{{Football box
+|id         = E4 v E2
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Eastern Sports Club|Eastern]] {{fbaicon|HKG}}
+|score      = 1–4
+|team2      = {{fbaicon|AUS}} [[Sydney FC]] 
+|goals1     = 
+* [[Noah Baffoe]] {{goal|49}}
+|goals2     = 
+* [[Anas Ouahim|Ouahim]] {{goal|5||45+1||62|pen.}}
+* [[Patryk Klimala|Klimala]] {{goal|17}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]
+|referee    = Abdulla Ali Al Athba Al Marri ([[Bahrain Football Association|Bahrain]]) 
+|attendance = 1,712
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482246
+}}
+{{Football box
+| id = E3 v E1
+| date = {{Start date|2024|11|28|df=y}}
+| time = {{UTZ|18:00|8}}
+| team1 = [[Kaya F.C.–Iloilo|Kaya–Iloilo]] {{fbaicon|PHI}}
+| score = 1–1
+| team2 = {{fbaicon|JPN}} [[Sanfrecce Hiroshima]]
+| goals1 = 
+* [[Shuto Komaki|Komaki]] {{goal|18}}
+| goals2 =
+* [[Aren Inoue|Inoue]] {{goal|68}}
+| stadium = [[Rizal Memorial Stadium]], [[Manila]]{{refn|group=note|name=Filipino team}}
+| referee = [[Omar Al-Yaqoubi]] ([[Oman Football Association|Oman]])
+| attendance = 341
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482247
+}}
+----
+{{Football box
+|id         = E1 v E3
+|date       = {{Start date|2024|12|5|df=y}}
+|time       = {{UTZ|17:00|9}}
+|team1      = [[Sanfrecce Hiroshima]] {{fbaicon|JPN}}
+|score      = 4–1
+|team2      = {{fbaicon|HKG}} [[Eastern Sports Club|Eastern]]
+|goals1     =
+*[[Toshihiro Aoyama|Aoyama]] {{goal|36}}
+*[[Gonçalo Paciência|Paciência]] {{goal|53}}
+*[[Yotaro Nakajima|Nakajima]] {{goal|57}}
+*[[Pieros Sotiriou|Sotiriou]] {{goal|73}}
+|goals2     = 
+*[[Ng Yu Hei]] {{goal|10}}
+|stadium    = [[Edion Peace Wing Hiroshima]], [[Hiroshima]]
+|referee    = [[Thoriq Alkatiri]] ([[Football Association of Indonesia|Indonesia]])
+|attendance = 9,694
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482248
+}}
+{{Football box
+|id         = E2 v E4
+|date       = {{Start date|2024|12|5|df=y}}
+|time       = {{UTZ|19:00|11}}
+|team1      = [[Sydney FC]] {{fbaicon|AUS}}  
+|score      = 3–1
+|team2      = {{fbaicon|PHI}} [[Kaya F.C.–Iloilo|Kaya–Iloilo]]
+|goals1     =
+*[[Adrian Segecic|Segecic]] {{goal|38}}
+*[[Patrick Wood]] {{goal|45+2}}
+*[[Jaiden Kucharski|Kucharski]] {{goal|75}}
+|goals2     = 
+*[[Robert Lopez Mendy|Robert Mendy]] {{goal|85}}
+|stadium    = [[Jubilee Oval]], [[Sydney]]{{refn|group=note|name=Sydney FC|[[Sydney FC]] played their home matches at [[Jubilee Oval]], [[Sydney]], instead of their regular home stadium [[Sydney Football Stadium (2022)|Sydney Football Stadium]], [[Sydney]].}}
+|referee    = Tejas Nagvenkar ([[All India Football Federation|India]])
+|attendance = 2,158
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482249
+}}
+
+====Group F====
+{{2024–25 AFC Champions League Two group tables|Group F|show_matches=yes|teamwidth=240}}
+{{Football box
+|id         = F4 v F2
+|date       = {{Start date|2024|09|19|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Persib Bandung]] {{fbaicon|IDN}}
+|score      = 0–1
+|team2      = {{fbaicon|THA}} [[Port F.C.|Port]]
+|goals1     =
+|goals2     = 
+*[[Willen (footballer)|Willen]] {{goal|89}}
+|stadium    = [[Si Jalak Harupat Stadium]], [[Bandung Regency|Bandung]]{{refn|group=note|name=Persib Bandung|[[Persib Bandung]] played their home matches at [[Si Jalak Harupat Stadium]], [[Bandung Regency|Bandung]], instead of their regular home stadium [[Gelora Bandung Lautan Api Stadium]], [[Bandung]].}}
+|referee    = Ammar Ashkanani ([[Kuwait Football Association|Kuwait]])
+|attendance = 4,204
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482250
+}}
+{{Football box
+|id         = F3 v F1
+|date       = {{Start date|2024|09|19|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Lion City Sailors FC|Lion City Sailors]] {{fbaicon|SGP}}
+|score      = 2–0
+|team2      = {{fbaicon|CHN}} [[Zhejiang Professional F.C.|Zhejiang]]
+|goals1     =
+*[[Hariss Harun|Harun]] {{goal|44}}
+*[[Maxime Lestienne]] {{goal|79}}
+|goals2     = 
+|stadium    = [[Jalan Besar Stadium]], [[Singapore]]
+|referee    = Payam Heydari ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 2,468
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482251
+}}
+----
+{{Football box
+|id         = F1 v F4
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Zhejiang Professional F.C.|Zhejiang]] {{fbaicon|CHN}}
+|score      = 1–0
+|team2      = {{fbaicon|IDN}} [[Persib Bandung]]
+|goals1     =
+*[[Jean Evrard Kouassi|Jean Kouassi]] {{goal|70}}
+|goals2     = 
+|stadium    = [[Huanglong Sports Center]], [[Hangzhou]]
+|referee    = [[Sultan Al-Hammadi]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 23,931
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482253
+}}
+----
+{{Football box
+|id         = F2 v F1
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Port F.C.|Port]] {{fbaicon|THA}}
+|score      = 1–0
+|team2      = {{fbaicon|CHN}} [[Zhejiang Professional F.C.|Zhejiang]]
+|goals1     =
+*[[Felipe Amorim]] {{goal|69}}
+|goals2     = 
+|stadium    = [[BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]{{refn|group=note|name=Port|[[Port F.C.|Port]] played their home matches at [[BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]], instead of their regular home stadium [[PAT Stadium]], [[Bangkok]], which did not meet AFC requirements.}}
+|referee    = Ahmad Yacoub Ibrahim ([[Jordan Football Association|Jordan]])
+|attendance = 1,971
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482254
+}}
+{{Football box
+|id         = F4 v F3
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Persib Bandung]] {{fbaicon|IDN}}
+|score      = 1–1
+|team2      = {{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|goals1     =
+*[[Tyronne del Pino]] {{goal|43}}
+|goals2     = 
+*[[Bailey Wright|Wright]] {{goal|49}}
+|stadium    = [[Si Jalak Harupat Stadium]], [[Bandung Regency|Bandung]]{{refn|group=note|name=Persib Bandung}}
+|referee    = Bijan Heydari ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 2,111
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482255
+}}
+----
+{{Football box
+|id         = F2 v F3
+|date       = {{Start date|2024|10|30|df=y}}{{refn|group=note|name=Port vs. Lion City|The match was delayed from 3 October due to adverse weather conditions and safety reasons.<ref>{{cite web |title=Latest update on AFC Champions League Two™ 2024/25 |url=https://www.the-afc.com/en/more/afc_news/news/latest_update_on_afc_champions_league_two_202425.html |website=the-AFC.com |publisher=Asian Football Confederation |access-date=3 October 2024 |date=23 October 2024}}</ref>}}
+|time       = {{UTZ|20:00|7}}
+|team1      = [[Port F.C.|Port]] {{fbaicon|THA}}
+|score      = 1–3
+|team2      = {{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|goals1     =
+*[[Noboru Shimura|Shimura]] {{goal|55}}
+|goals2     = 
+*[[Shawal Anuar]] {{goal|14||17}}
+*[[Song Ui-young]] {{goal|39}}
+|stadium    = [[BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]{{refn|group=note|name=Port}}
+|referee    = Faisal Alblwi ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 1,478
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482252
+}}
+----
+{{Football box
+| id = F3 v F4
+| date = {{Start date|2024|11|7|df=y}}
+| time = {{UTZ|20:00|8}}
+| team1 = [[Lion City Sailors FC|Lion City Sailors]] {{fbaicon|SGP}}
+| score = 2–3
+| team2 = {{fbaicon|IDN}} [[Persib Bandung]]
+| goals1 = 
+*[[Shawal Anuar]] {{goal|8}}
+*[[Maxime Lestienne]] {{goal|23}}
+| goals2 = 
+*[[David da Silva|David Silva]] {{goal|81}}
+*[[Mateo Kocijan|Kocijan]] {{goal|90+3}}
+*[[Tyronne del Pino]] {{goal|90+5}}
+| stadium = [[Jalan Besar Stadium]], [[Singapore]]
+| referee = Gamini Nivon Robesh ([[Football Federation of Sri Lanka|Sri Lanka]])
+| attendance = 3,152
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482256
+}}
+{{Football box
+| id = F1 v F2
+| date = {{Start date|2024|11|7|df=y}}
+| time = {{UTZ|20:00|8}}
+| team1 = [[Zhejiang Professional F.C.|Zhejiang]] {{fbaicon|CHN}}
+| score = 1–2
+| team2 = {{fbaicon|THA}} [[Port F.C.|Port]]
+| goals1 = 
+*[[Franko Andrijašević|Andrijašević]] {{goal|6}}
+| goals2 = 
+*[[Lonsana Doumbouya|Doumbouya]] {{goal|54}}
+*[[Felipe Amorim]] {{goal|90}}
+| stadium = [[Huanglong Sports Center]], [[Hangzhou]]
+| referee = Akhrol Risqullaev ([[Uzbekistan Football Association|Uzbekistan]])
+| attendance = 16,933
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482257
+}}
+----
+{{Football box
+|id         = F1 v F3
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Zhejiang Professional F.C.|Zhejiang]] {{fbaicon|CHN}}
+|score      = 4–2
+|team2      = {{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|goals1     =
+*[[Franko Andrijašević|Andrijašević]] {{goal|65|pen.}}
+*[[Sun Zheng'ao]] {{goal|69}}
+*[[Jean Evrard Kouassi|Jean Kouassi]] {{goal|86}}
+*[[Wang Yudong]] {{goal|90+4}}
+|goals2     = 
+*[[Toni Datković|Datković]] {{goal|45+4}}
+*[[Song Ui-young]] {{goal|62}}
+|stadium    = [[Huanglong Sports Center]], [[Hangzhou]]
+|referee    = Zaid Thamer ([[Iraq Football Association|Iraq]])
+|attendance = 12,836
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482258
+}}
+{{Football box
+|id         = F2 v F4
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = {{UTZ|21:00|7}}
+|team1      = [[Port F.C.|Port]] {{fbaicon|THA}}
+|score      = 2–2
+|team2      = {{fbaicon|IDN}} [[Persib Bandung]]
+|goals1     =
+*[[Lonsana Doumbouya|Doumbouya]] {{goal|18||31}}
+|goals2     = 
+*[[Ciro Alves]] {{goal|17|pen.}}
+*[[David da Silva|David Silva]] {{goal|90+5}}
+|stadium    = [[BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]{{refn|group=note|name=Port}}
+|referee    = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|attendance = 1,451
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482259
+}}
+----
+{{Football box
+|id         = F4 v F1
+|date       = {{Start date|2024|12|5|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Persib Bandung]] {{fbaicon|IDN}}
+|score      = 3–4
+|team2      = {{fbaicon|CHN}} [[Zhejiang Professional F.C.|Zhejiang]]
+|goals1     =
+*[[Beckham Putra]] {{goal|31}}
+*[[David da Silva|David Silva]] {{goal|70}}
+*[[Tyronne del Pino]] {{goal|90+5|pen.}}
+|goals2     = 
+*[[Franko Andrijašević|Andrijašević]] {{goal|15||39}}
+*[[Jean Evrard Kouassi|Jean Kouassi]] {{goal|22||58}}
+|stadium    = [[Si Jalak Harupat Stadium]], [[Bandung Regency|Bandung]]{{refn|group=note|name=Persib Bandung}}
+|referee    = Asker Nadjafaliev ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 5,707
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482260
+}}
+{{Football box
+|id         = F3 v F2
+|date       = {{Start date|2024|12|5|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Lion City Sailors FC|Lion City Sailors]] {{fbaicon|SGP}}
+|score      = 5–2
+|team2      = {{fbaicon|THA}} [[Port F.C.|Port]]
+|goals1     =
+*[[Song Ui-young]] {{goal|1||36||67}}
+*[[Shawal Anuar]] {{goal|71}}
+*[[Lennart Thy|Thy]] {{goal|90+9}}
+|goals2     = 
+*[[Felipe Amorim]] {{goal|50}}
+*[[Frans Putros]] {{goal|52}}
+|stadium    = [[Jalan Besar Stadium]], [[Singapore]]
+|referee    = [[Casey Reibelt]] ([[Football Australia|Australia]])
+|attendance = 2,357
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482261
+}}
+
+====Group G====
+{{2024–25 AFC Champions League Two group tables|Group G|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = G3 v G2
+|date       = {{Start date|2024|09|18|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Lee Man FC|Lee Man]] {{fbaicon|HKG}}
+|score      = 0–2
+|team2      = {{fbaicon|VIE}} [[Thep Xanh Nam Dinh|Nam Định]]
+|goals1     =
+|goals2     = 
+*[[Rafaelson]] {{goal|27}}
+*[[Lucas Silva (footballer, born 1998)|Lucas Silva]] {{goal|73}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]{{refn|group=note|name=Lee Man|[[Lee Man FC|Lee Man]] played their home matches at [[Mong Kok Stadium]], [[Hong Kong]], instead of their regular home stadium [[Tseung Kwan O Sports Ground]], [[Hong Kong]].}}
+|referee    = Ali Reda ([[Lebanese Football Association|Lebanon]])
+|attendance = 2,147
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482262
+}}
+{{Football box
+|id         = G1 v G4
+|date       = {{Start date|2024|09|18|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Bangkok United F.C.|Bangkok United]] {{fbaicon|THA}}
+|score      = 4–2
+|team2      = {{fbaicon|SGP}} [[Tampines Rovers]]
+|goals1     =
+*[[Muhsen Al-Ghassani]] {{goal|45+3||63}}
+*[[Richairo Živković|Živković]] {{goal|77|pen.}}
+*[[Bassel Jradi]] {{goal|90+5}}
+|goals2     = 
+*[[Manuel Bihr]] {{goal|53|o.g.}}
+*[[Seia Kunori|S. Kunori]] {{goal|72}}
+|stadium    = [[Thammasat Stadium]], [[Rangsit]]
+|referee    = [[Pranjal Banerjee]] ([[All India Football Federation|India]])
+|attendance = 899
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482263
+}}
+----
+{{Football box
+|id         = G2 v G1
+|date       = {{Start date|2024|10|2|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Thep Xanh Nam Dinh|Nam Định]] {{fbaicon|VIE}}
+|score      = 0–0
+|team2      = {{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+|goals1     =
+|goals2     = 
+|stadium    = [[Thiên Trường Stadium]], [[Nam Định]]
+|referee    = Mohammed Al-Shammari ([[Qatar Football Association|Qatar]])
+|attendance = 11,818
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482264
+}}
+{{Football box
+|id         = G4 v G3
+|date       = {{Start date|2024|10|2|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Tampines Rovers]] {{fbaicon|SGP}}
+|score      = 3–1
+|team2      = {{fbaicon|HKG}} [[Lee Man FC|Lee Man]]
+|goals1     =
+*[[Boris Kopitović|Kopitović]] {{Goal|45+3|pen.}}
+*[[Faris Ramli]] {{Goal|64}}
+*[[Gaizka Martínez]] {{Goal|74|o.g.}}
+|goals2     = [[Li Ngai Hoi]] {{Goal|4}}
+|stadium    = [[Jalan Besar Stadium]], [[Singapore]]{{refn|group=note|name=Tampines Rovers|[[Tampines Rovers]] played their home matches at [[Jalan Besar Stadium]], [[Singapore]], instead of their regular home stadium [[Our Tampines Hub]], [[Singapore]].}}
+|referee    = Kim Woo-sung ([[Korea Football Association|South Korea]])
+|attendance = 883
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482265
+}}
+----
+{{Football box
+|id         = G3 v G1
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Lee Man FC|Lee Man]] {{fbaicon|HKG}}
+|score      = 0–1
+|team2      = {{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+|goals1     =
+|goals2     = 
+*[[Bassel Jradi]] {{goal|28}}
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]{{refn|group=note|name=Lee Man}}
+|referee    = Ismaeel Habib Ali Ismaeel ([[Bahrain Football Association|Bahrain]])
+|attendance = 892
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482266
+}}
+{{Football box
+|id         = G4 v G2
+|date       = {{Start date|2024|10|24|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Tampines Rovers]] {{fbaicon|SGP}}
+|score      = 3–3
+|team2      = {{fbaicon|VIE}} [[Thep Xanh Nam Dinh|Nam Định]]
+|goals1     =
+*[[Shah Shahiran]] {{goal|12}}
+*[[Seia Kunori|S. Kunori]] {{goal|24}}
+*[[Shuya Yamashita|S. Yamashita]] {{goal|61}}
+|goals2     = 
+*[[Rafaelson]] {{goal|32}}
+*[[Joseph Mpande]] {{goal|41}}
+*[[Nguyễn Tuấn Anh]] {{goal|76}}
+|stadium    = [[Jalan Besar Stadium]], [[Singapore]]{{refn|group=note|name=Tampines Rovers}}
+|referee    = Chen Hsin-chuan ([[Chinese Taipei Football Association|Chinese Taipei]])
+|attendance = 1,017
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482267
+}}
+----
+{{Football box
+|id         = G2 v G4
+|date       = {{Start date|2024|11|6|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Thep Xanh Nam Dinh|Nam Định]] {{fbaicon|VIE}}
+|score      = 3–2
+|team2      = {{fbaicon|SGP}} [[Tampines Rovers]]
+|goals1     =
+*[[Caio César (footballer)|Caio César]] {{goal|56}}
+*[[Joseph Mpande]] {{goal|79}}
+*[[Lucas Alves (footballer, born 1992)|Lucas Alves]] {{goal|90+6}}
+|goals2     = 
+*[[Amirul Adli]] {{goal|37}}
+*[[Seia Kunori|S. Kunori]] {{goal|48}}
+|stadium    = [[Thiên Trường Stadium]], [[Nam Định]]
+|referee    = Nasrullo Kabirov ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 9,579
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482268
+}}
+{{Football box
+|id         = G1 v G3
+|date       = {{Start date|2024|11|6|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Bangkok United F.C.|Bangkok United]] {{fbaicon|THA}}
+|score      = 4–1
+|team2      = {{fbaicon|HKG}} [[Lee Man FC|Lee Man]]
+|goals1     =
+*[[Richairo Živković|Živković]] {{goal|67||90+3}}
+*[[Wanchai Jarunongkran|Wanchai]] {{goal|73}}
+*[[Muhsen Al-Ghassani]] {{goal|78}}
+|goals2     = 
+*[[Everton Camargo|Everton]] {{goal|40}}
+|stadium    = [[Thammasat Stadium]], [[Rangsit]]
+|referee    = Mohammad Ghabayen ([[Jordan Football Association|Jordan]])
+|attendance = 1,241
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482269
+}}
+----
+{{Football box
+|id         = G2 v G3
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Thep Xanh Nam Dinh|Nam Định]] {{fbaicon|VIE}}
+|score      = 3–0
+|team2      = {{fbaicon|HKG}} [[Lee Man FC|Lee Man]]
+|goals1     =
+*[[Lucas Silva (footballer, born 1998)|Lucas Silva]] {{goal|11}}
+*[[Tô Văn Vũ]] {{goal|29}}
+*[[Rafaelson]] {{goal|43|pen.}}
+|goals2     = 
+|stadium    = [[Thiên Trường Stadium]], [[Nam Định]]
+|referee    = Hanna Hattab ([[Syrian Football Association|Syria]])
+|attendance = 8,318
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482270
+}}
+{{Football box
+|id         = G4 v G1
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Tampines Rovers]] {{fbaicon|SGP}}
+|score      = 1–0
+|team2      = {{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+|goals1     =
+*[[Seia Kunori|S. Kunori]] {{goal|61}}
+|goals2     = 
+|stadium    = [[Jalan Besar Stadium]], [[Singapore]]{{refn|group=note|name=Tampines Rovers}}
+|referee    = Ahmed Issa ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 1,026
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482271
+}}
+----
+{{Football box
+|id         = G3 v G4
+|date       = {{Start date|2024|12|4|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Lee Man FC|Lee Man]] {{fbaicon|HKG}}
+|score      = 0–0
+|team2      = {{fbaicon|SGP}} [[Tampines Rovers]]
+|goals1     =
+|goals2     = 
+|stadium    = [[Mong Kok Stadium]], [[Hong Kong]]{{refn|group=note|name=Lee Man}}
+|referee    = [[Yoshimi Yamashita]] ([[Japan Football Association|Japan]])
+|attendance = 669
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482272
+}}
+{{Football box
+|id         = G1 v G2
+|date       = {{Start date|2024|12|4|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Bangkok United F.C.|Bangkok United]] {{fbaicon|THA}}
+|score      = 3–2
+|team2      = {{fbaicon|VIE}} [[Thep Xanh Nam Dinh|Nam Định]]
+|goals1     =
+*[[Luka Adžić|Adžić]] {{goal|35}}
+*[[Muhsen Al-Ghassani]] {{goal|45+2|pen.}}
+*[[Bassel Jradi]] {{goal|83}}
+|goals2     =
+*[[Rafaelson]] {{goal|29||89|pen.}}
+|stadium    = [[Thammasat Stadium]], [[Rangsit]]
+|referee    = [[Khamis Al-Marri]] ([[Qatar Football Association|Qatar]])
+|attendance = 1,288
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482273
+}}
+
+====Group H====
+{{2024–25 AFC Champions League Two group tables|Group H|show_matches=yes|teamwidth=240}}
+
+{{Football box
+|id         = H3 v H2
+|date       = {{Start date|2024|09|19|df=y}}
+|time       = {{UTZ|17:00|7}}
+|team1      = [[Muangthong United F.C.|Muangthong United]] {{fbaicon|THA}}
+|score      = 1–1
+|team2      = {{fbaicon|MAS}} [[Selangor F.C.|Selangor]]
+|goals1     =
+*[[Purachet Thodsanit|Thodsanit]] {{goal|54}}
+|goals2     = 
+*[[Ronnie Fernández]] {{goal|47}}
+|stadium    = [[Rajamangala Stadium]], [[Bangkok]]{{refn|group=note|name=Muangthong|[[Muangthong United F.C.|Muangthong United]] played their home matches at [[Rajamangala Stadium]], instead of their regular home stadium [[Thunderdome Stadium]], [[Nonthaburi]].<ref>{{cite news |title=โปรแกรม เมืองทองฯ โยกใช้ราชมังคลาฯ รังเหย้า ACL2|url=https://www.siamsport.co.th/football-thailand/acl/61738/|access-date=12 Sep 2024|publisher=siamsport.co.th|date=10 Sep 2024}}</ref>}}
+|referee    = Bijan Heydari ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 1,366
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482274
+}}
+{{Football box
+|id         = H4 v H1
+|date       = {{Start date|2024|09|19|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Cebu F.C.|DH Cebu]] {{fbaicon|PHI}}
+|score      = 0–6
+|team2      = {{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]
+|goals1     =
+|goals2     = 
+*[[Jin Tae-ho]] {{goal|15}}
+*[[Kim Chang-hoon (footballer, born 2004)|Kim Chang-hoon]] {{goal|35}}
+*[[Moon Seon-min]] {{goal|45}}
+*[[Park Jae-yong (footballer, born 2000)|Park Jae-yong]] {{goal|48}}
+*[[Yu Je-ho]] {{goal|74}}
+*[[Park Chae-jun]] {{goal|77}}
+|stadium    = [[Rizal Memorial Stadium]], [[Manila]]{{refn|group=note|name=Filipino team}}
+|referee    = Hussein Abo Yehia ([[Lebanese Football Association|Lebanon]])
+|attendance = 417
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482275
+}}
+----
+{{Football box
+|id         = H1 v H3
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = {{UTZ|17:00|9}}
+|team1      = [[Jeonbuk Hyundai Motors]] {{fbaicon|KOR}}
+|score      = 4–1
+|team2      = {{fbaicon|THA}} [[Muangthong United F.C.|Muangthong United]]
+|goals1     =
+*[[Moon Seon-min]] {{goal|50||58}}
+*[[Lee Yeong-jae]] {{goal|54}}
+*[[Jin Tae-ho]] {{goal|83}}
+|goals2     = 
+*[[Sorawit Panthong|Panthong]] {{goal|66}}
+|stadium    = [[Jeonju World Cup Stadium]], [[Jeonju]]
+|referee    = Hanna Hattab ([[Syria Football Association|Syria]])
+|attendance = 6,499
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482276
+}}
+{{Football box
+|id         = H2 v H4
+|date       = {{Start date|2024|10|3|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Selangor F.C.|Selangor]] {{fbaicon|MAS}}
+|score      = 1–0
+|team2      = {{fbaicon|PHI}} [[Cebu F.C.|DH Cebu]]
+|goals1     =
+*[[Yohandry Orozco|Yohandry Cujía]] {{goal|10}}
+|goals2     = 
+|stadium    = [[Petaling Jaya Stadium|MBPJ Stadium]], [[Petaling Jaya]]
+|referee    = Nasrullo Kabirov ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 8,158
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482277
+}}
+----
+{{Football box
+|id         = H2 v H1
+|date       = {{Start date|2024|10|23|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Selangor F.C.|Selangor]] {{fbaicon|MAS}}
+|score      = 2–1
+|team2      = {{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]
+|goals1     =
+*[[Harith Haiqal]] {{goal|30}}
+*[[Ali Olwan]] {{goal|32}}
+|goals2     = 
+*[[Kwon Chang-hoon]] {{goal|39}}
+|stadium    = [[Petaling Jaya Stadium|MBPJ Stadium]], [[Petaling Jaya]]
+|referee    = [[Mooud Bonyadifard]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 7,257
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482278
+}}
+{{Football box
+|id         = H3 v H4
+|date       = {{Start date|2024|10|23|df=y}}
+|time       = {{UTZ|19:00|7}}
+|team1      = [[Muangthong United F.C.|Muangthong United]] {{fbaicon|THA}}
+|score      = 2–2
+|team2      = {{fbaicon|PHI}} [[Cebu F.C.|DH Cebu]]
+|goals1     =
+*[[Felicio Brown Forbes|Felicio Brown]] {{goal|53}}
+*[[Emil Roback|Roback]] {{goal|79}}
+|goals2     = 
+*[[Rhino Goutier]] {{goal|16}}
+*[[Rintaro Hama|Hama]] {{goal|90+3}}
+|stadium    = [[Rajamangala Stadium]], [[Bangkok]]{{refn|group=note|name=Muangthong}}
+|referee    = Ngô Duy Lân ([[Vietnam Football Federation|Vietnam]])
+|attendance = 1,465
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482279
+}}
+----
+{{Football box
+|id         = H4 v H3
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Cebu F.C.|DH Cebu]] {{fbaicon|PHI}}
+|score      = 2–9
+|team2      = {{fbaicon|THA}} [[Muangthong United F.C.|Muangthong United]]
+|goals1     =
+*[[Guytho Mijland]] {{goal|20||23}}
+|goals2     = 
+*[[Felicio Brown Forbes|Felicio Brown]] {{goal|7||45+2}}
+*[[Poramet Arjvirai|Arjvirai]] {{goal|13||45+5||51}}
+*[[Kakana Khamyok|Khamyok]] {{goal|36||39}}
+*[[Purachet Thodsanit|Thodsanit]] {{goal|65}}
+*[[Songwut Kraikruan|Kraikruan]] {{goal|81}}
+|stadium    = [[Rizal Memorial Stadium]], [[Manila]]{{refn|group=note|name=Filipino team}}
+|referee    = [[Jonathon Barreiro]] ([[Football Australia|Australia]])
+|attendance = 168
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482280
+}}
+{{Football box
+|id         = H1 v H2
+|date       = {{Start date|2024|11|7|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Jeonbuk Hyundai Motors]] {{fbaicon|KOR}}
+|score      = 1–0
+|team2      = {{fbaicon|MAS}} [[Selangor F.C.|Selangor]]
+|goals1     =
+*[[Tiago Orobó]] {{goal|22}}
+|goals2     = 
+|stadium    = [[Jeonju World Cup Stadium]], [[Jeonju]]
+|referee    = [[Liu Kwok Man]] ([[Football Association of Hong Kong, China|Hong Kong]])
+|attendance = 3,231
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/latest/2482281
+}}
+----
+{{Football box
+|id         = H1 v H4
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Jeonbuk Hyundai Motors]] {{fbaicon|KOR}}
+|score      = 4–0
+|team2      = {{fbaicon|PHI}} [[Cebu F.C.|DH Cebu]]
+|goals1     = 
+*[[Lee Seung-woo]] {{goal|6|pen.}}
+*[[Jeon Byung-kwan]] {{goal|29}}
+*[[Jeon Jin-woo]] {{goal|52}}
+*[[Song Min-kyu (footballer)|Song Min-kyu]] {{goal|73}}
+|goals2     = 
+|stadium    = [[Jeonju World Cup Stadium]], [[Jeonju]]
+|referee    = Nivon Robesh Gamini ([[Football Federation of Sri Lanka|Sri Lanka]])
+|attendance = 2,031
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482282
+}}
+{{Football box
+|id         = H2 v H3
+|date       = {{Start date|2024|11|28|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Selangor F.C.|Selangor]] {{fbaicon|MAS}}
+|score      = 1–2
+|team2      = {{fbaicon|THA}} [[Muangthong United F.C.|Muangthong United]]
+|goals1     =
+*[[Quentin Cheng|Cheng]] {{goal|5}}
+|goals2     = 
+*[[Felicio Brown Forbes|Forbes]] {{goal|53}}
+*[[Poramet Arjvirai|Poramet]] {{goal|76}}
+|stadium    = [[Petaling Jaya Stadium|MBPJ Stadium]], [[Petaling Jaya]]
+|referee    = Ahmad Ibrahim Yacoub ([[Jordan Football Association|Jordan]])
+|attendance = 7,241
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482283
+}}
+----
+{{Football box
+|id         = H4 v H2
+|date       = {{Start date|2024|12|5|df=y}}
+|time       = {{UTZ|20:00|8}}
+|team1      = [[Cebu F.C.|DH Cebu]] {{fbaicon|PHI}}
+|score      = 0–4
+|team2      = {{fbaicon|MAS}} [[Selangor F.C.|Selangor]]
+|goals1     =
+|goals2     = 
+*[[Yohandry Orozco|Yohandry Cujía]] {{goal|44||48}}
+*[[Nooa Laine|Laine]] {{goal|57}}
+*[[Alvin Fortes]] {{goal|79}}
+|stadium    = [[Rizal Memorial Stadium]], [[Manila]]{{refn|group=note|name=Filipino team}}
+|referee    = Sultan Mohamed Yousif ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 326
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482284
+}}
+{{Football box
+|id         = H3 v H1
+|date       = {{Start date|2024|12|5|df=y}}
+|time       = {{UTZ|17:00|7}}
+|team1      = [[Muangthong United F.C.|Muangthong United]] {{fbaicon|THA}}
+|score      = 1–0
+|team2      = {{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]
+|goals1     =
+*[[Purachet Thodsanit|Thodsanit]] {{goal|45+1}}
+|goals2     = 
+|stadium    = [[Rajamangala Stadium]], [[Bangkok]]{{refn|group=note|name=Muangthong}}
+|referee    = Jansen Foo Chuan Hui ([[Football Association of Singapore|Singapore]])
+|attendance = 3,125
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-two/20242025/2482285
+}}
+
+== Notes ==
+{{reflist|group=note}}
+
+==References==
+{{Reflist}}
+
+==External links==
+*{{Official website|https://www.the-afc.com/en/club/afc_champions_league_two/home.html}}
+
+{{2024–25 in Asian football (AFC)}}
+
+{{DEFAULTSORT:Afc Champions League Two Group Stage 2024-25}}
+
+[[Category:2024–25 AFC Champions League Two|*2]]
+[[Category:September 2024 sports events in Asia]]
+[[Category:October 2024 sports events in Asia]]
+[[Category:November 2024 sports events in Asia]]
+[[Category:December 2024 sports events in Asia]]

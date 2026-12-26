@@ -1,0 +1,424 @@
+<!--2026-11-29T03:18:46Z-->
+{{Short description|International football competition in Africa}}
+{{Infobox international football competition
+|name         = CAF Confederation Cup knockout stage
+|year         = 2025–26
+|dates        = {{nowrap|14 March – 16 May 2026}}
+|matches      = 14
+|goals        = 22
+|prev_season  = [[2024–25 CAF Confederation Cup knockout stage|2024–25]]
+|next_season  = ''2026–27''
+}}
+The '''2025–26 CAF Confederation Cup knockout stage''' started on 14 March with the quarter-finals and ended on 16 May 2026 with the [[2026 CAF Confederation Cup final#Second leg|second leg]] of the [[2026 CAF Confederation Cup final|final]] to decide the champions of the [[2025–26 CAF Confederation Cup]]. 8 teams competed in the knockout stage.
+
+Times are local.
+
+==Round and draw dates==
+The schedule was as follows.<ref>{{cite web |url=https://www.cafonline.com/media/xkjcrakr/2026-comp-calendar.pdf |title=CAF 2026 Competitions Calendar |website=Confederation of African Football |language=en}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|[[2025–26 CAF Confederation Cup knockout stage#Quarter-finals|Quarter-finals]]
+|rowspan=3|17 February 2026
+|14–15 March 2026
+|21–22 March 2026
+|-
+|[[2025–26 CAF Confederation Cup knockout stage#Semi-finals|Semi-finals]]
+|10–11 April 2026
+|19 April 2026
+|-
+|[[2026 CAF Confederation Cup final|Final]]
+|9 May 2026
+|16 May 2026
+|}
+
+==Format==
+Each tie in the [[single-elimination tournament|knockout phase]] was played over [[two-legged tie|two legs]], with each team playing one leg at home. The team that scored more goals on aggregate over the two legs advanced to the next round. If the aggregate score was level, the [[away goals rule]] was applied, i.e. the team that scored more goals away from home over the two legs advanced. If the away goals rule was also equal, then [[Overtime (sports)#Association football|extra time]] was not played and the winners were decided by a [[Penalty shoot-out (association football)|penalty shoot-out]] (Regulations III. 26 & 27).
+<section begin=Format />
+The mechanism of the draws for each round was as follows:
+*In the draw for the quarter-finals, the four group winners were seeded, and the four group runners-up were unseeded. The seeded teams were drawn against the unseeded teams, with the seeded teams hosting the second leg. Teams from the same group could not be drawn against each other, while teams from the same association could be drawn against each other.
+*In the draws for the semi-finals, there were no seedings, and teams from the same group or the same association could be drawn against each other. As the draws for the quarter-finals and semi-finals were held together before the quarter-finals were played, the identity of the quarter-final winners was not known at the time of the semi-final draw.<section end=Format />
+
+==Qualified teams==
+The knockout stage involved the 8 teams qualifying as winners and runners-up of each of the eight groups in the [[2025–26 CAF Confederation Cup group stage|group stage]].
+<section begin=Qualified teams />
+{| class="wikitable"
+|-
+!Group
+!width=200|Winners
+!width=200|Runners-up
+|-
+![[2025–26 CAF Confederation Cup group stage#Group A|A]]
+|{{fbaicon|ALG}} [[USM Alger]]
+|{{fbaicon|MAR}} [[Olympic Club Safi|Olympic Safi]]
+|-
+![[2025–26 CAF Confederation Cup group stage#Group B|B]]
+|{{fbaicon|MAR}} [[Wydad AC]]
+|{{fbaicon|COD}} [[AS Maniema Union|Maniema Union]]
+|-
+![[2025–26 CAF Confederation Cup group stage#Group C|C]]
+|{{fbaicon|ALG}} [[CR Belouizdad]]
+|{{fbaicon|CGO}} [[AS Otohô]]
+|-
+![[2025–26 CAF Confederation Cup group stage#Group D|D]]
+|{{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+|{{fbaicon|EGY}} [[Al Masry SC|Al Masry]]
+|}<section end=Qualified teams />
+
+==Bracket==
+The bracket of the knockout stage was determined as follows:
+
+{| class=wikitable
+|-
+!Round
+!Matchups
+|-
+![[2025–26 CAF Confederation Cup knockout stage#Quarter-finals|Quarter-finals]]
+|(Group winners hosted the second leg, matchups decided by draw, teams from same group cannot play each other)
+*QF1
+*QF2
+*QF3
+*QF4
+|-
+![[2025–26 CAF Confederation Cup knockout stage#Semi-finals|Semi-finals]]
+|(Matchups and order of legs decided by draw, between winners QF1, QF2, QF3, QF4)
+*SF1
+*SF2
+|-
+![[2026 CAF Confederation Cup final|Final]]
+|Winners SF1 and SF2 faced each other in two legs to decide the champions
+|}
+<section begin=Bracket />
+The bracket was decided after the draw for the knockout stage, which was held on 17 February 2026, 12:00 [[Greenwich Mean Time|GMT]] (12:00 [[Egypt Standard Time|local time]], [[UTC+02:00|UTC+2]]), at the [[Egyptian Football Association]] headquarters in [[Cairo]], [[Egypt]].<ref>{{cite web |url=https://www.cafonline.com/news/caf-to-conduct-quarter-final-draws-for-totalenergies-caf-champions-league-and-confederation-cup-in-cairo-on-tuesday/ |title=CAF to conduct Quarter-final draws for TotalEnergies CAF Champions League and Confederation Cup in Cairo on Tuesday |website=Confederation of African Football |date=15 February 2026 |language=en}}</ref>
+
+{{8TeamBracket-2Leg |noseeds=y|nowrap=y
+| team-width = 220
+| RD1 = [[2025–26 CAF Confederation Cup knockout stage#Quarter-finals|Quarter-finals]]
+| RD2 = [[2025–26 CAF Confederation Cup knockout stage#Semi-finals|Semi-finals]]
+| RD3 = [[2025–26 CAF Confederation Cup knockout stage#Final|Final]]
+
+| RD1-team1      = {{fbaicon|COD}} [[AS Maniema Union|Maniema Union]]
+| RD1-score1-1   = 2
+| RD1-score1-2   = 0
+| RD1-score1-agg = '''2'''
+| RD1-team2      = {{fbaicon|ALG}} '''[[USM Alger]]''' ([[Away goals rule|a]])
+| RD1-score2-1   = 1
+| RD1-score2-2   = 1
+| RD1-score2-agg = '''2'''
+
+| RD1-team3      = {{fbaicon|MAR}} '''[[Olympic Club Safi|Olympic Safi]]''' ([[Away goals rule|a]])
+| RD1-score3-1   = 1
+| RD1-score3-2   = 2
+| RD1-score3-agg = '''3'''
+| RD1-team4      = {{fbaicon|MAR}} [[Wydad AC]]
+| RD1-score4-1   = 1
+| RD1-score4-2   = 2
+| RD1-score4-agg = '''3'''
+
+| RD1-team5      = {{fbaicon|EGY}} [[Al Masry SC|Al Masry]]
+| RD1-score5-1   = 1
+| RD1-score5-2   = 0
+| RD1-score5-agg = '''1'''
+| RD1-team6      = {{fbaicon|ALG}} '''[[CR Belouizdad]]''' ([[Away goals rule|a]])
+| RD1-score6-1   = 1
+| RD1-score6-2   = 0
+| RD1-score6-agg = '''1'''
+
+| RD1-team7      = {{fbaicon|CGO}} [[AS Otohô]]
+| RD1-score7-1   = 1
+| RD1-score7-2   = 1
+| RD1-score7-agg = '''2'''
+| RD1-team8      = {{fbaicon|EGY}} '''[[Zamalek SC|Zamalek]]'''
+| RD1-score8-1   = 1
+| RD1-score8-2   = 2
+| RD1-score8-agg = '''3'''
+
+| RD2-team1      = {{fbaicon|ALG}} '''[[USM Alger]]''' ([[Away goals rule|a]])
+| RD2-score1-1   = 0
+| RD2-score1-2   = 1
+| RD2-score1-agg = '''1'''
+| RD2-team2      = {{fbaicon|MAR}} [[Olympic Club Safi|Olympic Safi]]
+| RD2-score2-1   = 0
+| RD2-score2-2   = 1
+| RD2-score2-agg = '''1'''
+
+| RD2-team3      = {{fbaicon|ALG}} [[CR Belouizdad]]
+| RD2-score3-1   = 0 
+| RD2-score3-2   = 0
+| RD2-score3-agg = '''0'''
+| RD2-team4      = {{fbaicon|EGY}} '''[[Zamalek SC|Zamalek]]'''
+| RD2-score4-1   = 1
+| RD2-score4-2   = 0
+| RD2-score4-agg = '''1'''
+
+| RD3-team1      = {{fbaicon|ALG}} '''[[USM Alger]]''' {{pso}}
+| RD3-score1-1   = 1
+| RD3-score1-2   = 0
+| RD3-score1-agg = '''{{nowrap|1 (8)}}'''
+| RD3-team2      = {{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+| RD3-score2-1   = 0
+| RD3-score2-2   = 1
+| RD3-score2-agg = '''{{nowrap|1 (7)}}'''
+}}<section end=Bracket />
+
+==Quarter-finals==
+The draw for the quarter-finals was held on 17 February 2026.
+
+===Summary===
+The first legs were played on 14 and 15 March, and the second legs were played on 21 and 22 March 2026.
+<section begin=QF />
+{{#invoke:Sports series|main
+|[[Al Masry SC|Al Masry]]|EGY|1–1 ([[Away goals rule|a]])|[[CR Belouizdad]]|ALG|[[2025–26 CAF Confederation Cup knockout stage#Al Masry v CR Belouizdad|1–1]]|[[2025–26 CAF Confederation Cup knockout stage#CR Belouizdad v Al Masry|0–0]]
+|[[Olympic Club Safi|Olympic Safi]]|MAR|3–3 ([[Away goals rule|a]])|[[Wydad AC]]|MAR|[[2025–26 CAF Confederation Cup knockout stage#Olympic Safi v Wydad AC|1–1]]|[[2025–26 CAF Confederation Cup knockout stage#Wydad AC v Olympic Safi|2–2]]
+|[[AS Otohô]]|CGO|2–3|[[Zamalek SC|Zamalek]]|EGY|[[2025–26 CAF Confederation Cup knockout stage#AS Otohô v Zamalek|1–1]]|[[2025–26 CAF Confederation Cup knockout stage#Zamalek v AS Otohô|1–2]]
+|[[AS Maniema Union|Maniema Union]]|COD|2–2 ([[Away goals rule|a]])|[[USM Alger]]|ALG|[[2025–26 CAF Confederation Cup knockout stage#Maniema Union v USM Alger|2–1]]|[[2025–26 CAF Confederation Cup knockout stage#USM Alger v Maniema Union|0–1]]
+}}<section end=QF />
+
+===Matches===
+{{Football box
+|id         = Al Masry v CR Belouizdad
+|date       = {{Start date|2026|3|14|df=y}}
+|time       = {{UTZ|22:00|2}}
+|team1      = [[Al Masry SC|Al Masry]] {{fbaicon|EGY}}
+|score      = 1–1
+|team2      = {{fbaicon|ALG}} [[CR Belouizdad]]
+|goals1     =
+*[[Salah Mohsen|Mohsen]] {{goal|55|pen.}}
+|goals2     =
+*[[Lofti Boussouar|Boussouar]] {{goal|90+1}}
+|stadium    = [[Suez Stadium]], [[Suez]]
+|attendance =
+|referee    = [[Jean-Jacques Ndala]] ([[Congolese Association Football Federation|DR&nbsp;Congo]])
+|report     = https://www.flashscore.com/match/football/al-masry-4b8hBolT/cr-belouizdad-vNJLB2jP/?mid=ji1d8y3D
+}}
+{{Football box
+|id         = CR Belouizdad v Al Masry
+|date       = {{Start date|2026|3|21|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = CR Belouizdad {{fbaicon|ALG}}
+|score      = 0–0
+|team2      = {{fbaicon|EGY}} Al Masry
+|goals1     =
+|goals2     =
+|stadium    = [[Nelson Mandela Stadium]], [[Algiers]]
+|attendance =
+|referee    = Brighton Chimene ([[Zimbabwe Football Association|Zimbabwe]])
+|report     = https://www.flashscore.com/match/football/al-masry-4b8hBolT/cr-belouizdad-vNJLB2jP/?mid=tKC7FhAt
+}}
+''1–1 on aggregate. CR Belouizdad won on away goals.''
+----
+{{Football box
+|id         = Olympic Safi v Wydad AC
+|date       = {{Start date|2026|3|15|df=y}}
+|time       = {{UTZ|22:00|0}}
+|team1      = [[Olympic Club Safi|Olympic Safi]] {{fbaicon|MAR}}
+|score      = 1–1
+|team2      = {{fbaicon|MAR}} [[Wydad AC]]
+|goals1     =
+*[[Mehdi Benabid|Benabid]] {{goal|86|o.g.}}
+|goals2     =
+*[[Ramiro Vaca|Vaca]] {{goal|67}}
+|stadium    = [[El Massira Stadium]], [[Safi, Morocco|Safi]]
+|attendance =
+|referee    = Mohamed Maarouf ([[Egyptian Football Association|Egypt]])
+|report     = https://www.flashscore.com/match/football/olympique-de-safi-fFoSR8Sj/wydad-athletic-2yuuwjkA/?mid=hEAnSVgn
+}}
+{{Football box
+|id         = Wydad AC v Olympic Safi
+|date       = {{Start date|2026|3|22|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = Wydad AC {{fbaicon|MAR}}
+|score      = 2–2
+|team2      = {{fbaicon|MAR}} Olympic Safi
+|goals1     =
+*[[Mohamed Moufid|Moufid]] {{goal|45+9}}
+*[[Hakim Ziyech|Ziyech]] {{goal|90+7}}
+|goals2     =
+*[[Sofian El Moudane|El Moudane]] {{goal|40|pen.}}
+*[[Moussa Koné (Senegalese footballer)|Koné]] {{goal|90}}
+|stadium    = [[Stade Mohammed V]], [[Casablanca]]
+|attendance =
+|referee    = Ahmad Heeralall ([[Mauritius Football Association|Mauritius]])
+|report     = https://www.flashscore.com/match/football/olympique-de-safi-fFoSR8Sj/wydad-athletic-2yuuwjkA/?mid=QR8fQ9Ob
+}}
+''3–3 on aggregate. Olympic Safi won on away goals.''
+----
+{{Football box
+|id         = AS Otohô v Zamalek
+|date       = {{Start date|2026|3|14|df=y}}
+|time       = {{UTZ|14:00|1}}
+|team1      = [[AS Otohô]] {{fbaicon|CGO}}
+|score      = 1–1
+|team2      = {{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+|goals1     =
+*[[Charles Atipo|Atipo]] {{goal|13}}
+|goals2     =
+*[[Oday Dabbagh|Dabbagh]] {{goal|32}}
+|stadium    = [[Stade Alphonse Massemba-Débat]], [[Brazzaville]]
+|attendance =
+|referee    = Clément Kpan ([[Ivorian Football Federation|Ivory&nbsp;Coast]])
+|report     = https://www.flashscore.com/match/football/otoho-d-oyo-0GuF1aSS/zamalek-Qk0VR4IS/?mid=UNHV9lvI
+}}
+{{Football box
+|id         = Zamalek v AS Otohô
+|date       = {{Start date|2026|3|22|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = Zamalek {{fbaicon|EGY}}
+|score      = 2–1
+|team2      = {{fbaicon|CGO}} AS Otohô
+|goals1     =
+*[[Hossam Abdelmaguid|Abdelmaguid]] {{goal|17}}
+*[[Oday Dabbagh|Dabbagh]] {{goal|24}}
+|goals2     =
+*[[Grace Mavoungou|Mavoungou]] {{goal|83}}
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Peter Waweru]] ([[Football Kenya Federation|Kenya]])
+|report     = https://www.flashscore.com/match/football/otoho-d-oyo-0GuF1aSS/zamalek-Qk0VR4IS/?mid=2kVx8S8U
+}}
+''Zamalek won 3–2 on aggregate.''
+----
+{{Football box
+|id         = Maniema Union v USM Alger
+|date       = {{Start date|2026|3|15|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[AS Maniema Union|Maniema Union]] {{fbaicon|COD}}
+|score      = 2–1
+|team2      = {{fbaicon|ALG}} [[USM Alger]]
+|goals1     =
+*[[Clement Pitroipa|Pitroipa]] {{goal|41|pen.}}
+*[[Exaucia Moanda|Moanda]] {{goal|65}}
+|goals2     =
+*[[Ahmed Khaldi|Khaldi]] {{goal|53|pen.}}
+|stadium    = [[Stade TP Mazembe]], [[Lubumbashi]]
+|attendance =
+|referee    = Louis Houngnandandé ([[Benin Football Federation|Benin]])
+|report     = https://www.flashscore.com/match/football/as-maniema-2BaHDFR2/usm-alger-zXBidj5t/?mid=lpGFDWvg
+}}
+{{Football box
+|id         = USM Alger v Maniema Union
+|date       = {{Start date|2026|3|22|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = USM Alger {{fbaicon|ALG}}
+|score      = 1–0
+|team2      = {{fbaicon|COD}} Maniema Union
+|goals1     =
+*[[Brahim Benzaza|Benzaza]] {{goal|30}}
+|goals2     =
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]] 
+|attendance = 16,000
+|referee    = Boubou Traoré ([[Malian Football Federation|Mali]])
+|report     = https://www.flashscore.com/match/football/as-maniema-2BaHDFR2/usm-alger-zXBidj5t/?mid=dAJNBA95
+}}
+''2–2 on aggregate. USM Alger won on away goals.''
+
+==Semi-finals==
+The draw for the semi-finals was held on 17 February 2026 (after the quarter-finals draw).
+
+===Summary===
+The first legs were played on 10 and 11 April, and the second legs were played on 17 and 19 April 2026.
+<section begin=SF />
+{{#invoke:Sports series|main
+|[[USM Alger]]|ALG|1–1 ([[Away goals rule|a]])|[[Olympic Club Safi|Olympic Safi]]|MAR|[[2025–26 CAF Confederation Cup knockout stage#USM Alger v Olympic Safi|0–0]]|[[2025–26 CAF Confederation Cup knockout stage#Olympic Safi v USM Alger|1–1]]
+|[[CR Belouizdad]]|ALG|0–1|[[Zamalek SC|Zamalek]]|EGY|[[2025–26 CAF Confederation Cup knockout stage#CR Belouizdad v Zamalek|0–1]]|[[2025–26 CAF Confederation Cup knockout stage#Zamalek v CR Belouizdad|0–0]]
+}}<section end="SF" />
+
+===Matches===
+{{Football box
+|id         = USM Alger v Olympic Safi
+|date       = {{Start date|2026|4|11|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[USM Alger]] {{fbaicon|ALG}}
+|score      = 0–0
+|team2      = {{fbaicon|MAR}} [[Olympic Club Safi|Olympic Safi]]
+|goals1     =
+|goals2     =
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]]
+|attendance = 16,000
+|referee    = [[Amin Mohamed Omar]] ([[Egyptian Football Association|Egypt]])
+|report     = https://www.flashscore.com/match/football/olympique-de-safi-fFoSR8Sj/usm-alger-zXBidj5t/?mid=A3YlQQel
+}}
+{{Football box
+|id         = Olympic Safi v USM Alger
+|date       = {{Start date|2026|4|19|df=y}}
+|time       = {{UTZ|21:20|1}}{{refn|group=note|The match, originally scheduled for 20:00 GMT+1, was delayed to 21:20 GMT+1 due to spectators riots.<ref>{{cite web |last=Hegazy |first=Khaled |url=https://foot-africa.com/en/news/video-the-caf-confederation-cup-semi-final-what-caused-the-delay-in-olympic-safi-vs-usm-alger-pitch-invasion-raises-questions-1173023/ |title=(Video) The CAF Confederation Cup semi-final: What caused the delay in Olympic Safi vs USM Alger? Pitch invasion raises questions |publisher=Foot Africa |date=19 April 2026 }}</ref>}}
+|team1      = Olympic Safi {{fbaicon|MAR}}
+|score      = 1–1
+|team2      = {{fbaicon|ALG}} USM Alger
+|goals1     =
+*[[Moussa Koné (Senegalese footballer)|Koné]] {{goal|75}}
+|goals2     =
+*[[Ahmed Khaldi|Khaldi]] {{goal|45+4|pen.}}
+|stadium    = [[El Massira Stadium]], [[Safi, Morocco|Safi]]
+|attendance =
+|referee    = Samuel Uwikunda ([[Rwanda Football Federation|Rwanda]])
+|report     = https://www.flashscore.com/match/football/olympique-de-safi-fFoSR8Sj/usm-alger-zXBidj5t/?mid=dKWdO4Q0
+}}
+''1–1 on aggregate. USM Alger won on away goals.''
+----
+{{Football box
+|id         = CR Belouizdad v Zamalek
+|date       = {{Start date|2026|4|10|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[CR Belouizdad]] {{fbaicon|ALG}}
+|score      = 0–1
+|team2      = {{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+|goals1     =
+|goals2     =
+*[[Juan Alvina|Alvina]] {{goal|28}}
+|stadium    = [[Nelson Mandela Stadium]], [[Algiers]]
+|attendance =
+|referee    = [[Abongile Tom]] ([[South African Football Association|South&nbsp;Africa]])
+|report     = https://www.flashscore.com/match/football/cr-belouizdad-vNJLB2jP/zamalek-Qk0VR4IS/?mid=hWNIBc6E
+}}
+{{Football box
+|id         = Zamalek v CR Belouizdad
+|date       = {{Start date|2026|4|17|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = Zamalek {{fbaicon|EGY}}
+|score      = 0–0
+|team2      = {{fbaicon|ALG}} CR Belouizdad
+|goals1     =
+|goals2     =
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Mahmood Ismail]] ([[Sudan Football Association|Sudan]])
+|report     = https://www.flashscore.com/match/football/cr-belouizdad-vNJLB2jP/zamalek-Qk0VR4IS/?mid=QqMQ9yyR
+}}
+''Zamalek won 1–0 on aggregate.''
+
+==Final==
+{{main|2026 CAF Confederation Cup final}}
+<section begin=F />
+The first was played on 9 May, and the second leg was played on 16 May 2026.
+
+{{#invoke:Sports series|main
+|[[USM Alger]]|ALG|1–1 {{pso|8–7}}|[[Zamalek SC|Zamalek]]|EGY|[[2026 CAF Confederation Cup final#First leg|1–0]]|[[2026 CAF Confederation Cup final#Second leg|0–1]]
+}}
+
+{{#lst:2026 CAF Confederation Cup final}}
+''1–1 on aggregate. USM Alger won 8–7 on penalties.''<section end=F />
+
+==See also==
+*[[2025–26 CAF Champions League knockout stage]]
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.cafonline.com/caf-confederation-cup/ TotalEnergies CAF Confederation Cup], CAFonline.com
+
+{{2025–26 in African football (CAF)}}
+
+{{DEFAULTSORT:Caf Confederation Cup Knockout Stage 2025-26}}
+[[Category:2025–26 CAF Confederation Cup]]
+[[Category:March 2026 sports events in Africa]]
+[[Category:April 2026 sports events in Africa]]
+[[Category:May 2026 sports events in Africa]]

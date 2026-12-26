@@ -1,0 +1,306 @@
+2026-08-21|20:45|Olympique de Marseille|RC Strasbourg Alsace|Matchday 1
+2026-08-22|17:15|Racing Club de Lens|AJ Auxerre|Matchday 1
+2026-08-22|20:45|Le Mans FC|Stade Brestois 29|Matchday 1
+2026-08-22|20:45|ES Troyes AC|Paris FC|Matchday 1
+2026-08-22|20:45|OGC Nice|FC Lorient|Matchday 1
+2026-08-22|20:45|Toulouse FC|Olympique Lyonnais|Matchday 1
+2026-08-23|15:00|Angers SCO|Lille OSC|Matchday 1
+2026-08-23|17:15|Le Havre AC|AS Monaco FC|Matchday 1
+2026-08-23|20:45|Stade Rennais FC 1901|Paris Saint-Germain FC|Matchday 1
+2026-08-28|20:45|Lille OSC|Paris Saint-Germain FC|Matchday 2
+2026-08-29|17:15|RC Strasbourg Alsace|Racing Club de Lens|Matchday 2
+2026-08-29|20:45|FC Lorient|ES Troyes AC|Matchday 2
+2026-08-29|20:45|Olympique Lyonnais|Le Havre AC|Matchday 2
+2026-08-29|20:45|AJ Auxerre|Angers SCO|Matchday 2
+2026-08-29|20:45|Stade Brestois 29|Toulouse FC|Matchday 2
+2026-08-30|15:00|Paris FC|OGC Nice|Matchday 2
+2026-08-30|17:15|Stade Rennais FC 1901|Le Mans FC|Matchday 2
+2026-08-30|20:45|AS Monaco FC|Olympique de Marseille|Matchday 2
+2026-09-03|20:45|Toulouse FC|Lille OSC|Matchday 3
+2026-09-04|19:00|Olympique Lyonnais|AJ Auxerre|Matchday 3
+2026-09-04|21:05|Paris Saint-Germain FC|AS Monaco FC|Matchday 3
+2026-09-05|17:15|Racing Club de Lens|FC Lorient|Matchday 3
+2026-09-05|20:45|Le Havre AC|Stade Brestois 29|Matchday 3
+2026-09-05|20:45|OGC Nice|Le Mans FC|Matchday 3
+2026-09-06|15:00|ES Troyes AC|RC Strasbourg Alsace|Matchday 3
+2026-09-06|17:15|Angers SCO|Stade Rennais FC 1901|Matchday 3
+2026-09-06|20:45|Olympique de Marseille|Paris FC|Matchday 3
+2026-09-11|20:45|Stade Rennais FC 1901|Olympique de Marseille|Matchday 4
+2026-09-12|17:15|RC Strasbourg Alsace|AS Monaco FC|Matchday 4
+2026-09-12|20:45|FC Lorient|Toulouse FC|Matchday 4
+2026-09-12|20:45|AJ Auxerre|OGC Nice|Matchday 4
+2026-09-12|20:45|Le Havre AC|Angers SCO|Matchday 4
+2026-09-12|20:45|Paris FC|Olympique Lyonnais|Matchday 4
+2026-09-13|15:00|Lille OSC|ES Troyes AC|Matchday 4
+2026-09-13|17:15|Le Mans FC|Racing Club de Lens|Matchday 4
+2026-09-13|20:45|Stade Brestois 29|Paris Saint-Germain FC|Matchday 4
+2026-09-18|20:45|AS Monaco FC|Racing Club de Lens|Matchday 5
+2026-09-19|17:15|Paris FC|RC Strasbourg Alsace|Matchday 5
+2026-09-19|20:45|Le Mans FC|FC Lorient|Matchday 5
+2026-09-19|20:45|Toulouse FC|Le Havre AC|Matchday 5
+2026-09-19|20:45|Angers SCO|ES Troyes AC|Matchday 5
+2026-09-19|20:45|Olympique Lyonnais|Stade Rennais FC 1901|Matchday 5
+2026-09-20|15:00|AJ Auxerre|Stade Brestois 29|Matchday 5
+2026-09-20|17:15|OGC Nice|Lille OSC|Matchday 5
+2026-09-20|20:45|Olympique de Marseille|Paris Saint-Germain FC|Matchday 5
+2026-10-09|20:45|Racing Club de Lens|Olympique Lyonnais|Matchday 6
+2026-10-10|17:15|Lille OSC|Le Havre AC|Matchday 6
+2026-10-10|20:45|Stade Brestois 29|Angers SCO|Matchday 6
+2026-10-10|20:45|FC Lorient|Paris FC|Matchday 6
+2026-10-10|20:45|Paris Saint-Germain FC|Le Mans FC|Matchday 6
+2026-10-10|20:45|AS Monaco FC|Toulouse FC|Matchday 6
+2026-10-11|15:00|OGC Nice|RC Strasbourg Alsace|Matchday 6
+2026-10-11|17:15|Stade Rennais FC 1901|AJ Auxerre|Matchday 6
+2026-10-11|20:45|ES Troyes AC|Olympique de Marseille|Matchday 6
+2026-10-16|20:45|Le Mans FC|Toulouse FC|Matchday 7
+2026-10-17|17:15|RC Strasbourg Alsace|Paris Saint-Germain FC|Matchday 7
+2026-10-17|20:45|ES Troyes AC|Racing Club de Lens|Matchday 7
+2026-10-17|20:45|Lille OSC|Stade Brestois 29|Matchday 7
+2026-10-18|15:00|Angers SCO|Olympique de Marseille|Matchday 7
+2026-10-18|17:15|FC Lorient|AS Monaco FC|Matchday 7
+2026-10-18|17:15|Paris FC|Stade Rennais FC 1901|Matchday 7
+2026-10-18|17:15|Le Havre AC|AJ Auxerre|Matchday 7
+2026-10-18|20:45|Olympique Lyonnais|OGC Nice|Matchday 7
+2026-10-23|20:45|Stade Brestois 29|OGC Nice|Matchday 8
+2026-10-24|17:15|Toulouse FC|ES Troyes AC|Matchday 8
+2026-10-24|20:45|Racing Club de Lens|Paris FC|Matchday 8
+2026-10-25|15:00|AS Monaco FC|Lille OSC|Matchday 8
+2026-10-25|17:15|Olympique de Marseille|Le Havre AC|Matchday 8
+2026-10-25|17:15|Stade Rennais FC 1901|RC Strasbourg Alsace|Matchday 8
+2026-10-25|17:15|Angers SCO|FC Lorient|Matchday 8
+2026-10-25|17:15|AJ Auxerre|Le Mans FC|Matchday 8
+2026-10-25|20:45|Paris Saint-Germain FC|Olympique Lyonnais|Matchday 8
+2026-10-30|19:00|Le Havre AC|Paris Saint-Germain FC|Matchday 9
+2026-10-30|21:05|Lille OSC|Racing Club de Lens|Matchday 9
+2026-10-31|17:15|OGC Nice|Stade Rennais FC 1901|Matchday 9
+2026-10-31|20:45|Olympique Lyonnais|Angers SCO|Matchday 9
+2026-10-31|20:45|FC Lorient|Stade Brestois 29|Matchday 9
+2026-10-31|20:45|ES Troyes AC|Le Mans FC|Matchday 9
+2026-11-01|15:00|RC Strasbourg Alsace|AJ Auxerre|Matchday 9
+2026-11-01|17:15|Paris FC|AS Monaco FC|Matchday 9
+2026-11-01|20:45|Olympique de Marseille|Toulouse FC|Matchday 9
+2026-11-06|20:45|Toulouse FC|RC Strasbourg Alsace|Matchday 10
+2026-11-07|17:15|AJ Auxerre|Paris FC|Matchday 10
+2026-11-07|20:45|Paris Saint-Germain FC|ES Troyes AC|Matchday 10
+2026-11-08|15:00|Stade Rennais FC 1901|Lille OSC|Matchday 10
+2026-11-08|17:15|Le Mans FC|AS Monaco FC|Matchday 10
+2026-11-08|17:15|Stade Brestois 29|Olympique Lyonnais|Matchday 10
+2026-11-08|17:15|Le Havre AC|FC Lorient|Matchday 10
+2026-11-08|17:15|Angers SCO|OGC Nice|Matchday 10
+2026-11-08|20:45|Racing Club de Lens|Olympique de Marseille|Matchday 10
+2026-11-20|20:45|ES Troyes AC|Le Havre AC|Matchday 11
+2026-11-21|17:15|OGC Nice|Paris Saint-Germain FC|Matchday 11
+2026-11-21|20:45|AS Monaco FC|AJ Auxerre|Matchday 11
+2026-11-21|20:45|Racing Club de Lens|Toulouse FC|Matchday 11
+2026-11-21|20:45|Lille OSC|Olympique Lyonnais|Matchday 11
+2026-11-21|20:45|RC Strasbourg Alsace|Stade Brestois 29|Matchday 11
+2026-11-22|15:00|Paris FC|Angers SCO|Matchday 11
+2026-11-22|17:15|FC Lorient|Stade Rennais FC 1901|Matchday 11
+2026-11-22|20:45|Olympique de Marseille|Le Mans FC|Matchday 11
+2026-11-27|20:45|Stade Brestois 29|Paris FC|Matchday 12
+2026-11-28|17:15|Angers SCO|Racing Club de Lens|Matchday 12
+2026-11-28|20:45|Le Mans FC|Lille OSC|Matchday 12
+2026-11-28|20:45|OGC Nice|ES Troyes AC|Matchday 12
+2026-11-28|20:45|Le Havre AC|RC Strasbourg Alsace|Matchday 12
+2026-11-28|20:45|Paris Saint-Germain FC|FC Lorient|Matchday 12
+2026-11-29|15:00|AJ Auxerre|Olympique de Marseille|Matchday 12
+2026-11-29|17:15|Toulouse FC|Stade Rennais FC 1901|Matchday 12
+2026-11-29|20:45|Olympique Lyonnais|AS Monaco FC|Matchday 12
+2026-12-05||ES Troyes AC|Olympique Lyonnais|Matchday 13
+2026-12-05||AS Monaco FC|Angers SCO|Matchday 13
+2026-12-05||Racing Club de Lens|Le Havre AC|Matchday 13
+2026-12-05||Lille OSC|AJ Auxerre|Matchday 13
+2026-12-05||Olympique de Marseille|OGC Nice|Matchday 13
+2026-12-05||Stade Rennais FC 1901|Stade Brestois 29|Matchday 13
+2026-12-05||Toulouse FC|Paris Saint-Germain FC|Matchday 13
+2026-12-05||RC Strasbourg Alsace|FC Lorient|Matchday 13
+2026-12-05||Paris FC|Le Mans FC|Matchday 13
+2026-12-12||OGC Nice|Racing Club de Lens|Matchday 14
+2026-12-12||Paris Saint-Germain FC|Paris FC|Matchday 14
+2026-12-12||Angers SCO|RC Strasbourg Alsace|Matchday 14
+2026-12-12||Stade Brestois 29|ES Troyes AC|Matchday 14
+2026-12-12||Le Havre AC|Le Mans FC|Matchday 14
+2026-12-12||Stade Rennais FC 1901|AS Monaco FC|Matchday 14
+2026-12-12||FC Lorient|Lille OSC|Matchday 14
+2026-12-12||AJ Auxerre|Toulouse FC|Matchday 14
+2026-12-13|20:45|Olympique Lyonnais|Olympique de Marseille|Matchday 14
+2027-01-02||Le Mans FC|Olympique Lyonnais|Matchday 15
+2027-01-02||Stade Brestois 29|Olympique de Marseille|Matchday 15
+2027-01-02||ES Troyes AC|Stade Rennais FC 1901|Matchday 15
+2027-01-02||Toulouse FC|Angers SCO|Matchday 15
+2027-01-02||AS Monaco FC|OGC Nice|Matchday 15
+2027-01-02||Paris FC|Le Havre AC|Matchday 15
+2027-01-02||FC Lorient|AJ Auxerre|Matchday 15
+2027-01-02||Lille OSC|RC Strasbourg Alsace|Matchday 15
+2027-01-03|20:45|Racing Club de Lens|Paris Saint-Germain FC|Matchday 15
+2027-01-16||Olympique de Marseille|Lille OSC|Matchday 16
+2027-01-16||Olympique Lyonnais|FC Lorient|Matchday 16
+2027-01-16||Paris FC|Toulouse FC|Matchday 16
+2027-01-16||Stade Rennais FC 1901|Racing Club de Lens|Matchday 16
+2027-01-16||OGC Nice|Le Havre AC|Matchday 16
+2027-01-16||AJ Auxerre|ES Troyes AC|Matchday 16
+2027-01-16||RC Strasbourg Alsace|Le Mans FC|Matchday 16
+2027-01-16||AS Monaco FC|Stade Brestois 29|Matchday 16
+2027-01-16||Angers SCO|Paris Saint-Germain FC|Matchday 16
+2027-01-23||Le Havre AC|Stade Rennais FC 1901|Matchday 17
+2027-01-23||RC Strasbourg Alsace|Olympique Lyonnais|Matchday 17
+2027-01-23||Lille OSC|Paris FC|Matchday 17
+2027-01-23||Racing Club de Lens|Stade Brestois 29|Matchday 17
+2027-01-23||Paris Saint-Germain FC|AJ Auxerre|Matchday 17
+2027-01-23||ES Troyes AC|AS Monaco FC|Matchday 17
+2027-01-23||FC Lorient|Olympique de Marseille|Matchday 17
+2027-01-23||Le Mans FC|Angers SCO|Matchday 17
+2027-01-23||Toulouse FC|OGC Nice|Matchday 17
+2027-01-30||Paris FC|AJ Auxerre|Matchday 18
+2027-01-30||Olympique Lyonnais|Lille OSC|Matchday 18
+2027-01-30||Stade Rennais FC 1901|FC Lorient|Matchday 18
+2027-01-30||Le Mans FC|OGC Nice|Matchday 18
+2027-01-30||Olympique de Marseille|ES Troyes AC|Matchday 18
+2027-01-30||Angers SCO|Le Havre AC|Matchday 18
+2027-01-30||Stade Brestois 29|RC Strasbourg Alsace|Matchday 18
+2027-01-30||AS Monaco FC|Paris Saint-Germain FC|Matchday 18
+2027-01-30||Toulouse FC|Racing Club de Lens|Matchday 18
+2027-02-06||ES Troyes AC|Lille OSC|Matchday 19
+2027-02-06||Racing Club de Lens|Angers SCO|Matchday 19
+2027-02-06||Le Havre AC|Toulouse FC|Matchday 19
+2027-02-06||FC Lorient|Le Mans FC|Matchday 19
+2027-02-06||OGC Nice|Stade Brestois 29|Matchday 19
+2027-02-06||Stade Rennais FC 1901|Olympique Lyonnais|Matchday 19
+2027-02-06||RC Strasbourg Alsace|Paris FC|Matchday 19
+2027-02-06||AJ Auxerre|AS Monaco FC|Matchday 19
+2027-02-07|20:45|Paris Saint-Germain FC|Olympique de Marseille|Matchday 19
+2027-02-13||Stade Brestois 29|Stade Rennais FC 1901|Matchday 20
+2027-02-13||Paris FC|ES Troyes AC|Matchday 20
+2027-02-13||Le Mans FC|Paris Saint-Germain FC|Matchday 20
+2027-02-13||FC Lorient|Le Havre AC|Matchday 20
+2027-02-13||AJ Auxerre|RC Strasbourg Alsace|Matchday 20
+2027-02-13||Toulouse FC|AS Monaco FC|Matchday 20
+2027-02-13||Olympique de Marseille|Angers SCO|Matchday 20
+2027-02-13||Lille OSC|OGC Nice|Matchday 20
+2027-02-13||Olympique Lyonnais|Racing Club de Lens|Matchday 20
+2027-02-20||Angers SCO|Paris FC|Matchday 21
+2027-02-20||Stade Rennais FC 1901|Toulouse FC|Matchday 21
+2027-02-20||Paris Saint-Germain FC|Stade Brestois 29|Matchday 21
+2027-02-20||RC Strasbourg Alsace|Olympique de Marseille|Matchday 21
+2027-02-20||OGC Nice|AJ Auxerre|Matchday 21
+2027-02-20||Le Havre AC|Olympique Lyonnais|Matchday 21
+2027-02-20||AS Monaco FC|Le Mans FC|Matchday 21
+2027-02-20||Lille OSC|FC Lorient|Matchday 21
+2027-02-20||Racing Club de Lens|ES Troyes AC|Matchday 21
+2027-02-27||RC Strasbourg Alsace|Le Havre AC|Matchday 22
+2027-02-27||AJ Auxerre|Lille OSC|Matchday 22
+2027-02-27||ES Troyes AC|OGC Nice|Matchday 22
+2027-02-27||Stade Brestois 29|AS Monaco FC|Matchday 22
+2027-02-27||FC Lorient|Angers SCO|Matchday 22
+2027-02-27||Olympique de Marseille|Stade Rennais FC 1901|Matchday 22
+2027-02-27||Olympique Lyonnais|Toulouse FC|Matchday 22
+2027-02-27||Le Mans FC|Paris FC|Matchday 22
+2027-02-28|20:45|Paris Saint-Germain FC|Racing Club de Lens|Matchday 22
+2027-03-06||Le Havre AC|OGC Nice|Matchday 23
+2027-03-06||Paris Saint-Germain FC|Stade Rennais FC 1901|Matchday 23
+2027-03-06||Racing Club de Lens|RC Strasbourg Alsace|Matchday 23
+2027-03-06||Toulouse FC|Le Mans FC|Matchday 23
+2027-03-06||ES Troyes AC|FC Lorient|Matchday 23
+2027-03-06||Angers SCO|AJ Auxerre|Matchday 23
+2027-03-06||AS Monaco FC|Olympique Lyonnais|Matchday 23
+2027-03-06||Paris FC|Stade Brestois 29|Matchday 23
+2027-03-06||Lille OSC|Olympique de Marseille|Matchday 23
+2027-03-13||OGC Nice|Toulouse FC|Matchday 24
+2027-03-13||Paris FC|FC Lorient|Matchday 24
+2027-03-13||RC Strasbourg Alsace|Angers SCO|Matchday 24
+2027-03-13||Le Mans FC|Stade Rennais FC 1901|Matchday 24
+2027-03-13||Stade Brestois 29|Lille OSC|Matchday 24
+2027-03-13||Le Havre AC|Racing Club de Lens|Matchday 24
+2027-03-13||Olympique de Marseille|AS Monaco FC|Matchday 24
+2027-03-13||AJ Auxerre|Paris Saint-Germain FC|Matchday 24
+2027-03-13||Olympique Lyonnais|ES Troyes AC|Matchday 24
+2027-03-20||Angers SCO|Le Mans FC|Matchday 25
+2027-03-20||Toulouse FC|Stade Brestois 29|Matchday 25
+2027-03-20||ES Troyes AC|AJ Auxerre|Matchday 25
+2027-03-20||Stade Rennais FC 1901|Paris FC|Matchday 25
+2027-03-20||AS Monaco FC|Le Havre AC|Matchday 25
+2027-03-20||Paris Saint-Germain FC|RC Strasbourg Alsace|Matchday 25
+2027-03-20||Racing Club de Lens|Lille OSC|Matchday 25
+2027-03-20||FC Lorient|OGC Nice|Matchday 25
+2027-03-21|20:45|Olympique de Marseille|Olympique Lyonnais|Matchday 25
+2027-04-03||Le Havre AC|ES Troyes AC|Matchday 26
+2027-04-03||Angers SCO|AS Monaco FC|Matchday 26
+2027-04-03||Le Mans FC|Olympique de Marseille|Matchday 26
+2027-04-03||AJ Auxerre|Racing Club de Lens|Matchday 26
+2027-04-03||Lille OSC|Stade Rennais FC 1901|Matchday 26
+2027-04-03||Stade Brestois 29|FC Lorient|Matchday 26
+2027-04-03||RC Strasbourg Alsace|Toulouse FC|Matchday 26
+2027-04-03||Paris FC|Paris Saint-Germain FC|Matchday 26
+2027-04-03||OGC Nice|Olympique Lyonnais|Matchday 26
+2027-04-10||FC Lorient|Racing Club de Lens|Matchday 27
+2027-04-10||Olympique de Marseille|Stade Brestois 29|Matchday 27
+2027-04-10||AS Monaco FC|Stade Rennais FC 1901|Matchday 27
+2027-04-10||ES Troyes AC|Angers SCO|Matchday 27
+2027-04-10||Paris Saint-Germain FC|Le Havre AC|Matchday 27
+2027-04-10||Olympique Lyonnais|RC Strasbourg Alsace|Matchday 27
+2027-04-10||Le Mans FC|AJ Auxerre|Matchday 27
+2027-04-10||Lille OSC|Toulouse FC|Matchday 27
+2027-04-10||OGC Nice|Paris FC|Matchday 27
+2027-04-17||AJ Auxerre|FC Lorient|Matchday 28
+2027-04-17||Stade Brestois 29|Le Mans FC|Matchday 28
+2027-04-17||AS Monaco FC|RC Strasbourg Alsace|Matchday 28
+2027-04-17||Angers SCO|Olympique Lyonnais|Matchday 28
+2027-04-17||Racing Club de Lens|OGC Nice|Matchday 28
+2027-04-17||Stade Rennais FC 1901|ES Troyes AC|Matchday 28
+2027-04-17||Le Havre AC|Olympique de Marseille|Matchday 28
+2027-04-17||Paris Saint-Germain FC|Lille OSC|Matchday 28
+2027-04-17||Toulouse FC|Paris FC|Matchday 28
+2027-04-24||Paris FC|Racing Club de Lens|Matchday 29
+2027-04-24||Olympique de Marseille|AJ Auxerre|Matchday 29
+2027-04-24||Lille OSC|AS Monaco FC|Matchday 29
+2027-04-24||FC Lorient|Paris Saint-Germain FC|Matchday 29
+2027-04-24||ES Troyes AC|Toulouse FC|Matchday 29
+2027-04-24||OGC Nice|Angers SCO|Matchday 29
+2027-04-24||Olympique Lyonnais|Stade Brestois 29|Matchday 29
+2027-04-24||Le Mans FC|Le Havre AC|Matchday 29
+2027-04-24||RC Strasbourg Alsace|Stade Rennais FC 1901|Matchday 29
+2027-05-01||RC Strasbourg Alsace|Lille OSC|Matchday 30
+2027-05-01||AS Monaco FC|FC Lorient|Matchday 30
+2027-05-01||ES Troyes AC|Stade Brestois 29|Matchday 30
+2027-05-01||Racing Club de Lens|Le Mans FC|Matchday 30
+2027-05-01||Paris Saint-Germain FC|Angers SCO|Matchday 30
+2027-05-01||Le Havre AC|Paris FC|Matchday 30
+2027-05-01||AJ Auxerre|Olympique Lyonnais|Matchday 30
+2027-05-01||Stade Rennais FC 1901|OGC Nice|Matchday 30
+2027-05-01||Toulouse FC|Olympique de Marseille|Matchday 30
+2027-05-08||Paris FC|Lille OSC|Matchday 31
+2027-05-08||FC Lorient|RC Strasbourg Alsace|Matchday 31
+2027-05-08||Stade Brestois 29|AJ Auxerre|Matchday 31
+2027-05-08||Le Mans FC|ES Troyes AC|Matchday 31
+2027-05-08||Stade Rennais FC 1901|Le Havre AC|Matchday 31
+2027-05-08||Racing Club de Lens|AS Monaco FC|Matchday 31
+2027-05-08||Angers SCO|Toulouse FC|Matchday 31
+2027-05-08||OGC Nice|Olympique de Marseille|Matchday 31
+2027-05-09|20:45|Olympique Lyonnais|Paris Saint-Germain FC|Matchday 31
+2027-05-16||AS Monaco FC|Paris FC|Matchday 32
+2027-05-16||Olympique Lyonnais|Le Mans FC|Matchday 32
+2027-05-16||Paris Saint-Germain FC|OGC Nice|Matchday 32
+2027-05-16||Toulouse FC|FC Lorient|Matchday 32
+2027-05-16||Stade Brestois 29|Le Havre AC|Matchday 32
+2027-05-16||Olympique de Marseille|Racing Club de Lens|Matchday 32
+2027-05-16||Lille OSC|Angers SCO|Matchday 32
+2027-05-16||AJ Auxerre|Stade Rennais FC 1901|Matchday 32
+2027-05-16||RC Strasbourg Alsace|ES Troyes AC|Matchday 32
+2027-05-22||OGC Nice|AS Monaco FC|Matchday 33
+2027-05-22||Angers SCO|Stade Brestois 29|Matchday 33
+2027-05-22||FC Lorient|Olympique Lyonnais|Matchday 33
+2027-05-22||ES Troyes AC|Paris Saint-Germain FC|Matchday 33
+2027-05-22||Le Mans FC|RC Strasbourg Alsace|Matchday 33
+2027-05-22||Toulouse FC|AJ Auxerre|Matchday 33
+2027-05-22||Le Havre AC|Lille OSC|Matchday 33
+2027-05-22||Paris FC|Olympique de Marseille|Matchday 33
+2027-05-22||Racing Club de Lens|Stade Rennais FC 1901|Matchday 33
+2027-05-29||AS Monaco FC|ES Troyes AC|Matchday 34
+2027-05-29||Paris Saint-Germain FC|Toulouse FC|Matchday 34
+2027-05-29||Lille OSC|Le Mans FC|Matchday 34
+2027-05-29||Stade Brestois 29|Racing Club de Lens|Matchday 34
+2027-05-29||Olympique de Marseille|FC Lorient|Matchday 34
+2027-05-29||Stade Rennais FC 1901|Angers SCO|Matchday 34
+2027-05-29||Olympique Lyonnais|Paris FC|Matchday 34
+2027-05-29||AJ Auxerre|Le Havre AC|Matchday 34
+2027-05-29||RC Strasbourg Alsace|OGC Nice|Matchday 34

@@ -1,0 +1,306 @@
+2026-08-07|20:00|SC Cambuur-Leeuwarden|SBV Excelsior|Matchday 1
+2026-08-08|16:30|NEC|Telstar 1963|Matchday 1
+2026-08-08|18:45|Go Ahead Eagles|Willem II Tilburg|Matchday 1
+2026-08-08|20:00|PSV|Fortuna Sittard|Matchday 1
+2026-08-08|21:00|AZ|ADO Den Haag|Matchday 1
+2026-08-09|12:15|Sparta Rotterdam|Feyenoord Rotterdam|Matchday 1
+2026-08-09|14:30|FC Groningen|FC Utrecht|Matchday 1
+2026-08-09|14:30|PEC Zwolle|AFC Ajax|Matchday 1
+2026-08-09|16:45|SC Heerenveen|FC Twente '65|Matchday 1
+2026-08-14|20:00|Telstar 1963|Sparta Rotterdam|Matchday 2
+2026-08-15|16:30|Willem II Tilburg|NEC|Matchday 2
+2026-08-15|18:45|FC Utrecht|AZ|Matchday 2
+2026-08-15|20:00|SBV Excelsior|PSV|Matchday 2
+2026-08-15|21:00|Fortuna Sittard|SC Cambuur-Leeuwarden|Matchday 2
+2026-08-16|12:15|ADO Den Haag|FC Groningen|Matchday 2
+2026-08-16|14:30|Feyenoord Rotterdam|Go Ahead Eagles|Matchday 2
+2026-08-16|14:30|FC Twente '65|PEC Zwolle|Matchday 2
+2026-08-16|16:45|AFC Ajax|SC Heerenveen|Matchday 2
+2026-08-22|16:30|Fortuna Sittard|AZ|Matchday 3
+2026-08-22|18:45|Sparta Rotterdam|FC Utrecht|Matchday 3
+2026-08-22|21:00|SC Heerenveen|PEC Zwolle|Matchday 3
+2026-08-23|12:15|Go Ahead Eagles|ADO Den Haag|Matchday 3
+2026-08-23|14:30|PSV|FC Groningen|Matchday 3
+2026-08-23|16:45|SC Cambuur-Leeuwarden|Feyenoord Rotterdam|Matchday 3
+2026-08-28|20:00|FC Groningen|Fortuna Sittard|Matchday 4
+2026-08-29|16:30|SBV Excelsior|Sparta Rotterdam|Matchday 4
+2026-08-29|18:45|AZ|Go Ahead Eagles|Matchday 4
+2026-08-29|21:00|PEC Zwolle|NEC|Matchday 4
+2026-08-30|12:15|FC Utrecht|PSV|Matchday 4
+2026-08-30|14:30|Willem II Tilburg|SC Heerenveen|Matchday 4
+2026-08-30|14:30|Feyenoord Rotterdam|ADO Den Haag|Matchday 4
+2026-08-30|16:45|Telstar 1963|AFC Ajax|Matchday 4
+2026-08-30|20:00|SC Cambuur-Leeuwarden|FC Twente '65|Matchday 4
+2026-09-04|20:00|Sparta Rotterdam|PEC Zwolle|Matchday 5
+2026-09-05|16:30|NEC|Feyenoord Rotterdam|Matchday 5
+2026-09-05|20:00|AFC Ajax|PSV|Matchday 5
+2026-09-05|21:00|Willem II Tilburg|SBV Excelsior|Matchday 5
+2026-09-06|12:15|FC Groningen|FC Twente '65|Matchday 5
+2026-09-06|14:30|SC Heerenveen|AZ|Matchday 5
+2026-09-06|14:30|Telstar 1963|SC Cambuur-Leeuwarden|Matchday 5
+2026-09-06|16:45|ADO Den Haag|Fortuna Sittard|Matchday 5
+2026-09-08|14:00|FC Utrecht|Go Ahead Eagles|Matchday 5
+2026-09-08|18:45|NEC|SBV Excelsior|Matchday 3
+2026-09-09|18:45|FC Twente '65|Telstar 1963|Matchday 3
+2026-09-11|20:00|AZ|Willem II Tilburg|Matchday 6
+2026-09-12|16:30|FC Twente '65|ADO Den Haag|Matchday 6
+2026-09-12|18:45|Go Ahead Eagles|FC Groningen|Matchday 6
+2026-09-12|20:00|Fortuna Sittard|AFC Ajax|Matchday 6
+2026-09-12|21:00|SC Cambuur-Leeuwarden|NEC|Matchday 6
+2026-09-13|12:15|SBV Excelsior|FC Utrecht|Matchday 6
+2026-09-13|14:30|SC Heerenveen|Telstar 1963|Matchday 6
+2026-09-13|16:45|PEC Zwolle|Feyenoord Rotterdam|Matchday 6
+2026-09-13|20:00|PSV|Sparta Rotterdam|Matchday 6
+2026-09-15|20:00|AFC Ajax|Willem II Tilburg|Matchday 3
+2026-09-18|20:00|FC Groningen|PEC Zwolle|Matchday 7
+2026-09-19|16:30|ADO Den Haag|SC Cambuur-Leeuwarden|Matchday 7
+2026-09-19|18:45|Sparta Rotterdam|SC Heerenveen|Matchday 7
+2026-09-19|20:00|AFC Ajax|SBV Excelsior|Matchday 7
+2026-09-19|21:00|Willem II Tilburg|Fortuna Sittard|Matchday 7
+2026-09-20|12:15|Feyenoord Rotterdam|FC Utrecht|Matchday 7
+2026-09-20|14:30|FC Twente '65|PSV|Matchday 7
+2026-09-20|14:30|AZ|Telstar 1963|Matchday 7
+2026-09-20|16:45|NEC|Go Ahead Eagles|Matchday 7
+2026-10-09|20:00|PSV|SC Heerenveen|Matchday 8
+2026-10-10|16:30|Go Ahead Eagles|Sparta Rotterdam|Matchday 8
+2026-10-10|18:45|Feyenoord Rotterdam|AZ|Matchday 8
+2026-10-10|20:00|Fortuna Sittard|FC Twente '65|Matchday 8
+2026-10-10|21:00|AFC Ajax|NEC|Matchday 8
+2026-10-11|12:15|FC Utrecht|Willem II Tilburg|Matchday 8
+2026-10-11|14:30|PEC Zwolle|SC Cambuur-Leeuwarden|Matchday 8
+2026-10-11|14:30|Telstar 1963|ADO Den Haag|Matchday 8
+2026-10-11|16:45|SBV Excelsior|FC Groningen|Matchday 8
+2026-10-16|20:00|SC Heerenveen|SBV Excelsior|Matchday 9
+2026-10-17|16:30|ADO Den Haag|PSV|Matchday 9
+2026-10-17|20:00|Telstar 1963|Feyenoord Rotterdam|Matchday 9
+2026-10-17|21:00|Sparta Rotterdam|Willem II Tilburg|Matchday 9
+2026-10-18|12:15|PEC Zwolle|Go Ahead Eagles|Matchday 9
+2026-10-18|14:30|SC Cambuur-Leeuwarden|AZ|Matchday 9
+2026-10-18|16:45|FC Groningen|AFC Ajax|Matchday 9
+2026-10-18|20:00|FC Twente '65|FC Utrecht|Matchday 9
+2026-10-18|20:00|NEC|Fortuna Sittard|Matchday 9
+2026-10-23|20:00|Go Ahead Eagles|Telstar 1963|Matchday 10
+2026-10-24|16:30|FC Utrecht|PEC Zwolle|Matchday 10
+2026-10-24|18:45|Willem II Tilburg|SC Cambuur-Leeuwarden|Matchday 10
+2026-10-24|21:00|ADO Den Haag|SC Heerenveen|Matchday 10
+2026-10-25|12:15|Fortuna Sittard|SBV Excelsior|Matchday 10
+2026-10-25|14:30|NEC|FC Groningen|Matchday 10
+2026-10-25|14:30|PSV|Feyenoord Rotterdam|Matchday 10
+2026-10-25|16:45|Sparta Rotterdam|AFC Ajax|Matchday 10
+2026-10-25|20:00|AZ|FC Twente '65|Matchday 10
+2026-10-31|16:30|Feyenoord Rotterdam|Fortuna Sittard|Matchday 11
+2026-10-31|18:45|SC Heerenveen|NEC|Matchday 11
+2026-10-31|18:45|PSV|Willem II Tilburg|Matchday 11
+2026-10-31|21:00|SC Cambuur-Leeuwarden|Go Ahead Eagles|Matchday 11
+2026-10-31|21:00|AFC Ajax|AZ|Matchday 11
+2026-11-01|12:15|PEC Zwolle|ADO Den Haag|Matchday 11
+2026-11-01|14:30|Telstar 1963|FC Utrecht|Matchday 11
+2026-11-01|14:30|SBV Excelsior|FC Twente '65|Matchday 11
+2026-11-01|16:45|FC Groningen|Sparta Rotterdam|Matchday 11
+2026-11-06|20:00|Willem II Tilburg|PEC Zwolle|Matchday 12
+2026-11-07|16:30|Fortuna Sittard|Telstar 1963|Matchday 12
+2026-11-07|18:45|ADO Den Haag|Sparta Rotterdam|Matchday 12
+2026-11-07|21:00|SBV Excelsior|Go Ahead Eagles|Matchday 12
+2026-11-08|12:15|SC Heerenveen|Feyenoord Rotterdam|Matchday 12
+2026-11-08|14:30|FC Twente '65|AFC Ajax|Matchday 12
+2026-11-08|16:45|AZ|FC Groningen|Matchday 12
+2026-11-08|16:45|SC Cambuur-Leeuwarden|PSV|Matchday 12
+2026-11-08|20:00|FC Utrecht|NEC|Matchday 12
+2026-11-21|16:30|NEC|PSV|Matchday 13
+2026-11-21|18:45|Feyenoord Rotterdam|SBV Excelsior|Matchday 13
+2026-11-21|18:45|FC Utrecht|SC Cambuur-Leeuwarden|Matchday 13
+2026-11-21|21:00|Telstar 1963|PEC Zwolle|Matchday 13
+2026-11-21|21:00|FC Groningen|SC Heerenveen|Matchday 13
+2026-11-22|12:15|FC Twente '65|Willem II Tilburg|Matchday 13
+2026-11-22|14:30|Sparta Rotterdam|AZ|Matchday 13
+2026-11-22|14:30|AFC Ajax|ADO Den Haag|Matchday 13
+2026-11-22|16:45|Go Ahead Eagles|Fortuna Sittard|Matchday 13
+2026-11-27|20:00|FC Groningen|Willem II Tilburg|Matchday 14
+2026-11-28|16:30|SBV Excelsior|Telstar 1963|Matchday 14
+2026-11-28|18:45|PSV|Go Ahead Eagles|Matchday 14
+2026-11-28|21:00|SC Cambuur-Leeuwarden|Sparta Rotterdam|Matchday 14
+2026-11-29|12:15|ADO Den Haag|FC Utrecht|Matchday 14
+2026-11-29|14:30|Fortuna Sittard|SC Heerenveen|Matchday 14
+2026-11-29|14:30|Feyenoord Rotterdam|AFC Ajax|Matchday 14
+2026-11-29|16:45|PEC Zwolle|AZ|Matchday 14
+2026-11-29|20:00|NEC|FC Twente '65|Matchday 14
+2026-12-04|20:00|Telstar 1963|FC Groningen|Matchday 15
+2026-12-05|16:30|Willem II Tilburg|Feyenoord Rotterdam|Matchday 15
+2026-12-05|18:45|Sparta Rotterdam|NEC|Matchday 15
+2026-12-05|20:00|AZ|PSV|Matchday 15
+2026-12-05|21:00|Fortuna Sittard|PEC Zwolle|Matchday 15
+2026-12-06|12:15|SC Heerenveen|SC Cambuur-Leeuwarden|Matchday 15
+2026-12-06|14:30|AFC Ajax|FC Utrecht|Matchday 15
+2026-12-06|14:30|Go Ahead Eagles|FC Twente '65|Matchday 15
+2026-12-06|16:45|ADO Den Haag|SBV Excelsior|Matchday 15
+2026-12-12|16:30|FC Utrecht|Fortuna Sittard|Matchday 16
+2026-12-12|18:45|SC Heerenveen|Go Ahead Eagles|Matchday 16
+2026-12-12|21:00|PEC Zwolle|SBV Excelsior|Matchday 16
+2026-12-13|12:15|PSV|Telstar 1963|Matchday 16
+2026-12-13|14:30|FC Groningen|Feyenoord Rotterdam|Matchday 16
+2026-12-13|14:30|Willem II Tilburg|ADO Den Haag|Matchday 16
+2026-12-13|16:45|AZ|NEC|Matchday 16
+2026-12-13|20:00|AFC Ajax|SC Cambuur-Leeuwarden|Matchday 16
+2026-12-18|20:00|Telstar 1963|Willem II Tilburg|Matchday 17
+2026-12-19|16:30|SBV Excelsior|AZ|Matchday 17
+2026-12-19|18:45|Fortuna Sittard|Sparta Rotterdam|Matchday 17
+2026-12-19|21:00|FC Utrecht|SC Heerenveen|Matchday 17
+2026-12-20|12:15|NEC|ADO Den Haag|Matchday 17
+2026-12-20|14:30|SC Cambuur-Leeuwarden|FC Groningen|Matchday 17
+2026-12-20|14:30|Feyenoord Rotterdam|FC Twente '65|Matchday 17
+2026-12-20|16:45|Go Ahead Eagles|AFC Ajax|Matchday 17
+2026-12-20|20:00|PSV|PEC Zwolle|Matchday 17
+2027-01-08|20:00|FC Twente '65|Fortuna Sittard|Matchday 18
+2027-01-09|16:30|Sparta Rotterdam|SBV Excelsior|Matchday 18
+2027-01-09|18:45|PEC Zwolle|FC Utrecht|Matchday 18
+2027-01-09|20:00|Willem II Tilburg|AFC Ajax|Matchday 18
+2027-01-09|21:00|AZ|SC Heerenveen|Matchday 18
+2027-01-10|12:15|NEC|SC Cambuur-Leeuwarden|Matchday 18
+2027-01-10|14:30|Feyenoord Rotterdam|PSV|Matchday 18
+2027-01-10|14:30|ADO Den Haag|Telstar 1963|Matchday 18
+2027-01-10|16:45|FC Groningen|Go Ahead Eagles|Matchday 18
+2027-01-15|20:00|SC Heerenveen|Sparta Rotterdam|Matchday 19
+2027-01-16|16:30|Telstar 1963|NEC|Matchday 19
+2027-01-16|18:45|SBV Excelsior|Feyenoord Rotterdam|Matchday 19
+2027-01-16|20:00|ADO Den Haag|PEC Zwolle|Matchday 19
+2027-01-16|21:00|Fortuna Sittard|PSV|Matchday 19
+2027-01-17|12:15|FC Utrecht|FC Twente '65|Matchday 19
+2027-01-17|14:30|Go Ahead Eagles|AZ|Matchday 19
+2027-01-17|14:30|AFC Ajax|FC Groningen|Matchday 19
+2027-01-17|16:45|SC Cambuur-Leeuwarden|Willem II Tilburg|Matchday 19
+2027-01-22|20:00|SBV Excelsior|Fortuna Sittard|Matchday 20
+2027-01-23|16:30|AFC Ajax|Telstar 1963|Matchday 20
+2027-01-23|18:45|Feyenoord Rotterdam|PEC Zwolle|Matchday 20
+2027-01-23|20:00|FC Twente '65|SC Heerenveen|Matchday 20
+2027-01-23|21:00|PSV|ADO Den Haag|Matchday 20
+2027-01-24|12:15|Go Ahead Eagles|SC Cambuur-Leeuwarden|Matchday 20
+2027-01-24|14:30|NEC|Willem II Tilburg|Matchday 20
+2027-01-24|14:30|Sparta Rotterdam|FC Groningen|Matchday 20
+2027-01-24|16:45|AZ|FC Utrecht|Matchday 20
+2027-01-29|20:00|FC Utrecht|SBV Excelsior|Matchday 21
+2027-01-30|16:30|Sparta Rotterdam|Telstar 1963|Matchday 21
+2027-01-30|18:45|ADO Den Haag|Go Ahead Eagles|Matchday 21
+2027-01-30|20:00|Willem II Tilburg|PSV|Matchday 21
+2027-01-30|21:00|PEC Zwolle|Fortuna Sittard|Matchday 21
+2027-01-31|12:15|SC Heerenveen|AFC Ajax|Matchday 21
+2027-01-31|14:30|FC Twente '65|SC Cambuur-Leeuwarden|Matchday 21
+2027-01-31|14:30|AZ|Feyenoord Rotterdam|Matchday 21
+2027-01-31|16:45|FC Groningen|NEC|Matchday 21
+2027-02-06||FC Twente '65|Sparta Rotterdam|Matchday 16
+2027-02-13||Telstar 1963|SC Heerenveen|Matchday 22
+2027-02-13||Fortuna Sittard|ADO Den Haag|Matchday 22
+2027-02-13||Feyenoord Rotterdam|NEC|Matchday 22
+2027-02-13||SC Cambuur-Leeuwarden|FC Utrecht|Matchday 22
+2027-02-13||PSV|FC Twente '65|Matchday 22
+2027-02-13||FC Groningen|AZ|Matchday 22
+2027-02-13||Go Ahead Eagles|PEC Zwolle|Matchday 22
+2027-02-13||SBV Excelsior|AFC Ajax|Matchday 22
+2027-02-13||Willem II Tilburg|Sparta Rotterdam|Matchday 22
+2027-02-20||NEC|Sparta Rotterdam|Matchday 23
+2027-02-20||Feyenoord Rotterdam|Telstar 1963|Matchday 23
+2027-02-20||FC Utrecht|ADO Den Haag|Matchday 23
+2027-02-20||AZ|Fortuna Sittard|Matchday 23
+2027-02-20||SC Heerenveen|Willem II Tilburg|Matchday 23
+2027-02-20||PEC Zwolle|FC Groningen|Matchday 23
+2027-02-20||AFC Ajax|Go Ahead Eagles|Matchday 23
+2027-02-20||PSV|SC Cambuur-Leeuwarden|Matchday 23
+2027-02-20||FC Twente '65|SBV Excelsior|Matchday 23
+2027-02-27||Sparta Rotterdam|PSV|Matchday 24
+2027-02-27||NEC|AZ|Matchday 24
+2027-02-27||SC Cambuur-Leeuwarden|PEC Zwolle|Matchday 24
+2027-02-27||SBV Excelsior|SC Heerenveen|Matchday 24
+2027-02-27||ADO Den Haag|FC Twente '65|Matchday 24
+2027-02-27||AFC Ajax|Feyenoord Rotterdam|Matchday 24
+2027-02-27||Willem II Tilburg|FC Groningen|Matchday 24
+2027-02-27||Fortuna Sittard|FC Utrecht|Matchday 24
+2027-02-27||Telstar 1963|Go Ahead Eagles|Matchday 24
+2027-03-06||FC Twente '65|AZ|Matchday 25
+2027-03-06||Feyenoord Rotterdam|SC Heerenveen|Matchday 25
+2027-03-06||Go Ahead Eagles|SBV Excelsior|Matchday 25
+2027-03-06||PSV|FC Utrecht|Matchday 25
+2027-03-06||ADO Den Haag|AFC Ajax|Matchday 25
+2027-03-06||FC Groningen|Telstar 1963|Matchday 25
+2027-03-06||PEC Zwolle|Willem II Tilburg|Matchday 25
+2027-03-06||Fortuna Sittard|NEC|Matchday 25
+2027-03-06||Sparta Rotterdam|SC Cambuur-Leeuwarden|Matchday 25
+2027-03-13||AFC Ajax|PEC Zwolle|Matchday 26
+2027-03-13||SC Cambuur-Leeuwarden|ADO Den Haag|Matchday 26
+2027-03-13||SBV Excelsior|NEC|Matchday 26
+2027-03-13||Go Ahead Eagles|Feyenoord Rotterdam|Matchday 26
+2027-03-13||Telstar 1963|PSV|Matchday 26
+2027-03-13||AZ|Sparta Rotterdam|Matchday 26
+2027-03-13||Willem II Tilburg|FC Twente '65|Matchday 26
+2027-03-13||FC Utrecht|FC Groningen|Matchday 26
+2027-03-13||SC Heerenveen|Fortuna Sittard|Matchday 26
+2027-03-20||FC Utrecht|Sparta Rotterdam|Matchday 27
+2027-03-20||Feyenoord Rotterdam|SC Cambuur-Leeuwarden|Matchday 27
+2027-03-20||AZ|SBV Excelsior|Matchday 27
+2027-03-20||PEC Zwolle|SC Heerenveen|Matchday 27
+2027-03-20||Telstar 1963|Fortuna Sittard|Matchday 27
+2027-03-20||NEC|AFC Ajax|Matchday 27
+2027-03-20||FC Groningen|PSV|Matchday 27
+2027-03-20||ADO Den Haag|Willem II Tilburg|Matchday 27
+2027-03-20||FC Twente '65|Go Ahead Eagles|Matchday 27
+2027-04-03||PSV|AZ|Matchday 28
+2027-04-03||Fortuna Sittard|Feyenoord Rotterdam|Matchday 28
+2027-04-03||SC Heerenveen|FC Groningen|Matchday 28
+2027-04-03||AFC Ajax|FC Twente '65|Matchday 28
+2027-04-03||SC Cambuur-Leeuwarden|Telstar 1963|Matchday 28
+2027-04-03||SBV Excelsior|PEC Zwolle|Matchday 28
+2027-04-03||Sparta Rotterdam|ADO Den Haag|Matchday 28
+2027-04-03||Go Ahead Eagles|NEC|Matchday 28
+2027-04-03||Willem II Tilburg|FC Utrecht|Matchday 28
+2027-04-10||ADO Den Haag|Feyenoord Rotterdam|Matchday 29
+2027-04-10||SC Cambuur-Leeuwarden|Fortuna Sittard|Matchday 29
+2027-04-10||NEC|SC Heerenveen|Matchday 29
+2027-04-10||FC Groningen|SBV Excelsior|Matchday 29
+2027-04-10||Willem II Tilburg|AZ|Matchday 29
+2027-04-10||FC Utrecht|AFC Ajax|Matchday 29
+2027-04-10||Telstar 1963|FC Twente '65|Matchday 29
+2027-04-10||PEC Zwolle|PSV|Matchday 29
+2027-04-10||Sparta Rotterdam|Go Ahead Eagles|Matchday 29
+2027-04-24||FC Twente '65|NEC|Matchday 30
+2027-04-24||SC Heerenveen|ADO Den Haag|Matchday 30
+2027-04-24||SBV Excelsior|Willem II Tilburg|Matchday 30
+2027-04-24||Go Ahead Eagles|FC Utrecht|Matchday 30
+2027-04-24||AZ|SC Cambuur-Leeuwarden|Matchday 30
+2027-04-24||PEC Zwolle|Telstar 1963|Matchday 30
+2027-04-24||Fortuna Sittard|FC Groningen|Matchday 30
+2027-04-24||Feyenoord Rotterdam|Sparta Rotterdam|Matchday 30
+2027-04-24||PSV|AFC Ajax|Matchday 30
+2027-05-01||Go Ahead Eagles|PSV|Matchday 31
+2027-05-01||SC Heerenveen|FC Utrecht|Matchday 31
+2027-05-01||Sparta Rotterdam|FC Twente '65|Matchday 31
+2027-05-01||FC Groningen|ADO Den Haag|Matchday 31
+2027-05-01||NEC|PEC Zwolle|Matchday 31
+2027-05-01||AFC Ajax|Fortuna Sittard|Matchday 31
+2027-05-01||SBV Excelsior|SC Cambuur-Leeuwarden|Matchday 31
+2027-05-01||Telstar 1963|AZ|Matchday 31
+2027-05-01||Feyenoord Rotterdam|Willem II Tilburg|Matchday 31
+2027-05-08||PSV|SBV Excelsior|Matchday 32
+2027-05-08||FC Utrecht|Feyenoord Rotterdam|Matchday 32
+2027-05-08||FC Twente '65|FC Groningen|Matchday 32
+2027-05-08||PEC Zwolle|Sparta Rotterdam|Matchday 32
+2027-05-08||Fortuna Sittard|Go Ahead Eagles|Matchday 32
+2027-05-08||SC Cambuur-Leeuwarden|SC Heerenveen|Matchday 32
+2027-05-08||AZ|AFC Ajax|Matchday 32
+2027-05-08||ADO Den Haag|NEC|Matchday 32
+2027-05-08||Willem II Tilburg|Telstar 1963|Matchday 32
+2027-05-16|14:30|AZ|PEC Zwolle|Matchday 33
+2027-05-16|14:30|Go Ahead Eagles|SC Heerenveen|Matchday 33
+2027-05-16|14:30|FC Twente '65|Feyenoord Rotterdam|Matchday 33
+2027-05-16|14:30|AFC Ajax|Sparta Rotterdam|Matchday 33
+2027-05-16|14:30|SBV Excelsior|ADO Den Haag|Matchday 33
+2027-05-16|14:30|PSV|NEC|Matchday 33
+2027-05-16|14:30|Fortuna Sittard|Willem II Tilburg|Matchday 33
+2027-05-16|14:30|FC Utrecht|Telstar 1963|Matchday 33
+2027-05-16|14:30|FC Groningen|SC Cambuur-Leeuwarden|Matchday 33
+2027-05-23|14:30|NEC|FC Utrecht|Matchday 34
+2027-05-23|14:30|SC Heerenveen|PSV|Matchday 34
+2027-05-23|14:30|Sparta Rotterdam|Fortuna Sittard|Matchday 34
+2027-05-23|14:30|SC Cambuur-Leeuwarden|AFC Ajax|Matchday 34
+2027-05-23|14:30|PEC Zwolle|FC Twente '65|Matchday 34
+2027-05-23|14:30|Feyenoord Rotterdam|FC Groningen|Matchday 34
+2027-05-23|14:30|ADO Den Haag|AZ|Matchday 34
+2027-05-23|14:30|Telstar 1963|SBV Excelsior|Matchday 34
+2027-05-23|14:30|Willem II Tilburg|Go Ahead Eagles|Matchday 34

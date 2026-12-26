@@ -1,0 +1,526 @@
+<!--2026-11-29T03:11:28Z-->
+{{Only primary sources|date=January 2026}}
+{{Short description|International football competition in Africa}}
+{{Infobox international football competition
+|name           = CAF Confederation Cup 
+|year           = 2025–26
+|other_titles   = [[TotalEnergies]] CAF Confederation Cup 2025–2026
+|image          = [[File:Panorma Cairo Stadium.jpg|300px]]
+|caption        = [[Cairo International Stadium]] in [[Cairo]] hosted the second leg of the final
+|dates          = {{nowrap|''Qualification:''<br>{{nowrap|16 September – 26 October 2025}}<br>''Competition proper:''<br>22 November 2025 – 16 May 2026}}
+|num_teams      = 58
+|associations   = 46
+|champions_other = {{flagicon|ALG}} [[USM Alger]]
+|count          = 2
+|runner_up_other = {{flagicon|EGY}} [[Zamalek SC|Zamalek]]
+|matches        = 62
+|goals          = 123
+|top_scorer     = {{flagicon|ALG}} [[Abdennour Belhocini]]<br>{{flagicon|ALG}} [[Ahmed Khaldi]]<br>{{flagicon|PLE}} [[Oday Dabbagh]]<br>{{flagicon|MAR}} [[Sofian El Moudane]]<br>(4 goals)
+|prev_season    = [[2024–25 CAF Confederation Cup|2024–25]]
+|next_season    = [[2026–27 CAF Confederation Cup|2026–27]]
+|extra_information = {{nowrap|{{small|(Note: All statistics do not include qualifying rounds)}}}}
+}}
+The '''2025–26 CAF Confederation Cup''', officially the '''[[TotalEnergies]] CAF Confederation Cup''' for sponsorship purposes,<ref>{{cite web|date=21 July 2016|title=Total, Title Sponsor of the Africa Cup of Nations and Partner of African Football|url=https://www.cafonline.com/news/total-title-sponsor-of-the-africa-cup-of-nations-and-partner-of-african-football|website=CAFonline.com|publisher=Confederation of African Football|access-date=22 July 2024}}</ref> was the 23rd edition of the [[CAF Confederation Cup]] and 51st overall season of [[Africa]]'s secondary [[football club (association football)|club football]] tournament organized by the [[Confederation of African Football]] (CAF).
+
+The winners of this edition of the competition, [[USM Alger]], earned the right to play against the winners of the [[2025–26 CAF Champions League]] in the [[2026 CAF Super Cup]].<ref name="Regs">{{cite web|date=8 September 2021|title=CAF Confederation Cup regulations|url=https://www.cafonline.com/media/psuh13dz/zc7zrv2o8jukvokkwurj.pdf|website=CAFonline.com|publisher=Confederation of African Football|access-date=8 September 2022}}</ref>
+
+==Association team allocation==
+All 54 CAF member associations may enter the CAF Confederation Cup, with the 12 highest ranked associations according to the [[CAF 5-year ranking]] eligible to enter two teams in the competition.<ref name="Regs" /> As a result, a maximum of 68 teams could enter the tournament – although this level has never been reached.
+
+For this season's edition, CAF used the 2020–2025 CAF 5-year ranking, which calculates points for each entrant association based on their clubs performance over the 5 years in the CAF Champions League and the CAF Confederation Cup. The criteria for the points are as follows:<ref>{{cite web|date=11 May 2016|title=16 Clubs for Group Phase of CC and CL effective 2017|url=https://www.cafonline.com/news/16-clubs-for-group-phase-of-cc-and-cl-effective-2017/|website=CAFonline.com|publisher=Confederation of African Football|access-date=20 May 2016}}</ref><ref>{{cite web|date=30 May 2016|title=New adopted format for Club Competitions|url=https://www.cafonline.com/news/new-adopted-format-for-club-competitions/|website=CAFonline.com|publisher=Confederation of African Football|access-date=1 June 2016}}</ref>
+
+{| class="wikitable"
+|-
+!
+![[CAF Champions League]]
+![[CAF Confederation Cup]]
+|-
+!Winners
+|6 points
+|5 points
+|-
+!Runners-up
+|5 points
+|4 points
+|-
+!Losing semi-finalists
+|4 points
+|3 points
+|-
+!Losing quarter-finalists
+|3 points
+|2 points
+|-
+!3rd place in groups
+|2 points
+|1 point
+|-
+!4th place in groups
+|1 point
+|0.5 point
+|}
+
+The points were multiplied by a coefficient according to the season as follows:
+*2024–25: × 5
+*2023–24: × 4
+*2022–23: × 3
+*2021–22: × 2
+*2020–21: × 1
+
+==Teams==
+The following 58 teams from 46 associations entered the competition.
+*'''Bold''' received a bye to the [[2025–26 CAF Confederation Cup qualifying rounds#Second round|second round]].
+*The other teams entered the [[2025–26 CAF Confederation Cup qualifying rounds#First round|first round]].
+
+''Associations are shown according to their [[CAF 5-year ranking]] – those with a ranking score have their rank and score (in parentheses) indicated.''
+
+{| class="wikitable"
+|+Associations eligible to enter two teams (Top 12 associations)
+|-
+!width=150|Association
+!width=70|Rank
+!width=150|Team
+!width=650|Qualification method
+|-
+|rowspan=2|{{fba|EGY}}
+|rowspan=2|1
+|'''[[Zamalek SC|Zamalek]]'''
+|[[2024–25 Egyptian Premier League]] third place
+|-
+|'''[[Al Masry SC|Al Masry]]'''
+|[[2024–25 Egyptian Premier League]] fourth place
+|-
+|rowspan=2|{{fba|MAR}}
+|rowspan=2|2
+|'''[[Wydad AC]]'''
+|[[2024–25 Botola Pro]] third place 
+|-
+|[[Olympic Club Safi|Olympic Safi]]
+|[[2023–24 Moroccan Throne Cup]] winners
+|-
+|rowspan=2|{{fba|RSA}}
+|rowspan=2|3
+|'''[[Stellenbosch F.C.|Stellenbosch]]'''
+|[[2024–25 South African Premiership]] third place
+|-
+|[[Kaizer Chiefs F.C.|Kaizer Chiefs]]
+|[[2024–25 Nedbank Cup]] champions
+|-
+|rowspan=2|{{fba|ALG}}
+|rowspan=2|4 
+|'''[[CR Belouizdad]]'''
+|[[2024–25 Algerian Ligue Professionnelle 1]] third place
+|-
+|'''[[USM Alger]]'''
+|[[2024–25 Algerian Cup]] champions
+|-
+|rowspan=2|{{fba|TAN}}
+|rowspan=2|5
+|[[Azam F.C.|Azam]]
+|[[2024–25 Tanzanian Premier League]] third place 
+|-
+|[[Singida Black Stars FC|Singida Black Stars]]
+|[[2024–25 Tanzanian Premier League]] fourth place
+|-
+|rowspan=2|{{fba|TUN}}
+|rowspan=2|6
+|[[Étoile Sportive du Sahel|Étoile du Sahel]]
+|[[2024–25 Tunisian Ligue Professionnelle 1]] third place
+|-
+|[[Stade Tunisien]]
+|[[2024–25 Tunisian Cup]] runners-up
+|-
+|rowspan=2|{{fba|ANG}}
+|rowspan=2|7
+|[[C.D. Primeiro de Agosto|Primeiro de Agosto]]
+|2024–25 [[Girabola]] third place 
+|-
+|[[Kabuscorp S.C.P.|Kabuscorp]]
+|2024–25 [[Taça de Angola]] champions
+|-
+|rowspan=2|{{fba|COD}}
+|rowspan=2|8
+|[[AS Maniema Union]]
+|[[2024–25 Linafoot]] third place 
+|-
+|[[AS Simba]]
+|2024–25 [[Coupe du Congo (DR Congo)|Coupe du Congo]] Champions 
+|-
+|rowspan=2|{{fba|SDN}}
+|rowspan=2|9
+|[[Al Ahli SC (Wad Madani)|Al Ahli Madani]]
+|2024–25 [[Sudan Premier League]] third place
+|-
+|Al Zamala
+|2024–25 [[Sudan Premier League]] fourth place 
+|-
+|rowspan=2|{{fba|CIV}}
+|rowspan=2|10
+|[[Academie de Foot Amadou Diallo|AFAD Djékanou]]
+|[[2024–25 Ligue 1 (Ivory Coast)|2024–25 Côte d'Ivoire Ligue 1]] third place
+|-
+|[[FC San Pédro|San Pédro]]
+|2025 [[Coupe de Côte d'Ivoire]] champions 
+|-
+|rowspan=2|{{fba|LBY}}
+|rowspan=2|11
+|[[Al Akhdar SC|Al Akhdar]]
+|[[2024–25 Libyan Premier League]] third place 
+|-
+|[[Al Ittihad SCSC (Tripoli)|Al Ittihad Tripoli]]
+|[[2024–25 Libyan Premier League]] fourth place 
+|-
+|rowspan=2|{{fba|NGA}}
+|rowspan=2|12
+|[[Abia Warriors F.C.|Abia Warriors]]
+|[[2024–25 Nigeria Premier Football League]] third place 
+|-
+|[[Kwara United F.C.|Kwara United]]
+|[[2025 Nigeria Federation Cup]] champions
+|-
+|}
+{| class="wikitable"
+|+Associations eligible to enter one team
+|-
+!width=150|Association
+!width=70|Rank
+!width=150|Team
+!width=650|Qualifying method
+|-
+|{{fba|MLI}}
+|13
+|[[Djoliba AC|Djoliba]]
+|[[2024–25 Malian Première Division]] runners-up 
+|-
+|{{fba|GHA}}
+|14
+|[[Asante Kotoko S.C.|Asante Kotoko]]
+|[[2024–25 Ghana FA Cup]] champions
+|-
+|{{fba|GUI}}
+|15
+|[[Hafia FC|Hafia]]
+|2024–25 [[Guinée Championnat National]] runners-up 
+|-
+|{{fba|BOT}}
+|16
+|[[Jwaneng Galaxy F.C.|Jwaneng Galaxy]]
+|2025 [[Botswana FA Challenge Cup]] winners
+|-
+|{{fba|SEN}}
+|17
+|[[Génération Foot]]
+|2025 [[Senegal FA Cup]] champions
+|-
+|{{fba|MTN}}
+|18
+|[[ASC Snim]]
+|[[2024–25 Ligue 1 Mauritania|2024–25 Super D1]] runners-up
+|-
+|{{fba|CGO}}
+|19
+|[[AS Otohô]]
+|2025 [[Coupe du Congo (Republic of Congo)|Coupe du Congo]] champions
+|-
+|{{fba|CMR}}
+|20
+|[[Aigle Royal Menoua|Aigle Royal]]
+|2025 [[Cameroonian Cup]] champions
+|-
+|{{fba|TOG}}
+|21
+|AS Gbohloé-Su
+|2024–25 [[Togolese Championnat National]] runners-up
+|-
+|{{fba|UGA}}
+|22
+|[[National Enterprises Corporation FC|NEC FC]]
+|[[2024–25 Uganda Premier League]]  runners-up
+|-
+|{{fba|MOZ}}
+|23
+|[[Clube Ferroviário de Maputo|Ferroviário de Maputo]]
+|2024 [[Taça de Mozambique]] champions
+|-
+|{{fba|ZAM}}
+|24
+|[[ZESCO United F.C.|ZESCO United]]
+|[[2025 ABSA Cup]] champions
+|-
+|{{fba|SWZ}}
+|25
+|[[Royal Leopards F.C.|Royal Leopards]]
+|2025 [[Ingwenyama Cup]] champions
+|-
+|{{fba|NIG}}
+|25
+|[[ASN Nigelec]]
+|2025 [[Niger Cup]] champions
+|-
+|{{fba|BFA}}
+|27
+|[[US des Forces Armées|USFA]]
+|2024–25 [[Burkinabé Premier League]] runners-up
+|-
+|{{fba|BEN}}
+|—
+|[[Coton FC]]
+|2024–25 [[Benin Premier League]] Championship play-off losing finalists 
+|-
+|{{fba|BDI}}
+|—
+|[[Flambeau du Centre]]
+|2025 [[Burundian Cup]] champions
+|-
+|{{fba|COM}}
+|—
+|[[Djabal Club d'Iconi|Djabal d'Iconi]]
+|2025 [[Comoros Cup]] champions
+|-
+|{{fba|DJI}}
+|—
+|[[AS Port]]
+|2025 [[Djibouti Cup]] champions
+|-
+|{{fba|EQG}}
+|—
+|15 de Agosto
+|2025 [[Equatoguinean Cup]] champions
+|-
+|{{fba|ETH}}
+|—
+|[[Wolaitta Dicha S.C.|Wolaitta Dicha]]
+|2025 [[Ethiopian Cup]] runners-up
+|-
+|{{fba|GAB}}
+|—
+|[[FC 105 Libreville]]
+|2024–25 [[Gabon Championnat National D1]] runners-up 
+|-
+|{{fba|KEN}}
+|—
+|[[Nairobi United]]
+|2025 [[Kenyan Cup]] champions
+|-
+|{{fba|LBR}}
+|—
+|Black Man Warrior
+|2025 [[Liberian FA Cup]] champions
+|-
+|{{fba|MAD}}
+|—
+|AS Fanalamanga
+|2024–25 [[Malagasy Pro League]] runners-up 
+|-
+|{{fba|MWI}}
+|—
+|[[Mighty Wanderers FC|Mighty Wanderers]]
+|[[2024 Super League of Malawi]] runners-up 
+|-
+|{{fba|MRI}}
+|—
+|[[Pamplemousses SC|Pamplemousses]]
+|2025 [[Mauritian Cup]]  runners-up
+|-
+|{{fba|NAM}}
+|—
+|[[Young African FC|Young African]]
+|[[2024–25 Namibia Premiership]] runners-up 
+|-
+|{{fba|RWA}}
+|—
+|[[Rayon Sports F.C.|Rayon Sports]]
+|[[2024–25 Rwanda Premier League]] runners-up 
+|-
+|{{fba|SEY}}
+|—
+|[[Foresters Mont Fleuri FC|Foresters Mont Fleuri]]
+|2025 [[Seychelles FA Cup]] champions
+|-
+|{{fba|SLE}}
+|—
+|Bhantal
+|2024–25 [[Sierra Leone National Premier League]] runners-up 
+|-
+|{{fba|SOM}}
+|—
+|[[Dekedaha FC|Dekedaha]]
+|2024 [[Somalia Cup]] champions
+|-
+|{{fba|SSD}}
+|—
+|[[Al Merreikh FC (South Sudan)|Al Merreikh Juba]]
+|2025 [[South Sudan National Cup]]  runners-up 
+|-
+|{{fba|ZAN}}
+|—
+|[[KMKM F.C.|KMKM]]
+|2025 [[Zanzibari Cup]] champions
+|}
+
+; Associations which did not enter a team
+{{Div col|colwidth=22em}}
+*{{fba|CTA}}
+*{{fba|CHA}}
+*{{fba|CPV}}
+*{{fba|ERI}}
+*{{fba|GAM}}
+*{{fba|GNB}}
+*{{fba|LES}}
+*{{fba|REU}}
+*{{fba|STP}}
+*{{fba|ZIM}}
+{{Div col end}}
+
+==Schedule==
+The schedule of the qualifying tournament is as follows.
+{| class="wikitable" style="text-align:center"
+!Phase
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|rowspan=2|[[2025–26 CAF Confederation Cup qualifying rounds|Qualifying rounds]]
+|[[2025–26 CAF Confederation Cup qualifying rounds#First round|First round]]
+|rowspan=2|9 August 2025
+|19–21 September 2025
+|26–28 September 2025
+|-
+|[[2025–26 CAF Confederation Cup qualifying rounds#Second round|Second round]]
+|17–19 October 2025
+|24–26 October 2025
+|-
+|rowspan=6|[[2025–26 CAF Confederation Cup group stage|Group stage]]
+|Matchday 1
+|rowspan=6|3 November 2025
+|colspan=2|23 November 2025
+|-
+|Matchday 2
+|colspan=2|30 November 2025
+|-
+|Matchday 3
+|colspan=2|25 January 2026
+|-
+|Matchday 4
+|colspan=2|1 February 2026
+|-
+|Matchday 5
+|colspan=2|8 February 2026
+|-
+|Matchday 6
+|colspan=2|15 February 2026
+|-
+|rowspan=3|[[2025–26 CAF Confederation Cup knockout stage|Knockout stage]]
+|Quarter-finals
+|rowspan=3|17 February 2026
+|15 March 2026
+|22 March 2026
+|-
+|Semi-finals
+|12 April 2026
+|19 April 2026
+|-
+|Final
+|9 May 2026
+|16 May 2026
+|}
+
+==Qualifying rounds==
+{{main|2025–26 CAF Confederation Cup qualifying rounds}}
+{{#lst:2025–26 CAF Confederation Cup qualifying rounds|Draw}}
+{{#lst:2025–26 CAF Confederation Cup qualifying rounds|Format}}
+
+===First round===
+{{#lst:2025–26 CAF Confederation Cup qualifying rounds|First round}}
+
+===Second round===
+{{#lst:2025–26 CAF Confederation Cup qualifying rounds|Bracket}}
+{{#lst:2025–26 CAF Confederation Cup qualifying rounds|Second round}}
+
+==Group stage==
+{{main|2025–26 CAF Confederation Cup group stage}}
+{{#lst:2025–26 CAF Confederation Cup group stage|Draw}}
+{{#lsth:2025–26 CAF Confederation Cup group stage|Format}}
+===Group A===
+{{2025–26 CAF Confederation Cup group tables|Group A|teamwidth=200|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+===Group B===
+{{2025–26 CAF Confederation Cup group tables|Group B|teamwidth=200|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+===Group C===
+{{2025–26 CAF Confederation Cup group tables|Group C|teamwidth=200|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+===Group D===
+{{2025–26 CAF Confederation Cup group tables|Group D|teamwidth=200|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+==Knockout stage==
+{{main|2025–26 CAF Confederation Cup knockout stage}}
+{{#lst:2025–26 CAF Confederation Cup knockout stage|Format}}
+{{#lst:2025–26 CAF Confederation Cup knockout stage|Qualified teams}}
+
+===Bracket===
+{{#lst:2025–26 CAF Confederation Cup knockout stage|Bracket}}
+
+===Quarter-finals===
+{{#lst:2025–26 CAF Confederation Cup knockout stage|QF}}
+
+===Semi-finals===
+{{#lst:2025–26 CAF Confederation Cup knockout stage|SF}}
+
+===Final===
+{{main|2026 CAF Confederation Cup final}}
+{{#lst:2025–26 CAF Confederation Cup knockout stage|F}}
+
+==Top goalscorers==
+{{smalldiv|{{legend|silver|Team eliminated / inactive for this round.}}}}
+{| class="wikitable" style="text-align:center; font-size:90%"
+!Rank
+!Player
+!Team
+!{{Tooltip|MD1|Group stage Matchday 1}}
+!{{Tooltip|MD2|Group stage Matchday 2}}
+!{{Tooltip|MD3|Group stage Matchday 3}}
+!{{Tooltip|MD4|Group stage Matchday 4}}
+!{{Tooltip|MD5|Group stage Matchday 5}}
+!{{Tooltip|MD6|Group stage Matchday 6}}
+!{{Tooltip|QF1|Quarter-finals 1st leg}}
+!{{Tooltip|QF2|Quarter-finals 2nd leg}}
+!{{Tooltip|SF1|Semi-finals 1st leg}}
+!{{Tooltip|SF2|Semi-finals 2nd leg}}
+!{{Tooltip|F1|Final 1st leg}}
+!{{Tooltip|F2|Final 2nd leg}}
+!Total
+|-
+!rowspan=4|1
+|align=left|{{flagicon|ALG}} [[Abdennour Belhocini]]{{Contradictory inline|reason=1+1+1+1+1=5 not 4, which is it? 5 or 4?|date=June 2026}}
+|align=left|{{fbaicon|ALG}} [[CR Belouizdad]]
+|1|| ||1||1||1||1|| || || || ||bgcolor=silver colspan=2|
+!rowspan=4|4
+|-
+|align=left|{{flagicon|ALG}} [[Ahmed Khaldi]]
+|align=left|{{fbaicon|ALG}} [[USM Alger]]
+| || ||1|| || || ||1|| || ||1||1||
+|-
+|align=left|{{flagicon|PLE}} [[Oday Dabbagh]]
+|align=left|{{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+| || || ||1|| || ||1||1|| || || ||1
+|-
+|align=left|{{flagicon|MAR}} [[Sofian El Moudane]]
+|align=left|{{fbaicon|MAR}} [[Olympic Club Safi|Olympic Safi]]
+| || ||1|| ||2|| || ||1|| || ||bgcolor=silver colspan=2|
+|}
+
+==See also==
+*[[2025–26 CAF Champions League]]
+
+==References==
+{{reflist}}
+
+==External links==
+*{{official website|http://www.cafonline.com/caf-confederation-cup}}
+
+{{CAF Confederation Cup seasons}}
+{{2025–26 in African football (CAF)}}
+
+{{DEFAULTSORT:CAF Confederation Cup}}
+[[Category:2025–26 CAF Confederation Cup| ]]
+[[Category:CAF Confederation Cup seasons|2025–26]]
+[[Category:2025–26 in African men's continental football|2]]

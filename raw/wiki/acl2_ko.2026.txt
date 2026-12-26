@@ -1,0 +1,275 @@
+<!--2026-12-19T06:47:35Z-->
+{{Short description|Knockout stage of Asia's secondary club football tournament}}
+{{Use dmy dates|date=February 2025}}
+
+The '''knockout stage''' of the [[2026–27 AFC Champions League Two]] is scheduled to be played from 9 February to 15 May 2027.<ref name="calendar">{{cite web |date=29 April 2026 |title=AFC Competitions Calendar (Jul 2026 - Jun 2027) |url=https://assets.the-afc.com/downloads/calendars/AFC-Competitions-Calendar-(Jul-2026-Jun-2027)-upd29Apr.pdf |url-status=live |archive-url=https://web.archive.org/web/20260507014558/https://assets.the-afc.com/downloads/calendars/AFC-Competitions-Calendar-(Jul-2026-Jun-2027)-upd29Apr.pdf |archive-date=7 May 2026 |access-date=7 May 2026 |publisher=Asian Football Confederation}}</ref> A total of 16 teams will be competing in the knockout stage.<ref name="regulations">{{Cite web|title=AFC Champions League Two 2026-27 Competition Regulations|url=https://www.the-afc.com/en/more/content/afc-champions-league-two-2026-27-competition-regulations|publisher=Asian Football Confederation|access-date=28 October 2026}}</ref>
+
+== Qualified teams ==
+<section begin="Qualified" /> 
+The following teams have advanced from the [[2026–27 AFC Champions League Two group stage|group stage]].
+{| class="wikitable" style=white-space:nowrap
+|-
+!width=120|Region
+!Group
+!width=200|Winners
+!width=200|Runners-up
+|-
+! rowspan="4" |West Region
+![[2026–27 AFC Champions League Two group stage#Group A|A]]
+|{{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+|{{fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]
+|-
+![[2026–27 AFC Champions League Two group stage#Group B|B]]
+|{{fbaicon|UAE}} [[Al Jazira Club|Al Jazira]]
+|{{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|-
+![[2026–27 AFC Champions League Two group stage#Group C|C]]
+|{{fbaicon|SAU}} [[Al Taawoun FC|Al Taawoun]]
+|{{fbaicon|QAT}} [[Al-Rayyan SC|Al-Rayyan]]
+|-
+![[2026–27 AFC Champions League Two group stage#Group D|D]]
+|{{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+|{{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|-
+! rowspan="4" |East Region
+![[2026–27 AFC Champions League Two group stage#Group E|E]]
+|{{fbaicon|IDN}} [[Persib Bandung|Persib]]
+|{{fbaicon|KOR}} [[FC Seoul]]
+|-
+![[2026–27 AFC Champions League Two group stage#Group F|F]]
+|{{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]]
+|{{fbaicon|THA}} [[BG Pathum United F.C.|BG Pathum United]]
+|-
+![[2026–27 AFC Champions League Two group stage#Group G|G]]
+|{{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]]
+|{{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|-
+![[2026–27 AFC Champions League Two group stage#Group H|H]]
+|{{fbaicon|KOR}} [[Gangwon FC]]
+|{{fbaicon|CAM}} [[Phnom Penh Crown FC|Phnom Penh Crown]]
+|}
+<section end="Qualified" />
+
+== Format ==
+<section begin="Format" />In the knockout stage, 16 teams will play a [[single-elimination tournament]]. Each tie will be played on a home-and-away [[Two-legged tie|two-legged]] basis, except the final which will be played as a single match. [[Overtime (sports)#Association football|Extra time]] and [[Penalty shoot-out (association football)|penalty shoot-out]] will be used to decide the winners if necessary (Regulations Article 10). The order of matches (home vs away) will be determined at the draw, except for the final. The final venue was pre-determined on a rotation basis, with the match hosted by the team from the East region. The draw for the knockout stage is scheduled to be held on 17 December 2026. Teams from the same group cannot be drawn against each other.<section end="Format" />
+
+== Schedule ==
+The schedule of the competition is as follows.<ref name="calendar" />
+{| class="wikitable" style="text-align:center"
+!Stage
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+| rowspan="4" |{{nowrap|Knockout stage}}
+|Round of 16
+| rowspan="4" |{{nowrap|17 December 2026}}
+|{{nowrap|9–10 and 16–17 February 2027}}
+|{{nowrap|10–11 and 17–18 February 2027}}
+|-
+|{{nowrap|Quarter-finals}}
+|2–3 and 16–17 March 2027
+|10–11 and 17–18 March 2027
+|-
+|Semi-finals
+|6 and 13 April 2027
+|7 and 14 April 2027
+|-
+|Final
+| colspan="2" |15 May 2027
+|}
+
+==Bracket==
+<section begin=KSBracket/>
+{{16TeamBracket-Info|RD1-legs=2|RD2-legs=2|RD3-legs=2|aggregate=y|nowrap=y| seeds = n
+| RD1 = [[2026–27 AFC Champions League Two knockout stage#Round of 16|Round of 16]]
+| RD2 = [[2026–27 AFC Champions League Two knockout stage#Quarter-finals|Quarter-finals]]
+| RD3 = [[2026–27 AFC Champions League Two knockout stage#Semi-finals|Semi-finals]]
+| RD4 = [[2027 AFC Champions League Two final|Final]]
+| RD2-group1 = West Region
+| RD2-group2 = East Region
+
+<!--West (Asia) Region-->
+| RD1-team1      = {{fbaicon|KUW}} [[Kuwait SC|Al-Kuwait]]
+| RD1-score1-1   =
+| RD1-score1-2   =
+| RD1-score1-agg =
+| RD1-team2      = {{fbaicon|IRQ}} [[Al-Shorta SC|Al-Shorta]]
+| RD1-score2-1   =
+| RD1-score2-2   =
+| RD1-score2-agg =
+
+| RD1-team3      = {{fbaicon|QAT}} [[Al-Rayyan SC|Al-Rayyan]]
+| RD1-score3-1   =
+| RD1-score3-2   =
+| RD1-score3-agg =
+| RD1-team4      = {{fbaicon|UAE}} [[Al Jazira Club|Al Jazira]]
+| RD1-score4-1   =
+| RD1-score4-2   =
+| RD1-score4-agg =
+
+| RD1-team5      = {{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+| RD1-score5-1   =
+| RD1-score5-2   =
+| RD1-score5-agg = 
+| RD1-team6      = {{fbaicon|KSA}} [[Al Taawoun FC|Al Taawoun]]  
+| RD1-score6-1   =
+| RD1-score6-2   =
+| RD1-score6-agg =
+
+| RD1-team7      = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+| RD1-score7-1   =
+| RD1-score7-2   =
+| RD1-score7-agg =
+| RD1-team8      = {{fbaicon|UAE}} [[Al Wahda FC|Al Wahda]]
+| RD1-score8-1   =
+| RD1-score8-2   =
+| RD1-score8-agg =
+
+<!--East (Asia) Region-->
+| RD1-team9       = {{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+| RD1-score9-1    =
+| RD1-score9-2    =
+| RD1-score9-agg  =
+| RD1-team10      = {{fbaicon|SGP}} [[Lion City Sailors FC|Lion City Sailors]] 
+| RD1-score10-1   =
+| RD1-score10-2   =
+| RD1-score10-agg =
+
+| RD1-team11      = {{fbaicon|KOR}} [[FC Seoul]] 
+| RD1-score11-1   =
+| RD1-score11-2   =
+| RD1-score11-agg =
+| RD1-team12      = {{fbaicon|KOR}} [[Gangwon FC]]  
+| RD1-score12-1   =
+| RD1-score12-2   =
+| RD1-score12-agg =
+
+| RD1-team13      = {{fbaicon|THA}} [[BG Pathum United]] 
+| RD1-score13-1   =
+| RD1-score13-2   =
+| RD1-score13-agg =
+| RD1-team14      = {{fbaicon|INA}} [[Persib Bandung|Persib]] 
+| RD1-score14-1   =
+| RD1-score14-2   =
+| RD1-score14-agg =
+
+| RD1-team15      = {{fbaicon|CAM}} [[Phnom Penh Crown FC|Phnom Penh Crown]]
+| RD1-score15-1   =
+| RD1-score15-2   =
+| RD1-score15-agg =
+| RD1-team16      = {{fbaicon|JPN}} [[FC Machida Zelvia|Machida Zelvia]]
+| RD1-score16-1   =
+| RD1-score16-    =
+| RD1-score16-agg =
+
+<!--West (Asia) Region-->
+| RD2-team1   = 
+| RD2-score1-1=
+| RD2-score1-2=
+| RD2-score1-agg=
+| RD2-team2   = 
+| RD2-score2-1=
+| RD2-score2-2=
+| RD2-score2-agg=
+
+| RD2-team3   =
+| RD2-score3-1=
+| RD2-score3-2=
+| RD2-score3-agg=
+| RD2-team4   =
+| RD2-score4-1=
+| RD2-score4-2=
+| RD2-score4-agg=
+
+<!--East (Asia) Region-->
+| RD2-team5   =
+| RD2-score5-1=
+| RD2-score5-2=
+| RD2-score5-agg=
+| RD2-team6   = {{fbaicon|KOR}} 
+| RD2-score6-1=
+| RD2-score6-2=
+| RD2-score6-agg=
+
+| RD2-team7   =
+| RD2-score7-1=
+| RD2-score7-2=
+| RD2-score7-agg=
+| RD2-team8   =
+| RD2-score8-1=
+| RD2-score8-2=
+| RD2-score8-agg=
+
+<!--West (Asia) Region-->
+| RD3-team1   = 
+| RD3-score1-1=
+| RD3-score1-2=
+| RD3-score1-agg=
+| RD3-team2   =
+| RD3-score2-1=
+| RD3-score2-2=
+| RD3-score2-agg=
+
+<!--East (Asia) Region-->
+| RD3-team3   =
+| RD3-score3-1=
+| RD3-score3-2=
+| RD3-score3-agg=
+| RD3-team4   =
+| RD3-score4-1=
+| RD3-score4-2=
+| RD3-score4-agg=
+
+| RD4-text1 = 15 May – TBC
+| RD4-team1   =
+| RD4-score1 =
+| RD4-team2   =
+| RD4-score2 =
+}}<section end=KSBracket/>
+
+==Round of 16==
+<section begin=R16 />
+The first legs will be played between 9 and 10 February, and the second legs between 17 and 18 February 2027.
+
+{{#invoke:Sports series|main|generate_links=y
+|heading1=West Region |heading5=East Region
+|
+|
+|
+|
+|
+|
+|
+|
+}}<section end=R16 />
+<!--hide later rounds as [[WP:TOOSOON]]
+==Quarter-finals==
+
+{{Empty section|date=October 2026}}
+
+==Semi-finals==
+
+{{Empty section|date=October 2026}}
+
+== Final ==
+{{main|2027 AFC Champions League Two final}}
+The final is scheduled to be played on 15 May 2027. The host of the final was determined by the pre-determined rotation basis, with the team of the East Region hosting the final. 
+{{#lst:2027 AFC Champions League Two final|Final}}
+-->
+==See also==
+*[[2026–27 AFC Champions League Elite knockout stage]]
+*[[2026–27 AFC Challenge League knockout stage]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|http://www.the-afc.com/competitions/afc-champions-league-two/|name=AFC Champions League Two}}, the-AFC.com
+{{2026–27 in Asian football (AFC)}}
+
+
+
+[[Category:AFC Champions League Two knockout stages]]

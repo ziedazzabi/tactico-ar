@@ -1,0 +1,546 @@
+<!--2026-11-29T03:02:21Z-->
+{{Short description|International football competition in Africa}}
+{{Use dmy dates|date=June 2024}}
+{{Infobox international football competition
+| name           = CAF Confederation Cup
+| year           = 2024–25
+| other_titles   = [[TotalEnergies]] CAF Confederation Cup 2024–2025
+| image          =
+| caption        =
+| dates          = {{nowrap|''Qualification:''<br>{{nowrap|16 August – 22 September 2024}}<br>''Competition proper:''<br>27 November 2024 – 25 May 2025}}
+| num_teams      = 52
+| associations   = 40
+| champions_other = {{fbaicon|MAR}} [[RS Berkane]]
+| count          = 3
+| runner_up_other = {{fbaicon|TAN}} [[Simba S.C.|Simba]]
+| matches        = 62
+| goals          = 135
+| top_scorer     = {{flagicon|ALG}} [[Ismaïl Belkacemi]]<br>{{flagicon|MAR}} [[Oussama Lamlioui]]<br>(5 goals each)
+| prev_season    = [[2023–24 CAF Confederation Cup|2023–24]]
+| next_season    = [[2025–26 CAF Confederation Cup|2025–26]]
+| extra_information = {{nowrap|{{small|(Note: All statistics do not include qualifying play-offs)}}}}
+}}
+The '''2024–25 CAF Confederation Cup''', officially the '''TotalEnergies CAF Confederation Cup''' for sponsorship reasons,<ref>{{cite web|date=21 July 2016|title=Total, Title Sponsor of the Africa Cup of Nations and Partner of African Football|url=https://totalenergies.com/media/news/press-releases/total-title-sponsor-africa-cup-nations-and-partner-african-football|website=[[TotalEnergies]]|access-date=12 July 2024}}</ref> was the 22nd edition of the [[CAF Confederation Cup]] and 50th overall season of [[Africa]]'s secondary [[football club (association football)|club football]] tournament organized by the [[Confederation of African Football]] (CAF).
+
+The winners, [[RS Berkane]], earned the right to play against the winners of the [[2024–25 CAF Champions League]] in the [[2025 CAF Super Cup]].<ref name="Regs">{{cite web|date=8 September 2021|title=CAF Confederation Cup regulations|url=https://www.cafonline.com/media/psuh13dz/zc7zrv2o8jukvokkwurj.pdf|website=[[Confederation of African Football|CAFOnline.com]]|access-date=8 September 2022}}</ref>
+
+==Association team allocation==
+All 54 CAF member associations may enter the CAF Confederation Cup, with the 12 highest ranked associations according to the [[CAF 5-year ranking]] eligible to enter two teams in the competition.<ref name="Regs" /> As a result, a maximum of 68 teams could enter the tournament – although this level has never been reached.
+
+For this season's edition, CAF used the 2019–2024 CAF 5-year ranking, which calculates points for each entrant association based on their clubs performance over the 5 years in the CAF Champions League and the CAF Confederation Cup. The criteria for the points are as follows:<ref>{{cite web|date=11 May 2016|title=16 Clubs for Group Phase of CC and CL effective 2017|url=https://www.cafonline.com/news/16-clubs-for-group-phase-of-cc-and-cl-effective-2017/|website=[[Confederation of African Football|CAFOnline.com]]|access-date=20 May 2016}}</ref><ref>{{cite web|date=30 May 2016|title=New adopted format for Club Competitions|url=https://www.cafonline.com/news/new-adopted-format-for-club-competitions/|website=[[Confederation of African Football|CAFOnline.com]]|access-date=1 June 2016}}</ref>
+
+{| class="wikitable"
+|-
+!
+![[CAF Champions League]]
+![[CAF Confederation Cup]]
+|-
+!Winners
+|6 points
+|5 points
+|-
+!Runners-up
+|5 points
+|4 points
+|-
+!Losing semi-finalists
+|4 points
+|3 points
+|-
+!Losing quarter-finalists
+|3 points
+|2 points
+|-
+!3rd place in groups
+|2 points
+|1 point
+|-
+!4th place in groups
+|1 point
+|0.5 point
+|}
+
+The points were multiplied by a coefficient according to the season as follows:
+*2023–24: × 5
+*2022–23: × 4
+*2021–22: × 3
+*2020–21: × 2
+*2019–20: × 1
+
+==Teams==
+The following 52 teams from 40 associations entered the competition.
+*Teams in '''bold''' received a bye to the [[#Second round|second round]].
+*The other teams entered the [[#First round|first round]].
+
+''Associations are shown according to their [[CAF 5-year ranking#Association ranking for the 2024–25 CAF club season|2019–2023 CAF 5-year ranking]] – those with a ranking score have their rank and score (in parentheses) indicated.''
+
+{| class="wikitable"
+|+Associations eligible to enter two teams (Top 12 associations)
+|-
+!width=150|Association
+!width=70|Rank {{small|(Pts)}}
+!width=150|Team
+!width=650|Qualifying method
+|-
+|rowspan=2|{{fba|EGY}}
+|rowspan=2|1 {{small|(184)}}
+|'''[[Zamalek SC|Zamalek]]'''
+|{{ubl|Title holders ([[2023–24 CAF Confederation Cup]] winners)}}
+|-
+|'''[[Al Masry SC|Al Masry]]'''
+|[[2023–24 Egyptian Premier League]] third place after 17 rounds{{Cref2|Note EGY}}
+|-
+|rowspan=2|{{fba|MAR}}
+|rowspan=2|2 {{small|(148)}}
+|'''[[RS Berkane]]'''
+|[[2023–24 Botola]] third place
+|-
+|[[Union de Touarga]]
+|[[2023–24 Botola]] fourth place
+|-
+|rowspan=2|{{fba|ALG}}
+|rowspan=2|3 {{small|(119)}}
+|[[CS Constantine]]
+|[[2023–24 Algerian Ligue Professionnelle 1]] third place
+|-
+|'''[[USM Alger]]'''
+|[[2023–24 Algerian Ligue Professionnelle 1]] fourth place
+|-
+|rowspan=2|{{fba|RSA}}
+|rowspan=2|4 {{small|(106)}}
+|[[Stellenbosch F.C.|Stellenbosch]]
+|[[2023–24 South African Premier Division]] third place
+|-
+|'''[[Sekhukhune United F.C.|Sekhukhune United]]'''
+|[[2023–24 South African Premier Division]] fourth place
+|-
+|rowspan=2|{{fba|TUN}}
+|rowspan=2|5 {{small|(97)}}
+|'''[[CS Sfaxien]]'''
+|[[2023–24 Tunisian Ligue Professionnelle 1]] third place
+|-
+|[[Stade Tunisien]]
+|[[2023–24 Tunisian Cup]] winners
+|-
+|rowspan=2|{{fba|TAN}}
+|rowspan=2|6 {{small|(71)}}
+|'''[[Simba S.C.|Simba]]'''
+|[[2023–24 Tanzanian Premier League]] third place
+|-
+|[[Coastal Union F.C.|Coastal Union]]
+|[[2023–24 Tanzanian Premier League]] fourth place
+|-
+|rowspan=2|{{fba|COD}}
+|rowspan=2|7 {{small|(54)}}
+|'''[[FC Saint-Éloi Lupopo|Saint-Éloi Lupopo]]'''
+|2023–24 [[Linafoot]] third place
+|-
+|'''[[AS Vita Club]]'''
+|2023–24 [[Coupe du Congo (DR Congo)|Coupe du Congo]] winners
+|-
+|rowspan=2|{{fba|ANG}}
+|rowspan=2|8 {{small|(51.5)}}
+|[[C.D. Lunda Sul|Desportivo da LS]]
+|2023–24 [[Girabola]] third place
+|-
+|[[F.C. Bravos do Maquis|Bravos do Maquis]]
+|2023–24 [[Taça de Angola]] runners-up
+|-
+|rowspan=2|{{fba|LBY}}
+|rowspan=2|10 {{small|(35)}}
+|[[Al Ahli SC (Tripoli)|Al Ahli Tripoli]]
+|2023–24 [[Libyan Premier League]] third place{{Cref2|Note LBY}}
+|-
+|[[Al-Hilal SC (Benghazi)|Al Hilal Benghazi]]
+|2023–24 [[Libyan Premier League]] fourth place{{Cref2|Note LBY}}
+|-
+|rowspan=2|{{fba|CIV}}
+|rowspan=2|11 {{small|(30.5)}}
+|'''[[ASEC Mimosas]]'''
+|[[2023–24 Ligue 1 (Ivory Coast)|2023–24 Côte d'Ivoire Ligue 1]] third place
+|-
+|[[RC Abidjan]]
+|2024 [[Coupe de Côte d'Ivoire]] winners
+|-
+|rowspan=2|{{fba|NGA}}
+|rowspan=2|12 {{small|(25)}}
+|'''[[Enyimba F.C.|Enyimba]]'''
+|[[2023–24 Nigeria Premier Football League]] third place
+|-
+|[[El-Kanemi Warriors F.C.|El Kanemi Warriors]]
+|[[2024 Nigeria Federation Cup]] winners
+|}
+{| class="wikitable"
+|+Associations eligible to enter one team
+|-
+!width=150|Association
+!width=70|Rank {{small|(Pts)}}
+!width=150|Team
+!width=650|Qualifying method
+|-
+|{{fba|GUI}}
+|13 {{small|(20.5)}}
+|[[Hafia FC|Hafia]]
+|[[2023–24 Guinée Championnat National]] third place 
+|-
+|{{fba|GHA}}
+|14 {{small|(20)}}
+|[[Nsoatreman F.C.|Nsoatreman]]
+|2023–24 [[Ghana FA Cup]] winners
+|-
+|{{fba|MLI}}
+|15 {{small|(15)}}
+|'''[[Stade Malien]]'''
+|2023–24 [[Malian Cup]] winners
+|-
+|{{fba|CMR}}
+|16 {{small|(11.5)}}
+|[[Fovu Club]]
+|2024 [[Cameroonian Cup]] winners
+|-
+|{{fba|CGO}}
+|18 {{small|(9.5)}}
+|[[AS Otohô]]
+|2024 [[Congo Premier League]] runners-up
+|-
+|{{fba|BOT}}
+|19 {{small|(8)}}
+|[[Orapa United F.C.|Orapa United]]
+|2024 [[Botswana FA Challenge Cup]] runners-up
+|-
+|{{fba|ZAM}}
+|20 {{small|(7.5)}}
+|[[ZESCO United F.C.|ZESCO United]]
+|[[2023–24 Zambia Super League]] runners-up
+|-
+|{{fba|SEN}}
+|21 {{small|(6)}}
+|[[ASC Jaraaf]]
+|2023 [[Senegal FA Cup]] winners
+|-
+|{{fba|TOG}}
+|T-22 {{small|(4)}}
+|[[ASC Kara]]
+|2023–24 [[Togolese Championnat National]] runners-up
+|-
+|{{fba|UGA}}
+|T-22 {{small|(4)}}
+|[[Kitara FC|Kitara]]
+|2023–24 [[Uganda Premier League]] runners-up
+|-
+|{{fba|SWZ}}
+|T-24 {{small|(1.5)}}
+|[[Nsingizini Hotspurs FC|Nsingizini Hotspurs]]
+|2023–24 [[Eswatini Premier League]] runners-up
+|-
+|{{fba|NIG}}
+|T-24 {{small|(1.5)}}
+|[[AS FAN]]
+|2024 [[Niger Cup]] winners
+|-
+|{{fba|BFA}}
+|T-26 {{small|(1)}}
+|[[Étoile Filante de Ouagadougou|Étoile Filante]]
+|2024 [[Coupe du Faso]] winners{{Cref2|Note BFA}}
+|-
+|{{fba|ZIM}}
+|T-26 {{small|(1)}}
+|[[Dynamos F.C.|Dynamos]]
+|2024 [[Cup of Zimbabwe|Zimbabwe Cup]] winners
+|-
+|{{fba|BEN}}
+|28 {{small|(0.5)}}
+|[[Dadjè FC]]
+|2024 [[Benin Cup]] winners
+|-
+|{{fba|BDI}}
+|—
+|[[Rukinzo FC|Rukinzo]]
+|2024 [[Burundian Cup]] winners
+|-
+|{{fba|CHA}}
+|—
+|[[Elect-Sport FC|Elect Sport]]
+|2024 [[Chad Premier League]] runners-up
+|-
+|{{fba|COM}}
+|—
+|Alizé Fort
+|2024 [[Comoros Cup]] runners-up
+|-
+|{{fba|EQG}}
+|—
+|15 de Agosto
+|2024 [[Equatoguinean Cup]] winners
+|-
+|{{fba|ETH}}
+|—
+|[[Ethiopian Coffee S.C.|Ethiopian Coffee]]
+|[[2023–24 Ethiopian Premier League]] runners-up
+|-
+|{{fba|KEN}}
+|—
+|[[Kenya Police F.C.|Kenya Police]]
+|2024 [[FKF President's Cup]] winners
+|-
+|{{fba|LBR}}
+|—
+|Paynesville
+|2024 [[Liberian FA Cup]] winners
+|-
+|{{fba|MAD}}
+|—
+|[[ASSM Elgeco Plus|Elgeco Plus]]
+|2024 [[Coupe de Madagascar]] winners
+|-
+|{{fba|MOZ}}
+|—
+|[[Associação Black Bulls|Black Bulls]]
+|2024 [[Taça de Moçambique]] winners
+|-
+|{{fba|RWA}}
+|—
+|[[Police F.C. (Rwanda)|Police FC]]
+|2024 [[Rwandan Cup]] winners
+|-
+|{{fba|SEY}}
+|—
+|[[Foresters Mont Fleuri FC|Foresters]]
+|2024 [[Seychelles FA Cup]] winners
+|-
+|{{fba|SLE}}
+|—
+|[[East End Lions F.C.|East End Lions]]
+|2024 [[Sierra Leonean FA Cup]] winners
+|-
+|{{fba|SOM}}
+|—
+|[[Horseed FC|Horseed]]
+|2024 [[Somalia Cup]] winners
+|-
+|{{fba|SSD}}
+|—
+|Jamus
+|2024 [[South Sudan National Cup]] winners
+|-
+|{{fba|ZAN}}
+|—
+|Uhamiaji
+|2024 [[Zanzibari Cup]] winners
+|}
+
+;Associations which did not enter a team
+{{Div col|colwidth=22em}}
+*{{fba|SDN}} {{small|(9 – 37 pts; eligible for two entrants)}}
+*{{fba|MTN}} {{small|(17 – 10.5 pts)}}
+*{{fba|CPV}}
+*{{fba|CTA}}
+*{{fba|DJI}}
+*{{fba|ERI}}
+*{{fba|GAB}}
+*{{fba|GAM}}
+*{{fba|GNB}}
+*{{fba|LES}}
+*{{fba|MWI}}
+*{{fba|MRI}}
+*{{fba|NAM}}
+*{{fba|REU}}
+*{{fba|STP}}
+{{Div col end}}
+
+'''Notes'''
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|Note BFA|The identity of the team was not known in the draw; as the [[Coupe du Faso]] was postponed and the Burkinabé representative was yet to be determined by the time of the draw.<ref>{{cite web |url=https://www.cafonline.com/media/to4n5pf4/cafcc-prel.pdf |title=2024/2025 1st PRELIMINARY ROUND |language=English |website=[[Confederation of African Football|CAF]] |date=12 July 2024 |access-date=19 August 2024}}</ref><ref>{{cite web |url=https://www.youtube.com/watch?v=nlQX-NOIVwA&t=384s |title=TotalEnergies CAF Confederation Cup 2024/25 Preliminary Draw (English) |language=English |website=YouTube |date=11 July 2024 |access-date=19 August 2024}}</ref>}}
+{{Cnote2|Note EGY|The Egyptian Premier League was not finished by the CAF deadline for associations to submit teams participating in this season's CAF competitions. As a result, [[Al Masry SC|Al Masry]], who finished the first half of the season at third place (and were also at third place by the time of the draw) qualified for the CAF Confederation Cup.<ref>{{cite web|date=3 June 2024|title=اتحاد الكرة: الأهلى وبيراميدز يشاركان فى دورى الأبطال.. والزمالك والمصرى للكونفدرالية |trans-title=EFA confirms Al Ahly and Pyramids participation in the Champions League next season, Zamalek and Al Masry to play in the Confederation Cup|url=https://www.youm7.com/story/2024/6/3/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%89-%D9%88%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83%D8%A7%D9%86-%D9%81%D9%89-%D8%AF%D9%88%D8%B1%D9%89-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%89/6598277|language=ar-EG|website=[[Youm7]]|access-date=11 July 2024}}</ref>}}
+{{Cnote2|Note LBY|The Libyan Premier League was not finished by the CAF deadline for associations to submit teams participating in this season's CAF competitions. CAF approved a request made by the [[Libyan Football Federation]] to submit the names of participating teams in the competition following the end of the season by 22 July 2024, and as a result, Libyan teams were listed as '''Libya 1''' and '''Libya 2''' during the draw; as their identity was still unknown by the time of the draw.<ref>{{cite web|date=11 July 2024|title=في الجول يكشف سبب عدم تواجد أسماء لفرق ليبية في قرعة دوري أبطال إفريقيا والكونفدرالية |trans-title=FilGoal reveals why Libyan teams were unnamed in CAF Champions League and Confederation Cup draw|url=https://www.filgoal.com/articles/486102|website=[[FilGoal]]|access-date=12 July 2024|language=ar-EG}}</ref>}}
+{{Cnote2 End}}
+
+==Schedule==
+The schedule of the qualifying tournament is as follows.
+{| class="wikitable" style="text-align:center"
+!Phase
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|rowspan=2|[[2024–25 CAF Confederation Cup qualifying rounds|Qualifying rounds]]
+|First round
+|rowspan=2|11 July 2024<ref>{{cite web|date=10 July 2024|title=CAF to conduct Preliminary Draw of 2024/25 CAF Interclub season on Thursday|url=https://www.cafonline.com/caf-champions-league/news/watch-live-caf-to-conduct-preliminary-draw-of-202425-caf-interclub-season-on-thursday/|website=[[Confederation of African Football|CAFOnline.com]]|access-date=10 July 2024}}</ref>
+|16–18 August 2024
+|23–25 August 2024
+|-
+|Second round
+|13–15 September 2024
+|20–22 September 2024
+|-
+|rowspan=6|[[2024–25 CAF Confederation Cup group stage|Group stage]]
+|Matchday 1
+|rowspan=6|7 October 2024
+|colspan=2|27 November 2024
+|-
+|Matchday 2
+|colspan=2|8 December 2024
+|-
+|Matchday 3
+|colspan=2|15 December 2024
+|-
+|Matchday 4
+|colspan=2|5 January 2025
+|-
+|Matchday 5
+|colspan=2|12 January 2025
+|-
+|Matchday 6
+|colspan=2|19 January 2025
+|-
+|rowspan=3|[[2024–25 CAF Confederation Cup knockout stage|Knockout stage]]
+|Quarter-finals
+|rowspan=3|20 February 2025
+|2 April 2025
+|9 April 2025
+|-
+|Semi-finals
+|20 April 2025
+|27 April 2025
+|-
+|Final
+|17 May 2025
+|25 May 2025
+|}
+
+==Qualifying rounds==
+{{main|2024–25 CAF Confederation Cup qualifying rounds}}
+{{#lst:2024–25 CAF Confederation Cup qualifying rounds|Draw}}
+{{#lst:2024–25 CAF Confederation Cup qualifying rounds|Format}}
+
+===First round===
+{{#lst:2024–25 CAF Confederation Cup qualifying rounds|First round}}
+
+===Second round===
+{{#lst:2024–25 CAF Confederation Cup qualifying rounds|Bracket}}
+{{#lst:2024–25 CAF Confederation Cup qualifying rounds|Second round}}
+
+==Group stage==
+{{main|2024–25 CAF Confederation Cup group stage}}
+{{#lst:2024–25 CAF Confederation Cup group stage|Draw}}
+{{#lst:2024–25 CAF Confederation Cup group stage|Format}}
+{| class="wikitable collapsible collapsed"
+|-
+!Tiebreakers
+|-
+|{{#lsth:2024–25 CAF Confederation Cup group stage|Tiebreakers}}
+|}
+{{clear}}
+
+===Group A===
+{{2024–25 CAF Confederation Cup group tables|Group A|teamwidth=200|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+===Group B===
+{{2024–25 CAF Confederation Cup group tables|Group B|teamwidth=200|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+===Group C===
+{{2024–25 CAF Confederation Cup group tables|Group C|teamwidth=200|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+===Group D===
+{{2024–25 CAF Confederation Cup group tables|Group D|teamwidth=200|show_matches=yes|only_pld_pts=no_hide_class_rules}}
+
+==Knockout stage==
+{{main|2024–25 CAF Confederation Cup knockout stage}}
+{{#lst:2024–25 CAF Confederation Cup knockout stage|Format}}
+{{#lst:2024–25 CAF Confederation Cup knockout stage|Qualified teams}}
+
+===Bracket===
+{{#lst:2024–25 CAF Confederation Cup knockout stage|Bracket}}
+
+===Quarter-finals===
+{{#lst:2024–25 CAF Confederation Cup knockout stage|QF}}
+
+===Semi-finals===
+{{#lst:2024–25 CAF Confederation Cup knockout stage|SF}}
+
+===Final===
+{{main|2025 CAF Confederation Cup final}}
+{{#lst:2024–25 CAF Confederation Cup knockout stage|F}}
+
+==Top goalscorers==
+{{smalldiv|{{legend|silver|Team eliminated / inactive for this round.}}}}
+{| class="wikitable" style="text-align:center; font-size:90%"
+!Rank
+!Player
+!Team
+!{{Tooltip|MD1|Group stage Matchday 1}}
+!{{Tooltip|MD2|Group stage Matchday 2}}
+!{{Tooltip|MD3|Group stage Matchday 3}}
+!{{Tooltip|MD4|Group stage Matchday 4}}
+!{{Tooltip|MD5|Group stage Matchday 5}}
+!{{Tooltip|MD6|Group stage Matchday 6}}
+!{{Tooltip|QF1|Quarter-finals 1st leg}}
+!{{Tooltip|QF2|Quarter-finals 2nd leg}}
+!{{Tooltip|SF1|Semi-finals 1st leg}}
+!{{Tooltip|SF2|Semi-finals 2nd leg}}
+!{{Tooltip|F1|Final 1st leg}}
+!{{Tooltip|F2|Final 2nd leg}}
+!Total
+|-
+!rowspan=2|1
+|align=left|{{flagicon|MAR}} [[Oussama Lamlioui]]
+|align=left|{{fbaicon|MAR}} [[RS Berkane]]
+| || || || || ||1|| ||1||2|| ||1||
+!rowspan=2|5
+|-
+|align=left|{{flagicon|ALG}} [[Ismaïl Belkacemi]]
+|align=left|{{fbaicon|ALG}} [[USM Alger]]
+|2|| ||2|| || ||1|| || || || || ||
+|-
+!rowspan=1|3
+|align=left|{{flagicon|NGA}} [[Ifeanyi Ihemekwele]]
+|align=left|{{fbaicon|NGA}} [[Enyimba F.C.|Enyimba]]
+| ||1|| ||1||1||1||bgcolor=silver colspan=6|
+!rowspan=1|4
+|-
+!rowspan=6|4
+|align=left|{{flagicon|BFA}} [[Issoufou Dayo]]
+|align=left|{{fbaicon|MAR}} [[RS Berkane]]
+|2|| ||1|| || || || || || || || ||
+!rowspan=6|3
+|-
+|align=left|{{flagicon|MAR}} [[Youssef Zghoudi]]
+|align=left|{{fbaicon|MAR}} [[RS Berkane]]
+| ||2|| || || ||1|| || || || || ||
+|-
+|align=left|{{flagicon|SEN}} [[Paul Bassène]]
+|align=left|{{fbaicon|MAR}} [[RS Berkane]]
+| || || || || ||2|| || ||1|| || ||
+|-
+|align=left|{{flagicon|TAN}} [[Kibu Denis]]
+|align=left|{{fbaicon|TAN}} [[Simba S.C.|Simba]]
+| || ||2|| || ||1|| || || || || ||
+|-
+|align=left|{{flagicon|TUN}} [[Fakhreddine Ben Youssef]]
+|align=left|{{fbaicon|EGY}} [[Al Masry SC|Al Masry]]
+| || || || || ||3|| || ||bgcolor=silver colspan=4|
+|-
+|align=left|{{flagicon|TUN}} [[Seifeddine Jaziri]]
+|align=left|{{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+| ||1|| || || ||2|| || ||bgcolor=silver colspan=4|
+|}
+
+==See also==
+*[[2024–25 CAF Champions League]]
+*[[2024 CAF Women's Champions League]]
+*[[2025 CAF Super Cup]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*{{official website|http://www.cafonline.com/caf-confederation-cup}}
+
+{{CAF Confederation Cup seasons}}
+{{2024–25 in African football (CAF)}}
+
+{{DEFAULTSORT:CAF Confederation Cup}}
+[[Category:2024–25 CAF Confederation Cup| ]]
+[[Category:CAF Confederation Cup seasons|2024–25]]
+[[Category:2024–25 in African men's continental football|2]]

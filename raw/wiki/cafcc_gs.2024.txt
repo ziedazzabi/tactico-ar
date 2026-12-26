@@ -1,0 +1,985 @@
+<!--2026-11-29T03:03:28Z-->
+{{Short description|International football competition in Africa}}
+{{Infobox international football competition
+|name         = CAF Confederation Cup group stage
+|year         = 2024–25
+|dates        = {{nowrap|27 November 2024 – 19 January 2025}}
+|matches      = 48
+|goals        = 114
+|prev_season  = [[2023–24 CAF Confederation Cup group stage|2023–24]]
+|next_season  = [[2025–26 CAF Confederation Cup group stage|2025–26]]
+}}
+The '''2024–25 CAF Confederation Cup group stage''' began on 27 November 2024 and ended on 19 January 2025. 16 teams competed in the group stage to decide the eight places in the [[2024–25 CAF Confederation Cup knockout stage|knockout stage]] of the [[2024–25 CAF Confederation Cup]].
+
+==Draw==
+<section begin=Draw />
+The draw for the group stage was held on 7 October 2024, 10:00 [[Greenwich Mean Time|GMT]] (13:00 [[Egypt Standard Time|local time]], [[UTC+03:00|UTC+3]]), in [[Cairo]], [[Egypt]].<ref>{{cite web |url=https://www.cafonline.com/news/caf-announces-totalenergies-caf-champions-league-and-totalenergies-caf-confederation-cup-group-stage-draw-date/ |title=CAF announces TotalEnergies CAF Champions League and TotalEnergies CAF Confederation Cup Group Stage Draw Date |website=Confederation of African Football |date=22 September 2023 |language=en}}</ref> The 16 winners of the [[2024–25 CAF Confederation Cup qualifying rounds#Second round|second round]] of [[2024–25 CAF Confederation Cup qualifying rounds|qualifying rounds]] were drawn into four groups of four.
+
+The teams were seeded by their performances in the CAF competitions for the previous five seasons ([[CAF 5-year ranking]] points shown next to every team). Each group contained one team from Pot 1 and one from Pot 2, with two groups including one team from Pot 3 and one from Pot 4, and the remaining two groups featuring two teams from Pot 4. Teams were allocated to positions in their respective groups according to their pot.<section end="Draw" />
+
+{| style="margin:auto;text-align:left; vertical-align:top;"
+|- valign=top
+|
+{| class="wikitable" style="white-space:nowrap; margin:0;"
+|+Pot 1
+|-
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+| style="text-align:center" | 48
+|-
+| {{fbaicon|MAR}} [[RS Berkane]]
+| style="text-align:center" | 42
+|-
+| {{fbaicon|TAN}} [[Simba S.C.|Simba]]
+| style="text-align:center" | 39
+|-
+| {{fbaicon|ALG}} [[USM Alger]]
+| style="text-align:center" | 36
+|}
+|
+{| class="wikitable" style="white-space:nowrap; margin:0;"
+|+Pot 2
+|-
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|CIV}} [[ASEC Mimosas]]
+| style="text-align:center" | 30
+|-
+| {{fbaicon|MLI}} [[Stade Malien]]
+| style="text-align:center" | 10
+|-
+| {{fbaicon|EGY}} [[Al Masry SC|Al Masry]]
+| style="text-align:center" | 8
+|-
+| {{fbaicon|TUN}} [[CS Sfaxien]]
+| style="text-align:center" | 7
+|}
+|
+{| class="wikitable" style="white-space:nowrap; margin:0;"
+|+Pot 3
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|NGA}} [[Enyimba F.C.|Enyimba]]
+| style="text-align:center" | 6
+|-
+| {{fbaicon|SEN}} [[ASC Jaraaf]]
+| style="text-align:center" | 4
+|}
+|
+{| style="margin:auto;text-align:left; vertical-align:top;"
+|-
+! colspan="2" style="text-align:center; padding:0; margin:0;" | Pot 4
+|-
+|
+{| class="wikitable" style="white-space:nowrap; margin:0; vertical-align:top;"
+|-
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|ALG}} [[CS Constantine]]
+| style="text-align:center" | —
+|-
+| {{fbaicon|ANG}} [[F.C. Bravos do Maquis|Bravos do Maquis]]
+| style="text-align:center" | —
+|-
+| {{fbaicon|ANG}} [[C.D. Lunda Sul|Lunda Sul]]
+| style="text-align:center" | —
+|}
+|
+{| class="wikitable" style="white-space:nowrap; margin:0; vertical-align:top;"
+|-
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|BOT}} [[Orapa United F.C.|Orapa United]]
+| style="text-align:center" | —
+|-
+| {{fbaicon|MOZ}} [[Associação Black Bulls|Black Bulls]]
+| style="text-align:center" | —
+|-
+| {{fbaicon|RSA}} [[Stellenbosch F.C.|Stellenbosch]]
+| style="text-align:center" | —
+|}
+|}
+|}
+
+==Format==
+<section begin="Format" />
+In the group stage, each group was played on a home-and-away [[round-robin tournament|round-robin]] basis. The winners and runners-up of each group advanced to the [[2024–25 CAF Confederation Cup knockout stage#Quarter-finals|quarter-finals]] of the [[2024–25 CAF Confederation Cup knockout stage|knockout stage]].
+<section end="Format" />
+===Tiebreakers===
+The teams were ranked according to [[Three points for a win|points]] (3 points for a win, 1 point for a draw, 0 points for a loss). If tied on points, tiebreakers were applied in the following order (Regulations III. 20 & 21):
+#Points in head-to-head matches among tied teams;
+#[[Goal difference]] in head-to-head matches among tied teams;
+#Goals scored in head-to-head matches among tied teams;
+#[[Away goals rule|Away goals]] scored in head-to-head matches among tied teams;
+#If more than two teams were tied, and after applying all head-to-head criteria above, a subset of teams was still tied, all head-to-head criteria above were reapplied exclusively to this subset of teams;
+#Goal difference in all group matches;
+#Goals scored in all group matches;
+#Away goals scored in all group matches;
+#Drawing of lots.
+
+==Schedule==
+The schedule of each matchday was as follows.
+
+{| class="wikitable" style="text-align:center"
+|-
+!Matchday
+!Dates
+!Matches
+|-
+|Matchday 1
+|28 November 2024
+|Team 1 vs. Team 4, Team 2 vs. Team 3
+|-
+|Matchday 2
+|8 December 2024
+|Team 3 vs. Team 1, Team 4 vs. Team 2
+|-
+|Matchday 3
+|15 December 2024
+|Team 4 vs. Team 3, Team 1 vs. Team 2
+|-
+|Matchday 4
+|5 January 2025
+|Team 3 vs. Team 4, Team 2 vs. Team 1
+|-
+|Matchday 5
+|12 January 2025
+|Team 4 vs. Team 1, Team 3 vs. Team 2
+|-
+|Matchday 6
+|19 January 2025
+|Team 1 vs. Team 3, Team 2 vs. Team 4
+|}
+
+==Groups==
+''All times are local''.
+
+===Group A===
+{{2024–25 CAF Confederation Cup group tables|Group A|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = Simba v Bravos do Maquis
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Simba S.C.|Simba]] {{fbaicon|TAN}}
+|score      = 1–0
+|team2      = {{fbaicon|ANG}} [[F.C. Bravos do Maquis|Bravos do Maquis]]
+|goals1     =
+*[[Jean Charles Ahoua|Ahoua]] {{goal|27|pen.}}
+|goals2     =
+|stadium    = [[Benjamin Mkapa Stadium]], [[Dar es Salaam]]
+|attendance =
+|referee    = [[Mutaz Ibrahim]] ([[Libyan Football Federation|Libya]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488070
+}}
+{{Football box
+|id         = CS Sfaxien v CS Constantine
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[CS Sfaxien]] {{fbaicon|TUN}}
+|score      = 0–1
+|team2      = {{fbaicon|ALG}} [[CS Constantine]]
+|goals1     =
+|goals2     =
+*[[Brahim Dib|Dib]] {{goal|81}}
+|stadium    = [[Hammadi Agrebi Stadium]], [[Tunis]]
+|attendance =
+|referee    = [[Mahmoud El Banna]] ([[Egyptian Football Association|Egypt]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488071
+}}
+----
+{{Football box
+|id         = CS Constantine v Simba
+|date       = {{Start date|2024|12|8|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[CS Constantine]] {{fbaicon|ALG}}
+|score      = 2–1
+|team2      = {{fbaicon|TAN}} [[Simba S.C.|Simba]]
+|goals1     =
+*[[Abdulrazack Hamza|Hamza]] {{goal|46|o.g.}}
+*[[Brahim Dib|Dib]] {{goal|50}}
+|goals2     =
+*[[Mohamed Husseini|Husseini]] {{goal|24}}
+|stadium    = [[Chahid Hamlaoui Stadium]], [[Constantine, Algeria|Constantine]]
+|attendance =
+|referee    = [[Godfrey Nkhakananga]] ([[Football Association of Malawi|Malawi]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488072
+}}
+{{Football box
+|id         = Bravos do Maquis v CS Sfaxien
+|date       = {{Start date|2024|12|8|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[F.C. Bravos do Maquis|Bravos do Maquis]] {{fbaicon|ANG}}
+|score      = 3–2
+|team2      = {{fbaicon|TUN}} [[CS Sfaxien]]
+|goals1     =
+*[[Abednego Mosiatlhaga|Mosiatlhaga]] {{goal|27}}
+*[[Jó Paciência|Paciência]] {{goal|39}}
+*[[Macaiabo]] {{goal|45+2}}
+|goals2     =
+*[[Mohamed Dhaoui|Cristo]] {{goal|29}}
+*[[Hazem Haj Hassen|Haj Hassen]] {{goal|47}}
+|stadium    = [[Estádio 11 de Novembro]], [[Luanda]]
+|attendance =
+|referee    = [[Tanguy Mebiame]] ([[Gabonese Football Federation|Gabon]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488073
+}}
+----
+{{Football box
+|id         = Simba v CS Sfaxien
+|date       = {{Start date|2024|12|15|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Simba S.C.|Simba]] {{fbaicon|TAN}}
+|score      = 2–1
+|team2      = {{fbaicon|TUN}} [[CS Sfaxien]]
+|goals1     =
+*[[Kibu Denis|Denis]] {{goal|7||90+9}}
+|goals2     =
+*[[Hazem Haj Hassen|Haj Hassen]] {{goal|3}}
+|stadium    = [[Benjamin Mkapa Stadium]], [[Dar es Salaam]]
+|attendance =
+|referee    = [[Andofetra Rakotojaona]] ([[Malagasy Football Federation|Madagascar]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488075
+}}
+{{Football box
+|id         = Bravos do Maquis v CS Constantine
+|date       = {{Start date|2024|12|15|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[F.C. Bravos do Maquis|Bravos do Maquis]] {{fbaicon|ANG}}
+|score      = 3–2
+|team2      = {{fbaicon|ALG}} [[CS Constantine]]
+|goals1     =
+*[[Jó Paciência|Paciência]] {{goal|17|pen.}}
+*[[Francisco Marta Agostinho da Rosa|Francis]] {{goal|21}}
+*[[Célio]] {{goal|90+4}}
+|goals2     =
+*[[Dadi El Hocine Mouaki|Mouaki]] {{goal|63}}
+*[[Laïd Chahine Bellaouel|Bellaouel]] {{goal|79}}
+|stadium    = [[Estádio 11 de Novembro]], [[Luanda]]
+|attendance =
+|referee    = [[Peter Waweru]] ([[Football Kenya Federation|Kenya]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488074
+}}
+----
+{{Football box
+|id         = CS Sfaxien v Simba
+|date       = {{Start date|2025|1|5|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[CS Sfaxien]] {{fbaicon|TUN}}
+|score      = 0–1
+|team2      = {{fbaicon|TAN}} [[Simba S.C.|Simba]]
+|goals1     =
+|goals2     =
+*[[Jean Charles Ahoua|Ahoua]] {{goal|34}}
+|stadium    = [[Hammadi Agrebi Stadium]], [[Tunis]]
+|attendance =
+|referee    = [[Daouda Guèye]] ([[Senegalese Football Federation|Senegal]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488077
+}}
+{{Football box
+|id         = CS Constantine v Bravos do Maquis
+|date       = {{Start date|2025|1|5|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[CS Constantine]] {{fbaicon|ALG}}
+|score      = 4–0
+|team2      = {{fbaicon|ANG}} [[F.C. Bravos do Maquis|Bravos do Maquis]]
+|goals1     =
+*[[Miloud Rebiaï|Rebiaï]] {{goal|41}}
+*[[Tosin Omoyele|Omoyele]] {{goal|45+1}}
+*[[Abdennour Belhocini|Belhocini]] {{goal|86}}
+*[[Dadi El Hocine Mouaki|Mouaki]] {{goal|89}}
+|goals2     =
+|stadium    = [[Chahid Hamlaoui Stadium]], [[Constantine, Algeria|Constantine]]
+|attendance =
+|referee    = [[Issa Mouhamed]] ([[Benin Football Federation|Benin]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488076
+}}
+----
+{{Football box
+|id         = Bravos do Maquis v Simba
+|date       = {{Start date|2025|1|12|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[F.C. Bravos do Maquis|Bravos do Maquis]] {{fbaicon|ANG}}
+|score      = 1–1
+|team2      = {{fbaicon|TAN}} [[Simba S.C.|Simba]]
+|goals1     =
+*[[Abednego Mosiatlhaga|Mosiatlhaga]] {{goal|13}}
+|goals2     =
+*[[Leonel Ateba|Ateba]] {{goal|69}}
+|stadium    = [[Estádio 11 de Novembro]], [[Luanda]]
+|attendance =
+|referee    = [[Jean Ouattara]] ([[Burkinabé Football Federation|Burkina&nbsp;Faso]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488078
+}}
+{{Football box
+|id         = CS Constantine v CS Sfaxien
+|date       = {{Start date|2025|1|12|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[CS Constantine]] {{fbaicon|ALG}}
+|score      = 3–0
+|team2      = {{fbaicon|TUN}} [[CS Sfaxien]]
+|goals1     =
+*[[Zakaria Benchaâ|Benchaâ]] {{goal|30||70}}
+*[[Mounder Temine|Temine]] {{goal|90+4}}
+|goals2     =
+|stadium    = [[Chahid Hamlaoui Stadium]], [[Constantine, Algeria|Constantine]]
+|attendance =
+|referee    = [[Amin Omar]] ([[Egyptian Football Association|Egypt]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488079
+}}
+----
+{{Football box
+|id         = Simba v CS Constantine
+|date       = {{Start date|2025|1|19|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Simba S.C.|Simba]] {{fbaicon|TAN}}
+|score      = 2–0
+|team2      = {{fbaicon|ALG}} [[CS Constantine]]
+|goals1     =
+*[[Kibu Denis|Denis]] {{goal|61}}
+*[[Leonel Ateba|Ateba]] {{goal|79}}
+|goals2     =
+|stadium    = [[Benjamin Mkapa Stadium]], [[Dar es Salaam]]
+|attendance =
+|referee    = [[Celso Alvação]] ([[Mozambican Football Federation|Mozambique]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488080
+}}
+{{Football box
+|id         = CS Sfaxien v Bravos do Maquis
+|date       = {{Start date|2025|1|19|df=y}}
+|time       = {{UTZ|14:00|1}}
+|team1      = [[CS Sfaxien]] {{fbaicon|TUN}}
+|score      = 4–0
+|team2      = {{fbaicon|ANG}} [[F.C. Bravos do Maquis|Bravos do Maquis]]
+|goals1     =
+*[[Mohamed Nasraoui|Nasraoui]] {{goal|3}}
+*[[Firas Sekkouhi|Sekkouhi]] {{goal|33}}
+*[[Messias Neves|Neves]] {{goal|54|o.g.}}
+*[[Samy (footballer)|Samy]] {{goal|90+5|o.g.}}
+|goals2     =
+|stadium    = [[Hammadi Agrebi Stadium]], [[Tunis]]
+|attendance =
+|referee    = [[Younoussa Camara]] ([[Guinean Football Federation|Guinea]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488081
+}}
+
+===Group B===
+{{2024–25 CAF Confederation Cup group tables|Group B|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = Stade Malien v Stellenbosch
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Stade Malien]] {{fbaicon|MLI}}
+|score      = 2–0
+|team2      = {{fbaicon|RSA}} [[Stellenbosch F.C.|Stellenbosch]]
+|goals1     =
+*[[Haman Mandjan|Mandjan]] {{goal|15}}
+*[[Daouda Coulibaly|D. Coulibaly]] {{goal|90+6|pen.}}
+|goals2     =
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance =
+|referee    = [[Mehrez Melki]] ([[Tunisian Football Federation|Tunisia]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488083
+}}
+{{Football box
+|id         = RS Berkane v Desportivo da LS
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[RS Berkane]] {{fbaicon|MAR}}
+|score      = 2–0
+|team2      = {{fbaicon|ANG}} [[C.D. Lunda Sul|Desportivo da LS]]
+|goals1     =
+*[[Issoufou Dayo|Dayo]] {{goal|21||79}}
+|goals2     =
+|stadium    = [[Berkane Municipal Stadium]], [[Berkane]]
+|attendance =
+|referee    = [[Messie Nkounkou]] ([[Congolese Football Federation|Congo]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488082
+}}
+----
+{{Football box
+|id         = Stellenbosch v RS Berkane
+|date       = {{Start date|2024|12|8|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Stellenbosch F.C.|Stellenbosch]] {{fbaicon|RSA}}
+|score      = 1–3
+|team2      = {{fbaicon|MAR}} [[RS Berkane]]
+|goals1     =
+*[[Chumani Butsaka|Butsaka]] {{goal|87}}
+|goals2     =
+*[[Youssef Zghoudi|Zghoudi]] {{goal|5||15}}
+*[[Reda Hajji|Hajji]] {{goal|83}}
+|stadium    = [[Moses Mabhida Stadium]], [[Durban]]
+|attendance =
+|referee    = [[Issa Sy]] ([[Senegalese Football Federation|Senegal]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488084
+}}
+{{Football box
+|id         = Desportivo da LS v Stade Malien
+|date       = {{Start date|2024|12|8|df=y}}
+|time       = {{UTZ|14:00|1}}
+|team1      = [[C.D. Lunda Sul|Desportivo da LS]] {{fbaicon|ANG}}
+|score      = 1–1
+|team2      = {{fbaicon|MLI}} [[Stade Malien]]
+|goals1     =
+*[[Danilson]] {{goal|74}}
+|goals2     =
+*[[Siaka Diaby|S. Diaby]] {{goal|69}}
+|stadium    = [[Estádio 11 de Novembro]], [[Luanda]]
+|attendance =
+|referee    = [[Issa Mouhamed]] ([[Benin Football Federation|Benin]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488085
+}}
+----
+{{Football box
+|id         = Desportivo da LS v Stellenbosch
+|date       = {{Start date|2024|12|15|df=y}}
+|time       = {{UTZ|14:00|1}}
+|team1      = [[C.D. Lunda Sul|Desportivo da LS]] {{fbaicon|ANG}}
+|score      = 0–1
+|team2      = {{fbaicon|RSA}} [[Stellenbosch F.C.|Stellenbosch]]
+|goals1     =
+|goals2     =
+*[[Devin Titus|Titus]] {{goal|89}}
+|stadium    = [[Estádio 11 de Novembro]], [[Luanda]]
+|attendance =
+|referee    = [[Abdulrazg Ahmed]] ([[Libyan Football Federation|Libya]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488086
+}}
+{{Football box
+|id         = RS Berkane v Stade Malien
+|date       = {{Start date|2024|12|15|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[RS Berkane]] {{fbaicon|MAR}}
+|score      = 1–0
+|team2      = {{fbaicon|MLI}} [[Stade Malien]]
+|goals1     =
+*[[Issoufou Dayo|Dayo]] {{goal|86|pen.}}
+|goals2     =
+|stadium    = [[Berkane Municipal Stadium]], [[Berkane]]
+|attendance =
+|referee    = [[Jean-Jacques Ndala Ngambo]] ([[Congolese Association Football Federation|DR&nbsp;Congo]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488087
+}}
+----
+{{Football box
+|id         = Stellenbosch v Desportivo da LS
+|date       = {{Start date|2025|1|5|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Stellenbosch F.C.|Stellenbosch]] {{fbaicon|RSA}}
+|score      = 2–0
+|team2      = {{fbaicon|ANG}} [[C.D. Lunda Sul|Desportivo da LS]]
+|goals1     =
+*[[Andre de Jong|De Jong]] {{goal|50||65|pen.}}
+|goals2     =
+|stadium    = [[Loftus Versfeld Stadium]], [[Pretoria]]
+|attendance =
+|referee    = [[Hillary Hambaba]] ([[Football Association of Zambia|Zambia]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488088
+}}
+{{Football box
+|id         = Stade Malien v RS Berkane
+|date       = {{Start date|2025|1|5|df=y}}
+|time       = {{UTZ|19:00|0}}
+|team1      = [[Stade Malien]] {{fbaicon|MLI}}
+|score      = 0–1
+|team2      = {{fbaicon|MAR}} [[RS Berkane]]
+|goals1     =
+|goals2     =
+*[[Imad Riahi|Riahi]] {{goal|64}}
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance =
+|referee    = [[Bamlak Tessema Weyesa]] ([[Ethiopian Football Federation|Ethiopia]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488089
+}}
+----
+{{Football box
+|id         = Desportivo da LS v RS Berkane
+|date       = {{Start date|2025|1|12|df=y}}
+|time       = {{UTZ|14:00|1}}
+|team1      = [[C.D. Lunda Sul|Desportivo da LS]] {{fbaicon|ANG}}
+|score      = 0–0
+|team2      = {{fbaicon|MAR}} [[RS Berkane]]
+|goals1     =
+|goals2     =
+|stadium    = [[Estádio 11 de Novembro]], [[Luanda]]
+|attendance =
+|referee    = [[Pacifique Ndabihawenimana]] ([[Football Federation of Burundi|Burundi]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488090
+}}
+{{Football box
+|id         = Stellenbosch v Stade Malien
+|date       = {{Start date|2025|1|12|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Stellenbosch F.C.|Stellenbosch]] {{fbaicon|RSA}}
+|score      = 2–0
+|team2      = {{fbaicon|MLI}} [[Stade Malien]]
+|goals1     =
+*[[Fawaaz Basadien|Basadien]] {{goal|30|pen.}}
+*[[Jayden Adams|Adams]] {{goal|39}}
+|goals2     =
+|stadium    = [[Loftus Versfeld Stadium]], [[Pretoria]]
+|attendance =
+|referee    = [[Yannick Malala]] ([[Congolese Association Football Federation|DR&nbsp;Congo]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488091
+}}
+----
+{{Football box
+|id         = RS Berkane v Stellenbosch
+|date       = {{Start date|2025|1|19|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[RS Berkane]] {{fbaicon|MAR}}
+|score      = 5–0
+|team2      = {{fbaicon|RSA}} [[Stellenbosch F.C.|Stellenbosch]]
+|goals1     =
+*[[Oussama Lamlioui|Lamlioui]] {{goal|7}}
+*[[Youssef Mehri|Mehri]] {{goal|15}}
+*[[Paul Bassène|Bassène]] {{goal|66||84}}
+*[[Youssef Zghoudi|Zghoudi]] {{goal|80}}
+|goals2     =
+|stadium    = [[Berkane Municipal Stadium]], [[Berkane]]
+|attendance =
+|referee    = [[Ahmed Arajiga]] ([[Tanzania Football Federation|Tanzania]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488092
+}}
+{{Football box
+|id         = Stade Malien v Desportivo da LS
+|date       = {{Start date|2025|1|19|df=y}}
+|time       = {{UTZ|19:00|0}}
+|team1      = [[Stade Malien]] {{fbaicon|MLI}}
+|score      = 0–1
+|team2      = {{fbaicon|ANG}} [[C.D. Lunda Sul|Desportivo da LS]]
+|goals1     =
+|goals2     =
+*[[Joca (footballer, born August 1996)|Joca]] {{goal|24}}
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance =
+|referee    = [[Mustapha Ghorbal]] ([[Algerian Football Federation|Algeria]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488093
+}}
+
+===Group C===
+{{2024–25 CAF Confederation Cup group tables|Group C|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = ASEC Mimosas v ASC Jaraaf
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[ASEC Mimosas]] {{fbaicon|CIV}}
+|score      = 2–0
+|team2      = {{fbaicon|SEN}} [[ASC Jaraaf]]
+|goals1     =
+*[[Razack Cissé|Cissé]] {{goal|45}}
+*[[Kankonde Tshisungu|Tshisungu]] {{goal|71}}
+|goals2     =
+|stadium    = [[Felix Houphouet Boigny Stadium]], [[Abidjan]]
+|attendance =
+|referee    = [[Celso Armindo Alvação]] ([[Mozambican Football Federation|Mozambique]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488095
+}}
+{{Football box
+|id         = USM Alger v Orapa United
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[USM Alger]] {{fbaicon|ALG}}
+|score      = 6–0
+|team2      = {{fbaicon|BOT}} [[Orapa United F.C.|Orapa United]]
+|goals1     =
+*[[Ismaïl Belkacemi|Belkacemi]] {{goal|4||15}}
+*[[Saâdi Radouani|Radouani]] {{goal|34}}
+*[[Wale Musa Alli|Musa Alli]] {{goal|45+1}}
+*[[Nabil Lamara|Lamara]] {{goal|48}}
+*[[Islam Merili|Merili]] {{goal|71}}
+|goals2     =
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]]
+|attendance =
+|referee    = [[Lamin Jammeh]] ([[Gambian Football Federation|Gambia]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488094
+}}
+----
+{{Football box
+|id         = Orapa United v ASEC Mimosas
+|date       = {{Start date|2024|12|8|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Orapa United F.C.|Orapa United]] {{fbaicon|BOT}}
+|score      = 0–0
+|team2      = {{fbaicon|CIV}} [[ASEC Mimosas]]
+|goals1     =
+|goals2     =
+|stadium    = [[Obed Itani Chilume Stadium]], [[Francistown]]
+|attendance =
+|referee    = [[Abdou Abdel Mefire]] ([[Cameroonian Football Federation|Cameroon]]) 
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488097
+}}
+{{Football box
+|id         = ASC Jaraaf v USM Alger
+|date       = {{Start date|2024|12|8|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[ASC Jaraaf]] {{fbaicon|SEN}}
+|score      = 0–0
+|team2      = {{fbaicon|ALG}} [[USM Alger]]
+|goals1     =
+|goals2     =
+|stadium    = [[Diamniadio Olympic Stadium]], [[Dakar]]
+|attendance =
+|referee    = [[Samuel Uwikunda]] ([[Rwanda Football Federation|Rwanda]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488096
+}}
+----
+{{Football box
+|id         = Orapa United v ASC Jaraaf
+|date       = {{Start date|2024|12|15|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Orapa United F.C.|Orapa United]] {{fbaicon|BOT}}
+|score      = 0–0
+|team2      = {{fbaicon|SEN}} [[ASC Jaraaf]]
+|goals1     =
+|goals2     =
+|stadium    = [[Obed Itani Chilume Stadium]], [[Francistown]]
+|attendance =
+|referee    = [[Yannick Malala]] ([[Congolese Association Football Federation|DR&nbsp;Congo]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488098
+}}
+{{Football box
+|id         = USM Alger v ASEC Mimosas
+|date       = {{Start date|2024|12|15|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[USM Alger]] {{fbaicon|ALG}}
+|score      = 3–0
+|team2      = {{fbaicon|CIV}} [[ASEC Mimosas]]
+|goals1     =
+*[[Mohamed Ali Yabré|Yabré]] {{goal|16|o.g.}}
+*[[Ismaïl Belkacemi|Belkacemi]] {{goal|41|pen.|54}}
+|goals2     =
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]]
+|attendance =
+|referee    = [[Abdoulaye Manet]] ([[Guinean Football Federation|Guinea]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488099
+}}
+----
+{{Football box
+|id         = ASC Jaraaf v Orapa United
+|date       = {{Start date|2025|1|5|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[ASC Jaraaf]] {{fbaicon|SEN}}
+|score      = 1–0
+|team2      = {{fbaicon|BOT}} [[Orapa United F.C.|Orapa United]]
+|goals1     =
+*[[Almamy Fall|A. Fall]] {{goal|90+8}}
+|goals2     =
+|stadium    = [[Diamniadio Olympic Stadium]], [[Dakar]]
+|attendance =
+|referee    = [[Tanguy Mebiame]] ([[Gabonese Football Federation|Gabon]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488100
+}}
+{{Football box
+|id         = ASEC Mimosas v USM Alger
+|date       = {{Start date|2025|1|5|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[ASEC Mimosas]] {{fbaicon|CIV}}
+|score      = 1–1
+|team2      = {{fbaicon|ALG}} [[USM Alger]]
+|goals1     =
+*[[Salifou Diarrassouba|Diarrassouba]] {{goal|31}}
+|goals2     =
+*[[Mohamed Said Benmazouz|Benmazouz]] {{goal|71}}
+|stadium    = [[Felix Houphouet Boigny Stadium]], [[Abidjan]]
+|attendance =
+|referee    = [[Jean Pierre Nguiene]] ([[Congolese Football Federation|Congo]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488101
+}}
+----
+{{Football box
+|id         = Orapa United v USM Alger
+|date       = {{Start date|2025|1|12|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Orapa United F.C.|Orapa United]] {{fbaicon|BOT}}
+|score      = 1–2
+|team2      = {{fbaicon|ALG}} [[USM Alger]]
+|goals1     =
+*[[Kamogelo Moloi|Moloi]] {{goal|90+5}}
+|goals2     =
+*[[Sekou Gassama|Gassama]] {{goal|14}}
+*[[Houssam Ghacha|Ghacha]] {{goal|60}}
+|stadium    = [[Obed Itani Chilume Stadium]], [[Francistown]]
+|attendance =
+|referee    = [[Joseph Ogabor]] ([[Nigeria Football Federation|Nigeria]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488102
+}}
+{{Football box
+|id         = ASC Jaraaf v ASEC Mimosas
+|date       = {{Start date|2025|1|12|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[ASC Jaraaf]] {{fbaicon|SEN}}
+|score      = 1–0
+|team2      = {{fbaicon|CIV}} [[ASEC Mimosas]]
+|goals1     =
+*[[Abdoulaye Oualy|Oualy]] {{goal|26}}
+|goals2     =
+|stadium    = [[Diamniadio Olympic Stadium]], [[Dakar]]
+|attendance =
+|referee    = [[Jelly Alfred Chavani]] ([[South African Football Association|South&nbsp;Africa]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488103
+}}
+----
+{{Football box
+|id         = USM Alger v ASC Jaraaf
+|date       = {{Start date|2025|1|19|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[USM Alger]] {{fbaicon|ALG}}
+|score      = 2–0
+|team2      = {{fbaicon|SEN}} [[ASC Jaraaf]]
+|goals1     =
+*[[Ismaïl Belkacemi|Belkacemi]] {{goal|81}}
+*[[Saâdi Radouani|Radouani]] {{goal|90+9}}
+|goals2     =
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]]
+|attendance =
+|referee    = [[Aklesso Gnama]] ([[Togolese Football Federation|Togo]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488104
+}}
+{{Football box
+|id         = ASEC Mimosas v Orapa United
+|date       = {{Start date|2025|1|19|df=y}}
+|time       = {{UTZ|19:00|0}}
+|team1      = [[ASEC Mimosas]] {{fbaicon|CIV}}
+|score      = 4–0
+|team2      = {{fbaicon|BOT}} [[Orapa United F.C.|Orapa United]]
+|goals1     =
+*[[Célestin Ecua|Ecua]] {{goal|36||64}}
+*[[Armand Dagrou|Dagrou]] {{goal|79}}
+*[[Salifou Diarrassouba|Diarrassouba]] {{goal|90+2}}
+|goals2     =
+|stadium    = [[Felix Houphouet Boigny Stadium]], [[Abidjan]]
+|attendance =
+|referee    = [[Lamin Jammeh]] ([[Gambia Football Federation|Gambia]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488105
+}}
+
+===Group D===
+{{2024–25 CAF Confederation Cup group tables|Group D|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = Al Masry v Enyimba
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Al Masry SC|Al Masry]] {{fbaicon|EGY}}
+|score      = 2–0
+|team2      = {{fbaicon|NGA}} [[Enyimba F.C.|Enyimba]]
+|goals1     =
+*[[Mahmoud Hamada|Hamada]] {{goal|5||74}}
+|goals2     =
+|stadium    = [[Suez Canal Stadium]], [[Ismailia]]
+|attendance =
+|referee    = [[Boubou Traoré]] ([[Malian Football Federation|Mali]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488107
+}}
+{{Football box
+|id         = Zamalek v Black Bulls
+|date       = {{Start date|2024|11|27|df=y}}
+|time       = {{UTZ|21:00|2}}
+|team1      = [[Zamalek SC|Zamalek]] {{fbaicon|EGY}}
+|score      = 2–0
+|team2      = {{fbaicon|MOZ}} [[Associação Black Bulls|Black Bulls]]
+|goals1     =
+*[[Ahmed Abdel Rahim|Abdel Rahim]] {{goal|45}}
+*[[Nabil Emad|Donga]] {{goal|50}}
+|goals2     =
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Mohamed Diraneh Guedi]] ([[Djiboutian Football Federation|Djibouti]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488106
+}}
+----
+{{Football box
+|id         = Enyimba v Zamalek
+|date       = {{Start date|2024|12|8|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Enyimba F.C.|Enyimba]] {{fbaicon|NGA}}
+|score      = 2–2
+|team2      = {{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+|goals1     =
+*[[Ifeanyi Ihemekwele|Ihemekwele]] {{goal|45+4}}
+*[[Ufere Chinedu|Chinedu]] {{goal|57}}
+|goals2     =
+*[[Seifeddine Jaziri|Jaziri]] {{goal|33}}
+*[[Omar Faraj|Faraj]] {{goal|40}}
+|stadium    = [[Godswill Akpabio International Stadium]], [[Uyo]]
+|attendance =
+|referee    = [[Jean Claude Ishimwe]] ([[Rwanda Football Federation|Rwanda]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488108
+}}
+{{Football box
+|id         = Black Bulls v Al Masry
+|date       = {{Start date|2024|12|8|df=y}}
+|time       = {{UTZ|21:00|2}}
+|team1      = [[Associação Black Bulls|Black Bulls]] {{fbaicon|MOZ}}
+|score      = 1–1
+|team2      = {{fbaicon|EGY}} [[Al Masry SC|Al Masry]]
+|goals1     =
+*[[Nené (footballer, born 1996)|Nené]] {{goal|90+2}}
+|goals2     =
+*[[Mido Gaber|Gaber]] {{goal|10}}
+|stadium    = [[Estádio do Zimpeto]], [[Maputo]]
+|attendance =
+|referee    = [[Joseph Odey Ogabor]] ([[Nigeria Football Federation|Nigeria]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488109
+}}
+----
+{{Football box
+|id         = Black Bulls v Enyimba
+|date       = {{Start date|2024|12|15|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Associação Black Bulls|Black Bulls]] {{fbaicon|MOZ}}
+|score      = 3–0
+|team2      = {{fbaicon|NGA}} [[Enyimba F.C.|Enyimba]]
+|goals1     =
+*[[Rume Akporoh|Akporoh]] {{goal|16}}
+*[[Fidel Sousa|Fidel]] {{goal|57}}
+*[[Ayuba Francis Abubakar|Abubakar]] {{goal|64}}
+|goals2     =
+|stadium    = [[Estádio do Zimpeto]], [[Maputo]]
+|attendance =
+|referee    = [[Bamlak Tessema Weyesa]] ([[Ethiopian Football Federation|Ethiopia]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488110
+}}
+{{Football box
+|id         = Zamalek v Al Masry
+|date       = {{Start date|2024|12|15|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Zamalek SC|Zamalek]] {{fbaicon|EGY}}
+|score      = 1–0
+|team2      = {{fbaicon|EGY}} [[Al Masry SC|Al Masry]]
+|goals1     =
+*[[Ahmed Sayed|Zizo]] {{goal|63}}
+|goals2     =
+|stadium    = [[Borg El Arab Stadium]], [[Alexandria]]
+|attendance =
+|referee    = [[Mustapha Ghorbal]] ([[Algerian Football Federation|Algeria]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488111
+}}
+----
+{{Football box
+|id         = Enyimba v Black Bulls
+|date       = {{Start date|2025|1|5|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Enyimba F.C.|Enyimba]] {{fbaicon|NGA}}
+|score      = 4–1
+|team2      = {{fbaicon|MOZ}} [[Associação Black Bulls|Black Bulls]]
+|goals1     =
+*[[Joseph Atule|Atule]] {{goal|6||90}}
+*[[Ifeanyi Ihemekwele|Ihemekwele]] {{goal|45}}
+*[[Brown Ideye|Ideye]] {{goal|67}}
+|goals2     =
+*[[Ejaita Ifoni|Ifoni]] {{goal|12}}
+|stadium    = [[Godswill Akpabio International Stadium]], [[Uyo]]
+|attendance =
+|referee    = [[Mehrez Melki]] ([[Tunisian Football Federation|Tunisia]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488112
+}}
+{{Football box
+|id         = Al Masry v Zamalek
+|date       = {{Start date|2025|1|5|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Al Masry SC|Al Masry]] {{fbaicon|EGY}}
+|score      = 0–0
+|team2      = {{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+|goals1     =
+|goals2     =
+|stadium    = [[Borg El Arab Stadium]], [[Alexandria]]
+|attendance =
+|referee    = [[Lahlou Benbraham]] ([[Algerian Football Federation|Algeria]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488113
+}}
+----
+{{Football box
+|id         = Black Bulls v Zamalek
+|date       = {{Start date|2025|1|12|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Associação Black Bulls|Black Bulls]] {{fbaicon|MOZ}}
+|score      = 1–3
+|team2      = {{fbaicon|EGY}} [[Zamalek SC|Zamalek]]
+|goals1     =
+*[[Ejaita Ifoni|Ifoni]] {{goal|62}}
+|goals2     =
+*[[Hossam Ashraf|Ashraf]] {{goal|51||53}}
+*[[Ahmed Sayed|Zizo]] {{goal|82}}
+|stadium    = [[Cairo International Stadium]], [[Cairo]] ([[Egypt]])
+|attendance =
+|referee    = [[Fabricio Duarte]] ([[Cape Verdean Football Federation|Cape&nbsp;Verde]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488114
+}}
+{{Football box
+|id         = Enyimba v Al Masry
+|date       = {{Start date|2025|1|12|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Enyimba F.C.|Enyimba]] {{fbaicon|NGA}}
+|score      = 1–1
+|team2      = {{fbaicon|EGY}} [[Al Masry SC|Al Masry]]
+|goals1     =
+*[[Ifeanyi Ihemekwele|Ihemekwele]] {{goal|47}}
+|goals2     =
+*[[Mohamed Hashem (footballer)|Hashem]] {{goal|8}}
+|stadium    = [[Godswill Akpabio International Stadium]], [[Uyo]]
+|attendance =
+|referee    = [[Omar Artan]] ([[Somali Football Federation|Somalia]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488115
+}}
+----
+{{Football box
+|id         = Zamalek v Enyimba
+|date       = {{Start date|2025|1|19|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Zamalek SC|Zamalek]] {{fbaicon|EGY}}
+|score      = 3–1
+|team2      = {{fbaicon|NGA}} [[Enyimba F.C.|Enyimba]]
+|goals1     =
+*[[Mostafa Shalaby|Shalaby]] {{goal|29}}
+*[[Seifeddine Jaziri|Jaziri]] {{goal|48||87}}
+|goals2     =
+*[[Ifeanyi Ihemekwele|Ihemekwele]] {{goal|57}}
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Pierre Atcho]] ([[Gabonese Football Federation|Gabon]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488116
+}}
+{{Football box
+|id         = Al Masry v Black Bulls
+|date       = {{Start date|2025|1|19|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Al Masry SC|Al Masry]] {{fbaicon|EGY}}
+|score      = 3–1
+|team2      = {{fbaicon|MOZ}} [[Associação Black Bulls|Black Bulls]]
+|goals1     =
+*[[Fakhreddine Ben Youssef|Ben Youssef]] {{goal|22||42||45}}
+|goals2     =
+*[[Rume Akporoh|Akporoh]] {{goal|57}}
+|stadium    = [[Borg El Arab Stadium]], [[Alexandria]]
+|attendance =
+|referee    = [[Jeannot Franck Bito]] ([[Cameroonian Football Federation|Cameroon]])
+|report     = https://www.cafonline.com/caf-confederation-cup/match-centre?competition=772&season=2024&match=2488117
+}}
+
+==See also==
+*[[2024–25 CAF Champions League group stage]]
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.cafonline.com/caf-confederation-cup/ TotalEnergies CAF Confederation Cup], CAFonline.com
+
+{{2024–25 in African football (CAF)}}
+
+{{DEFAULTSORT:Caf Confederation Cup Group Stage 2024-25}}
+[[Category:2024–25 CAF Confederation Cup|*2]]
+[[Category:November 2024 sports events in Africa]]
+[[Category:December 2024 sports events in Africa]]
+[[Category:January 2025 sports events in Africa]]

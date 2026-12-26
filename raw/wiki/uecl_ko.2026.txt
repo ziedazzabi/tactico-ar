@@ -1,0 +1,1044 @@
+<!--2026-12-26T00:33:42Z-->
+{{Short description|European club football tournament}}
+{{Use dmy dates|date=December 2026}}
+The '''2026–27 UEFA Conference League knockout phase''' will begin on 18 February with the knockout phase play-offs and end on 2 June 2027 with the [[2027 UEFA Conference League final|final]] at [[Beşiktaş Stadium]] in [[Istanbul]], Turkey, to decide the champions of the [[2026–27 UEFA Conference League]].<ref name="schedule">{{cite web |url=https://www.uefa.com/uefaconferenceleague/news/02a6-20d57d15f093-a90cf54c928f-1000/ |title=2026/27 Conference League: Teams, dates, draws, format, final |publisher=UEFA |date=17 December 2026 |access-date=17 December 2026}}</ref> A total of 24 teams will compete in the knockout phase, with 16 entering in the play-offs and 8 receiving a [[Bye (sports)|bye]] to the round of 16.<ref name="regulations">{{cite web|url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Conference-League-2026/27-Online |title=Regulations of the UEFA Conference League, 2026/27 Season|publisher=UEFA|year=2026 |access-date=17 December 2026}}</ref>
+
+Times are [[Central European Time|CET]]/[[Central European Summer Time|CEST]],{{refn|group=note|[[Central European Time|CET]] ([[UTC+01:00|UTC+1]]) for dates up to 27 March 2027 (knockout phase play-offs and round of 16), and [[Central European Summer Time|CEST]] ([[UTC+02:00|UTC+2]]) for dates thereafter (quarter-finals, semi-finals and final).}} as listed by UEFA (local times, if different, are in parentheses).
+
+==Qualified teams==
+The knockout phase involves the top 24 teams that qualified from the [[2026–27 UEFA Conference League league phase|league phase]]. The top 8 teams received a [[Bye (sports)|bye]] to the round of 16, while teams finishing in positions 9 to 24 entered the knockout phase play-offs.
+<div style="display: inline-table; vertical-align: top;">
+{| class="wikitable" style="white-space:nowrap; background-color:#BBF3BB"
+|+ Entering the round of 16 (seeded)
+|-
+! {{Abbr|Pos|Position}}
+! style="width:210px" | Team
+|-
+! 1
+| {{fbaicon|FRA}} [[AS Monaco FC|Monaco]]
+|-
+! 2
+| {{fbaicon|GER}} [[SC Freiburg]]
+|-
+! 3
+| {{fbaicon|ITA}} [[Atalanta BC|Atalanta]]
+|-
+! 4
+| {{fbaicon|SUI}} [[FC Lugano|Lugano]]
+|-
+! 5
+| {{fbaicon|BEL}} [[Sint-Truidense VV|Sint-Truiden]]
+|-
+! 6
+| {{fbaicon|ENG}} [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|-
+! 7
+| {{fbaicon|TUR}} [[Trabzonspor]]
+|-
+! 8
+| {{fbaicon|NED}} [[FC Twente|Twente]]
+|}
+</div>
+<div style="display: inline-table; vertical-align: top;">
+{| class="wikitable" style="white-space:nowrap; background-color:#BBF3FF"
+|+ Entering the play-offs (seeded)
+|-
+! {{Abbr|Pos|Position}}
+! style="width:210px" | Team
+|-
+! 9
+| {{fbaicon|DEN}} [[FC Nordsjælland|Nordsjælland]]
+|-
+! 10
+| {{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+|-
+! 11
+| {{fbaicon|SRB}} [[Red Star Belgrade]]
+|-
+! 12
+| {{fbaicon|BEL}} [[KAA Gent|Gent]]
+|-
+! 13
+| {{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+|-
+! 14
+| {{fbaicon|POR}} [[S.C. Braga|Braga]]
+|-
+! 15
+| {{fbaicon|ROU}} [[CS Universitatea Craiova|Universitatea Craiova]]
+|-
+! 16
+| {{fbaicon|NOR}} [[SK Brann|Brann]]
+|}
+</div>
+<div style="display: inline-table; vertical-align: top;">
+{| class="wikitable" style="white-space:nowrap; background-color:#CCF9FF"
+|+ Entering the play-offs (unseeded)
+|-
+! {{Abbr|Pos|Position}}
+! style="width:210px" | Team
+|-
+! 17
+| {{fbaicon|NED}} [[AFC Ajax|Ajax]]
+|-
+! 18
+| {{fbaicon|DEN}} [[Aarhus Gymnastikforening|AGF]]
+|-
+! 19
+| {{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]]
+|-
+! 20
+| {{fbaicon|CZE}} [[FK Jablonec|Jablonec]]
+|-
+! 21
+| {{fbaicon|ALB}} [[KF Egnatia|Egnatia]]
+|-
+! 22
+| {{fbaicon|BUL}} [[PFC CSKA Sofia|CSKA Sofia]]
+|-
+! 23
+| {{fbaicon|ESP}} [[Getafe CF|Getafe]]
+|-
+! 24
+| {{fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]]
+|}
+</div>
+
+==Format==
+Each tie in the [[Single-elimination tournament|knockout phase]], apart from the final, is played over [[Two-legged tie|two legs]], with each team playing one leg at home. The team that scores more goals on aggregate over the two legs advances to the next round. If the aggregate score is level, then 30 minutes of [[Overtime (sports)#Association football|extra time]] is played (the [[away goals rule]] is not applied). If the score is still level at the end of extra time, the winners are decided by a [[Penalty shoot-out (association football)|penalty shoot-out]]. In the final, which is played as a single match, if the score is level at the end of normal time, extra time is played, followed by a penalty shoot-out if the score is still level.<ref name="regulations"/>
+
+===Draw procedure===
+<section begin=Format />
+In the knockout phase, there is no country protection, with teams from the same association able to face each other in any round. Teams can also face opponents they played during the league phase.
+
+The mechanism of the draws for each round is as follows:<ref name="regulations"/>
+*In the draw for the knockout phase play-offs, the eight teams finishing the league phase in positions 9–16 will be seeded, and the eight teams finishing the league phase in positions 17–24 will be unseeded. The draw will be split into four sections based on the predetermined bracket, with the seeded teams in each section drawn against one of their two possible unseeded opponents. The seeded teams will host the second leg.
+*In the draw for the round of 16, the eight teams finishing the league phase in positions 1–8 will be seeded, and the eight winners of the knockout phase play-offs will be unseeded. Again, the draw will be split into four sections based on the predetermined bracket, with the seeded teams in each section drawn against one of their two possible unseeded opponents. The seeded teams will host the second leg.
+
+In the quarter-finals and semi-finals, both the exact match pairings and order of legs were predetermined based on the tournament bracket. The teams with the better league phase ranking played the second leg of each round at home if they continued advancing. Should a seeded team have been beaten, the team that eliminated them would take over their seeding position. The winner of semi-final 1 was designated as the "home" team for the final (for administrative purposes, as it was played at a neutral venue).<section end=Format />
+
+In the knockout phase, teams from the same or nearby cities were not scheduled to play at home on the same day or on consecutive days, due to logistics and crowd control.<ref name="regulations"/>{{rp|at=Art. 24.02}} To avoid such scheduling conflict, if the two teams were drawn to play at home for the same leg, the home match of the team that had the lower league phase ranking (if in the same competition) or the team playing in lower tier competition (Conference League) was moved from Thursday from a regularly scheduled time to an earlier time slot, to a different day, and/or at an alternative venue without clashing any other competition. However, a fixture reversal only applied if a team qualified to play the second leg at home decided to inform the UEFA administration before the draw to reverse the tie and play the first leg at home and not a second leg at an alternative venue.<ref>{{cite web |title=Principles set by the UEFA Club Competitions Committee for the 2026/27 season – Stadium and City Clashes |url= https://editorial.uefa.com/resources/02a6-20dfda6ffff0-d948349184cb-1000/club_competitions_committee_-_principles_for_stadium_city_clashes_2026-27.pdf}}</ref>
+
+===Predetermined pairings===
+The bracket structure for the knockout phase was partially fixed in advance using [[Seeding (sports)|seeding]], with a symmetrical pattern on both sides.<ref name="regulations"/> Teams' positions in the bracket were determined by their final standings in the league phase, ensuring that higher-ranked teams face lower-ranked opponents in earlier rounds. As a result, certain sets of teams, such as the top two from the league phase, cannot meet until the final.
+
+The structure of each side of the bracket can be summarised as follows, with the exact pairings of the play-offs and round of 16 determined by a draw:{{refn|group=note|The draws determine the exact play-off and round of 16 pairings for each side of the bracket, which mirror each other. For example, if the team in 9th is drawn against 23rd in the play-offs, the team in 10th will be drawn against 24th on the other side of the bracket.}}
+*Knockout phase play-offs
+**Pairing I: 9/10 vs 23/24
+**Pairing II: 11/12 vs 21/22
+**Pairing III: 13/14 vs 19/20
+**Pairing IV: 15/16 vs 17/18
+*Round of 16
+**Pairing A: 1/2 vs Winner IV
+**Pairing B: 3/4 vs Winner III
+**Pairing C: 5/6 vs Winner II
+**Pairing D: 7/8 vs Winner I
+*Quarter-finals
+**Pairing 1: Winner A vs Winner D
+**Pairing 2: Winner B vs Winner C
+*Semi-finals: Winner 1 vs Winner 2
+
+==Schedule==
+The schedule is as follows (all draws are held at the UEFA headquarters in [[Nyon]], Switzerland).<ref name="schedule"/>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|Knockout phase play-offs
+|15 January 2027
+|18 February 2027
+|25 February 2027
+|-
+|Round of 16
+|26 February 2027
+|11 March 2027
+|18 March 2027
+|-
+|Quarter-finals
+|rowspan="3" {{N/a}}
+|8 April 2027
+|15 April 2027
+|-
+|Semi-finals
+|29 April 2027
+|6 May 2027
+|-
+|Final
+|colspan="2"|2 June 2027 at [[Beşiktaş Stadium]], [[Istanbul]]
+|}
+
+==Bracket==
+<section begin=Bracket />{{24TeamBracket-Info
+<!--Bracket settings-->
+|paramstyle=numbered
+|above=y
+|seeds=y
+|legs=2
+|RD5-legs=1
+|agg-width=40
+|score-width=20
+|aggregate=y
+|nowrap=y
+<!--Headings-->
+|RD1=[[#Knockout phase play-offs|Knockout phase play-offs]]
+|RD2=[[#Round of 16|Round of 16]]
+|RD3=[[#Quarter-finals|Quarter-finals]]
+|RD4=[[#Semi-finals|Semi-finals]]
+|RD5=[[#Final|Final]]
+<!--Knockout phase play-offs-->
+||21/22|[[KF Egnatia|Egnatia]] or [[PFC CSKA Sofia|CSKA Sofia]]||||11/12|[[Red Star Belgrade]] or [[KAA Gent|Gent]]|||
+||19/20|[[FC Midtjylland|Midtjylland]] or [[FK Jablonec|Jablonec]]||||13/14|[[Panathinaikos F.C.|Panathinaikos]] or [[S.C. Braga|Braga]]|||
+||23/24|[[Getafe CF|Getafe]] or [[Heart of Midlothian F.C.|Heart of Midlothian]]||||9/10|{{fbaicon|DEN}} [[FC Nordsjælland|Nordsjælland]] or [[F.C. Copenhagen|Copenhagen]]|||
+||17/18|[[AFC Ajax|Ajax]] or [[Aarhus Gymnastikforening|AGF]]||||15/16|[[CS Universitatea Craiova|Universitatea Craiova]] or [[SK Brann|Brann]]|||
+||22/21|[[PFC CSKA Sofia|CSKA Sofia]] or [[KF Egnatia|Egnatia]]||||12/11|[[KAA Gent|Gent]] or [[Red Star Belgrade]]|||
+||20/19|[[FK Jablonec|Jablonec]] or [[FC Midtjylland|Midtjylland]]||||14/13|[[S.C. Braga|Braga]] or [[Panathinaikos F.C.|Panathinaikos]]|||
+||24/23|[[Heart of Midlothian F.C.|Heart of Midlothian]] or [[Getafe CF|Getafe]]||||10/9|{{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]] or [[FC Nordsjælland|Nordsjælland]]|||
+||18/17|[[Aarhus Gymnastikforening|AGF]] or [[AFC Ajax|Ajax]]||||16/15|[[SK Brann|Brann]] or [[CS Universitatea Craiova|Universitatea Craiova]]|||
+<!--Round of 16-->
+|||{{fbaicon|}} Winner PO1||||5/6|[[Sint-Truidense VV|Sint-Truiden]] or [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]|||
+|||{{fbaicon|}} Winner PO2||||3/4|[[Atalanta BC|Atalanta]] or [[FC Lugano|Lugano]]|||
+|||{{fbaicon|}} Winner PO3||||7/8|[[Trabzonspor]] or [[FC Twente|Twente]]|||
+|||{{fbaicon|}} Winner PO4||||1/2|[[AS Monaco FC|Monaco]] or [[SC Freiburg]]|||
+|||{{fbaicon|}} Winner PO5||||6/5|[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]] or [[Sint-Truidense VV|Sint-Truiden]]|||
+|||{{fbaicon|}} Winner PO6||||4/3|[[FC Lugano|Lugano]] or [[Atalanta BC|Atalanta]]|||
+|||{{fbaicon|}} Winner PO7||||8/7|[[FC Twente|Twente]] or [[Trabzonspor]]|||
+|||{{fbaicon|}} Winner PO8||||2/1|[[SC Freiburg]] or [[AS Monaco FC|Monaco]]|||
+<!--Quarter-finals-->
+|||{{fbaicon|}} Winner R16–1|||||{{fbaicon|}} Winner R16–2|||
+|||{{fbaicon|}} Winner R16–3|||||{{fbaicon|}} Winner R16–4|||
+|||{{fbaicon|}} Winner R16–5|||||{{fbaicon|}} Winner R16–6|||
+|||{{fbaicon|}} Winner R16–7|||||{{fbaicon|}} Winner R16–8|||
+<!--Semi-finals-->
+|||{{fbaicon|}} Winner QF1|||||{{fbaicon|}} Winner QF2|||
+|||{{fbaicon|}} Winner QF3|||||{{fbaicon|}} Winner QF4|||
+<!--Final-->
+|2 June – [[Beşiktaş Stadium|Istanbul]]||{{fbaicon|}} Winner SF1|||{{fbaicon|}} Winner SF2|
+}}<section end=Bracket />
+
+==Knockout phase play-offs==
+<section begin=KPP />
+The draw for the knockout phase play-offs will be held on 15 January 2027.<section end=KPP />
+
+===Seeding===
+The draw will be split into four seeded and four unseeded pots, based on the predetermined pairings for the knockout phase. Teams are allocated based on their final position in the [[2026–27 UEFA Conference League league phase|league phase]]. Teams in positions 9 to 16 will be seeded (playing the second legs at home), while teams in positions 17 to 24 will be unseeded. The draw will begin with the unseeded teams, allocating them all to a tie. Once completed, all the seeded teams will be drawn into a tie as their opponents.
+
+{| class="wikitable" style="font-size:85%; white-space:nowrap;"
+|-
+! colspan="2" | 9/10 vs 23/24
+! colspan="2" | 11/12 vs 21/22
+|-
+! style="width:25%" | Seeded
+! style="width:25%" | Unseeded
+! style="width:25%" | Seeded
+! style="width:25%" | Unseeded
+|-
+| {{plainlist|
+*{{fbaicon|DEN}} [[FC Nordsjælland|Nordsjælland]]
+*{{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]]
+}}
+| {{plainlist|
+*{{fbaicon|ESP}} [[Getafe CF|Getafe]]
+*{{fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]]
+}}
+| {{plainlist|
+*{{fbaicon|SRB}} [[Red Star Belgrade]]
+*{{fbaicon|BEL}} [[KAA Gent|Gent]]
+}}
+| {{plainlist|
+*{{fbaicon|ALB}} [[KF Egnatia|Egnatia]]
+*{{fbaicon|BUL}} [[PFC CSKA Sofia|CSKA Sofia]]
+}}
+|}
+{| class="wikitable" style="font-size:85%; white-space:nowrap;"
+! colspan="2" | 13/14 vs 19/20
+! colspan="2" | 15/16 vs 17/18
+|-
+! style="width:25%" | Seeded
+! style="width:25%" | Unseeded
+! style="width:25%" | Seeded
+! style="width:25%" | Unseeded
+|-
+| {{plainlist|
+*{{fbaicon|GRE}} [[Panathinaikos F.C.|Panathinaikos]]
+*{{fbaicon|POR}} [[S.C. Braga|Braga]]
+}}
+| {{plainlist|
+*{{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]]
+*{{fbaicon|CZE}} [[FK Jablonec|Jablonec]]
+}}
+| {{plainlist|
+*{{fbaicon|ROU}} [[CS Universitatea Craiova|Universitatea Craiova]]
+*{{fbaicon|NOR}} [[SK Brann|Brann]]
+}}
+| {{plainlist|
+*{{fbaicon|NED}} [[AFC Ajax|Ajax]]
+*{{fbaicon|DEN}} [[Aarhus Gymnastikforening|AGF]]
+}}
+|}
+
+===Summary===
+<section begin=KPP />
+The first legs will be played on 18 February, and the second legs will be played on 25 February 2027.
+
+{{#invoke:Sports series|main|generate_links=y
+|[[KF Egnatia|Egnatia]] or [[PFC CSKA Sofia|CSKA Sofia]]||1|[[Red Star Belgrade]] or [[KAA Gent|Gent]]||18 Feb|25 Feb
+|[[FC Midtjylland|Midtjylland]] or [[FK Jablonec|Jablonec]]||2|[[Panathinaikos F.C.|Panathinaikos]] or [[S.C. Braga|Braga]]||18 Feb|25 Feb
+|[[Getafe CF|Getafe]] or [[Heart of Midlothian F.C.|Heart of Midlothian]]||3|[[FC Nordsjælland|Nordsjælland]] or [[F.C. Copenhagen|Copenhagen]]|DEN|18 Feb|25 Feb
+|[[AFC Ajax|Ajax]] or [[Aarhus Gymnastikforening|AGF]]||4|[[CS Universitatea Craiova|Universitatea Craiova]] or [[SK Brann|Brann]]||18 Feb|25 Feb
+|[[PFC CSKA Sofia|CSKA Sofia]] or [[KF Egnatia|Egnatia]]||5|[[KAA Gent|Gent]] or [[Red Star Belgrade]]||18 Feb|25 Feb
+|[[FK Jablonec|Jablonec]] or [[FC Midtjylland|Midtjylland]]||6|[[S.C. Braga|Braga]] or [[Panathinaikos F.C.|Panathinaikos]]||18 Feb|25 Feb
+|[[Heart of Midlothian F.C.|Heart of Midlothian]] or [[Getafe CF|Getafe]]||7|[[F.C. Copenhagen|Copenhagen]] or [[FC Nordsjælland|Nordsjælland]]|DEN|18 Feb|25 Feb
+|[[Aarhus Gymnastikforening|AGF]] or [[AFC Ajax|Ajax]]||8|[[SK Brann|Brann]] or [[CS Universitatea Craiova|Universitatea Craiova]]||18 Feb|25 Feb
+}}<section end=KPP />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2027|2|18|df=y}}
+|time       = 
+|team1      = [[KF Egnatia|Egnatia]] or [[PFC CSKA Sofia|CSKA Sofia]] {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[Red Star Belgrade]] or [[KAA Gent|Gent]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|2|25|df=y}}
+|time       = 
+|team1      = Red Star Belgrade or Gent {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Egnatia or CSKA Sofia
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|2|18|df=y}}
+|time       = 
+|team1      = [[FC Midtjylland|Midtjylland]] or [[FK Jablonec|Jablonec]] {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[Panathinaikos F.C.|Panathinaikos]] or [[S.C. Braga|Braga]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|2|25|df=y}}
+|time       = 
+|team1      = Panathinaikos or Braga {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Midtjylland or Jablonec
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|2|18|df=y}}
+|time       = 
+|team1      = [[Getafe CF|Getafe]] or [[Heart of Midlothian F.C.|Heart of Midlothian]] {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|DEN}} [[FC Nordsjælland|Nordsjælland]] or [[F.C. Copenhagen|Copenhagen]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|2|25|df=y}}
+|time       = 
+|team1      = Nordsjælland or Copenhagen {{fbaicon|DEN}}
+|score      =
+|team2      = {{fbaicon|}} Getafe or Heart of Midlothian
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|2|18|df=y}}
+|time       = 
+|team1      = [[AFC Ajax|Ajax]] or [[Aarhus Gymnastikforening|AGF]] {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[CS Universitatea Craiova|Universitatea Craiova]] or [[SK Brann|Brann]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|2|25|df=y}}
+|time       = 
+|team1      = Universitatea Craiova or Brann {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Ajax or AGF
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|2|18|df=y}}
+|time       = 
+|team1      = [[PFC CSKA Sofia|CSKA Sofia]] or [[KF Egnatia|Egnatia]] {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[KAA Gent|Gent]] or [[Red Star Belgrade]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|2|25|df=y}}
+|time       = 
+|team1      = Gent or Red Star Belgrade {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} CSKA Sofia or Egnatia
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|2|18|df=y}}
+|time       = 
+|team1      = [[FK Jablonec|Jablonec]] or [[FC Midtjylland|Midtjylland]] {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[S.C. Braga|Braga]] or [[Panathinaikos F.C.|Panathinaikos]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|2|25|df=y}}
+|time       = 
+|team1      = Braga or Panathinaikos {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Jablonec or Midtjylland
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|2|18|df=y}}
+|time       = 
+|team1      = [[Heart of Midlothian F.C.|Heart of Midlothian]] or [[Getafe CF|Getafe]] {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|DEN}} [[F.C. Copenhagen|Copenhagen]] or [[FC Nordsjælland|Nordsjælland]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|2|25|df=y}}
+|time       = 
+|team1      = Copenhagen or Nordsjælland {{fbaicon|DEN}}
+|score      =
+|team2      = {{fbaicon|}} Heart of Midlothian or Getafe
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|2|18|df=y}}
+|time       = 
+|team1      = [[Aarhus Gymnastikforening|AGF]] or [[AFC Ajax|Ajax]] {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[SK Brann|Brann]] or [[CS Universitatea Craiova|Universitatea Craiova]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|2|25|df=y}}
+|time       = 
+|team1      = Brann or Universitatea Craiova {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} AGF or Ajax
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= February 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+
+==Round of 16==
+<section begin=R16 />
+The draw for the round of 16 will be held on 26 February 2027.<section end=R16 />
+
+===Seeding===
+As the bracket was fixed, the draw will contain only four seeded pots, based on the predetermined pairings for the knockout phase, with the top eight teams allocated based on their final position in the [[2026–27 UEFA Conference League league phase|league phase]]. Teams in positions 1 to 8 will be seeded (playing the second legs at home), while the bracket positions of the winners of the knockout phase play-offs (unseeded) will be predetermined. The top eight teams will be drawn into the bracket against one of their two possible opponents.
+
+{| class="wikitable" style="font-size:85%; white-space:nowrap;"
+|-
+! colspan="2" | 1/2 vs 15/16/17/18
+! colspan="2" | 3/4 vs 13/14/19/20
+|-
+! style="width:25%" | Seeded
+! style="width:25%" | Predetermined
+! style="width:25%" | Seeded
+! style="width:25%" | Predetermined
+|-
+| {{plainlist|
+*{{fbaicon|FRA}} [[AS Monaco FC|Monaco]]
+*{{fbaicon|GER}} [[SC Freiburg]]
+}}
+| {{plainlist|
+*Winner PO4
+*Winner PO8
+}}
+| {{plainlist|
+*{{fbaicon|ITA}} [[Atalanta BC|Atalanta]]
+*{{fbaicon|SUI}} [[FC Lugano|Lugano]]
+}}
+| {{plainlist|
+*Winner PO2
+*Winner PO6
+}}
+|}
+{| class="wikitable" style="font-size:85%; white-space:nowrap;"
+! colspan="2" | 5/6 vs 11/12/21/22
+! colspan="2" | 7/8 vs 9/10/23/24
+|-
+! style="width:25%" | Seeded
+! style="width:25%" | Predetermined
+! style="width:25%" | Seeded
+! style="width:25%" | Predetermined
+|-
+| {{plainlist|
+*{{fbaicon|BEL}} [[Sint-Truidense VV|Sint-Truiden]]
+*{{fbaicon|ENG}} [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+}}
+| {{plainlist|
+*Winner PO1
+*Winner PO5
+}}
+| {{plainlist|
+*{{fbaicon|TUR}} [[Trabzonspor]]
+*{{fbaicon|NED}} [[FC Twente|Twente]]
+}}
+| {{plainlist|
+*Winner PO3
+*Winner PO7
+}}
+|}
+
+===Summary===
+<section begin=R16 />
+The first legs will be played on 11 March, and the second legs will be played on 18 March 2027.
+
+{{#invoke:Sports series|main|generate_links=y
+|Winner PO1||1|[[Sint-Truidense VV|Sint-Truiden]] or [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]||11 Mar|18 Mar
+|Winner PO2||2|[[Atalanta BC|Atalanta]] or [[FC Lugano|Lugano]]||11 Mar|18 Mar
+|Winner PO3||3|[[Trabzonspor]] or [[FC Twente|Twente]]||11 Mar|18 Mar
+|Winner PO4||4|[[AS Monaco FC|Monaco]] or [[SC Freiburg]]||11 Mar|18 Mar
+|Winner PO5||5|[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]] or [[Sint-Truidense VV|Sint-Truiden]]||11 Mar|18 Mar
+|Winner PO6||6|[[FC Lugano|Lugano]] or [[Atalanta BC|Atalanta]]||11 Mar|18 Mar
+|Winner PO7||7|[[FC Twente|Twente]] or [[Trabzonspor]]||11 Mar|18 Mar
+|Winner PO8||8|[[SC Freiburg]] or [[AS Monaco FC|Monaco]]||11 Mar|18 Mar
+}}<section end=R16 />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2027|3|11|df=y}}
+|time       = 
+|team1      = Winner PO1 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[Sint-Truidense VV|Sint-Truiden]] or [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|3|18|df=y}}
+|time       = 
+|team1      = Sint-Truiden or Brighton & Hove Albion {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner PO1
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|3|11|df=y}}
+|time       = 
+|team1      = Winner PO2 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[Atalanta BC|Atalanta]] or [[FC Lugano|Lugano]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|3|18|df=y}}
+|time       = 
+|team1      = Atalanta or Lugano {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner PO2
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|3|11|df=y}}
+|time       = 
+|team1      = Winner PO3 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[Trabzonspor]] or [[FC Twente|Twente]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|3|18|df=y}}
+|time       = 
+|team1      = Trabzonspor or Twente {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner PO3
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|3|11|df=y}}
+|time       = 
+|team1      = Winner PO4 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[AS Monaco FC|Monaco]] or [[SC Freiburg]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|3|18|df=y}}
+|time       = 
+|team1      = Monaco or SC Freiburg {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner PO4
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|3|11|df=y}}
+|time       = 
+|team1      = Winner PO5 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]] or [[Sint-Truidense VV|Sint-Truiden]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|3|18|df=y}}
+|time       = 
+|team1      = Brighton & Hove Albion or Sint-Truiden {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner PO5
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|3|11|df=y}}
+|time       = 
+|team1      = Winner PO6 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[FC Lugano|Lugano]] or [[Atalanta BC|Atalanta]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|3|18|df=y}}
+|time       = 
+|team1      = Lugano or Atalanta {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner PO6
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|3|11|df=y}}
+|time       = 
+|team1      = Winner PO7 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[FC Twente|Twente]] or [[Trabzonspor]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|3|18|df=y}}
+|time       = 
+|team1      = Twente or Trabzonspor {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner PO7
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|3|11|df=y}}
+|time       = 
+|team1      = Winner PO8 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} [[SC Freiburg]] or [[AS Monaco FC|Monaco]]
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|3|18|df=y}}
+|time       = 
+|team1      = SC Freiburg or Monaco {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner PO8
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= March 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+
+==Quarter-finals==
+
+===Summary===
+<section begin=QF />
+The first legs will be played on 8 April, and the second legs will be played on 15 April 2027.
+
+{{#invoke:Sports series|main|generate_links=y
+|Winner R16–1||1|Winner R16–2||8 Apr|15 Apr
+|Winner R16–3||2|Winner R16–4||8 Apr|15 Apr
+|Winner R16–5||3|Winner R16–6||8 Apr|15 Apr
+|Winner R16–7||4|Winner R16–8||8 Apr|15 Apr
+}}<section end=QF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2027|4|8|df=y}}
+|time       = 
+|team1      = Winner R16–1 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner R16–2
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= April 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|4|15|df=y}}
+|time       = 
+|team1      = Winner R16–2 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner R16–1
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= April 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|4|8|df=y}}
+|time       = 
+|team1      = Winner R16–3 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner R16–4
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= April 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|4|15|df=y}}
+|time       = 
+|team1      = Winner R16–4 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner R16–3
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= April 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|4|8|df=y}}
+|time       = 
+|team1      = Winner R16–5 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner R16–6
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= April 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|4|15|df=y}}
+|time       = 
+|team1      = Winner R16–6 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner R16–5
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= April 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|4|8|df=y}}
+|time       = 
+|team1      = Winner R16–7 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner R16–8
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= April 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|4|15|df=y}}
+|time       = 
+|team1      = Winner R16–8 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner R16–7
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= April 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+
+==Semi-finals==
+
+===Summary===
+<section begin=SF />
+The first legs will be played on 29 April, and the second legs will be played on 6 May 2027.
+
+{{#invoke:Sports series|main|generate_links=y
+|Winner QF1||1|Winner QF2||29 Apr|6 May
+|Winner QF3||2|Winner QF4||29 Apr|6 May
+}}<section end=SF />
+
+===Matches===
+{{Football box
+|date       = {{Start date|2027|4|29|df=y}}
+|time       = 21:00
+|team1      = Winner QF1 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner QF2
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= April 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|5|6|df=y}}
+|time       = 21:00
+|team1      = Winner QF2 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner QF1
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= May 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+----
+{{Football box
+|date       = {{Start date|2027|4|29|df=y}}
+|time       = 21:00
+|team1      = Winner QF3 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner QF4
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= April 2027}}</ref>-->
+}}
+{{Football box
+|date       = {{Start date|2027|5|6|df=y}}
+|time       = 21:00
+|team1      = Winner QF4 {{fbaicon|}}
+|score      =
+|team2      = {{fbaicon|}} Winner QF3
+|goals1     =
+|goals2     =
+|stadium    =
+|attendance =
+|referee    =
+|report     = <!--Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match// |title= vs  |publisher=UEFA |access-date= May 2027}}</ref>-->
+}}
+<!--'' won – on aggregate.''-->
+
+==Final==
+<section begin=F />
+{{main|2027 UEFA Conference League final}}
+
+The final will be played on 2 June 2027 at [[Beşiktaş Stadium]] in [[Istanbul]]. The winner of semi-final 1 was designated as the "home" team for administrative purposes.
+{{:2027 UEFA Conference League final}}<section end=F />
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaconferenceleague/}}
+
+{{UEFA Conference League phases}}
+{{2026–27 in European football (UEFA)}}
+
+{{DEFAULTSORT:Uefa Conference League Knockout Phase 2026-27}}
+[[Category:2026–27 UEFA Conference League|*3]]
+[[Category:February 2027 sports events in Europe]]
+[[Category:March 2027 sports events in Europe]]
+[[Category:April 2027 sports events in Europe]]
+[[Category:May 2027 sports events in Europe]]
+[[Category:June 2027 sports events in Europe]]
+[[Category:UEFA Conference League knockout phases|2026-27]]

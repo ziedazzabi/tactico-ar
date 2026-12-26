@@ -1,0 +1,981 @@
+<!--2026-11-29T03:03:26Z-->
+{{Short description|International football competition}}
+{{Infobox international football competition
+|name         = CAF Champions League group stage
+|year         = 2024–25
+|dates        = {{nowrap|26 November 2024 – 19 January 2025}}
+|matches      = 48
+|goals        = 110
+|prev_season  = [[2023–24 CAF Champions League group stage|2023–24]]
+|next_season  = [[2025–26 CAF Champions League group stage|2025–26]]
+}}
+The '''2024–25 CAF Champions League group stage''' began on 26 November 2024 and ended on 19 January 2025. 16 teams competed in the group stage to decide the eight places in the [[2024–25 CAF Champions League knockout stage|knockout stage]] of the [[2024–25 CAF Champions League]].
+
+==Draw==
+<section begin=Draw />
+The draw for the group stage was held on 7 October 2024, 11:00 [[Greenwich Mean Time|GMT]] (14:00 [[Egypt Standard Time|local time]], [[UTC+03:00|UTC+3]]), in [[Cairo]], [[Egypt]].<ref>{{cite web |url=https://www.cafonline.com/news/caf-announces-totalenergies-caf-champions-league-and-totalenergies-caf-confederation-cup-group-stage-draw-date/ |title=CAF announces TotalEnergies CAF Champions League and TotalEnergies CAF Confederation Cup Group Stage Draw Date |website=Confederation of African Football |date=22 September 2023 |language=en}}</ref> The 16 winners of the [[2024–25 CAF Champions League qualifying rounds#Second round|second round]] of [[2024–25 CAF Champions League qualifying rounds|qualifying rounds]] were drawn into four groups of four.
+
+The teams were seeded by their performances in the CAF competitions for the previous five seasons ([[CAF 5-year ranking]] points shown next to every team). Each group contained one team from each of Pot 1, Pot 2, Pot 3, and Pot 4, and each team were allocated to the positions in their group according to their pot.<section end="Draw" />
+
+{| style="margin:auto;text-align:left"
+|- valign=top
+|
+{| class="wikitable" style="white-space:nowrap"
+|+Pot 1
+|-
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+| style="text-align:center" | 87
+|-
+| {{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+| style="text-align:center" | 61
+|-
+| {{fbaicon|RSA}} [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+| style="text-align:center" | 54
+|-
+| {{fbaicon|COD}} [[TP Mazembe]]
+| style="text-align:center" | 38
+|-
+|}
+|
+{| class="wikitable" style="white-space:nowrap"
+|+Pot 2
+|-
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|ALG}} [[CR Belouizdad]]
+| style="text-align:center" | 37
+|-
+| {{fbaicon|MAR}} [[Raja CA]]
+| style="text-align:center" | 35
+|-
+| {{fbaicon|TAN}} [[Young Africans S.C.|Young Africans]]
+| style="text-align:center" | 31
+|-
+| {{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+| style="text-align:center" | 29
+|-
+|}
+|
+{| class="wikitable" style="white-space:nowrap"
+|+Pot 3
+|-
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|SDN}} [[Al-Hilal Club (Omdurman)|Al Hilal]]
+| style="text-align:center" | 25
+|-
+| {{fbaicon|RSA}} [[Orlando Pirates F.C.|Orlando Pirates]]
+| style="text-align:center" | 16
+|-
+| {{fbaicon|ANG}} [[G.D. Sagrada Esperança|Sagrada Esperança]]
+| style="text-align:center" | 8
+|-
+| {{fbaicon|MAR}} [[AS FAR]]
+| style="text-align:center" | 8
+|-
+|}
+|
+{| class="wikitable" style="white-space:nowrap"
+|+Pot 4
+|-
+! style="width:150px" | Team
+! {{Abbr|Pts|CAF points}}
+|-
+| {{fbaicon|ALG}} [[MC Alger]]
+| style="text-align:center" | 6
+|-
+| {{fbaicon|MLI}} [[Djoliba AC|Djoliba]]
+| style="text-align:center" | 1
+|-
+| {{fbaicon|COD}} [[AS Maniema Union]]
+| style="text-align:center" | —
+|-
+| {{fbaicon|CIV}} [[Stade d'Abidjan]]
+| style="text-align:center" | —
+|}
+|}
+
+==Format==
+<section begin="Format" />
+In the group stage, each group was played on a home-and-away [[round-robin tournament|round-robin]] basis. The winners and runners-up of each group advanced to the [[2024–25 CAF Champions League knockout stage#Quarter-finals|quarter-finals]] of the [[2024–25 CAF Champions League knockout stage|knockout stage]].
+<section end="Format" />
+===Tiebreakers===
+The teams were ranked according to [[Three points for a win|points]] (3 points for a win, 1 point for a draw, 0 points for a loss). If tied on points, tiebreakers were applied in the following order (Regulations III. 20 & 21):
+#Points in head-to-head matches among tied teams;
+#[[Goal difference]] in head-to-head matches among tied teams;
+#Goals scored in head-to-head matches among tied teams;
+#[[Away goals rule|Away goals]] scored in head-to-head matches among tied teams;
+#If more than two teams were tied, and after applying all head-to-head criteria above, a subset of teams was still tied, all head-to-head criteria above were reapplied exclusively to this subset of teams;
+#Goal difference in all group matches;
+#Goals scored in all group matches;
+#Away goals scored in all group matches;
+#Drawing of lots.
+
+==Schedule==
+The schedule of each matchday was as follows.
+
+{| class="wikitable" style="text-align:center"
+|-
+!Matchday
+!Dates
+!Matches
+|-
+|Matchday 1
+|26 November 2024
+|Team 1 vs. Team 4, Team 2 vs. Team 3
+|-
+|Matchday 2
+|6–7 December 2024
+|Team 3 vs. Team 1, Team 4 vs. Team 2
+|-
+|Matchday 3
+|13–14 December 2024
+|Team 4 vs. Team 3, Team 1 vs. Team 2
+|-
+|Matchday 4
+|3–4 January 2025
+|Team 3 vs. Team 4, Team 2 vs. Team 1
+|-
+|Matchday 5
+|10–11 January 2025
+|Team 4 vs. Team 1, Team 3 vs. Team 2
+|-
+|Matchday 6
+|17–18 January 2025
+|Team 1 vs. Team 3, Team 2 vs. Team 4
+|}
+
+==Groups==
+''All times are local''.
+
+===Group A===
+{{2024–25 CAF Champions League group tables|Group A|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = TP Mazembe v MC Alger
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[TP Mazembe]] {{fbaicon|COD}}
+|score      = 0–0
+|team2      = {{fbaicon|ALG}} [[MC Alger]]
+|goals1     =
+|goals2     =
+|stadium    = [[Stade TP Mazembe]], [[Lubumbashi]]
+|attendance =
+|referee    = [[Patrice Milazare]] ([[Mauritius Football Association|Mauritius]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488022
+}}
+{{Football box
+|id         = Young Africans v Al Hilal
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Young Africans S.C.|Young Africans]] {{fbaicon|TAN}}
+|score      = 0–2
+|team2      = {{fbaicon|SDN}} [[Al-Hilal Club (Omdurman)|Al Hilal]]
+|goals1     =
+|goals2     =
+*[[Adama Coulibaly (footballer, born 2006)|Coulibaly]] {{goal|63}}
+*[[Yaser Muzmel|Muzmel]] {{goal|90}}
+|stadium    = [[Benjamin Mkapa Stadium]], [[Dar es Salaam]]
+|attendance =
+|referee    = [[Samir Guezzaz]] ([[Royal Moroccan Football Federation|Morocco]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488023
+}}
+----
+{{Football box
+|id         = MC Alger v Young Africans
+|date       = {{Start date|2024|12|7|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[MC Alger]] {{fbaicon|ALG}}
+|score      = 2–0
+|team2      = {{fbaicon|TAN}} [[Young Africans S.C.|Young Africans]]
+|goals1     =
+*[[Ayoub Abdellaoui|Abdellaoui]] {{goal|64}}
+*[[Sofiane Bayazid|Bayazid]] {{goal|90+5}}
+|goals2     =
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]]
+|attendance =
+|referee    = [[Daniel Nii Laryea]] ([[Ghana Football Association|Ghana]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488025
+}}
+{{Football box
+|id         = Al Hilal v TP Mazembe
+|date       = {{Start date|2024|12|8|df=y}}
+|time       = {{UTZ|19:00|0}}
+|team1      = [[Al-Hilal Club (Omdurman)|Al Hilal]] {{fbaicon|SDN}}
+|score      = 2–1
+|team2      = {{fbaicon|COD}} [[TP Mazembe]]
+|goals1     =
+*[[Mohamed Abdelrahman (footballer, born 1993)|Abdelrahman]] {{goal|22|pen.}}
+*[[Jean Claude Girumugisha|Girumugisha]] {{goal|90+1}}
+|goals2     =
+*[[Oscar Kabwit|Kabwit]] {{goal|64}}
+|stadium    = [[Cheikha Ould Boïdiya Stadium]], [[Nouakchott]] ([[Mauritania]]){{refn|group=note|name=Al Hilal|Al Hilal played their home matches at [[Cheikha Ould Boïdiya Stadium]] in [[Nouakchott]] ([[Mauritania]]), instead of their regular stadium, [[Al-Hilal Stadium|Al Hilal Stadium]], [[Omdurman]], due to the [[Sudanese civil war (2023–present)|Sudanese civil war]].}}
+|attendance =
+|referee    = [[Amin Omar]] ([[Egyptian Football Association|Egypt]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488024
+}}
+----
+{{Football box
+|id         = TP Mazembe v Young Africans
+|date       = {{Start date|2024|12|14|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[TP Mazembe]] {{fbaicon|COD}}
+|score      = 1–1
+|team2      = {{fbaicon|TAN}} [[Young Africans S.C.|Young Africans]]
+|goals1     =
+*[[Cheick Oumar Abdallah Fofana|Fofana]] {{goal|41}}
+|goals2     =
+*[[Prince Dube|Dube]] {{goal|90+4}}
+|stadium    = [[Stade TP Mazembe]], [[Lubumbashi]]
+|attendance =
+|referee    = [[Ibrahim Kalilou Traoré]] ([[Ivorian Football Federation|Ivory&nbsp;Coast]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488027
+}}
+{{Football box
+|id         = MC Alger v Al Hilal
+|date       = {{Start date|2024|12|14|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[MC Alger]] {{fbaicon|ALG}}
+|score      = 0–1
+|team2      = {{fbaicon|SDN}} [[Al-Hilal Club (Omdurman)|Al Hilal]]
+|goals1     =
+|goals2     =
+*[[Guessouma Fofana|G. Fofana]] {{goal|76}}
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]]
+|attendance =
+|referee    = [[Djindo Louis Houngnandande]] ([[Benin Football Federation|Benin]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488026
+}}
+----
+{{Football box
+|id         = Young Africans v TP Mazembe
+|date       = {{Start date|2025|1|4|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Young Africans S.C.|Young Africans]] {{fbaicon|TAN}}
+|score      = 3–1
+|team2      = {{fbaicon|COD}} [[TP Mazembe]]
+|goals1     =
+*[[Clement Mzize|Mzize]] {{goal|33||60}}
+*[[Stephane Aziz Ki|Aziz Ki]] {{goal|56}}
+|goals2     =
+*[[Alioune Badara Faty|Faty]] {{goal|16|pen.}}
+|stadium    = [[Benjamin Mkapa Stadium]], [[Dar es Salaam]]
+|attendance =
+|referee    = [[Ahmad Heeralall]] ([[Mauritius Football Association|Mauritius]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488029
+}}
+{{Football box
+|id         = Al Hilal v MC Alger
+|date       = {{Start date|2025|1|5|df=y}}
+|time       = {{UTZ|19:00|0}}
+|team1      = [[Al-Hilal Club (Omdurman)|Al Hilal]] {{fbaicon|SDN}}
+|score      = 1–1
+|team2      = {{fbaicon|ALG}} [[MC Alger]]
+|goals1     =
+*[[Jean Claude Girumugisha|Girumugisha]] {{goal|78}}
+|goals2     =
+*[[Sofiane Bayazid|Bayazid]] {{goal|5}}
+|stadium    = [[Cheikha Ould Boïdiya Stadium]], [[Nouakchott]] ([[Mauritania]]){{refn|group=note|name=Al Hilal}}
+|attendance =
+|referee    = [[Ibrahim Kalilou Traoré]] ([[Ivorian Football Federation|Ivory&nbsp;Coast]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488028
+}}
+----
+{{Football box
+|id         = MC Alger v TP Mazembe
+|date       = {{Start date|2025|1|10|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[MC Alger]] {{fbaicon|ALG}}
+|score      = 1–0
+|team2      = {{fbaicon|COD}} [[TP Mazembe]]
+|goals1     =
+*[[Akram Bouras|Bouras]] {{goal|36|pen.}}
+|goals2     =
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]]
+|attendance =
+|referee    = [[Abongile Tom]] ([[South African Football Association|South&nbsp;Africa]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488030
+}}
+{{Football box
+|id         = Al Hilal v Young Africans
+|date       = {{Start date|2025|1|12|df=y}}
+|time       = {{UTZ|19:00|0}}
+|team1      = [[Al-Hilal Club (Omdurman)|Al Hilal]] {{fbaicon|SDN}}
+|score      = 0–1
+|team2      = {{fbaicon|TAN}} [[Young Africans S.C.|Young Africans]]
+|goals1     =
+|goals2     =
+*[[Stephane Aziz Ki|Aziz Ki]] {{goal|7}}
+|stadium    = [[Cheikha Ould Boïdiya Stadium]], [[Nouakchott]] ([[Mauritania]]){{refn|group=note|name=Al Hilal}}
+|attendance =
+|referee    = [[Samuel Uwikunda]] ([[Rwanda Football Federation|Rwanda]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488031
+}}
+----
+{{Football box
+|id         = TP Mazembe v Al Hilal
+|date       = {{Start date|2025|1|18|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[TP Mazembe]] {{fbaicon|COD}}
+|score      = 4–0
+|team2      = {{fbaicon|SDN}} [[Al-Hilal Club (Omdurman)|Al Hilal]]
+|goals1     =
+*[[Jean Diouf|Diouf]] {{goal|21}}
+*[[Ibrahima Keita (footballer)|Keita]] {{goal|29}}
+*[[Merceil Ngimbi|Ngimbi]] {{goal|58}}
+*[[Suleman Shaibu|Shaibu]] {{goal|89|pen.}}
+|goals2     =
+|stadium    = [[Stade TP Mazembe]], [[Lubumbashi]]
+|attendance =
+|referee    = [[Jalal Jayed]] ([[Royal Moroccan Football Federation|Morocco]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488032
+}}
+{{Football box
+|id         = Young Africans v MC Alger
+|date       = {{Start date|2025|1|18|df=y}}
+|time       = {{UTZ|16:00|3}}
+|team1      = [[Young Africans S.C.|Young Africans]] {{fbaicon|TAN}}
+|score      = 0–0
+|team2      = {{fbaicon|ALG}} [[MC Alger]]
+|goals1     =
+|goals2     =
+|stadium    = [[Benjamin Mkapa Stadium]], [[Dar es Salaam]]
+|attendance =
+|referee    = [[Patrice Milazare]] ([[Mauritius Football Association|Mauritius]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488033
+}}
+
+===Group B===
+{{2024–25 CAF Champions League group tables|Group B|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = Mamelodi Sundowns v AS Maniema Union
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]] {{fbaicon|RSA}}
+|score      = 0–0
+|team2      = {{fbaicon|COD}} [[AS Maniema Union]]
+|goals1     =
+|goals2     =
+|stadium    = [[Loftus Versfeld Stadium]], [[Pretoria]]
+|attendance =
+|referee    = [[Mohamed Maarouf]] ([[Egyptian Football Association|Egypt]]) 
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488034
+}}
+{{Football box
+|id         = Raja CA v AS FAR
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[Raja CA]] {{fbaicon|MAR}}
+|score      = 0–2
+|team2      = {{fbaicon|MAR}} [[AS FAR]]
+|goals1     =
+|goals2     =
+*[[Ahmed Hammoudan|Hammoudan]] {{goal|41}}
+*[[Khalid Aït Ouarkhane|Aït Ouarkhane]] {{goal|90+7}}
+|stadium    = [[Larbi Zaouli Stadium]], [[Casablanca]]{{refn|group=note|name=Raja CA|Raja CA played their home matches at [[Larbi Zaouli Stadium]], instead of their regular stadium, [[Stade Mohammed V]], both located in [[Casablanca]], due to renovation works.}}
+|attendance =
+|referee    = [[Issa Sy]] ([[Senegalese Football Federation|Senegal]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488035
+}}
+----
+{{Football box
+|id         = AS Maniema Union v Raja CA
+|date       = {{Start date|2024|12|7|df=y}}
+|time       = {{UTZ|14:00|1}}
+|team1      = [[AS Maniema Union]] {{fbaicon|COD}}
+|score      = 1–1
+|team2      = {{fbaicon|MAR}} [[Raja CA]]
+|goals1     =
+*[[Joseph Bakasu|Bakasu]] {{goal|79}}
+|goals2     =
+*[[Younes Najjari|Najjari]] {{goal|17}}
+|stadium    = [[Stade des Martyrs]], [[Kinshasa]]{{refn|group=note|name=AS Maniema Union|AS Maniema Union played their home matches at [[Stade des Martyrs]], [[Kinshasa]], instead of their regular stadium, [[Stade Joseph Kabila Kabange]], [[Kindu]], which did not meet CAF requirements.}}
+|attendance =
+|referee    = [[Mahmood Ismail]] ([[Sudan Football Association|Sudan]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488037
+}}
+{{Football box
+|id         = AS FAR v Mamelodi Sundowns
+|date       = {{Start date|2024|12|7|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[AS FAR]] {{fbaicon|MAR}}
+|score      = 1–1
+|team2      = {{fbaicon|RSA}} [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|goals1     =
+*[[Mohamed Hrimat|Hrimat]] {{goal|74}}
+|goals2     =
+*[[Iqraam Rayners|Rayners]] {{goal|66}}
+|stadium    = [[Ben M'Hamed El Abdi Stadium]], [[El Jadida]]{{refn|group=note|name=AS FAR|AS FAR played their home matches at [[Ben M'Hamed El Abdi Stadium]], [[El Jadida]] and [[Honneur Stadium (Meknes)|Honneur Stadium]], [[Meknes]], instead of their regular stadium, [[Prince Moulay Abdellah Stadium (1983)|Prince Moulay Abdellah Stadium]], [[Rabat]], due to renovation works.}}
+|attendance =
+|referee    = [[Dahane Beida]] ([[Football Federation of the Islamic Republic of Mauritania|Mauritania]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488036
+}}
+----
+{{Football box
+|id         = AS Maniema Union v AS FAR
+|date       = {{Start date|2024|12|14|df=y}}
+|time       = {{UTZ|14:00|1}}
+|team1      = [[AS Maniema Union]] {{fbaicon|COD}}
+|score      = 1–1
+|team2      = {{fbaicon|MAR}} [[AS FAR]]
+|goals1     =
+*[[Exaucia Moanda|Moanda]] {{goal|37}}
+|goals2     =
+*[[Tó Carneiro|Carneiro]] {{goal|62}}
+|stadium    = [[Stade des Martyrs]], [[Kinshasa]]{{refn|group=note|name=AS Maniema Union}}
+|attendance =
+|referee    = [[Omar Artan]] ([[Somali Football Federation|Somalia]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488038
+}}
+{{Football box
+|id         = Mamelodi Sundowns v Raja CA
+|date       = {{Start date|2024|12|15|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]] {{fbaicon|RSA}}
+|score      = 1–0
+|team2      = {{fbaicon|MAR}} [[Raja CA]]
+|goals1     =
+*[[Iqraam Rayners|Rayners]] {{goal|65}}
+|goals2     =
+|stadium    = [[Loftus Versfeld Stadium]], [[Pretoria]]
+|attendance =
+|referee    = [[Pierre Atcho]] ([[Gabonese Football Federation|Gabon]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488039
+}}
+----
+{{Football box
+|id         = AS FAR v AS Maniema Union
+|date       = {{Start date|2025|1|4|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[AS FAR]] {{fbaicon|MAR}}
+|score      = 2–0
+|team2      = {{fbaicon|COD}} [[AS Maniema Union]]
+|goals1     =
+*[[Khalid Aït Ouarkhane|Aït Ouarkhane]] {{goal|12}}
+*[[Amine Zouhzouh|Zouhzouh]] {{goal|45+3}}
+|goals2     =
+|stadium    = [[Honneur Stadium (Meknes)|Honneur Stadium]], [[Meknes]]{{refn|group=note|name=AS FAR}}
+|attendance =
+|referee    = [[Georges Gatogato]] ([[Football Federation of Burundi|Burundi]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488040
+}}
+{{Football box
+|id         = Raja CA v Mamelodi Sundowns
+|date       = {{Start date|2025|1|4|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[Raja CA]] {{fbaicon|MAR}}
+|score      = 1–0
+|team2      = {{fbaicon|RSA}} [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|goals1     =
+*[[Benaissa Benamar|Benamar]] {{goal|45+2}}
+|goals2     =
+|stadium    = [[Larbi Zaouli Stadium]], [[Casablanca]]{{refn|group=note|name=Raja CA}}
+|attendance =
+|referee    = [[Abdel Aziz Mohamed Bouh]] ([[Football Federation of the Islamic Republic of Mauritania|Mauritania]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488041
+}}
+----
+{{Football box
+|id         = AS Maniema Union v Mamelodi Sundowns
+|date       = {{Start date|2025|1|11|df=y}}
+|time       = {{UTZ|14:00|1}}
+|team1      = [[AS Maniema Union]] {{fbaicon|COD}}
+|score      = 1–2
+|team2      = {{fbaicon|RSA}} [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]]
+|goals1     =
+*[[Jephte Kitambala|Kitambala]] {{goal|38}}
+|goals2     =
+*[[Peter Shalulile|Shalulile]] {{goal|83}}
+*[[Exaucia Moanda|Moanda]] {{goal|90+5|o.g.}}
+|stadium    = [[Stade des Martyrs]], [[Kinshasa]]{{refn|group=note|name=AS Maniema Union}}
+|attendance =
+|referee    = [[Issa Sy]] ([[Senegalese Football Federation|Senegal]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488042
+}}
+{{Football box
+|id         = AS FAR v Raja CA
+|date       = {{Start date|2025|1|11|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[AS FAR]] {{fbaicon|MAR}}
+|score      = 1–1
+|team2      = {{fbaicon|MAR}} [[Raja CA]]
+|goals1     =
+*[[Anas Zniti|Zniti]] {{goal|40|o.g.}}
+|goals2     =
+*[[Nawfel Zerhouni|Zerhouni]] {{goal|77|pen.}}
+|stadium    = [[Honneur Stadium (Meknes)|Honneur Stadium]], [[Meknes]]{{refn|group=note|name=AS FAR}}
+|attendance =
+|referee    = [[Mohamed Maarouf]] ([[Egyptian Football Association|Egypt]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488043
+}}
+----
+{{Football box
+|id         = Mamelodi Sundowns v AS FAR
+|date       = {{Start date|2025|1|19|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Mamelodi Sundowns F.C.|Mamelodi Sundowns]] {{fbaicon|RSA}}
+|score      = 1–1
+|team2      = {{fbaicon|MAR}} [[AS FAR]]
+|goals1     =
+*[[Peter Shalulile|Shalulile]] {{goal|12}}
+|goals2     =
+*[[Amine Zouhzouh|Zouhzouh]] {{goal|83}}
+|stadium    = [[Loftus Versfeld Stadium]], [[Pretoria]]
+|attendance =
+|referee    = [[Peter Waweru]] ([[Football Kenya Federation|Kenya]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488044
+}}
+{{Football box
+|id         = Raja CA v AS Maniema Union
+|date       = {{Start date|2025|1|19|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[Raja CA]] {{fbaicon|MAR}}
+|score      = 1–0
+|team2      = {{fbaicon|COD}} [[AS Maniema Union]]
+|goals1     =
+*[[Adam Ennafati|Ennafati]] {{goal|45+5|pen.}}
+|goals2     =
+|stadium    = [[Larbi Zaouli Stadium]], [[Casablanca]]{{refn|group=note|name=Raja CA}}
+|attendance =
+|referee    = [[Andofetra Rakotojaona]] ([[Malagasy Football Federation|Madagascar]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488045
+}}
+
+===Group C===
+{{2024–25 CAF Champions League group tables|Group C|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = Al Ahly v Stade d'Abidjan
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Al Ahly SC|Al Ahly]] {{fbaicon|EGY}}
+|score      = 4–2
+|team2      = {{fbaicon|CIV}} [[Stade d'Abidjan]]
+|goals1     =
+*[[Kahraba (footballer)|Kahraba]] {{goal|14||48}}
+*[[Mohamed Magdy|Afsha]] {{goal|21}}
+*[[Hussein El Shahat|El Shahat]] {{goal|26}}
+|goals2     =
+*[[Kassoum Koné|Koné]] {{goal|30}}
+*[[Roger Assalé|Assalé]] {{goal|55}}
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Patrice Tanguy Mebiame]] ([[Gabonese Football Federation|Gabon]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488046
+}}
+{{Football box
+|id         = CR Belouizdad v Orlando Pirates
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[CR Belouizdad]] {{fbaicon|ALG}}
+|score      = 1–2
+|team2      = {{fbaicon|RSA}} [[Orlando Pirates F.C.|Orlando Pirates]]
+|goals1     =
+*[[Khanyisa Mayo|Mayo]] {{goal|66}}
+|goals2     =
+*[[Mohau Nkota|Nkota]] {{goal|5||27}}
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]]
+|attendance =
+|referee    = [[Jean-Jacques Ndala Ngambo]] ([[Congolese Association Football Federation|DR&nbsp;Congo]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488047
+}}
+----
+{{Football box
+|id         = Orlando Pirates v Al Ahly
+|date       = {{Start date|2024|12|7|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Orlando Pirates F.C.|Orlando Pirates]] {{fbaicon|RSA}}
+|score      = 0–0
+|team2      = {{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+|goals1     =
+|goals2     =
+|stadium    = [[Orlando Stadium]], [[Johannesburg]]
+|attendance =
+|referee    = [[Abdel Aziz Mohamed Bouh]] ([[Football Federation of the Islamic Republic of Mauritania|Mauritania]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488048
+}}
+{{Football box
+|id         = Stade d'Abidjan v CR Belouizdad
+|date       = {{Start date|2024|12|7|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Stade d'Abidjan]] {{fbaicon|CIV}}
+|score      = 0–1
+|team2      = {{fbaicon|ALG}} [[CR Belouizdad]]
+|goals1     =
+|goals2     =
+*[[Aymen Mahious|Mahious]] {{goal|71}}
+|stadium    = [[Felix Houphouet Boigny Stadium]], [[Abidjan]]{{refn|group=note|name=Stade d'Abidjan|Stade d'Abidjan played their home matches at [[Felix Houphouet Boigny Stadium]], instead of their regular stadium, [[Robert Champroux Stadium]], both located in [[Abidjan]], which did not meet CAF requirements.}}
+|attendance =
+|referee    = [[Ahmad Heeralall]] ([[Mauritius Football Association|Mauritius]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488049
+}}
+----
+{{Football box
+|id         = Stade d'Abidjan v Orlando Pirates
+|date       = {{Start date|2024|12|14|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Stade d'Abidjan]] {{fbaicon|CIV}}
+|score      = 1–1
+|team2      = {{fbaicon|RSA}} [[Orlando Pirates F.C.|Orlando Pirates]]
+|goals1     =
+*[[Ousmane Méité|Méité]] {{goal|53}}
+|goals2     =
+*[[Evidence Makgopa|Makgopa]] {{goal|45+3|pen.}}
+|stadium    = [[Felix Houphouet Boigny Stadium]], [[Abidjan]]{{refn|group=note|name=Stade d'Abidjan}}
+|attendance =
+|referee    = [[Jalal Jayed]] ([[Royal Moroccan Football Federation|Morocco]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488050
+}}
+{{Football box
+|id         = Al Ahly v CR Belouizdad
+|date       = {{Start date|2024|12|22|df=y}}{{refn|group=note|The Al Ahly v CR Belouizdad match, originally scheduled to be played on 13 or 14 December, was rescheduled to be played on 22 December 2024 due to Al Ahly participation in the [[2024 FIFA Intercontinental Cup]].}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Al Ahly SC|Al Ahly]] {{fbaicon|EGY}}
+|score      = 6–1
+|team2      = {{fbaicon|ALG}} [[CR Belouizdad]]
+|goals1     =
+*[[Wessam Abou Ali|Abou Ali]] {{goal|45+3||51||84}}
+*[[Hussein El Shahat|El Shahat]] {{goal|56}}
+*[[Percy Tau|Tau]] {{goal|86}}
+*[[Emam Ashour|Ashour]] {{goal|90+3}}
+|goals2     =
+*[[Aymen Mahious|Mahious]] {{goal|21}}
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Sadok Selmi]] ([[Tunisian Football Federation|Tunisia]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488051
+}}
+----
+{{Football box
+|id         = CR Belouizdad v Al Ahly
+|date       = {{Start date|2025|1|3|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[CR Belouizdad]] {{fbaicon|ALG}}
+|score      = 1–0
+|team2      = {{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+|goals1     =
+*[[Naoufel Khacef|Khacef]] {{goal|90+1}}
+|goals2     =
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]]
+|attendance =
+|referee    = [[Omar Artan]] ([[Somali Football Federation|Somalia]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488053
+}}
+{{Football box
+|id         = Orlando Pirates v Stade d'Abidjan
+|date       = {{Start date|2025|1|4|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Orlando Pirates F.C.|Orlando Pirates]] {{fbaicon|RSA}}
+|score      = 3–0
+|team2      = {{fbaicon|CIV}} [[Stade d'Abidjan]]
+|goals1     =
+*[[Relebohile Mofokeng|Mofokeng]] {{goal|22}}
+*[[Patrick Maswanganyi|Maswanganyi]] {{goal|50}}
+*[[Deon Hotto|Hotto]] {{goal|85}}
+|goals2     =
+|stadium    = [[Orlando Stadium]], [[Johannesburg]]
+|attendance =
+|referee    = [[Peter Waweru]] ([[Football Kenya Federation|Kenya]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488052
+}}
+----
+{{Football box
+|id         = Stade d'Abidjan v Al Ahly
+|date       = {{Start date|2025|1|11|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Stade d'Abidjan]] {{fbaicon|CIV}}
+|score      = 1–3
+|team2      = {{fbaicon|EGY}} [[Al Ahly SC|Al Ahly]]
+|goals1     =
+*[[Saint-Jean Kore|Kore]] {{goal|26}}
+|goals2     =
+*[[Emam Ashour|Ashour]] {{goal|53||73||90+5}}
+|stadium    = [[Felix Houphouet Boigny Stadium]], [[Abidjan]]{{refn|group=note|name=Stade d'Abidjan}}
+|attendance =
+|referee    = [[Boubou Traoré]] ([[Malian Football Federation|Mali]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488054
+}}
+{{Football box
+|id         = Orlando Pirates v CR Belouizdad
+|date       = {{Start date|2025|1|12|df=y}}
+|time       = {{UTZ|15:00|2}}
+|team1      = [[Orlando Pirates F.C.|Orlando Pirates]] {{fbaicon|RSA}}
+|score      = 2–1
+|team2      = {{fbaicon|ALG}} [[CR Belouizdad]]
+|goals1     =
+*[[Relebohile Mofokeng|Mofokeng]] {{goal|20}}
+*[[Thalente Mbatha|Mbatha]] {{goal|61}}
+|goals2     =
+*[[Abdelraouf Benguit|Benguit]] {{goal|90+2}}
+|stadium    = [[Orlando Stadium]], [[Johannesburg]]
+|attendance =
+|referee    = [[Daniel Nii Laryea]] ([[Ghana Football Association|Ghana]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488055
+}}
+----
+{{Football box
+|id         = Al Ahly v Orlando Pirates
+|date       = {{Start date|2025|1|18|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Al Ahly SC|Al Ahly]] {{fbaicon|EGY}}
+|score      = 1–2
+|team2      = {{fbaicon|RSA}} [[Orlando Pirates F.C.|Orlando Pirates]]
+|goals1     =
+*[[Hussein El Shahat|El Shahat]] {{goal|69}}
+|goals2     =
+*[[Relebohile Mofokeng|Mofokeng]] {{goal|53}}
+*[[Tshegofatso Mabaso|Mabaso]] {{goal|83}}
+|stadium    = [[Cairo International Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Babacar Sarr (referee)|Babacar Sarr]] ([[Football Federation of the Islamic Republic of Mauritania|Mauritania]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488056
+}}
+{{Football box
+|id         = CR Belouizdad v Stade d'Abidjan
+|date       = {{Start date|2025|1|18|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[CR Belouizdad]] {{fbaicon|ALG}}
+|score      = 6–0
+|team2      = {{fbaicon|CIV}} [[Stade d'Abidjan]]
+|goals1     =
+*[[Abderrahmane Meziane|Meziane]] {{goal|17}}
+*[[Mohamed Islam Belkhir|Belkhir]] {{goal|27||36}}
+*[[Aymen Mahious|Mahious]] {{goal|49}}
+*[[Rezki Hamroune|Hamroune]] {{goal|87}}
+*[[Merouane Zerrouki|Zerrouki]] {{goal|90}}
+|goals2     =
+|stadium    = [[Stade du 5 Juillet]], [[Algiers]]
+|attendance =
+|referee    = [[Alhadi Allaou Mahamat]] ([[Chadian Football Federation|Chad]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488057
+}}
+
+===Group D===
+{{2024–25 CAF Champions League group tables|Group D|show_matches=yes|teamwidth=200}}
+
+{{Football box
+|id         = Pyramids v Sagrada Esperança
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Pyramids FC|Pyramids]] {{fbaicon|EGY}}
+|score      = 5–1
+|team2      = {{fbaicon|ANG}} [[G.D. Sagrada Esperança|Sagrada Esperança]]
+|goals1     =
+*[[Ibrahim Adel|Adel]] {{goal|17||73}}
+*[[Mohamed Hamdy (footballer, born 1995)|Mo. Hamdy]] {{goal|50}}
+*[[Fiston Mayele|Mayele]] {{goal|77}}
+*[[Ahmed Atef (footballer, born 2002)|Atef]] {{goal|89}}
+|goals2     =
+*[[Cachí (footballer)|Cachí]] {{goal|90+2}}
+|stadium    = [[30 June Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Djindo Louis Houngnandande]] ([[Benin Football Federation|Benin]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488059
+}}
+{{Football box
+|id         = Espérance de Tunis v Djoliba
+|date       = {{Start date|2024|11|26|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[Espérance Sportive de Tunis|Espérance de Tunis]] {{fbaicon|TUN}}
+|score      = 4–0
+|team2      = {{fbaicon|MLI}} [[Djoliba AC|Djoliba]]
+|goals1     =
+*[[Raed Bouchniba|Bouchniba]] {{goal|4}}
+*[[Elias Mokwana|Mokwana]] {{goal|40}}
+*[[Oussama Bouguerra|Bouguerra]] {{goal|76}}
+*[[Koussay Maacha|Maacha]] {{goal|90+5}}
+|goals2     =
+|stadium    = [[Hammadi Agrebi Stadium]], [[Tunis]]
+|attendance =
+|referee    = [[Abongile Tom]] ([[South African Football Association|South&nbsp;Africa]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488058
+}}
+----
+{{Football box
+|id         = Sagrada Esperança v Espérance de Tunis
+|date       = {{Start date|2024|12|6|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[G.D. Sagrada Esperança|Sagrada Esperança]] {{fbaicon|ANG}}
+|score      = 0–0
+|team2      = {{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+|goals1     =
+|goals2     =
+|stadium    = [[Estádio 11 de Novembro]], [[Luanda]]{{refn|group=note|name=Sagrada Esperança|Sagrada Esperança played their home matches at [[Estádio 11 de Novembro]], [[Luanda]], instead of their regular stadium, [[Estádio Sagrada Esperança]], [[Dundo]], which did not meet CAF requirements.}}
+|attendance =
+|referee    = [[Omar Artan]] ([[Somali Football Federation|Somalia]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488060
+}}
+{{Football box
+|id         = Djoliba v Pyramids
+|date       = {{Start date|2024|12|8|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Djoliba AC|Djoliba]] {{fbaicon|MLI}}
+|score      = 0–0
+|team2      = {{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+|goals1     =
+|goals2     =
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance =
+|referee    = [[Alhadi Allaou Mahamat]] ([[Chadian Football Federation|Chad]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488061
+}}
+----
+{{Football box
+|id         = Espérance de Tunis v Pyramids
+|date       = {{Start date|2024|12|14|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[Espérance Sportive de Tunis|Espérance de Tunis]] {{fbaicon|TUN}}
+|score      = 2–0
+|team2      = {{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+|goals1     =
+*[[Youcef Belaïli|Belaïli]] {{goal|36}}
+*[[Elias Mokwana|Mokwana]] {{goal|45+3}}
+|goals2     =
+|stadium    = [[Hammadi Agrebi Stadium]], [[Tunis]]
+|attendance = 
+|referee    = [[Pacifique Ndabihawenimana]] ([[Football Federation of Burundi|Burundi]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488063
+}}
+{{Football box
+|id         = Djoliba v Sagrada Esperança
+|date       = {{Start date|2024|12|15|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Djoliba AC|Djoliba]] {{fbaicon|MLI}}
+|score      = 0–0
+|team2      = {{fbaicon|ANG}} [[G.D. Sagrada Esperança|Sagrada Esperança]]
+|goals1     =
+|goals2     =
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance =
+|referee    = [[Lahlou Benbraham]] ([[Algerian Football Federation|Algeria]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488062
+}}
+----
+{{Football box
+|id         = Sagrada Esperança v Djoliba
+|date       = {{Start date|2025|1|5|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[G.D. Sagrada Esperança|Sagrada Esperança]] {{fbaicon|ANG}}
+|score      = 1–0
+|team2      = {{fbaicon|MLI}} [[Djoliba AC|Djoliba]]
+|goals1     =
+*[[Mussá]] {{goal|32}}
+|goals2     =
+|stadium    = [[Estádio 11 de Novembro]], [[Luanda]]{{refn|group=note|name=Sagrada Esperança}}
+|attendance =
+|referee    = [[Mustapha Kechaf]] ([[Royal Moroccan Football Federation|Morocco]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488064
+}}
+{{Football box
+|id         = Pyramids v Espérance de Tunis
+|date       = {{Start date|2025|1|5|df=y}}
+|time       = {{UTZ|18:00|2}}
+|team1      = [[Pyramids FC|Pyramids]] {{fbaicon|EGY}}
+|score      = 2–1
+|team2      = {{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+|goals1     =
+*[[Mostafa Fathi|Fathi]] {{goal|90}}
+*[[Ibrahim Adel|Adel]] {{goal|90+3}}
+|goals2     =
+*[[Youcef Belaïli|Belaïli]] {{goal|56}}
+|stadium    = [[30 June Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Messie Nkounkou]] ([[Congolese Football Federation|Congo]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488065
+}}
+----
+{{Football box
+|id         = Sagrada Esperança v Pyramids
+|date       = {{Start date|2025|1|11|df=y}}
+|time       = {{UTZ|17:00|1}}
+|team1      = [[G.D. Sagrada Esperança|Sagrada Esperança]] {{fbaicon|ANG}}
+|score      = 0–1
+|team2      = {{fbaicon|EGY}} [[Pyramids FC|Pyramids]]
+|goals1     =
+|goals2     =
+*[[Mohamed Hamdy (footballer, born 1995)|Mo. Hamdy]] {{goal|90+4}}
+|stadium    = [[Estádio 11 de Novembro]], [[Luanda]]{{refn|group=note|name=Sagrada Esperança}}
+|attendance =
+|referee    = [[Alhadi Allaou Mahamat]] ([[Chadian Football Federation|Chad]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488067
+}}
+{{Football box
+|id         = Djoliba v Espérance de Tunis
+|date       = {{Start date|2025|1|12|df=y}}
+|time       = {{UTZ|16:00|0}}
+|team1      = [[Djoliba AC|Djoliba]] {{fbaicon|MLI}}
+|score      = 0–1
+|team2      = {{fbaicon|TUN}} [[Espérance Sportive de Tunis|Espérance de Tunis]]
+|goals1     =
+|goals2     =
+*[[Elias Mokwana|Mokwana]] {{goal|67}}
+|stadium    = [[Stade du 26 Mars]], [[Bamako]]
+|attendance =
+|referee    = [[Pierre Atcho]] ([[Gabonese Football Federation|Gabon]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488066
+}}
+----
+{{Football box
+|id         = Espérance de Tunis v Sagrada Esperança
+|date       = {{Start date|2025|1|18|df=y}}
+|time       = {{UTZ|20:00|1}}
+|team1      = [[Espérance Sportive de Tunis|Espérance de Tunis]] {{fbaicon|TUN}}
+|score      = 4–1
+|team2      = {{fbaicon|ANG}} [[G.D. Sagrada Esperança|Sagrada Esperança]]
+|goals1     =
+*[[Achref Jabri|Jabri]] {{goal|16||55||59}}
+*[[Yan Sasse|Sasse]] {{goal|22}}
+|goals2     =
+*[[Dabanda]] {{goal|45+1}}
+|stadium    = [[Hammadi Agrebi Stadium]], [[Tunis]]
+|attendance =
+|referee    = [[Adalbert Diouf]] ([[Senegalese Football Federation|Senegal]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488068
+}}
+{{Football box
+|id         = Pyramids v Djoliba
+|date       = {{Start date|2025|1|18|df=y}}
+|time       = {{UTZ|21:00|2}}
+|team1      = [[Pyramids FC|Pyramids]] {{fbaicon|EGY}}
+|score      = 6–0
+|team2      = {{fbaicon|MLI}} [[Djoliba AC|Djoliba]]
+|goals1     =
+*[[Sodiq Awujoola|Awujoola]] {{goal|2}}
+*[[Marwan Hamdy|Ma. Hamdy]] {{goal|10}}
+*[[Mostafa Fathi|Fathi]] {{goal|53}}
+*[[Ramadan Sobhi|Sobhi]] {{goal|60|pen.}}
+*[[Abdel Rahman Magdy|Magdy]] {{goal|66}}
+*[[Youssef Obama|Obama]] {{goal|77}}
+|goals2     =
+|stadium    = [[30 June Stadium]], [[Cairo]]
+|attendance =
+|referee    = [[Mahmood Ismail]] ([[Sudan Football Association|Sudan]])
+|report     = https://www.cafonline.com/caf-champions-league/match-centre?competition=741&season=2024&match=2488069
+}}
+
+==See also==
+*[[2024–25 CAF Confederation Cup group stage]]
+
+==Notes==
+{{Notelist}}<references group="note" />
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://www.cafonline.com/caf-champions-league/ TotalEnergies CAF Champions League], CAFonline.com
+
+{{2024–25 in African football (CAF)}}
+
+{{DEFAULTSORT:Caf Champions League Group Stage 2024-25}}
+[[Category:2024–25 CAF Champions League|*2]]
+[[Category:November 2024 sports events in Africa]]
+[[Category:December 2024 sports events in Africa]]
+[[Category:January 2025 sports events in Africa]]

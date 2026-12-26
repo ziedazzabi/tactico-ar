@@ -1,0 +1,732 @@
+<!--2026-12-19T06:49:51Z-->
+{{Short description|Knockout stage of Asia's secondary club football tournament}}
+{{Use dmy dates|date=February 2025}}
+
+The '''knockout stage''' of the [[2025–26 AFC Champions League Two]] was played from 10 February to 16 May 2026.<ref>{{Cite web |date=10 April 2025 |title=AFC Competitions Calendar (Jul 2025 – Jun 2026) |url=https://assets.the-afc.com/downloads/calendars/AFC-Calendar-(Jul-2024-Jun-2025)-upd-15Jan2025.pdf |access-date=6 May 2025 |website=[[Asian Football Confederation|AFC]]}}</ref> A total of 16 teams competed in the knockout stage.<ref name="regulations">{{Cite web|title=AFC Champions League Two 2025-26 Competition Regulations|url=https://www.the-afc.com/en/more/content/afc-champions-league-two-2025-26-competition-regulations|publisher=Asian Football Confederation|access-date=27 November 2025}}</ref>
+
+== Qualified teams ==
+<section begin="Qualified" /> 
+The following teams advanced from the [[2025–26 AFC Champions League Two group stage|group stage]].<ref>{{Cite web |date=25 December 2025 |title=AFC Champions League Two - Round of 16 cast finalised |url=https://www.the-afc.com/en/club/afc_champions_league_two.html/news/round-of-16-cast-finalised |access-date=27 March 2026 |publisher=Asian Football Confederation}}</ref>
+{| class="wikitable"style=white-space:nowrap
+|-
+!width=120|Region
+!Group
+!width=200|Winners
+!width=200|Runners-up
+|-
+! rowspan="4" |West Region
+![[2025–26 AFC Champions League Two group stage#Group A|A]]
+|{{fbaicon|UAE}} [[Al Wasl F.C.|Al Wasl]]
+|{{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|-
+![[2025–26 AFC Champions League Two group stage#Group B|B]]
+|{{fbaicon|QAT}} [[Al Ahli SC (Doha)|Al Ahli]]
+|{{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+|-
+![[2025–26 AFC Champions League Two group stage#Group C|C]]
+|{{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+|{{fbaicon|IRN}} [[Sepahan S.C.|Sepahan]]
+|-
+![[2025–26 AFC Champions League Two group stage#Group D|D]]
+|{{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+|{{fbaicon|IRQ}} [[Al-Zawraa SC|Al-Zawraa]]
+|-
+! rowspan="4" |East Region
+![[2025–26 AFC Champions League Two group stage#Group E|E]]
+|{{fbaicon|AUS}} [[Macarthur FC|Macarthur]]
+|{{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]
+|-
+![[2025–26 AFC Champions League Two group stage#Group F|F]]
+|{{fbaicon|JPN}} [[Gamba Osaka]]
+|{{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
+|-
+![[2025–26 AFC Champions League Two group stage#Group G|G]]
+| {{fbaicon|IDN}} [[Persib Bandung|Persib]]
+| {{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+|-
+![[2025–26 AFC Champions League Two group stage#Group H|H]]
+|{{fbaicon|SGP}} [[Tampines Rovers FC|Tampines Rovers]]
+|{{fbaicon|KOR}} [[Pohang Steelers]]
+|}<section end="Qualified" />
+
+== Format ==
+<section begin="Format" />In the knockout stage, 16 teams played a [[single-elimination tournament]], split by Region. Each tie was played on a home-and-away [[Two-legged tie|two-legged]] basis, except the final which was played as a single match. [[Overtime (sports)#Association football|Extra time]] and [[Penalty shoot-out (association football)|penalty shoot-out]] would be used to decide the winners if necessary (Regulations Article 10). The order of matches (home vs away) was determined at the draw, except for the final, which was pre-determined on a rotation basis, with the match to be hosted by the team from the West Region. The draw for the knockout stage was held on 30 December 2025.<ref>{{Cite web |date=30 December 2025 |title=[AFC Champions League Two] Knockout Stage finalised |url=https://www.the-afc.com/en/club/afc_champions_league_two.html/news/acltwo-knockout-stage-finalised |access-date=30 December 2025 |website=the-AFC.com|publisher=Asian Football Confederation}}</ref><section end="Format" />
+
+== Schedule ==
+The quarter-finals for the West Region were initially postponed due to the impacts from the [[2026 Iran war]].<ref name="1 March update">{{cite news |title=Statement on AFC Club Competitions|url=https://www.the-afc.com/en/more/afc_competitions.html/news/statement-on-afc-club-competitions-1|date=1 March 2026 |access-date=1 March 2026 |website=the-AFC.com |publisher=Asian Football Confederation}}</ref><ref name="3 March update" /> On 24 March 2026, the AFC announced that the West Region quarter-finals and semi-finals would take place at a centralised venue at [[Zabeel Stadium]], [[Dubai]].<ref name="24 March Update">{{cite web |title=Latest update on AFC club competitions |url=https://www.the-afc.com/en/more/afc_competitions.html/news/latest-update-on-afc-club-competitions?fbclid=IwZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHkDEAyGD0w_tao99MGvccj8wgvGHTLQL7Q0YbqFN7ggWNEhst0Lln5FBTfeR_aem_A1ygQONj6JRIZUffEcq8kA |website=the-AFC.com|publisher=Asian Football Confederation |access-date=24 March 2026 |date=24 March 2026}}</ref><ref>{{Cite web |date=26 March 2026 |title=AFC Champions League Two 2025/26 and AFC Challenge League 2025/26™ knockout venues confirmed |url=https://www.the-afc.com/en/more/afc_competitions.html/news/afc-champions-league-two-202526%E2%84%A2-and-afc-challenge-league-202526%E2%84%A2-knockout-venues-confirmed |access-date=26 March 2026 |website=the-AFC.com|publisher=Asian Football Confederation}}</ref>
+
+The schedule of the competition is as follows.<ref name="regulations" /> 
+{| class="wikitable" style="text-align:center"
+! rowspan="2" |Stage
+! rowspan="2" |Round
+! rowspan="2" |Draw date
+! colspan="2" |West Region
+! colspan="2" |East Region
+|-
+!First Leg
+!Second leg
+!First Leg
+!Second leg
+|-
+| rowspan="4" |{{nowrap|Knockout stage}}
+|Round of 16
+| rowspan="4" |{{nowrap|30 December 2025}}
+|10–11 February 2026
+|17–18 February 2026 
+|11–12 February 2026
+|18–19 February 2026
+|-
+|{{nowrap|Quarter-finals}}
+| colspan="2" |19 April 2026
+|4 March 2026
+|11 March 2026
+|-
+|Semi-finals
+| colspan="2" |22 April 2026
+|8 April 2026
+|15 April 2026
+|-
+|Final
+| colspan="4" |16 May 2026
+|}
+
+==Bracket==
+<section begin=KSBracket/>
+{{16TeamBracket-Info|RD1-legs=2|RD2-legs=2|RD3-legs=2|aggregate=y|nowrap=y| seeds = n
+| RD1 = [[2025–26 AFC Champions League Two knockout stage#Round of 16|Round of 16]]
+| RD2 = [[2025–26 AFC Champions League Two knockout stage#Quarter-finals|Quarter-finals]]
+| RD3 = [[2025–26 AFC Champions League Two knockout stage#Semi-finals|Semi-finals]]
+| RD4 = [[2026 AFC Champions League Two final|Final]]
+| RD2-group1 = West Region
+| RD2-group2 = East Region
+
+<!--West Asia R16-->
+| RD1-team1   = {{fbaicon|IRQ}} [[Al-Zawraa SC|Al-Zawraa]]
+| RD1-score1-1=3
+| RD1-score1-2=2
+| RD1-score1-agg='''5'''
+| RD1-team2  = {{fbaicon|UAE}} '''[[Al Wasl F.C.|Al Wasl]]''' {{aet}}
+| RD1-score2-1=2
+| RD1-score2-2=4
+| RD1-score2-agg='''6'''
+
+| RD1-team3  = {{fbaicon|TKM}} [[FK Arkadag|Arkadag]]
+| RD1-score3-1=0
+| RD1-score3-2=0
+| RD1-score3-agg='''0'''
+| RD1-team4  = '''{{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]] '''
+| RD1-score4-1=1
+| RD1-score4-2=1
+| RD1-score4-agg='''2'''
+
+| RD1-team5  = {{fbaicon|IRN}} [[Sepahan S.C.|Sepahan]]
+| RD1-score5-1=2
+| RD1-score5-2=0
+| RD1-score5-agg='''2'''
+| RD1-team6  = '''{{fbaicon|QAT}} [[Al Ahli SC (Doha)|Al Ahli]]''' {{aet}}
+| RD1-score6-1=2
+| RD1-score6-2=1
+| RD1-score6-agg='''3'''
+
+| RD1-team7  = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+| RD1-score7-1= 0
+| RD1-score7-2= 2
+| RD1-score7-agg='''2'''
+| RD1-team8  = {{fbaicon|JOR}} '''[[Al-Hussein SC (Irbid)|Al-Hussein]]'''
+| RD1-score8-1= 1
+| RD1-score8-2= 3
+| RD1-score8-agg='''4'''
+
+<!--East Asia R16-->
+| RD1-team9   = {{fbaicon|KOR}} [[Pohang Steelers]]
+| RD1-score9-1=1
+| RD1-score9-2=1
+| RD1-score9-agg='''2'''
+| RD1-team10   = '''{{fbaicon|JPN}} [[Gamba Osaka]]'''
+| RD1-score10-1=1
+| RD1-score10-2=2
+| RD1-score10-agg='''3'''
+
+| RD1-team11   = {{fbaicon|THA}} '''[[Ratchaburi F.C.|Ratchaburi]]'''
+| RD1-score11-1=3
+| RD1-score11-2=0
+| RD1-score11-agg='''3'''
+| RD1-team12   = {{fbaicon|IDN}} [[Persib Bandung|Persib]]
+| RD1-score12-1=0
+| RD1-score12-2=1
+| RD1-score12-agg='''1'''
+
+| RD1-team13   = '''{{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]'''
+| RD1-score13-1=2
+| RD1-score13-2=2
+| RD1-score13-agg='''4'''
+| RD1-team14   = {{fbaicon|AUS}} [[Macarthur FC]] 
+| RD1-score14-1=0
+| RD1-score14-2=2
+| RD1-score14-agg='''2'''
+
+| RD1-team15   = {{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]
+| RD1-score15-1=0
+| RD1-score15-2=1
+| RD1-score15-agg='''1'''
+| RD1-team16   = {{fbaicon|SGP}} '''[[Tampines Rovers FC|Tampines Rovers]]'''
+| RD1-score16-1=3
+| RD1-score16-2=3
+| RD1-score16-agg='''6'''
+
+<!--West Asia QF-->
+| RD2-legs1 = 1
+| RD2-legs2 = 1
+| RD2-legs3 = 1
+| RD2-legs4 = 1
+
+| RD2-team1   = {{fbaicon|UAE}} [[Al Wasl F.C.|Al Wasl]]
+| RD2-score1-1= '''0'''
+| RD2-score1-agg=
+| RD2-team2   = {{fbicon|KSA}} '''[[Al-Nassr FC|Al-Nassr]]'''
+| RD2-score2-1='''4'''
+| RD2-score2-agg=
+
+| RD2-team3   = '''{{fbaicon|QAT}} [[Al Ahli SC (Doha)|Al Ahli]]'''
+| RD2-score3-1= '''3'''
+| RD2-score3-agg=
+| RD2-team4   = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+| RD2-score4-1= '''1'''
+| RD2-score4-agg=
+
+<!--East Asia QF-->
+| RD2-team5   = '''{{fbaicon|JPN}} [[Gamba Osaka]]''' {{aet}}
+| RD2-score5-1= 1
+| RD2-score5-2= 2
+| RD2-score5-agg= '''3'''
+| RD2-team6   ={{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
+| RD2-score6-1= 1
+| RD2-score6-2= 1
+| RD2-score6-agg= '''2'''
+
+| RD2-team7   = '''{{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]'''
+| RD2-score7-1= 2
+| RD2-score7-2= 2
+| RD2-score7-agg= '''4'''
+| RD2-team8   = {{fbaicon|SGP}} [[Tampines Rovers FC|Tampines Rovers]]
+| RD2-score8-1= 1
+| RD2-score8-2= 2
+| RD2-score8-agg= '''3'''
+
+<!--West Asia SF-->
+| RD3-legs1 = 1
+| RD3-legs2 = 1
+
+| RD3-team1   = '''{{fbicon|KSA}} [[Al-Nassr FC|Al-Nassr]]'''
+| RD3-score1-1= '''5'''
+| RD3-score1-agg=
+| RD3-team2   = {{fbaicon|QAT}} [[Al Ahli SC (Doha)|Al Ahli]]
+| RD3-score2-1= '''1'''
+| RD3-score2-agg=
+
+<!--East Asia SF-->
+| RD3-team3   = '''{{fbaicon|JPN}} [[Gamba Osaka]]'''
+| RD3-score3-1= 0
+| RD3-score3-2= 3
+| RD3-score3-agg= '''3'''
+| RD3-team4   = {{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+| RD3-score4-1= 1
+| RD3-score4-2= 0
+| RD3-score4-agg= '''1'''
+
+| RD4-text1 = 16 May – [[King Saud University Stadium|Riyadh]]
+| RD4-team1   = {{fbicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+| RD4-score1 = '''0'''
+| RD4-team2   = '''{{fbaicon|JPN}} [[Gamba Osaka]]'''
+| RD4-score2 = '''1'''
+}}<section end="KSBracket" />
+
+==Round of 16==
+<section begin=R16 />
+===Summary===
+The first legs were played on 10 and 12 February, and the second legs were played on 17 and 19 February 2026.<ref>{{Cite web |date=30 December 2025 |title=Official Match Schedule Knockout Stage - Round of 16 |url=https://assets.the-afc.com/2025-26_ACL_Two/Downloads/AFC-Champions-League-Two-2025:26---KO-stage-match-schedule-.pdf |archive-url=https://web.archive.org/web/20251231042535/https://assets.the-afc.com/2025-26_ACL_Two/Downloads/AFC-Champions-League-Two-2025:26---KO-stage-match-schedule-.pdf |archive-date=31 December 2025 |website=Asian Football Confederation |format=PDF}}</ref>
+
+{{#invoke:Sports series|main|generate_links=y|nowrap=y
+|heading1=West Region |heading5=East Region
+|[[Al-Zawraa SC|Al-Zawraa]]|IRQ|5–6|[[Al Wasl F.C.|Al Wasl]]|UAE|3–2|2–4 {{aet}}
+|[[FK Arkadag|Arkadag]]|TKM|0-2|[[Al-Nassr FC|Al-Nassr]] |KSA|0–1|0-1
+|[[Sepahan S.C.|Sepahan]]|IRN|2–3|[[Al Ahli SC (Doha)|Al Ahli]]|QAT|2–2|0–1 {{aet}}
+|[[Esteghlal F.C.|Esteghlal]]|IRN|2–4|[[Al-Hussein SC (Irbid)|Al-Hussein]]|JOR|0–1|2–3
+|[[Pohang Steelers]]|KOR|2-3|[[Gamba Osaka]]|JPN|1–1|1–2
+|[[Ratchaburi F.C.|Ratchaburi]]|THA|3–1|[[Persib Bandung|Persib]]|IDN|3–0|0–1
+|[[Bangkok United F.C.|Bangkok United]]|THA|4–2|[[Macarthur FC]]|AUS|2–0|2–2
+|[[Cong An Hanoi FC|Công An Hà Nội]]|VIE|1–6|[[Tampines Rovers FC|Tampines Rovers]]|SGP|0–3{{efn|name="ineligible"|Tampines Rovers were awarded a 3–0 victory by forfeit, after Công An Hà Nội fielded two ineligible players, [[Stefan Mauk]] and [[China (footballer, born 1996)|Rogério Alves]]. The score on the field was originally a 4–0 win by Công An Hà Nội.<ref>{{cite web |url=https://assets.the-afc.com/downloads/disciplinary-matters/List-of-the-AFC-DEC-Decisions-17-February-2026.pdf?source=url |title=AFC Disciplinary and Ethics Committee Meeting on 17 February 2026}}</ref>}}|1–3
+}}<section end="R16" />
+====West Region====
+{{Football box
+| date = {{Start date|2026|2|10|df=y}}
+| time = {{UTZ|19:00|3}}
+| team1 = [[Al-Zawraa SC|Al-Zawraa]] {{fbaicon|IRQ}}
+| score = 3–2
+| team2 = {{fbaicon|UAE}} [[Al Wasl F.C.|Al Wasl]]
+| goals1 =
+*[[Amer Jamous|Jamous]] {{goal|45+7}}
+*[[Brayan Riascos|Riascos]] {{goal|68||76}}
+| goals2 =
+*[[Miguel Borja|Borja]] {{goal|5||65}}
+| stadium = [[Al-Zawraa Stadium]], [[Baghdad]]
+| attendance = 13,000
+| referee = Nasrullo Kabirov ([[Tajikistan Football Federation|Tajikistan]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620088
+}}
+{{Football box
+| date = {{Start date|2026|2|17|df=y}}
+| time = {{UTZ|20:00|4}}
+| team1 = Al Wasl {{fbaicon|UAE}}
+| score = 4–2
+| aet = yes
+| team2 = {{fbaicon|IRQ}} Al-Zawraa
+| goals1 = 
+*[[Brahian Palacios|Palacios]] {{goal|46}}
+*[[Miguel Borja|Borja]] {{goal|76}}
+*[[Adryelson]] {{goal|90+3||109}}
+| goals2 = 
+*[[Ibrahim Gbadamosi|Gbadamosi]] {{goal|21||65}}
+| stadium = [[Zabeel Stadium]], [[Dubai]]
+| attendance = 3,602
+| referee = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620096
+}}
+''Al Wasl won 6–5 on aggregate.''
+----
+{{Football box
+| date = {{Start date|2026|2|10|df=y}}
+| time = {{UTZ|17:45|4}}
+| team1 = [[Esteghlal F.C.|Esteghlal]] {{fbaicon|IRN}}
+| score = 0–1
+| team2 = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+| goals1 = 
+| goals2 = 
+*[[Yousef Abu Jalboush|Abu Jalboush]] {{goal|78}}
+| stadium = [[Al Maktoum Stadium]], [[Dubai]] (United Arab Emirates){{efn|[[Esteghlal F.C.|Esteghlal]] were required to play their home matches at neutral venues instead of their regular home stadium, [[Azadi Stadium]], [[Tehran]], due to security concerns relating to the [[2026 Iran massacres]].<ref name="sport-thousands-killed">{{Cite web |url=https://www.iranintl.com/en/202601227152 |title=Iran’s bid for normalcy via sport: Matches return but players refuse the script |date=25 January 2026 |website=[[Iran International]]}}</ref>}}
+| attendance = 1,695
+| referee = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620089
+}}
+{{Football box
+| date = {{Start date|2026|2|17|df=y}}
+| time = {{UTZ|21:15|3}}
+| team1 = Al-Hussein {{fbaicon|JOR}}
+| score = 3–2
+| team2 = {{fbaicon|IRN}} Esteghlal
+| goals1 = 
+*[[Ali Hajabi|Hajabi]] {{goal|40}}
+*[[Yousef Abu Al-Jazar|Abu Al-Jazar]] {{goal|76}}
+*[[Obieda Al-Namarneh|Al-Namarneh]] {{goal|90+5}}
+| goals2 = 
+*[[Jasir Asani|Asani]] {{goal|10||49}}
+| stadium = [[Amman International Stadium]], [[Amman]]{{efn|name="amman"|[[Al-Hussein SC (Irbid)|Al-Hussein]] played their home matches at [[Amman International Stadium]], [[Amman]], instead of their regular home stadium [[Al-Hassan Stadium]], [[Irbid]], which did not meet AFC requirements.}}
+| attendance = 2,590
+| referee = Rustam Lutfullin ([[Uzbekistan Football Association|Uzbekistan]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620097
+}}
+''Al-Hussein won 4–2 on aggregate.''
+----
+{{Football box
+| date = {{Start date|2026|2|11|df=y}}
+| time = {{UTZ|18:45|5}}
+| team1 = [[FK Arkadag|Arkadag]] {{fbaicon|TKM}}
+| score = 0–1
+| team2 = {{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+| goals1 = 
+| goals2 = 
+*[[Abdullah Al-Hamdan|Al-Hamdan]] {{goal|19}}
+| stadium = [[Saparmurat Turkmenbashy Olympic Stadium|Ashgabat Olympic Stadium]], [[Ashgabat]]
+| attendance = 45,000
+| referee = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620090
+}}
+{{Football box
+| date = {{Start date|2026|2|18|df=y}}
+| time = {{UTZ|21:15|3}}
+| team1 = Al-Nassr {{fbaicon|KSA}}
+| score = 1–0
+| team2 = {{fbaicon|TKM}} Arkadag
+| goals1 = 
+*[[Abdulrahman Ghareeb|Ghareeb]] {{goal|2}}
+| goals2 = 
+| stadium = [[King Saud University Stadium|Al-Awwal Park]], [[Riyadh]]
+| attendance = 3,631
+| referee = Payam Heydari ([[Football Federation Islamic Republic of Iran|Iran]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620098
+}}
+''Al-Nassr won 2–0 on aggregate.''
+----
+{{Football box
+| date = {{Start date|2026|2|11|df=y}}
+| time = {{UTZ|19:00|3}}
+| team1 = [[Sepahan S.C.|Sepahan]] {{fbaicon|IRN}}
+| score = 2–2
+| team2 = {{fbaicon|QAT}} [[Al Ahli SC (Doha)|Al Ahli]]
+| goals1 = 
+*[[Ricardo Alves (footballer, born 1993)|R. Alves]] {{goal|20}}
+*[[Arash Rezavand|Rezavand]] {{goal|45+7}}
+| goals2 = 
+*[[Michel Vlap|Vlap]] {{goal|28}}
+*[[Erik Expósito|Expósito]] {{goal|90+3}}
+| stadium = [[Al Thumama Stadium]], [[Doha]] (Qatar){{efn|[[Sepahan]] were required to play their home matches at neutral venues instead of their regular home stadium, [[Naghsh-e Jahan Stadium]], [[Isfahan]], due to security concerns relating to the [[2026 Iran massacres]].<ref name="sport-thousands-killed">{{Cite web |url=https://www.iranintl.com/en/202601227152 |title=Iran’s bid for normalcy via sport: Matches return but players refuse the script |date=25 January 2026 |website=[[Iran International]]}}</ref>}}
+| attendance = 337
+| referee = [[Ko Hyung-jin]] ([[Korea Football Association|South Korea]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620091
+}}
+{{Football box
+| date = {{Start date|2026|2|18|df=y}}
+| time = {{UTZ|21:15|3}}
+| team1 = Al Ahli {{fbaicon|QAT}}
+| score = 1–0
+| aet = yes
+| team2 = {{fbaicon|IRN}} Sepahan
+| goals1 = 
+*[[Sekou Yansané|S. Yansané]] {{goal|91}}
+| goals2 = 
+| stadium = [[Al Thumama Stadium]], [[Doha]]
+| attendance = 1,339
+| referee = Ryo Tanimoto ([[Japan Football Association|Japan]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620099
+}}
+''Al Ahli won 3–2 on aggregate.''
+
+====East Region====
+{{Football box
+| date = {{Start date|2026|2|11|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[Ratchaburi F.C.|Ratchaburi]] {{fbaicon|THA}}
+| score = 3–0
+| team2 = {{fbaicon|IDN}} [[Persib Bandung|Persib]]
+| goals1 = 
+*[[Tana (footballer)|Tana]] {{goal|5||84}} 
+*[[Gabriel Mutombo|Mutombo]] {{goal|53}}
+| goals2 = 
+| stadium = [[Dragon Solar Park]], [[Ratchaburi province|Ratchaburi]]
+| attendance = 5,844
+| referee = Ahmed Eisa Darwish ([[United Arab Emirates Football Association|United Arab Emirates]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620092
+}}
+{{Football box
+| date = {{Start date|2026|2|18|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = Persib {{fbaicon|IDN}}
+| score = 1–0
+| team2 = {{fbaicon|THA}} Ratchaburi
+| goals1 = 
+*[[Andrew Jung|Jung]] {{goal|40}}
+| goals2 = 
+| stadium = [[Gelora Bandung Lautan Api Stadium]], [[Bandung]]
+| attendance = 26,406
+| referee = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620100
+}}
+''Ratchaburi won 3–1 on aggregate.''
+----
+{{Football box
+| date = {{Start date|2026|2|11|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[Cong An Ha Noi FC|Công An Hà Nội]] {{fbaicon|VIE}}
+| score = 0–3<br>Awarded{{efn|name="ineligible"}}
+| team2 = {{fbaicon|SIN}} [[Tampines Rovers FC|Tampines Rovers]]
+| goals1 = 
+*[[Nguyễn Quang Hải (footballer, born 1997)|Nguyễn Quang Hải]] {{goal|24||27}}
+*[[China (footballer, born 1996)|China]] {{goal|37}}
+*[[Nguyễn Đình Bắc]] {{goal|90+2}}
+| goals2 = 
+| stadium = [[Hàng Đẫy Stadium]], [[Hanoi]]
+| attendance = 3,186
+| referee = Zaid Thamer Mohammed ([[Iraq Football Association|Iraq]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620093
+}}
+{{Football box
+| date = {{Start date|2026|2|18|df=y}}
+| time = {{UTZ|20:15|8}}
+| team1 = Tampines Rovers {{fbaicon|SIN}}
+| score = 3–1
+| team2 = {{fbaicon|VIE}} Công An Hà Nội
+| goals1 = 
+*[[Hide Higashikawa|Higashikawa]] {{goal|36||60}}
+*[[Trent Buhagiar|Buhagiar]] {{goal|79}}
+| goals2 = 
+*[[Alan Grafite|Alan]] {{goal|77|pen.}}
+| stadium = [[Jalan Besar Stadium]], [[Singapore]]
+| attendance = 1,701
+| referee = Kim Yu-jeong ([[Korea Football Association|South Korea]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620101
+}}
+''Tampines Rovers won 6–1 on aggregate.''
+----
+{{Football box
+| date = {{Start date|2026|2|12|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[Bangkok United F.C.|Bangkok United]] {{fbaicon|THA}}
+| score = 2–0
+| team2 = {{fbaicon|AUS}} [[Macarthur FC]]
+| goals1 = 
+*[[Ilias Alhaft|Alhaft]] {{goal|37}}
+*[[Arthur Moura|Arthur]] {{goal|72}}
+| goals2 = 
+| stadium = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]
+| attendance = 1,092
+| referee = [[Shen Yinhao]] ([[Chinese Football Association|China]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620095
+}}
+{{Football box
+| date = {{Start date|2026|2|19|df=y}}
+| time = {{UTZ|18:45|11}}
+| team1 = Macarthur FC {{fbaicon|AUS}}
+| score = 2–2
+| team2 = {{fbaicon|THA}} Bangkok United
+| goals1 = 
+*[[Walter Scott (soccer)|Scott]] {{goal|41}}
+*[[Harry Sawyer (soccer)|Sawyer]] {{goal|90+2}}
+| goals2 = 
+*[[Muhsen Al-Ghassani|Al-Ghassani]] {{goal|2||33}}
+| stadium = [[Campbelltown Sports Stadium]], [[Sydney]]
+| attendance = 1,666
+| referee = Meder Tayçiev ([[Kyrgyz Football Union|Kyrgyzstan]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620103
+}}
+''Bangkok United won 4–2 on aggregate.''
+----
+{{Football box
+| date = {{Start date|2026|2|12|df=y}}
+| time = {{UTZ|19:00|9}}
+| team1 = [[Pohang Steelers]] {{fbaicon|KOR}}
+| score = 1–1
+| team2 = {{fbaicon|JPN}} [[Gamba Osaka]]
+| goals1 = 
+*[[Jorge Teixeira (footballer, born 1999)|J. Teixeira]] {{goal|70}}
+| goals2 = 
+*[[Ryoya Yamashita|R. Yamashita]] {{goal|47}}
+| stadium = [[Pohang Steel Yard]], [[Pohang]]
+| attendance = 4,589
+| referee = Ahmad A'Qashah ([[Football Association of Singapore|Singapore]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620094
+}}
+{{Football box
+| date = {{Start date|2026|2|19|df=y}}
+| time = {{UTZ|19:00|9}}
+| team1 = Gamba Osaka {{fbaicon|JPN}}
+| score = 2–1
+| team2 = {{fbaicon|KOR}} Pohang Steelers
+| goals1 = 
+*[[Deniz Hümmet|Hümmet]] {{goal|34}}
+*[[Ryoya Yamashita|R. Yamashita]] {{goal|41}}
+| goals2 = 
+*[[Kento Nishiya|Nishiya]] {{goal|61}}
+| stadium = [[Suita City Football Stadium]], [[Suita]]
+| attendance = 9,456
+| referee = [[Casey Reibelt]] ([[Football Australia|Australia]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2620102
+}}
+''Gamba Osaka won 3–2 on aggregate.''
+
+==Quarter-finals==
+<section begin=QF />
+===Summary===
+The West Region quarter-finals fixtures were originally scheduled to take place between 3 and 10 March, but were postponed by the AFC due to impacts from the [[2026 Iran war]].<ref name="1 March update"/><ref name="3 March update">{{cite news |url=https://www.the-afc.com/en/more/afc_competitions.html/news/second-leg-knockout-ties-of-afc-club-competitions-postponed |title=Second-leg knockout ties of AFC Club Competitions postponed |website=[[Asian Football Confederation]] |publisher=Asian Football Confederation|date=3 March 2026 |access-date=3 March 2026}}</ref> The quarter-finals for the West Region were rescheduled to take place on 19 April, as single-legged ties.<ref name="24 March update">{{cite news |title=Latest update on AFC club competitions|url=https://www.the-afc.com/en/more/afc_competitions.html/news/latest-update-on-afc-club-competitions|date=24 March 2026 |access-date=24 March 2026 |publisher=Asian Football Confederation}}</ref> 
+
+The first legs for the East Region were played on 4 and 5 March, with the second legs played on 11 and 12 March.<ref>{{Cite web |title=Official Match Schedule Knockout Stage - Quarter-finals, Semi-finals & Final |url=https://assets.the-afc.com/2025-26_ACL_Two/Downloads/AFC-Champions-League-Two-2025:26-Q-finals-Match-Schedule---23-Feb-upd.pdf |archive-url=https://web.archive.org/web/20260312224701/https://assets.the-afc.com/2025-26_ACL_Two/Downloads/AFC-Champions-League-Two-2025:26-Q-finals-Match-Schedule---23-Feb-upd.pdf |archive-date=12 March 2026 |access-date=12 March 2026 |website=Asian Football Confederation |format=PDF}}</ref>
+
+{{#invoke:Sports series|main|generate_links=y|solid_cell=y|legs=1|nowrap=y
+|heading1=West Region
+|[[Al Wasl F.C.|Al Wasl]]|UAE|[[#Al Wasl v Al-Nassr|0–4]]|[[Al-Nassr FC|Al-Nassr]]|KSA
+|[[Al Ahli SC (Doha)|Al Ahli]]|QAT|[[#Al Ahli v Al-Hussein|3–1]]|[[Al-Hussein SC (Irbid)|Al-Hussein]]|JOR
+}}
+
+{{#invoke:Sports series|main|generate_links=y|solid_cell=y|nowrap=y
+|heading1=East Region
+|[[Gamba Osaka]]|JAP|3–2|[[Ratchaburi F.C.|Ratchaburi]]|THA|1–1|2–1 {{aet}}
+|[[Bangkok United F.C.|Bangkok United]]|THA|4–3|{{fbaicon|SIN}} [[Tampines Rovers FC|Tampines Rovers]]||2–1|2–2
+}}<section end="QF" />
+====West Region====
+{{Football box
+| date = {{Start date|2026|4|19|df=y}}
+| time = {{UTZ|18:00|4}}
+| team1 = [[Al Wasl F.C.|Al Wasl]] {{fbaicon|UAE}}
+| score = 0–4
+| team2 = {{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+| goals1 = 
+| goals2 = 
+*[[Cristiano Ronaldo|Ronaldo]] {{goal|11}}
+*[[Iñigo Martínez|Martínez]] {{goal|24}}
+*[[Abdulelah Al-Amri|Al-Amri]] {{goal|26}}
+*[[Sadio Mané|Mané]] {{goal|80}}
+| stadium = [[Zabeel Stadium]], [[Dubai]]{{efn|name="WestKO"|Due to the impacts from the [[2026 Iran war]], the AFC decided to play a one-legged tie.<ref name="24 March update"/>}}
+| attendance = 7,030
+| referee = Rustam Lutfullin ([[Uzbekistan Football Association|Uzbekistan]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2627659
+}}
+----
+{{Football box
+| date = {{Start date|2026|4|19|df=y}}
+| time = {{UTZ|23:00|4}}
+| team1 = [[Al Ahli SC (Doha)|Al Ahli]] {{fbaicon|QAT}}
+| score = 3–1
+| team2 = {{fbaicon|JOR}} [[Al-Hussein SC (Irbid)|Al-Hussein]]
+| goals1 = 
+*[[Erik Expósito|Expósito]] {{goal|2}}
+*[[Julian Draxler|Draxler]] {{goal|65}}
+*[[Michel Vlap|Vlap]] {{goal|90+7|pen.}}
+| goals2 = 
+*[[Yousef Qashi|Qashi]] {{goal|21}}
+| stadium = [[Zabeel Stadium]], [[Dubai]]{{efn|name="WestKO"}}
+| attendance = 650
+| referee = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2627666
+}}
+
+====East Region====
+{{Football box
+| date = {{Start date|2026|3|4|df=y}}
+| time = {{UTZ|19:00|9}}
+| team1 = [[Gamba Osaka]] {{fbaicon|JAP}}
+| score = 1–1
+| team2 = {{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
+| goals1 = *[[Gaku Nawata|Nawata]] {{goal|84}}
+| goals2 = *[[Daniel Ting|Ting]] {{goal|18}}
+| stadium = [[Suita City Football Stadium]], [[Suita]]
+| attendance = 7,024
+| referee = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2627771
+}}
+{{Football box
+| date = {{Start date|2026|3|11|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = Ratchaburi {{fbaicon|THA}}
+| score = 1–2
+| aet = yes
+| team2 = {{fbaicon|JAP}} Gamba Osaka
+| goals1 = *[[Gleyson]] {{goal|50}}
+| goals2 = *[[Genta Miura|Miura]] {{goal|29}}
+*[[Welton Felipe (footballer, born 1997)|Welton]] {{goal|99}}
+| stadium = [[Dragon Solar Park]], [[Ratchaburi province|Ratchaburi]]
+| attendance = 9,862
+| referee = [[Ko Hyung-jin]] ([[Korea Football Association|South Korea]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2627773
+}}
+''Gamba Osaka won 3–2 on aggregate.''
+----
+
+{{Football box
+| date = {{Start date|2026|3|5|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = [[Bangkok United F.C.|Bangkok United]] {{fbaicon|THA}}
+| score = 2–1
+| team2 = {{fbaicon|SIN}} [[Tampines Rovers FC|Tampines Rovers]]
+| goals1 = *[[Nebojša Kosović|Kosović]] {{goal|11}}
+*[[Picha Autra|Picha]] {{goal|18}}
+| goals2 = *[[Trent Buhagiar|Buhagiar]] {{goal|80}}
+| stadium = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]
+| attendance = 1,153
+| referee = Ryo Tanimoto ([[Japan Football Association|Japan]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2627772
+}}
+{{Football box
+| date = {{Start date|2026|3|12|df=y}}
+| time = {{UTZ|20:15|8}}
+| team1 = Tampines Rovers {{fbaicon|SIN}}
+| score = 2–2
+| team2 = {{fbaicon|THA}} Bangkok United
+| goals1 = *[[Trent Buhagiar|Buhagiar]] {{goal|39}}
+*[[Koya Kazama|Kazama]] {{goal|71}}
+| goals2 = *[[Teerasil Dangda|Teerasil]] {{goal|15}}
+*[[ilias Alhaft|Alhaft]] {{goal|42}}
+| stadium = [[Jalan Besar Stadium]], [[Singapore]]
+| attendance = 1,350
+| referee = [[Wang Di (referee)|Wang Di]] ([[Chinese Football Association|China]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2627774
+}}
+''Bangkok United won 4–3 on aggregate.''
+
+==Semi-finals==
+<section begin=SF />
+===Summary===
+The East Region first leg was played on 8 April, and the second leg was played on 15 April. The semi-final for the West Region was played on 22 April. 
+
+{{#invoke:Sports series|main|generate_links=y|solid_cell=y|legs=1|nowrap=y
+|heading1=West Region
+|[[Al-Nassr FC|Al-Nassr]]|KSA|[[#Al-Nassr v Al Ahli|5–1]]|[[Al Ahli SC (Doha)|Al Ahli]]|QAT|
+}}
+
+{{#invoke:Sports series|main|generate_links=y|solid_cell=y|nowrap=y
+|heading1=East Region
+|[[Gamba Osaka]]|JPN|3–1|[[Bangkok United F.C.|Bangkok United]]|THA|0–1|3–0
+}}<section end="SF" />
+====West Region====
+{{Football box
+| date = {{Start date|2026|4|22|df=y}}
+| time = {{UTZ|20:00|4}}
+| team1 = [[Al-Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
+| score = 5–1
+| team2 = {{fbaicon|QAT}} [[Al Ahli SC (Doha)|Al Ahli]]
+| goals1 = 
+*[[Kingsley Coman|Coman]] {{goal|12||45+8||63}}
+*[[Ângelo Gabriel|Ângelo]] {{goal|23}}
+*[[Abdullah Al-Hamdan|Al-Hamdan]] {{goal|80}}
+| goals2 =
+*[[Sekou Yansané|Yansané]] {{goal|10}}
+| stadium = [[Zabeel Stadium]], [[Dubai]]{{efn|name="WestKO"}}
+| attendance = 5,955
+| referee = Choi Hyun-jai ([[Korea Football Association|South Korea]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2627775
+}}
+
+====East Region====
+{{Football box
+| date = {{Start date|2026|4|8|df=y}}
+| time = {{UTZ|19:00|9}}
+| team1 = [[Gamba Osaka]] {{fbaicon|JPN}}
+| score = 0–1
+| team2 = {{fbaicon|THA}} [[Bangkok United F.C.|Bangkok United]]
+| goals1 = 
+| goals2 = 
+*[[Muhsen Al-Ghassani|Al-Ghassani]] {{goal|15|pen.}}
+| stadium = [[Suita City Football Stadium]], [[Suita]]
+| attendance = 12,150
+| referee = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2627776
+}}
+{{Football box
+| date = {{Start date|2026|4|15|df=y}}
+| time = {{UTZ|19:15|7}}
+| team1 = Bangkok United {{fbaicon|THA}}
+| score = 0–3
+| team2 = {{fbaicon|JPN}} Gamba Osaka
+| goals1 = 
+| goals2 = 
+*[[Ryoya Yamashita|R. Yamashita]] {{goal|19}}
+*[[Issam Jebali|Jebali]] {{goal|39}}
+*[[Ryotaro Meshino|Meshino]] {{goal|82}}
+| stadium = [[Rajamangala Stadium]], [[Bangkok]]{{efn|name="bangkok"|[[Bangkok United F.C.|Bangkok United]] were required to play their home matches at [[Rajamangala Stadium]], [[Bangkok]], as their regular home stadium—[[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani]]—was hosting the [[2026 AFC U-20 Women's Asian Cup]].}}
+| attendance = 13,310 
+| referee = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-two/20252026/2627778
+}}
+''Gamba Osaka won 3–1 on aggregate.''
+
+==Final==
+<section begin=F />
+{{main|2026 AFC Champions League Two final}}
+{{#lst:2026 AFC Champions League Two final}}<section end=F />
+
+==Notes==
+{{notelist}}
+
+==See also==
+*[[2025–26 AFC Champions League Elite knockout stage]]
+*[[2025–26 AFC Challenge League knockout stage]]
+
+==References==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|http://www.the-afc.com/competitions/afc-champions-league-two/|name=AFC Champions League Two}}
+{{2025–26 in Asian football (AFC)}}
+
+{{DEFAULTSORT:AFC Champions League Two knockout stage}}
+[[Category:AFC Champions League Two knockout stages]]
+[[Category:Sports events affected by the 2026 Iran war]]

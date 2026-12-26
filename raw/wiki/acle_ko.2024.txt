@@ -1,0 +1,726 @@
+<!--2026-11-07T14:20:30Z-->
+{{Short description|Asia premier club football tournament}}
+{{Use dmy dates|date=October 2023}}
+The '''2024–25 AFC Champions League Elite knockout stage''' began on 3 March with the round of 16 and ended on 3 May 2025, with the [[2025 AFC Champions League Elite final|final]] that decided the champions of the [[2024–25 AFC Champions League Elite]], [[Al Ahli Saudi FC|Al Ahli]].<ref name="calendar">{{Cite web |date= |title=AFC Competitions Calendar (Jul 2024 - Jun 2025) |url=https://assets.the-afc.com/downloads/calendars/AFC-Calendar_Jul-2024-Jun-2025_upd-(20-May-2024).pdf |access-date=17 August 2024 |website=The AFC |archive-url=https://web.archive.org/web/20240817084137/https://assets.the-afc.com/downloads/calendars/AFC-Calendar_Jul-2024-Jun-2025_upd-(20-May-2024).pdf |archive-date=17 August 2024 |url-status=dead}}</ref> A total of 16 teams competed in the knockout stage.
+
+The tournament winners qualified for the [[2029 FIFA Club World Cup]] and [[2025 FIFA Intercontinental Cup]]. Additionally, the winners entered the league stage of the [[2025–26 AFC Champions League Elite]], if they had not already qualified through their domestic performance.<ref>{{cite web|url=https://www.the-afc.com/competitions/afc-champions-league/latest/news/more-member-associations-to-benefit-from-inclusive-afc-champions-league|title=More Member Associations to benefit from inclusive AFC Champions League|website=the-AFC.com|publisher=Asian Football Confederation|date=23 November 2019|access-date=14 January 2020|archive-date=27 November 2019|archive-url=https://web.archive.org/web/20191127192216/https://www.the-afc.com/competitions/afc-champions-league/latest/news/more-member-associations-to-benefit-from-inclusive-afc-champions-league|url-status=live}}</ref>
+
+==Qualified teams==
+The top eight teams in the [[2024–25 AFC Champions League Elite league stage|league stage]] from each region advanced to the round of 16, with eight teams each from West Region and East Region.
+
+{{col-begin}}
+{{col-2}}
+{| class="wikitable"
+|-
+|+[[2024–25 AFC Champions League Elite league stage#West Region|West Region]]
+!{{Tooltip|Pos.|Position}}
+!width=80%|Team
+|-
+!1
+|{{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+|-
+!2
+|{{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|-
+!3
+|{{fbaicon|KSA}} [[Al Nassr FC|Al-Nassr]]
+|-
+!4
+|{{fbaicon|QAT}} [[Al Sadd SC|Al-Sadd]]
+|-
+!5
+|{{fbaicon|UAE}} [[Al-Wasl FC|Al-Wasl]]
+|-
+!6
+|{{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|-
+!7
+|{{fbaicon|QAT}} [[Al-Rayyan SC|Al-Rayyan]]
+|-
+!8
+|{{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]]
+|}{{col-2}}
+{| class="wikitable"
+|-
+|+[[2024–25 AFC Champions League Elite league stage#East Region|East Region]]
+!{{Tooltip|Pos.|Position}}
+!width=80%|Team
+|-
+!1
+|{{fbaicon|JPN}}  [[Yokohama F. Marinos]]
+|-
+!2
+|{{fbaicon|JPN}} [[Kawasaki Frontale]]
+|-
+!3
+|{{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|-
+!4
+|{{fbaicon|KOR}} [[Gwangju FC]]
+|-
+!5
+|{{fbaicon|JPN}} [[Vissel Kobe]]
+|-
+!6
+|{{fbaicon|THA}} [[Buriram United FC|Buriram United]]
+|-
+!7
+|{{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+|-
+!8
+|{{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|}{{col-end}}
+
+==Format==
+<section begin=Format />
+In the knockout stage, the 16 teams played a [[single-elimination tournament]]. The round of 16 saw each team play against a team from the same region on a home-and-away [[two-legged tie|two-legged]] basis. All ties afterwards were played as a single match, with cross-regional pairings in the quarter-finals. [[Overtime (sports)#Association football|Extra time]] and a [[penalty shoot-out (association football)|penalty shoot-out]] were used to decide the winner if necessary (Regulations Article 10).<ref>{{cite web|url=https://assets.the-afc.com/downloads/tournament-regulations/AFC-Champions-League-Elite-2024_25-Competition-Regulations.pdf|title=AFC Champions League Elite 2024/25 Competition Regulations|website=the-AFC.com|publisher=Asian Football Confederation|access-date=17 August 2024|archive-url=https://web.archive.org/web/20240705214336/https://assets.the-afc.com/downloads/tournament-regulations/AFC-Champions-League-Elite-2024_25-Competition-Regulations.pdf|archive-date=5 July 2024|url-status=dead}}</ref> The match-ups for the quarter-finals, semi-finals, and final were determined at a single draw event.<ref name="finals">{{cite web|url=https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/aclelite-draw-to-reveal-epic-finals-showdowns-1|title=ACLElite draw to reveal epic Finals showdowns|website=the-AFC.com|publisher=Asian Football Confederation|date=13 March 2025 |access-date=13 March 2025}}</ref><section end=Format />
+
+==Schedule==
+The schedule of the knockout component was as follows.<ref name="calendar"/><ref name="finals"/>
+
+{| class="wikitable" style="text-align:center"
+|-
+!Stage
+!Round
+!Draw date
+!West Region
+!East Region
+|-
+| colspan="2" |Round of 16
+|No draw{{efn|name = "AFC"|Pre-determined format}}
+|3–4 and 10–11 March 2025
+|4–5 and 11–12 March 2025
+|-
+|rowspan=3|Finals{{efn|Single-leg ties, all played in [[Jeddah]], Saudi Arabia}}
+|Quarter-finals
+|rowspan=3|17 March 2025
+|colspan=2|25–27 April 2025
+|-
+|Semi-finals
+|colspan=2|29–30 April 2025
+|-
+|Final
+|colspan=2|3 May 2025
+|}
+
+==Bracket==
+<section begin=KSBracket />{{16TeamBracket-Info|RD1-legs=2|aggregate=y|nowrap=y
+| RD1 = [[#Round of 16|Round of 16]]
+| RD2 = [[#Quarter-finals|Quarter-finals]]
+| RD3 = [[#Semi-finals|Semi-finals]]
+| RD4 = [[#Final|Final]]
+
+| RD1-team01 = {{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]]
+| RD1-seed01 = W8
+| RD1-score01-1 = 1
+| RD1-score01-2 = 0
+| RD1-score01-agg = '''1'''
+| RD1-team02 = '''{{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]'''
+| RD1-seed02 = W1
+| RD1-score02-1 = 0
+| RD1-score02-2 = 4
+| RD1-score02-agg = '''4'''
+
+| RD1-team05 = {{fbaicon|QAT}} [[Al-Rayyan SC|Al-Rayyan]]
+| RD1-seed05 = W7
+| RD1-score05-1 = 1
+| RD1-score05-2 = 0
+| RD1-score05-agg = '''1'''
+| RD1-team06 = '''{{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]'''
+| RD1-seed06 = W2
+| RD1-score06-1 = 3
+| RD1-score06-2 = 2
+| RD1-score06-agg = '''5'''
+
+| RD1-team11 = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+| RD1-seed11 = W6
+| RD1-score11-1 = 0
+| RD1-score11-2 = 0
+| RD1-score11-agg = '''0'''
+| RD1-team12 = '''{{fbaicon|KSA}} [[Al Nassr FC|Al-Nassr]]'''
+| RD1-seed12 = W3
+| RD1-score12-1 = 0
+| RD1-score12-2 = 3
+| RD1-score12-agg = '''3'''
+
+| RD1-team15 = {{fbaicon|UAE}} [[Al-Wasl FC|Al-Wasl]]
+| RD1-seed15 = W5
+| RD1-score15-1 = 1
+| RD1-score15-2 = 1
+| RD1-score15-agg = '''2'''
+| RD1-team16 = '''{{fbaicon|QAT}} [[Al Sadd SC|Al-Sadd]]'''
+| RD1-seed16 = W4
+| RD1-score16-1 = 1
+| RD1-score16-2 = 3
+| RD1-score16-agg = '''4'''
+
+| RD1-team9 = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+| RD1-seed9 = E8
+| RD1-score9-1 = 0
+| RD1-score9-2 = 1
+| RD1-score9-agg = '''1'''
+| RD1-team10 = '''{{fbaicon|JPN}} [[Yokohama F. Marinos]]'''
+| RD1-seed10 = E1
+| RD1-score10-1 = 1
+| RD1-score10-2 = 4
+| RD1-score10-agg = '''5'''
+
+| RD1-team13 = {{fbaicon|CHN}} [[Shanghai Shenhua F.C.|Shanghai Shenhua]]
+| RD1-seed13 = E7
+| RD1-score13-1 = 1
+| RD1-score13-2 = 0
+| RD1-score13-agg = '''1'''
+| RD1-team14 = '''{{fbaicon|JPN}} [[Kawasaki Frontale]]'''
+| RD1-seed14 = E2
+| RD1-score14-1 = 0
+| RD1-score14-2 = 4
+| RD1-score14-agg = '''4'''
+
+| RD1-team7 = '''{{fbaicon|THA}} [[Buriram United FC|Buriram United]]'''
+| RD1-seed7 = E6
+| RD1-score7-1 = 0
+| RD1-score7-2 = 1
+| RD1-score7-agg = '''1'''
+| RD1-team8 = {{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+| RD1-seed8 = E3
+| RD1-score8-1 = 0
+| RD1-score8-2 = 0
+| RD1-score8-agg = '''0'''
+
+| RD1-team3 = {{fbaicon|JPN}} [[Vissel Kobe]]
+| RD1-seed3 = E5
+| RD1-score3-1 = 2
+| RD1-score3-2 = 0
+| RD1-score3-agg = '''2'''
+| RD1-team4 = '''{{fbaicon|KOR}} [[Gwangju FC]]''' {{aet}}
+| RD1-seed4 = E4
+| RD1-score4-1 = 0
+| RD1-score4-2 = 3
+| RD1-score4-agg = '''3'''
+
+| RD2-text1 = 25 April – [[Jeddah]]
+| RD2-team1 = {{fbaicon|KSA}} '''[[Al Hilal SFC|Al-Hilal]]'''
+| RD2-seed1 = W1
+| RD2-score1 = '''7'''
+| RD2-team2 = {{fbaicon|KOR}} [[Gwangju FC]]
+| RD2-seed2 = E4
+| RD2-score2 = '''0'''
+
+| RD2-text2 = 26 April – [[Jeddah]]
+| RD2-team3 = {{flagicon|KSA}} '''[[Al-Ahli Saudi FC|Al-Ahli]]'''
+| RD2-seed3 = W2
+| RD2-score3 = '''3'''
+| RD2-team4 = {{fbaicon|THA}} [[Buriram United FC|Buriram United]]
+| RD2-seed4 = E6
+| RD2-score4 = '''0'''
+
+| RD2-text3 = 26 April – [[Jeddah]]
+| RD2-team5 = {{fbaicon|JPN}} [[Yokohama F. Marinos]]
+| RD2-seed5 = E1
+| RD2-score5 = '''1'''
+| RD2-team6 = {{fbaicon|KSA}} '''[[Al Nassr FC|Al-Nassr]]'''
+| RD2-seed6 = W3
+| RD2-score6 = '''4'''
+
+| RD2-text4 = 27 April – [[Jeddah]]
+| RD2-team7 = '''{{fbaicon|JPN}} [[Kawasaki Frontale]]''' {{aet}}
+| RD2-seed7 = E2
+| RD2-score7 = '''3''' 
+| RD2-team8 = {{flagicon|QAT}} [[Al Sadd SC|Al-Sadd]]
+| RD2-seed8 = W4
+| RD2-score8 = '''2'''
+ 
+| RD3-text1 = 29 April – [[Jeddah]]
+| RD3-team1 = {{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+| RD3-seed1 = W1
+| RD3-score1 = '''1'''
+| RD3-team2 = {{flagicon|KSA}} '''[[Al-Ahli Saudi FC|Al-Ahli]]'''
+| RD3-seed2 = W2
+| RD3-score2 = '''3'''
+
+| RD3-text2 = 30 April – [[Jeddah]]
+| RD3-team3 = {{fbaicon|KSA}} [[Al Nassr FC|Al-Nassr]]
+| RD3-seed3 = W3
+| RD3-score3 = '''2'''
+| RD3-team4 = {{fbaicon|JPN}} '''[[Kawasaki Frontale]]'''
+| RD3-seed4 = E2
+| RD3-score4 = '''3'''
+
+| RD4-text1 = 3 May – [[Jeddah]]
+| RD4-team1 = {{flagicon|KSA}} '''[[Al-Ahli Saudi FC|Al-Ahli]]'''
+| RD4-seed1 = W2
+| RD4-score1 = '''2'''
+| RD4-team2 = {{fbaicon|JPN}} [[Kawasaki Frontale]]
+| RD4-seed2 = E2
+| RD4-score2 = '''0'''
+}}<section end=KSBracket />
+
+==Round of 16==
+===Summary===
+<section begin=R16 />
+The first legs were played on 3–5 March, and the second legs were played on 10–12 March 2025.
+
+{{#invoke:Sports series|main|generate_links=y|heading1=West Region|heading5=East Region
+|[[Pakhtakor FC|Pakhtakor]]|UZB|1–4|[[Al Hilal SFC|Al-Hilal]]|KSA|1–0|0–4
+|[[Al-Rayyan SC|Al-Rayyan]]|QAT|1–5|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|1–3|[[2024–25 AFC Champions League Elite knockout stage#R16 West 2.2|0–2]]
+|[[Esteghlal F.C.|Esteghlal]]|IRN|0–3|[[Al Nassr FC|Al-Nassr]]|KSA|0–0|0–3
+|[[Al-Wasl FC|Al-Wasl]]|UAE|2–4|[[Al Sadd SC|Al-Sadd]]|QAT|1–1|1–3
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|1–5|[[Yokohama F. Marinos|Yokohama FM]]|JPN|0–1|1–4
+|[[Shanghai Shenhua F.C.|Shanghai Shenhua]]|CHN|1-4|[[Kawasaki Frontale]]|JPN|1–0|0-4
+|[[Buriram United FC|Buriram United]]|THA|1–0|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS|0–0|1–0
+|[[Vissel Kobe]]|JPN|2-3|[[Gwangju FC]]|KOR|2–0|0-3 (aet)
+}}<section end=R16 />
+
+====West Region====
+{{Football box
+|date = {{Start date|2025|3|4|df=y}}
+|time = {{UTZ|21:00|5}}
+|team1 = [[Pakhtakor FC|Pakhtakor]] {{flagicon|UZB}}
+|score = 1–0
+|team2 = {{flagicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+|goals1 =
+*[[Flamarion (footballer, born 1996)|Flamarion]] {{goal|29}}
+|goals2 =
+|stadium = [[JAR Stadium]], [[Tashkent]]{{efn|name=Pakhtakor|[[Pakhtakor FC|Pakhtakor]] played their home matches at [[JAR Stadium]], [[Tashkent]], instead of their regular home stadium [[Pakhtakor Central Stadium]], [[Tashkent]].}}
+|attendance = 5,226
+|referee = [[Ma Ning (referee)|Ma Ning]] ([[Chinese Football Association|China]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511528
+}}
+{{Football box
+|date = {{Start date|2025|3|11|df=y}}
+|time = {{UTZ|23:00|3}}
+|team1 = Al-Hilal {{flagicon|KSA}} 
+|score = 4–0(4-1 AGG)
+|team2 = {{flagicon|UZB}} Pakhtakor
+|goals1 =
+*[[Hamad Al-Yami|Al-Yami]] {{goal|30}}
+*[[Malcom (footballer)|Malcom]] {{goal|42}}
+*[[Nasser Al-Dawsari|N. Al-Dawsari]] {{goal|51|pen.}}
+*[[Salem Al-Dawsari|S. Al-Dawsari]] {{goal|90+2}}
+|goals2 =
+|stadium = [[Kingdom Arena]], [[Riyadh]]
+|attendance = 24,316
+|referee = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511529
+}}
+''Al-Hilal won 4–1 on aggregate.''
+----
+{{Football box
+|date = {{Start date|2025|3|4|df=y}}
+|time = {{UTZ|21:00|3}}
+|team1 = [[Al-Rayyan SC|Al-Rayyan]] {{flagicon|QAT}}
+|score = 1–3
+|team2 = {{flagicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|goals1 =
+*[[Róger Guedes|Guedes]] {{goal|71}}
+|goals2 =
+*[[Galeno]] {{goal|30}}
+*[[Riyad Mahrez|Mahrez]] {{goal|34}}
+*[[Firas Al-Buraikan|Al-Buraikan]] {{goal|90+5}}
+|stadium = [[Ahmad bin Ali Stadium]], [[Al Rayyan (city)|Al Rayyan]]
+|attendance = 8,836
+|referee = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511530
+}}
+{{Football box
+|date = {{Start date|2025|3|11|df=y}}
+|time = {{UTZ|23:00|3}}
+|team1 = Al-Ahli {{flagicon|KSA}} 
+|score = 2–0(5-1 AGG)
+|team2 = {{flagicon|QAT}} Al-Rayyan
+|goals1 =
+*[[Riyad Mahrez|Mahrez]] {{goal|77||83}}
+|goals2 =
+|stadium = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|attendance = 44,916
+|referee = [[Shaun Evans (referee)|Shaun Evans]] ([[Football Australia|Australia]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511531
+}}
+''Al-Ahli won 5–1 on aggregate. ''
+----
+{{Football box
+|date = {{Start date|2025|3|3|df=y}}
+|time = {{UTZ|19:30|3:30}}
+|team1 = [[Esteghlal F.C.|Esteghlal]] {{flagicon|IRN}}
+|score = 0–0
+|team2 = {{fbaicon|KSA}} [[Al Nassr FC|Al-Nassr]]
+|goals1 =
+|goals2 =
+|stadium = [[Azadi Stadium]], [[Tehran]]
+|attendance = 75,130
+|referee = [[Ahmed Al-Kaf]] ([[Oman Football Association|Oman]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511524
+}}
+{{Football box
+|date = {{Start date|2025|3|10|df=y}}
+|time = {{UTZ|21:00|3}}
+|team1 = Al-Nassr {{flagicon|KSA}} 
+|score = 3–0(3-0 AGG)
+|team2 = {{flagicon|IRN}} Esteghlal
+|goals1 =
+*[[Jhon Durán|Durán]] {{goal|9||84}}
+*[[Cristiano Ronaldo|Ronaldo]] {{goal|27|pen.}}
+|goals2 =
+|stadium = [[King Saud University Stadium|Al-Awwal Park]], [[Riyadh]]
+|attendance = 23,256
+|referee = [[Ilgiz Tantashev]] ([[Uzbekistan Football Federation|Uzbekistan]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511525
+}}
+''Al-Nassr won 3–0 on aggregate.'' 
+----
+{{Football box
+|date = {{Start date|2025|3|3|df=y}}
+|time = {{UTZ|22:00|4}}
+|team1 = [[Al-Wasl FC|Al-Wasl]] {{flagicon|UAE}}
+|score = 1–1
+|team2 = {{flagicon|QAT}} [[Al Sadd SC|Al-Sadd]]
+|goals1 =
+*[[Ali Saleh (footballer)|Saleh]] {{goal|3}}
+|goals2 =
+*[[Abdullah Al-Yazidi|Al-Yazidi]] {{goal|68}}
+|stadium = [[Zabeel Stadium]], [[Dubai]]
+|attendance = 3,188
+|referee = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511526
+}}
+{{Football box
+|date = {{Start date|2025|3|10|df=y}}
+|time = {{UTZ|21:00|3}}
+|team1 = Al-Sadd {{flagicon|QAT}}
+|score = 3–1(4-2 AGG)
+|team2 = {{flagicon|UAE}} Al-Wasl
+|goals1 =
+*[[Mostafa Meshaal (footballer)|Meshaal]] {{goal|26}}
+*[[Youcef Atal|Atal]] {{goal|30}}
+*[[Akram Afif|Afif]] {{goal|37}}
+|goals2 =
+*[[Fábio Lima (footballer, born 1993)|Lima]] {{goal|10}}
+|stadium = [[Jassim bin Hamad Stadium]], [[Al Rayyan (city)|Al Rayyan]]
+|attendance = 8,693
+|referee = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511527
+}}
+''Al-Sadd won 4–2 on aggregate.''
+
+====East Region====
+{{Football box
+|date = {{Start date|2025|3|4|df=y}}
+|time = {{UTZ|20:00|8}}
+|team1 = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score = 0–1
+|team2 = {{fbaicon|JPN}} [[Yokohama F. Marinos]]
+|goals1 =
+|goals2 =
+*[[Anderson Lopes]] {{goal|30}}
+|stadium = [[Pudong Football Stadium]], [[Shanghai]]
+|attendance = 10,860
+|referee = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511532
+}}
+{{Football box
+|date = {{Start date|2025|3|11|df=y}}
+|time = {{UTZ|19:00|9}}
+|team1 = Yokohama F. Marinos {{fbaicon|JPN}}
+|score = 4–1
+|team2 = {{fbaicon|CHN}} Shanghai Port
+|goals1 =
+*[[Daiya Tono|Tono]] {{goal|2}}
+*[[Anderson Lopes]] {{goal|29||56}}
+*[[Yan Matheus|Yan]] {{goal|44}}
+|goals2 =
+*[[Leonardo (footballer, born 1997)|Leonardo]] {{goal|35}}
+|stadium = [[Nissan Stadium (Yokohama)|Nissan Stadium]], [[Yokohama]]
+|attendance = 9,482
+|referee = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511533
+}}
+''Yokohama F. Marinos won 5–1 on aggregate.'' 
+----
+{{Football box
+|date = {{Start date|2025|3|5|df=y}}
+|time = {{UTZ|20:00|8}}
+|team1 = [[Shanghai Shenhua F.C.|Shanghai Shenhua]] {{fbaicon|CHN}}
+|score = 1–0
+|team2 = {{fbaicon|JPN}} [[Kawasaki Frontale]]
+|goals1 =
+*[[Kota Takai|Takai]] {{goal|76|o.g.}}
+|goals2 =
+|stadium = [[Shanghai Stadium]], [[Shanghai]]
+|attendance = 20,837
+|referee = Salman Falahi ([[Qatar Football Association|Qatar]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511536
+}}
+{{Football box
+|date = {{Start date|2025|3|12|df=y}}
+|time = {{UTZ|19:00|9}}
+|team1 = Kawasaki Frontale {{fbaicon|JPN}}
+|score = 4–0
+|team2 = {{fbaicon|CHN}} Shanghai Shenhua
+|goals1 =
+*[[Asahi Sasaki|Sasaki]] {{Goal|24}}
+*[[Erison (footballer)|Erison]] {{Goal|64}}
+*[[Tatsuya Ito (footballer)|Ito]] {{Goal|68}}
+*[[Marcinho (footballer, born May 1995)|Marcinho]] {{Goal|90+1}}
+|goals2 =
+|stadium = [[Kawasaki Todoroki Stadium]], [[Kawasaki, Kanagawa|Kawasaki]]
+|attendance = 13,277
+|referee = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511537
+}}
+''Kawasaki Frontale won 4–1 on aggregate.'' 
+----
+{{Football box
+|date = {{Start date|2025|3|4|df=y}}
+|time = {{UTZ|21:00|7}}
+|team1 = [[Buriram United FC|Buriram United]] {{fbaicon|THA}}
+|score = 0–0
+|team2 = {{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|goals1 = 
+|goals2 = 
+|stadium = [[Chang Arena|Buriram Stadium]], [[Buriram]]
+|attendance = 22,207
+|referee = Mohammed Al-Hoaish ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511534
+}}
+{{Football box
+|date = {{Start date|2025|3|11|df=y}}
+|time = {{UTZ|20:00|8}}
+|team1 = Johor Darul Ta'zim {{fbaicon|MAS}}
+|score = 0–1
+|team2 = {{fbaicon|THA}} Buriram United
+|goals1 = 
+|goals2 =
+*[[Suphanat Mueanta|Suphanat]] {{goal|58}}
+|stadium = [[Sultan Ibrahim Stadium]], [[Johor Bahru]]
+|attendance = 34,644
+|referee = Ahmed Al-Ali ([[Kuwait Football Association|Kuwait]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511535
+}}
+''Buriram United won 1–0 on aggregate.'' 
+----
+{{Football box
+|date = {{Start date|2025|3|5|df=y}}
+|time = {{UTZ|19:00|9}}
+|team1 = [[Vissel Kobe]] {{fbaicon|JPN}}
+|score = 2–0
+|team2 = {{fbaicon|KOR}} [[Gwangju FC]]
+|goals1 =
+*[[Yuya Osako|Osako]] {{goal|20}}
+*[[Haruya Ide|Ide]] {{goal|29}}
+|goals2 =
+|stadium = [[Noevir Stadium Kobe|Kobe City Misaki Park Stadium]], [[Kobe]]
+|attendance = 7,630
+|referee = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511538
+}}
+{{Football box
+|date = {{Start date|2025|3|12|df=y}}
+|time = {{UTZ|19:00|9}}
+|team1 = Gwangju {{fbaicon|KOR}} 
+|score = 3–0
+|aet = yes
+|team2 = {{fbaicon|JPN}} Vissel Kobe
+|goals1 =
+*[[Park Jeong-in]] {{Goal|18}}
+*[[Jasir Asani|Asani]] {{Goal|85|pen.|118}}
+|goals2 =
+|stadium = [[Gwangju World Cup Stadium]], [[Gwangju]]
+|attendance = 3,617
+|referee = [[Abdulrahman Al-Jassim]] ([[Qatar Football Association|Qatar]])
+|report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2511539
+}}
+''Gwangju won 3–2 on aggregate.''
+
+==Finals==
+The four winners from West Region and the four winners from East Region in the round of 16 advanced to the quarter-finals. The quarter-finals, semi-finals, and final were held in [[Jeddah]], [[Saudi Arabia]] from 25 April to 3 May 2025.<ref>{{cite web |title=Saudi Arabia to host AFC Champions League Elite – Final Stage |url=https://www.the-afc.com/en/club/afc_champions_league/news/xx_1.html |access-date=1 December 2023 |publisher=Asian Football Confederation}}</ref>
+
+The draw for the quarter-finals was held on 17 March 2025.<ref name="finals"/> Each quarter-final featured a team from the West Region against a team from the East Region. Based on the league stage results, the two highest-ranked teams overall (i.e., all first-placed teams in each region are ranked above all second-placed teams, etc.) [[Al-Hilal FC|Al-Hilal]] and [[Yokohama F. Marinos]] were allocated positions on opposite sides of the tournament bracket, with the draw determining the positions of the other six teams. The team with the highest overall ranking{{efn|If the rank between the highest-seeded clubs overall by each region was equal, the club with the better overall result in the league stage was the highest-ranked team.}} played in the first quarter-final, while the team with the second-highest overall ranking played in the third quarter-final. The match pairings of the semi-finals and final were pre-determined.<ref name="finals"/>
+
+{|class="wikitable" style="text-align:center;"
+! Rank !! Team !! {{Tooltip|Grp|Group}} !! {{Tooltip|Pos|Position in the group}} 
+!{{Tooltip|Pld|Games played}}!! {{Tooltip|W|Wins}} !! {{Tooltip|D|Draws}} !! {{Tooltip|L|Losses}} !! {{Tooltip|GF|Goals scored for}} !! {{Tooltip|GA|Goals against}} !! {{Tooltip|GD|Goal difference}} !! {{Tooltip|Pts|Points}}
+|-
+|1 || align=left|{{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]] || W || 1 
+|8|| 7 || 1 || 0 || 26  || 7 || +19 || 22
+|-
+|2 || align=left|{{fbaicon|JPN}} [[Yokohama F. Marinos]] || E || 1 
+|7|| 6 || 0 || 1 || 21  || 7 || +14 || 18
+|-
+|3 || align=left|{{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]] || W || 2 
+|8|| 7 || 1 || 0 || 21  || 8 || +13 || 22
+|-
+|4 || align=left|{{fbaicon|JPN}} [[Kawasaki Frontale]] || E || 2 
+|7|| 5 || 0 || 2 || 13  || 4 || +9 || 15
+|-
+|5 || align=left|{{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]] || W || 3 
+|8|| 5 || 2 || 1 || 17  || 6 || +11 || 17
+|-
+|6 || align=left|{{fbaicon|KOR}} [[Gwangju FC|Gwangju]] || E || 3 
+|7|| 4 || 2 || 1 || 15  || 9 || +6 || 14
+|-
+|7 || align=left|{{fbaicon|QAT}} [[Al Sadd SC|Al-Sadd]] || W || 4 
+|8|| 3 || 3 || 2 || 10  || 9 || +1 || 12
+|-
+|8|| align=left|{{fbaicon|THA}} [[Buriram United F.C.|Buriram United]] || E || 4 
+|8|| 3 || 3 || 2 || 7  || 12 || −5 || 12
+|}
+
+===Venues===
+The matches were played in two stadiums in the city of [[Jeddah]].<ref>{{cite web|url=https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/venues-for-afc-champions-league-elite%E2%84%A2-finals-confirmed|title=Venues for AFC Champions League Elite Finals confirmed|website=the-AFC.com|publisher=Asian Football Confederation|date=20 February 2025}}</ref>
+
+{| class="wikitable" style="text-align:center"
+|-
+! rowspan="4" |{{Location map+|Saudi Arabia|border=|caption=Location of the host city of the 2024–25 AFC Champions League Elite finals.|float=center|width=320|places={{Location map~|Saudi Arabia|lat=21.543333|long=39.172778 |position = right|label=[[Jeddah]]}}}}
+! colspan="2" |[[Jeddah]]
+|-
+| {{nowrap|[[King Abdullah Sports City|King Abdullah<br/>  Sports City Stadium]]}}
+| {{nowrap|[[Prince Abdullah Al-Faisal Sports City|Prince Abdullah<br/>  Al-Faisal Stadium]]}}
+|-
+| Capacity: '''63,079'''
+| Capacity: '''27,000'''
+|-
+| [[File:Jawhara Stadium.jpg|200x200px]]
+| [[File:Prince Abdullah Al-Faisal Sports City.jpg|200x200px]]
+|}
+
+===Matches===
+====Quarter-finals====
+<section begin=QF-1 />
+{{Football box
+| date = {{Start date|2025|4|25|df=y}}
+| time = {{UTZ|19:30|3}}
+| team1 = [[Al-Hilal FC|Al-Hilal]] {{fbaicon|KSA}}
+| score = 7–0
+| team2 = {{fbaicon|KOR}} [[Gwangju FC]]
+| goals1 = 
+*[[Sergej Milinković-Savić|Milinković-Savić]] {{goal|6}}
+*[[Marcos Leonardo]] {{goal|25}}
+*[[Salem Al-Dawsari|S. Al-Dawsari]] {{goal|33}}
+*[[Aleksandar Mitrović|Mitrović]] {{goal|55}}
+*[[Malcom (footballer)|Malcom]] {{goal|79}}
+*[[Nasser Al-Dawsari|N. Al-Dawsari]] {{goal|84}}
+*[[Abdullah Al-Hamdan|Al-Hamdan]] {{goal|86}}
+| goals2 = 
+| stadium = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+| attendance = 48,713
+| referee = Ahmed Al-Ali ([[Kuwait Football Association|Kuwait]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2515478
+}}<section end=QF-1 />
+----
+<section begin=QF-2 />
+{{Football box
+| date = {{Start date|2025|4|26|df=y}}
+| time = {{UTZ|19:30|3}}
+| team1 = [[Al-Ahli Saudi FC|Al-Ahli]] {{flagicon|KSA}}
+| score = 3–0
+| team2 = {{fbaicon|THA}} [[Buriram United FC|Buriram United]]
+| goals1 =
+*[[Riyad Mahrez|Mahrez]] {{goal|4}}
+*[[Galeno]] {{goal|6}}
+*[[Roberto Firmino|Firmino]] {{goal|30}}
+| goals2 =
+| stadium = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+| attendance = 43,027
+| referee = [[Ahmed Al-Kaf]] ([[Oman Football Association|Oman]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2515479
+}}<section end=QF-2 />
+----
+<section begin=QF-3 />
+{{Football box
+| date = {{Start date|2025|4|26|df=y}}
+| time = {{UTZ|22:30|3}}
+| team1 = [[Yokohama F. Marinos]] {{fbaicon|JPN}}
+| score = 1–4
+| team2 = {{fbaicon|KSA}} [[Al Nassr FC|Al-Nassr]]
+| goals1 =
+*[[Kōta Watanabe (footballer)|Watanabe]] {{goal|53}}
+| goals2 =
+*[[Jhon Durán|Durán]] {{goal|27||49}}
+*[[Sadio Mané|Mané]] {{goal|31}}
+*[[Cristiano Ronaldo|Ronaldo]] {{goal|38}}
+| stadium = [[Prince Abdullah Al-Faisal Sports City]], [[Jeddah]]
+| attendance = 12,003
+| referee = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2515480
+}}<section end=QF-3 />
+----
+<section begin=QF-4 />
+{{Football box
+| date = {{Start date|2025|4|27|df=y}}
+| time = {{UTZ|19:30|3}}
+| team1 = [[Kawasaki Frontale]] {{fbaicon|JPN}}
+| score = 3–2
+| aet = yes
+| team2 = {{flagicon|QAT}} [[Al Sadd SC|Al-Sadd]]
+| goals1 =
+*[[Erison (footballer)|Erison]] {{goal|4}}
+*[[Marcinho (footballer, born May 1995)|Marcinho]] {{goal|21}}
+*[[Yasuto Wakizaka|Wakizaka]] {{goal|98}}
+| goals2 =
+*[[Paulo Otávio|Otávio]] {{goal|9}}
+*[[Claudinho (footballer, born 1997)|Claudinho]] {{goal|71}}
+| stadium = [[Prince Abdullah Al-Faisal Sports City]], [[Jeddah]]
+| attendance = 2,873
+| referee = [[Ma Ning (referee)|Ma Ning]] ([[China Football Association|China]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2515481
+}}<section end=QF-4 />
+
+====Semi-finals====
+<section begin=SF-1 />
+{{Football box
+| date = {{Start date|2025|4|29|df=y}}
+| time = {{UTZ|19:30|3}}
+| team1 = [[Al-Hilal FC|Al-Hilal]] {{fbaicon|KSA}}
+| score = 1–3
+| team2 = {{flagicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+| goals1 = [[Salem Al-Dawsari|S. Al-Dawsari]] {{goal|42}}
+| goals2 =
+*[[Roberto Firmino|Firmino]] {{goal|9}}
+*[[Ivan Toney|Toney]] {{goal|27}}
+*[[Firas Al-Buraikan|Al-Buraikan]] {{goal|90+8}}
+| stadium = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+| attendance = 50,613
+| referee = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2515482
+}}<section end=SF-1 />
+----
+<section begin=SF-2 />
+{{Football box
+| date = {{Start date|2025|4|30|df=y}}
+| time = {{UTZ|19:30|3}}
+| team1 = [[Al Nassr FC|Al-Nassr]] {{flagicon|KSA}}
+| score = 2–3
+| team2 = {{fbaicon|JPN}} [[Kawasaki Frontale]]
+| goals1 =
+*[[Sadio Mané|Mané]] {{goal|28}}
+*[[Ayman Yahya|Yahya]] {{goal|87}}
+| goals2 =
+*[[Tatsuya Itō (footballer)|Itō]] {{goal|10}}
+*[[Yuto Ozeki|Ozeki]] {{goal|41}}
+*[[Akihiro Ienaga|Ienaga]] {{goal|76}}
+| stadium = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+| attendance = 28,810
+| referee = [[Alireza Faghani]] ([[Football Australia|Australia]])
+| report = https://www.the-afc.com/en/matches/afc-champions-league-elite/20242025/2515483
+}}<section end=SF-2 />
+
+====Final====
+{{main|2025 AFC Champions League Elite final}}
+{{:2025 AFC Champions League Elite final}}
+
+==Notes==
+{{reflist|group=note}}
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+*{{Official website|https://www.the-afc.com/en/club/afc_champions_league_elite/home.html|name=AFC Champions League Elite}}, the-AFC.com
+
+{{AFC Champions League seasons}}
+{{2024–25 in Asian football (AFC)}}
+
+{{DEFAULTSORT:2024-25 AFC Champions League Elite knockout stage}}
+[[Category:2024–25 AFC Champions League Elite|*3]]
+[[Category:AFC Champions League Elite knockout stages]]
