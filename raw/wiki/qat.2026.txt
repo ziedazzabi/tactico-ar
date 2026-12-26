@@ -1,0 +1,481 @@
+{{Use dmy dates|date=November 2026}}
+{{Use dmy dates|date=December 2026}}
+{{Infobox football league season
+| season = 2026–27
+| dates = 20 August 2026 – 8 May 2027
+| name = [[Qatar Stars League]]
+| matches = 70
+| goals = 253
+| top_goalscorer = [[Akram Afif]] (11 goals)
+
+| biggest_home_win = [[Al Ahli SC (Doha)|Al Ahli]] 5–0 [[Al-Sailiya SC|Al-Sailiya]] <small>(10 October 2026)</small><br />[[Al-Shamal SC|Al-Shamal]] 5–0 [[Al-Sailiya SC|Al-Sailiya]] <small>(7 November 2026)</small>
+| biggest_away_win = [[Al-Shahaniya SC|Al-Shahaniya]] 0–6 [[Al-Arabi SC (Qatar)|Al-Arabi]] <small>(16 October 2026)</small>
+| highest_scoring = [[Al-Sailiya SC|Al-Sailiya]] 3–6 [[Al Sadd SC|Al Sadd]] <small>(10 September 2026)</small>
+| prev_season = [[2025–26 Qatar Stars League|2025–26]]
+| next_season = ''2027–28''
+| updated = 4 December 2026
+}}
+
+The '''2026–27 [[Qatar Stars League]]''' is the 54th edition of top-flight Qatari football, running from 20 August 2026 to 8 May 2027.<ref>{{cite web |title=Season 2026/2027 |url=https://qsl.qa |website=Qatar Stars League (QSL) |access-date=5 December 2026 |language=en}}</ref> [[Al Sadd SC|Al Sadd]] enter as the defending champions.<ref>{{cite web |title=Al Sadd crowned champions of 2025-2026 Doha Bank Stars League |url=https://qsl.qa |website=Qatar Stars League (QSL) |date=27 April 2026 |access-date=5 December 2026}}</ref>
+
+==Clubs==
+===Team changes===
+{| class="wikitable"
+|-
+! {{increase}} from [[Qatari Second Division|2025–26 Second Division League]] !! {{decrease}} to [[Qatari Second Division|2026–27 Second Division League]]
+|-
+| [[Lusail SC|Lusail]]
+| [[Umm Salal SC|Umm Salal]]
+|}
+{{Location map+|Qatar|width=400|float=right|caption=Locations of the '''2026–27 Qatar Stars League''' teams|places=
+{{Location map~|Qatar|lat=25.2865944|long=51.5118182|label='''Doha'''|position=right|mark=Blue pog.svg}}
+{{Location map~|Qatar|lat=25.3462846|long=51.4392234|label=[[Al-Gharafa SC|Al-Gharafa]]|position=top}}
+{{Location map~|Qatar|lat=25.3313953|long=51.3370288|label=[[Al-Rayyan SC|Al-Rayyan]]|position=left}}
+{{Location map~|Qatar|lat=25.2672387|long=51.4820217|label=[[Al Sadd SC|Al Sadd]]|position=left}}
+{{Location map~|Qatar|lat=26.1191219|long=51.2188273|label=[[Al-Shamal SC|Al-Shamal]]|position=bottom}}
+{{Location map~|Qatar|lat=25.180163|long=51.5946936|label=[[Al-Wakrah SC|Al-Wakrah]]|position=right}}
+{{Location map~|Qatar|lat=25.4333|long=51.4833|label=[[Lusail SC|Lusail]]|position=right}}
+{{Location map~|Qatar|mark=TransparentPlaceholder.png |marksize=1 |lat=24.90|long=50.32|label_size=97|label='''[[Doha]] teams'''
+[[Al Ahli SC (Doha)|Al Ahli]]<br>[[Al-Arabi SC (Qatar)|Al-Arabi]]<br>[[Al Duhail SC|Al Duhail]]<br>[[Al-Sailiya SC|Al-Sailiya]]<br>[[Al Shahaniya SC|Al Shahaniya]]<br>[[Qatar SC]]
+|position=right}}
+}}
+===Stadia and locations===
+{| class="wikitable sortable" style="text-align: center;"
+! Club
+! City/Town
+! Stadium
+! Capacity
+|-
+| [[Al Ahli SC (Doha)|Al Ahli]]
+| [[Doha]]
+| [[Hamad bin Khalifa Stadium]]
+| 12,000
+|-
+| [[Al-Arabi SC (Qatar)|Al-Arabi]]
+| [[Doha]]
+| [[Grand Hamad Stadium]]
+| 12,000
+|-
+| [[Al Duhail SC|Al Duhail]]
+| [[Doha]]
+| [[Abdullah bin Khalifa Stadium]]
+| 10,000
+|-
+| [[Al-Gharafa SC|Al-Gharafa]]
+| [[Doha]]
+| [[Thani bin Jassim Stadium]]
+| 21,872
+|-
+| [[Al-Rayyan SC|Al-Rayyan]]
+| [[Al Rayyan (city)|Al Rayyan]]
+| [[Ahmad bin Ali Stadium]]
+| 47,343
+|-
+| [[Al Sadd SC|Al Sadd]]
+| [[Doha]]
+| [[Jassim bin Hamad Stadium]]
+| 13,030
+|-
+| [[Al-Sailiya SC|Al-Sailiya]]
+| [[Doha]]
+| [[Hamad bin Khalifa Stadium]]
+| 12,000
+|-
+| [[Al Shahaniya SC|Al Shahaniya]]
+| [[Doha]]
+| [[Grand Hamad Stadium]]
+| 13,000
+|-
+| [[Al-Shamal SC|Al-Shamal]]
+| [[Al Shamal]]
+| [[Al-Shamal SC Stadium]]
+| 5,000
+|-
+| [[Al-Wakrah SC|Al-Wakrah]]
+| [[Al Wakrah]]
+| [[Saoud bin Abdulrahman Stadium]]
+| 12,000
+|-
+| [[Qatar SC]]
+| [[Doha]]
+| [[Suheim bin Hamad Stadium]]
+| 12,000
+|-
+| [[Lusail SC|Lusail]]
+| [[Doha]]
+| [[Suheim bin Hamad Stadium]]
+| 13,000
+|}
+===Personnel and kits===
+{| class="wikitable sortable" style="text-align:left;"
+! Club
+! Head coach
+! Captain
+! Kit manufacturer
+! Shirt sponsor
+|-
+| [[Al Ahli SC (Doha)|Al Ahli]]
+| {{flagicon|MNE}} [[Nebojsa Jovovic]]
+| {{flagicon|QAT}} [[Jassem Mohammed Omar]]
+| [[Adidas]]
+| Regency Group Holding
+|-
+| [[Al-Arabi SC (Qatar)|Al-Arabi]]
+| {{flagicon|ROU}} [[Cosmin Contra]]
+| {{flagicon|KEN}} [[Michael Olunga]]
+| [[Adidas]]
+| Doha Bank<br />Sharq Insurance<br />Snoonu
+|-
+| [[Al Duhail SC|Al Duhail]]
+| {{flagicon|ALG}} [[Djamel Belmadi]]
+| {{flagicon|QAT}} [[Almoez Ali]]
+| [[Puma (brand)|Puma]]
+| [[Al Rayan Bank]]
+|-
+| [[Al-Gharafa SC|Al-Gharafa]]
+| {{flagicon|POR}} [[Pedro Martins (Portuguese footballer)|Pedro Martins]]
+| {{flagicon|TUN}} [[Ferjani Sassi]]
+| [[Adidas]]
+| ''N/A''
+|-
+| [[Al-Rayyan SC|Al-Rayyan]]
+| {{flagicon|ESP}} [[Vicente Moreno]]
+| {{flagicon|QAT}} [[Abdulaziz Hatem]]
+| [[Nike (brand)|Nike]]
+| [[Baladna (company)|Baladna]]<br />Mall of Qatar
+|-
+| [[Al Sadd SC|Al Sadd]]
+| {{flagicon|ROU}} [[Răzvan Lucescu]]
+| {{flagicon|QAT}} [[Hassan Al-Haydos]]
+| [[New Balance]]
+| [[Qatar Airways]]
+|-
+| [[Al-Sailiya SC|Al-Sailiya]]
+| {{flagicon|QAT}} [[Majdi Siddiq]]
+| {{flagicon|ALG}} [[Mohamed Benyettou]]
+| [[Jako]]
+| ''N/A''
+|-
+| [[Al Shahaniya SC|Al Shahaniya]]
+| {{flagicon|QAT}} [[Younes Ali]]
+| {{flagicon|QAT}} [[Mustafa Jalal]]
+| [[Adidas]]
+| Serin
+|-
+| [[Al-Shamal SC|Al-Shamal]]
+| {{flagicon|ESP}} [[David Prats]]
+| {{flagicon|ALG}} [[Baghdad Bounedjah]]
+| [[Puma (brand)|Puma]]
+| MultiBank Group
+|-
+| [[Al-Wakrah SC|Al-Wakrah]]
+| {{flagicon|CHI}} [[José Luis Sierra (footballer, born 1968)|José Luis Sierra]]
+| {{flagicon|QAT}} [[Lucas Mendes (footballer, born 1990)|Lucas Mendes]]
+| [[Adidas]]
+| [[Barwa Group]]
+|-
+| [[Qatar SC]]
+| {{flagicon|QAT}} [[Rashid Al Kubaisi]]
+| {{flagicon|QAT}} [[Sebastián Soria]]
+| [[Macron (sportswear)|Macron]]
+| [[Estithmar Holding]]
+|-
+| [[Lusail SC|Lusail]]
+| {{flagicon|POR}} [[Emanuel Mesquita]]
+| {{flagicon|NIG}} [[Saud Jibril]]
+| [[Erreà]]
+| Qatari Diar
+|}
+
+==League table==
+<onlyinclude><!--To include this table in a page, use {{:2026–27 Qatar Stars League|transcludesection=League table}} -->
+{{#invoke:Sports table|main|style=WDL
+|section=League table
+|source=[https://www.qsl.qa/en/qnb-standings QSL]
+
+<!--Update team positions here-->
+|team_order = RAY, DUH, SAD, SHA, LUS, GHA, WAK, ARA, AHL, SHH, QAT, SAI
+
+<!--Update team results here and then (if needed) positions above-->
+|update=5 December 2026
+
+|win_RAY=8 |draw_RAY=4 |loss_RAY=0 |gf_RAY=29|ga_RAY=12|name_RAY=[[Al-Rayyan SC|Al-Rayyan]]
+|win_DUH=8 |draw_DUH=3 |loss_DUH=1 |gf_DUH=25|ga_DUH=12|name_DUH=[[Al Duhail SC|Al Duhail]]
+|win_SAD=7 |draw_SAD=1 |loss_SAD=4 |gf_SAD=39|ga_SAD=23|name_SAD=[[Al Sadd SC|Al Sadd]]
+|win_SHA=4 |draw_SHA=5 |loss_SHA=3 |gf_SHA=22|ga_SHA=20|name_SHA=[[Al-Shamal SC|Al-Shamal]]
+|win_LUS=4 |draw_LUS=3 |loss_LUS=5 |gf_LUS=18|ga_LUS=16|name_LUS=[[Lusail SC|Lusail]]
+|win_GHA=4 |draw_GHA=3 |loss_GHA=5 |gf_GHA=18|ga_GHA=20|name_GHA=[[Al-Gharafa SC|Al-Gharafa]]
+|win_WAK=4 |draw_WAK=3 |loss_WAK=5 |gf_WAK=17|ga_WAK=22|name_WAK=[[Al-Wakrah SC|Al-Wakrah]]
+|win_ARA=3 |draw_ARA=5 |loss_ARA=4 |gf_ARA=20|ga_ARA=16|name_ARA=[[Al-Arabi SC (Qatar)|Al-Arabi]]
+|win_AHL=3 |draw_AHL=5 |loss_AHL=4 |gf_AHL=20|ga_AHL=22|name_AHL=[[Al Ahli SC (Doha)|Al Ahli]]
+|win_SHH=4 |draw_SHH=2 |loss_SHH=6 |gf_SHH=20|ga_SHH=30|name_SHH=[[Al Shahaniya SC|Al Shahaniya]]
+|win_QAT=2 |draw_QAT=5 |loss_QAT=5 |gf_QAT=15|ga_QAT=24|name_QAT=[[Qatar SC]]
+|win_SAI=1 |draw_SAI=1 |loss_SAI=10|gf_SAI=13|ga_SAI=39|name_SAI=[[Al-Sailiya SC|Al-Sailiya]]
+
+<!--Update team qualifications here (defined below)-->
+
+|result1=ACLE |result2=ACLE |result3=ACL2 |result4=CW |result5=AGC |result6=AGC |result11=RPO |result12=REL
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Goal difference; 3) Number of goals scored;
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+
+|col_ACLE=green1 |text_ACLE=Qualification for the {{nowrap|[[2027–28 AFC Champions League Elite|AFC Champions League Elite league stage]]}}
+|col_ACL2=blue1 |text_ACL2=Qualification for the {{nowrap|[[2027–28 AFC Champions League Two#Group stage|AFC Champions League Two group stage]]}}
+|col_AGC=yellow1 |text_AGC=Qualification for the {{nowrap|[[2027–28 GFF Gulf Club Champions League#Group stage|GFF Gulf Club Champions League group stage]]}}
+|col_RPO=red2 |text_RPO=Qualification for {{nowrap|[[#Relegation play-off|Relegation play-off]]}}
+|col_REL=red1 |text_REL=Relegation to {{nowrap|[[Qatar Stars League 2]]}}
+}}</onlyinclude>
+
+==Results==
+{{#invoke:Sports results|main
+|matches_style=FBR
+|update=5 December 2026
+|source=[https://qsl.qa QSL]
+|team_order = DUH, RAY, SAD, SHA, LUS, GHA, ARA, AHL, WAK, SHH, QAT, SAI
+
+|name_DUH=[[Al Duhail SC|Al Duhail]]
+|name_RAY=[[Al-Rayyan SC|Al-Rayyan]]
+|name_SAD=[[Al Sadd SC|Al Sadd]]
+|name_SHA=[[Al-Shamal SC|Al-Shamal]]
+|name_LUS=[[Lusail SC|Lusail]]
+|name_GHA=[[Al-Gharafa SC|Al-Gharafa]]
+|name_ARA=[[Al-Arabi SC (Qatar)|Al-Arabi]]
+|name_AHL=[[Al Ahli SC (Doha)|Al Ahli]]
+|name_WAK=[[Al-Wakrah SC|Al-Wakrah]]
+|name_SHH=[[Al Shahaniya SC|Al Shahaniya]]
+|name_QAT=[[Qatar SC]]
+
+|name_SAI=[[Al-Sailiya SC|Al-Sailiya]]
+<!--Match results—to be populated as the season progresses-->
+|match_AHL_ARA = 
+|match_AHL_DUH = 1–2
+|match_AHL_RAY = 
+|match_AHL_SAD = 2–2
+|match_AHL_SAI = 5–0
+|match_AHL_SHH = 
+|match_AHL_SHA = 1–1
+|match_AHL_GHA = 
+|match_AHL_WAK = 0–3
+|match_AHL_QAT = 1–0
+|match_AHL_LUS = 3–3
+
+|match_ARA_AHL = 2–2
+|match_ARA_DUH = 
+|match_ARA_RAY = 0–0
+|match_ARA_SAD = 
+|match_ARA_SAI = 
+|match_ARA_SHH = 
+|match_ARA_SHA = 2–2
+|match_ARA_GHA = 
+|match_ARA_WAK = 
+|match_ARA_QAT = 0–0
+|match_ARA_LUS = 
+
+|match_DUH_AHL = 
+|match_DUH_ARA = 1–1
+|match_DUH_RAY = 
+|match_DUH_SAD = 
+|match_DUH_SAI = 2–0
+|match_DUH_SHH = 1–1
+|match_DUH_SHA = 
+|match_DUH_GHA = 
+|match_DUH_WAK = 3–1
+|match_DUH_QAT = 1–2
+|match_DUH_LUS = 3–1
+
+|match_RAY_AHL = 3–0
+|match_RAY_ARA = 
+|match_RAY_DUH = 1–1
+|match_RAY_SAD = 
+|match_RAY_SAI = 
+|match_RAY_SHH = 
+|match_RAY_SHA = 
+|match_RAY_GHA = 
+|match_RAY_WAK = 
+|match_RAY_QAT = 
+|match_RAY_LUS = 1–0
+
+|match_SAD_AHL = 3–1
+|match_SAD_ARA = 2–3
+|match_SAD_DUH = 2–3
+|match_SAD_RAY = 3–4
+|match_SAD_SAI = 
+|match_SAD_SHH = 
+|match_SAD_SHA = 4–1
+|match_SAD_GHA = 4–1
+|match_SAD_WAK = 
+|match_SAD_QAT = 
+|match_SAD_LUS = 3–2
+
+|match_SAI_AHL = 
+|match_SAI_ARA = 0–2
+|match_SAI_DUH = 1–2
+|match_SAI_RAY = 1–6
+|match_SAI_SAD = 3–6
+|match_SAI_SHH = 
+|match_SAI_SHA = 
+|match_SAI_GHA = 0–2
+|match_SAI_WAK = 
+|match_SAI_QAT = 2–2
+|match_SAI_LUS = 1–2
+
+|match_SHH_AHL = 1–2
+|match_SHH_ARA = 0–6
+|match_SHH_DUH = 
+|match_SHH_RAY = 3–5
+|match_SHH_SAD = 0–4
+|match_SHH_SAI = 3–2
+|match_SHH_SHA = 
+|match_SHH_GHA = 3–2
+|match_SHH_WAK = 
+|match_SHH_QAT = 
+|match_SHH_LUS = 1–0
+
+|match_SHA_AHL = 
+|match_SHA_ARA = 1–0
+|match_SHA_DUH = 0–4
+|match_SHA_RAY = 2–2
+|match_SHA_SAD = 
+|match_SHA_SAI = 5–0
+|match_SHA_SHH = 4–2
+|match_SHA_GHA = 
+|match_SHA_WAK = 1–1
+|match_SHA_QAT = 2–3
+|match_SHA_LUS = 
+
+|match_GHA_AHL = 2–2
+|match_GHA_ARA = 3–2
+|match_GHA_DUH = 1–2
+|match_GHA_RAY = 0–0
+|match_GHA_SAD = 
+|match_GHA_SAI = 
+|match_GHA_SHH = 2–1
+|match_GHA_SHA = 1–3
+|match_GHA_WAK = 
+|match_GHA_QAT = 2–0
+|match_GHA_LUS = 0–0
+
+|match_WAK_AHL = 
+|match_WAK_ARA = 3–2
+|match_WAK_DUH = 
+|match_WAK_RAY = 1–2
+|match_WAK_SAD = 1–0
+|match_WAK_SAI = 2–3
+|match_WAK_SHH = 0–3
+|match_WAK_SHA = 
+|match_WAK_GHA = 3–2
+|match_WAK_QAT = 2–2
+|match_WAK_LUS = 
+
+|match_QAT_AHL = 
+|match_QAT_ARA = 
+|match_QAT_DUH = 
+|match_QAT_RAY = 0–3
+|match_QAT_SAD = 2–6
+|match_QAT_SAI = 
+|match_QAT_SHH = 2–2
+|match_QAT_SHA = 
+|match_QAT_GHA = 
+|match_QAT_WAK = 0–0
+|match_QAT_LUS = 
+
+|match_LUS_AHL = 
+|match_LUS_ARA = 2–0
+|match_LUS_DUH = 
+|match_LUS_RAY = 1–2
+|match_LUS_SAD = 
+|match_LUS_SAI = 
+|match_LUS_SHH = 
+|match_LUS_SHA = 0–0
+|match_LUS_GHA = 
+|match_LUS_WAK = 4–0
+|match_LUS_QAT = 3–2
+}}
+
+==Season statistics==
+===Top goalscorers===
+{|class="wikitable" style="text-align:center"
+!Rank
+!Player
+!Team
+!Goals
+|-
+|1
+
+|align="left"|{{#invoke:flag|icon|QAT}} [[Akram Afif]]
+|align="left"|[[Al Sadd SC|Al Sadd]]
+|11
+|-
+
+|rowspan="2"|2
+|align="left"|{{#invoke:flag|icon|BRA}} [[Roberto Firmino]]
+|align="left"|[[Al Sadd SC|Al Sadd]]
+|8
+|-
+
+|align="left"|{{#invoke:flag|icon|ESP}} [[Rodrigo (footballer, born 1991)|Rodrigo]]
+|align="left"|[[Lusail SC|Lusail]]
+|8
+|-
+
+|rowspan="2"|4
+|align="left"|{{#invoke:flag|icon|BRA}} [[Róger Guedes]]
+|align="left"|[[Al-Rayyan SC|Al-Rayyan]]
+|7
+|-
+
+|align="left"|{{#invoke:flag|icon|MAR}} [[Amine Zouhzouh]]
+|align="left"|[[Al-Wakrah SC|Al-Wakrah]]
+|7
+|-
+
+|rowspan="6"|6
+|align="left"|{{#invoke:flag|icon|QAT}} [[Ahmed Alaaeldin]]
+|align="left"|[[Al-Rayyan SC|Al-Rayyan]]
+|6
+|-
+
+|align="left"|{{#invoke:flag|icon|BRA}} [[Gabriel Pereira (footballer, born 2001)|Gabriel Pereira]]
+|align="left"|[[Al-Rayyan SC|Al-Rayyan]]
+|6
+|-
+
+|align="left"|{{#invoke:flag|icon|BRA}} [[João Pedro (footballer, born 22 April 1993)|João Pedro]]
+|align="left"|[[Qatar SC]]
+|6
+|-
+
+|align="left"|{{#invoke:flag|icon|ALG}} [[Riyad Mahrez]]
+|align="left"|[[Al-Shamal SC|Al-Shamal]]
+|6
+|-
+
+|align="left"|{{#invoke:flag|icon|ESP}} [[Pablo Sarabia]]
+|align="left"|[[Al-Arabi SC (Qatar)|Al-Arabi]]
+|6
+|-
+
+|align="left"|{{#invoke:flag|icon|ALG}} [[Yacine Brahimi]]
+|align="left"|[[Al-Gharafa SC|Al-Gharafa]]
+|6
+|}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+==External links==
+*[https://www.soccerway.com/qatar/qsl/#/KfLKJbyR/draw/ Qatar Stars League] at Soccerway
+
+{{Qatar Stars League seasons}}
+{{2026–27 in Asian football (AFC)}}<!--
+{{2026–27 in Qatari football}}-->
+
+{{DEFAULTSORT:Qatar Stars League}}
+[[Category:2026–27 in Asian association football leagues|Qatar Stars League]]
+[[Category:2026–27 in Qatari football|Stars League]]
+[[Category:Current association football seasons|Qatar]]

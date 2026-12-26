@@ -1,0 +1,247 @@
+{{short description|36th edition of the Africa Cup of Nations}}
+{{Use British English|date=December 2025}}
+{{Use dmy dates|date=October 2020}}
+{{Infobox international football competition
+| name         = Africa Cup of Nations
+| year         = 2027
+| other_titles = {{ubl|Kombe la Mataifa ya Afrika 2027}}
+| host_country = Kenya
+| host_country2 = Tanzania
+| host_country3 = Uganda
+| dates        = 19 June – 17 July
+| num_teams    = 24
+| venues       = 8
+| cities       = 6
+| prev_season  = [[2025 Africa Cup of Nations|2025]]
+| next_season  = ''[[2028 Africa Cup of Nations|2028]]''
+| image        = AFCON_2027_Logo.png
+| image_size   = 150px
+| caption      = Official logo<ref>{{cite web
+ |title=CAF together with Hosts Kenya, Tanzania and Uganda Launch TotalEnergies CAF AFCON 2027 "Shield Inspired" Logo
+ |url=https://www.cafonline.com/afcon/news/caf-together-with-hosts-kenya-tanzania-and-uganda-launch-totalenergies-caf-afcon-2027-shield-inspired-logo/
+ |publisher=Confederation of African Football
+ |access-date=20 November 2026
+}}</ref>
+}}
+
+The '''2027 Africa Cup of Nations'''{{efn|Also referred to as '''AFCON 2027''' or '''CAN 2027''', and for [[sponsor (commercial)|sponsorship purposes]] as the '''[[TotalEnergies]] CAF Africa Cup of Nations PAMOJA 2027'''{{efn|Pamoja means together in [[Swahili]], which is one of the official languages of the three host countries.<ref>{{Cite web|date=17 June 2026|title=Everything you need to know about TotalEnergies CAF Africa Cup of Nations PAMOJA 2027|url=https://www.cafonline.com/afcon2025/news/everything-you-need-to-know-about-totalenergies-caf-africa-cup-of-nations-pamoja-2027/|website=[[Confederation of African Football|CAFOnline.com]]}}</ref>}}}} will be the 36th edition of the [[Africa Cup of Nations]], a biennial [[association football|football]] tournament organised by the [[Confederation of African Football]] (CAF). It will be hosted by [[Kenya]], [[Uganda]], and [[Tanzania]] from 19 June to 17 July 2027. This event is part of the Africa Cup of Nations' 70th anniversary.
+
+This edition of the tournament will be the first to be hosted by three countries, and the first in five decades to be organised in the [[CECAFA]] region, since it was hosted by [[Ethiopia]] in [[1976 African Cup of Nations|1976]]. It was also intended to be the last one to be held in odd-numbered years, as CAF announced in December 2025 that AFCON would become a [[quadrennial]] tournament from [[2028 Africa Cup of Nations|2028]] onwards. This decision was reversed in October 2026, however, with the format remaining biennial.
+
+[[Senegal national football team|Senegal]] are the defending champions after originally winning the 2025 final and being re-awarded the title after their appeal against the CAF decision of controversially overturning the original result and giving [[Morocco national football team|Morocco]] the 2025 title.
+
+==Host selection==
+{{main|2027 Africa Cup of Nations bids}} 
+On 7 April 2023, CAF chose the host nations for the 2025 and 2027 editions of the tournament on the same day.<ref>{{Cite web|date=6 April 2023|title=CAF Executive Committee unanimously supports Morocco's FIFA World Cup 2030 bid|url=https://www.cafonline.com/press-release/news/caf-executive-committee-unanimously-supports-morocco-s-fifa-world-cup-2030-bid|website=[[Confederation of African Football|CAFOnline.com]]}}</ref> On 27 September the same year, CAF announced that the 2027 edition will be hosted by Kenya, Tanzania, and Uganda.<ref>{{Cite web|date=27 September 2023|title=Tanzania, Uganda & Kenya to host 2027 TotalEnergies CAF Africa Cup of Nations|url=https://www.cafonline.com/news/tanzania-uganda-kenya-to-host-2027-totalenergies-caf-africa-cup-of-nations/|website=[[Confederation of African Football|CAFOnline.com]]|access-date=11 February 2024}}</ref>
+
+===Bids===
+The bids were as follows:
+*{{BOT}} and {{ZAM}}
+*{{NGA}} and {{BEN}} – Also bid for the [[2025 Africa Cup of Nations|2025 edition]]
+*{{SEN}}
+*'''{{KEN}} / {{TAN}} / {{UGA}} (selected)'''
+
+==Qualification==
+
+===Qualified teams===
+{{Main|2027 Africa Cup of Nations qualification}}Qualifying matches will be played during FIFA international windows in March 2026 (preliminary round), September/October 2026 (matchdays 1–2), November 2026 (matchdays 3–4), and March 2027 (matchdays 5–6). The draw was broadcast live on CAF’s official digital platforms and through its broadcast partners.<ref>{{cite news |last=Orevba |first=Babajide |date=18 November 2025 |title=CAF Announces New Format for AFCON Qualifiers As Super Eagles Fail to Qualify for World Cup |url=https://www.legit.ng/sports/football/1683820-caf-announces-format-afcon-qualifiers-super-eagles-fail-qualify-world-cup/ |access-date=23 November 2025 |newspaper=Legit}}</ref>
+{| class="wikitable sortable"
+|-
+!rowspan=2|Team
+!rowspan=2|Qualification method
+!rowspan=2|Date of qualification
+!colspan=4 data-sort-type="number"|Appearance(s)
+!rowspan=2|Previous best performance{{efn|'''Bold''' text indicates they hosted that edition.}}
+!rowspan=2|{{abbr|[[FIFA Men's World Ranking|WR]]|[[FIFA Men's World Ranking|FIFA ranking]] at start of tournament.}}
+|-
+!{{Tooltip|Total|Including this edition}}
+!{{abbr|First|First appearance}}
+!{{abbr|Last|Last appearance}}
+!{{abbr|Streak|Current consecutive appearances streak}}
+|-
+| {{fb|KEN}}
+| rowspan=3 align="center"|{{sort|H2|Co-hosts}}
+| rowspan=3 align="center"|{{dts|2023|9|27|addkey=1|format=dmy}}
+| align="center"|{{abbr|7th|Kenya's previous appearances came in 1972, 1988, 1990, 1992, 2004 and 2019.}}
+| align="center"| [[1972 African Cup of Nations|1972]]
+| align="center"| [[2019 Africa Cup of Nations|2019]] 
+| align="center"|1
+|{{sort|7|Group stage}} ([[1972 African Cup of Nations|1972]], [[1988 African Cup of Nations|1988]], [[1990 African Cup of Nations|1990]], [[1992 African Cup of Nations|1992]], [[2004 African Cup of Nations|2004]], [[2019 Africa Cup of Nations|2019]])
+| align="center"|TBD
+|-
+| {{fb|TAN}}
+| align="center"|{{abbr|5th|Tanzania's previous appearances came in 1980, 2019, 2023 and 2025.}}
+| align="center"| [[1980 African Cup of Nations|1980]]
+| align="center"| [[2025 Africa Cup of Nations|2025]] 
+| align="center"|3
+|{{sort|6|Round of 16}} ([[2025 Africa Cup of Nations|2025]])
+| align="center"|TBD
+|-
+| {{fb|UGA}}
+| align="center"|{{abbr|9th|Uganda's previous appearances came in 1962, 1968, 1974, 1976, 1978, 2017, 2019 and 2025.}}
+| align="center"| [[1962 African Cup of Nations|1962]] 
+| align="center"| [[2025 Africa Cup of Nations|2025]] 
+| align="center"|2
+|{{sort|2|Runners-up}} ([[1978 African Cup of Nations|1978]])
+| align="center"|TBD
+|-
+| {{fb|SEN}}
+| align="center"|{{sort|L1|[[2027 Africa Cup of Nations qualification Group J|Group J]] winners or runners-up}}
+| align="center"|{{dts|2026|11|17|addkey=1|format=dmy}}
+| align="center"|{{abbr|19th|Senegal's previous appearances came in 1965, 1968, 1986, 1990, 1992, 1994, 2000, 2002, 2004, 2006, 2008, 2012, 2015, 2017, 2019, 2021, 2023 and 2025.}}
+| align="center"|[[1965 African Cup of Nations|1965]]
+| align="center"|[[2025 Africa Cup of Nations|2025]]
+| align="center"|7
+| {{sort|1|'''Champions'''}} ([[2021 Africa Cup of Nations|2021]], [[2025 Africa Cup of Nations|2025]])
+| align="center"|TBD
+|-
+| {{fb|MLI}}
+| align="center"|{{sort|K1|[[2027 Africa Cup of Nations qualification Group K|Group K]] winners}}
+| align="center"|{{dts|2026|11|17|addkey=1|format=dmy}}
+| align="center"|{{abbr|15th|Mali's previous appearances came in 1972, 1994, 2002, 2004, 2008, 2010, 2012, 2013, 2015, 2017, 2019, 2021, 2023 and 2025.}}
+| align="center"|[[1972 African Cup of Nations|1972]]
+| align="center"|[[2025 Africa Cup of Nations|2025]]
+| align="center"|11
+| {{sort|2|Runners-up}} ([[1972 Africa Cup of Nations|1972]])
+| align="center"|TBD
+|-
+| {{fb|CMR}}
+| align="center"|{{sort|G1|[[2027 Africa Cup of Nations qualification Group G|Group G]] winners or runners-up}}
+| align="center"|{{dts|2026|11|17|addkey=1|format=dmy}}
+| align="center"|{{abbr|23rd|Cameroon's previous appearances came in 1970, 1972, 1982, 1984, 1986, 1988, 1990, 1992, 1996, 1998, 2000, 2002, 2004, 2006, 2008, 2010, 2015, 2017, 2019, 2021, 2023 and 2025.}}
+| align="center"|[[1970 African Cup of Nations|1970]]
+| align="center"|[[2025 Africa Cup of Nations|2025]]
+| align="center"|7
+| {{sort|1|'''Champions'''}} ([[1984 Africa Cup of Nations|1984]], [[1988 Africa Cup of Nations|1988]], [[2000 Africa Cup of Nations|2000]], [[2002 Africa Cup of Nations|2002]], [[2017 Africa Cup of Nations|2017]])
+| align="center"|TBD
+|-
+| {{fb|BEN}}
+| align="center"|{{sort|F1|[[2027 Africa Cup of Nations qualification Group F|Group F]] winners or runners-up}}
+| align="center"|{{dts|2026|11|17|addkey=1|format=dmy}}
+| align="center"|{{abbr|6th|Benin's previous appearances came in 2004, 2008, 2010, 2019 and 2025.}}
+| align="center"|[[2004 African Cup of Nations|2004]]
+| align="center"|[[2025 Africa Cup of Nations|2025]]
+| align="center"|2
+| {{sort|5|Quarter-finals}} ([[2019 Africa Cup of Nations|2019]])
+| align="center"|TBD
+|-
+| {{fb|BFA}}
+| align="center"|{{sort|F1|[[2027 Africa Cup of Nations qualification Group F|Group F]] winners or runners-up}}
+| align="center"|{{dts|2026|11|17|addkey=1|format=dmy}}
+| align="center"|{{abbr|15th|Burkina Faso's previous appearances came in 1978, 1996, 1998, 2000, 2002, 2004, 2010, 2012, 2013, 2015, 2017, 2021, 2023 and 2025.}}
+| align="center"|[[1978 African Cup of Nations|1978]]
+| align="center"|[[2025 Africa Cup of Nations|2025]]
+| align="center"|4
+| {{sort|2|Runners-up}} ([[2013 Africa Cup of Nations|2013]])
+| align="center"|TBD
+|-
+| {{fb|MAR}}
+| align="center"|{{sort|F1|[[2027 Africa Cup of Nations qualification Group A|Group A]] winners or runners-up}}
+| align="center"|{{dts|2026|11|17|addkey=1|format=dmy}}
+| align="center"|{{abbr|21st|Morocco's previous appearances came in 1972, 1974, 1978, 1980, 1986, 1988, 1992, 1998, 2000, 2002, 2004, 2006, 2008, 2012, 2013, 2017, 2019, 2021, 2023 and 2025.}}
+| align="center"|[[1972 African Cup of Nations|1972]]
+| align="center"|[[2025 Africa Cup of Nations|2025]]
+| align="center"|6
+| {{sort|1|'''Champions'''}} ([[1976 Africa Cup of Nations|1976]])
+| align="center"|TBD
+|-
+|}
+
+==Venues==
+{{OSM Location map|width=350|height=400|coord={{coord|-4|36}}|zoom=5|shapeD=circle|shape-colorD=orange|mark-sizeD=8|label-sizeD=11,background,outline|label-posD=southeast|caption=Locations of the host cities of the 2027 Africa Cup of Nations|legendBox=,65px38px5px,5px5px,background,black|legendItem1=Kenya,1|legendItem2=Tanzania,7,14|legendItem3=Uganda,9,25
+
+<!-- Kenya -->|label1='''[[Eldoret]]'''|mark-coord1={{coord|52.7|-1.2}}|label-pos1=northeast|shape-color1=red|mark-title1=|mark-description1=|label3='''[[Nairobi]]'''|mark-coord3={{Coord|-1.286389|36.817222}}|label-pos3=southeast|shape-color3=red|mark-title3=[[Nairobi]]|mark-description3=[[Moi International Stadium]]<br />[[Nyayo National Stadium]]<br />[[Talanta Sports Stadium]]
+
+<!-- Tanzania -->|label4='''[[Arusha]]'''|mark-coord4={{Coord|-3.366667|36.683333}}|shape-color4=green|mark-title4=[[Arusha]]|mark-description4=[[Samia Suluhu Hassan Stadium]]|label5='''[[Dar es Salaam]]'''|mark-coord5={{Coord|-6.816111|39.280278}}|label-pos5=southeast|shape-color5=green|mark-title5=[[Dar es Salaam]]|mark-description5=[[Benjamin Mkapa Stadium]]<br />[[Chamazi Stadium]]|label7='''[[Zanzibar]]'''|mark-coord7={{Coord|-5.9|39.3}}|label-pos7=east|shape-color7=green|mark-title7=[[Zanzibar]]|mark-description7=[[Zanzibar Fumba Stadium]]
+
+<!-- Uganda -->|label8='''[[Hoima]]'''|mark-coord8={{Coord|1.4348|31.3934}}|label-pos8=northwest|shape-color8=orange|mark-title8=[[Hoima]]|mark-description8=[[Hoima City Stadium]]|label9='''[[Kampala]]'''|mark-coord9={{Coord|0.313611|32.581111}}|shape-color9=orange|mark-title9=[[Kampala]]|mark-description9=[[Mandela National Stadium]]<br />[[Nakivubo Stadium]]}}
+
+Since the competition will be hosted by three countries, it was initially reported that each host nation would provide three stadiums, bringing the number of venues to nine. Kenya, Tanzania and Uganda each proposed two host cities during the early planning stages of the tournament.<ref>{{cite web|last=Gachinga|first=Silvester|date=19 October 2023|title=AFCON 2027 stadiums: All venues in Kenya, Uganda, Tanzania|url=https://soka54.com/stadiums/afcon-2027-stadiums/|access-date=19 October 2023}}</ref>
+
+Subsequent planning discussions indicated that the tournament could be staged across a broader geographic footprint, with up to ten host cities. The number of host cities is currently pegged at six. 
+
+In Kenya, Nairobi is the only host city, following the exclusion of the cities of Eldoret and Kakamega. Tanzania is expected to host matches in Dar es Salaam, Arusha and Zanzibar after the exclusion of the city of Dodoma, while Uganda will host matches in the cities of Kampala and Hoima. The city of Lira in Uganda has a probability of being considered as the seventh city subject to CAF's approval. 
+
+{| class="wikitable sortable" style="text-align:center"
+|+List of candidate host cities
+! City
+! Stadium
+! Capacity
+! Image
+|-
+|{{flagicon|TAN}} [[Dar es Salaam]]
+|[[Benjamin Mkapa Stadium]]
+|'''60,000'''
+|[[File:Tanzania_National_Main_Stadium_Aerial.jpg|frameless]]
+|-
+|{{flagicon|TAN}} [[Arusha]]
+|[[Samia Suluhu Hassan Stadium]]
+|'''30,000'''<br /><small>(new)</small>
+|[[File:Samia_Suluhu_Hassan_Stadium.jpg|frameless]]
+|-
+| rowspan="2"|{{flagicon|TAN}} [[Zanzibar]]
+|[[Amaan Stadium]]
+|'''15,000'''
+|
+[[File:A_bird's_view_of_Amaan_Stadium_in_Zanzibar.jpg|frameless]]
+|-
+|[[Fumba Stadium]]
+|'''32,000'''<br /><small>(new)</small>
+|-
+| rowspan="2" |{{flagicon|KEN}} [[Nairobi]]
+|[[Raila Odinga International Stadium]]
+|'''60,000'''<br /><small>(new)</small>
+|[[File:Raila Odinga International Stadium.webp|frameless]]
+|-
+|[[Moi International Sports Centre]]
+|'''60,000'''<br /><small>(after renovation)</small>
+|[[File:Inside the Kasarani Stadium.jpg|frameless]]
+|-
+|{{flagicon|UGA}} [[Kampala]]
+|[[Mandela National Stadium]]
+|'''45,000'''<br /><small>(after renovation)</small>
+|[[File:Mandela_National_Stadium_-_Namboole_03.jpg|frameless]]
+|-
+|{{flagicon|UGA}} [[Hoima]]
+|[[Hoima City Stadium]]
+|'''20,000'''<br /><small>(new)</small>
+|
+|}
+{{clear}}
+
+==Notes==
+{{notelist}}
+
+==See also==
+* [[2024 African Nations Championship]]
+* [[Football in Kenya]]
+* [[Football in Tanzania]]
+* [[Football in Uganda]]
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{Official website|https://www.cafonline.com/caf-africa-cup-of-nations/ }}
+{{2027 Africa Cup of Nations stadiums}}
+{{Africa Cup of Nations}}
+
+{{DEFAULTSORT:Africa Cup of Nations}}
+[[Category:2027 Africa Cup of Nations| ]]
+[[Category:Africa Cup of Nations tournaments|2027]]
+[[Category:2027 in African men's continental football|Cup of Nations]]
+[[Category:2027 in African men's international football|Cup of Nations]]
+[[Category:2020s in Kenyan sport]]
+[[Category:2020s in Tanzanian sport]]
+[[Category:2020s in Ugandan sport]]
+[[Category:Men's international association football competitions hosted by Tanzania]]
+[[Category:Men's football competitions in Kenya]]
+[[Category:Men's football competitions in Uganda]]
+[[Category:International association football competitions hosted by Kenya]]
+[[Category:International association football competitions hosted by Uganda]]
+[[Category:Kenya–Tanzania sports relations]]
+[[Category:Kenya–Uganda sports relations]]
+[[Category:Tanzania–Uganda sports relations]]
+[[Category:June 2027 sports events in Africa|Africa Cup of Nations 2027]]
+[[Category:July 2027 sports events in Africa|Africa Cup of Nations 2027]]
+[[Category:Scheduled association football competitions]]

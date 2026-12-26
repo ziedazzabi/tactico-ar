@@ -1,0 +1,562 @@
+{{Infobox international football competition
+| name= 2027 Africa Cup of Nations qualification
+| image          = 2027_AFCON_Qualifiers_Logo.jpg
+| dates          = {{nowrap|25 March 2026 – 30 March 2027}}
+| num_teams      = 54
+| confederations = 1
+| matches        = 84
+| goals          = 221
+| top_scorer     = {{fbicon|RSA}} [[Relebohile Mofokeng]]<br>(5 goals)
+| prev_season    = [[2025 Africa Cup of Nations qualification|2025]]
+| next_season    = ''2028''
+| updated        = 14 November 2026
+}}
+{{Qualification for championships (CAF)}}
+The '''2027 Africa Cup of Nations qualification''' matches are being organised by the [[Confederation of African Football]] (CAF) to decide the participating teams of the [[2027 Africa Cup of Nations]] in Kenya, Uganda and Tanzania, the 36th edition of the international men's [[Association football|football]] championship of Africa. The qualification began with [[2027 Africa Cup of Nations qualification preliminary round|the preliminary round]], which ran from 25 to 31 March 2026, and concludes with the [[2027 Africa Cup of Nations qualification#Group stage|group stage]], which is being played in September, October and November 2026, and March 2027 for the final rounds. A total of 24 teams will qualify to play in the final tournament, including automatically qualified co-hosts [[Kenya national football team|Kenya]], [[Uganda national football team|Uganda]] and [[Tanzania national football team|Tanzania]].
+
+== Entrants ==
+All 54 CAF member associations entered the competition. The seeding was based on the FIFA World Ranking from 19 November 2025.
+
+A total of 48 teams, including the three co-hosts, are competing in the qualifying group stage. Teams ranked 1st to 42nd received a bye to that stage, while the teams ranked 43rd to 54th participated in the preliminary round.
+
+[[Eritrea national football team|Eritrea]] and [[Seychelles national football team|Seychelles]] made their returns to the qualifying stage after being excluded in the previous edition, despite the former being unranked by FIFA at the time of seeding due to a lack of recent matches.<ref>{{cite news |date=13 January 2026|title=Eritrea included in Afcon 2027 preliminary qualifying|url=https://www.bbc.com/sport/football/articles/c4g0dx44nego|work=BBC Sport|access-date=13 January 2026}}</ref>
+{| class="wikitable" style=white-space:nowrap
+|+From the October 2026 [[FIFA Men's World Ranking|FIFA World Rankings]]<ref>{{cite web |title=FIFA/Coca-Cola Men's World Ranking |url=https://inside.fifa.com/fifa-rankings/world-ranking/men?dateId=FRS_Male_Football_20260720|access-date=7 October 2026|publisher=FIFA}}</ref>
+! width="50%" |Bye to group stage
+! width="50%" |Participating in preliminary round
+|- valign="top"
+|{{div col}}
+#{{fb|MAR}} (8)
+#{{fb|SEN}} (18)
+#{{fb|EGY}} (25)
+#{{fb|ALG}} (28)
+#{{fb|CIV}} (29)
+#{{fb|NGA}} (30)
+#{{fb|COD}} (40)
+#{{fb|CMR}} (42)
+#{{fb|MLI}} (47)
+#{{fb|RSA}} (48)
+#{{fb|TUN}} (61)
+#{{fb|BFA}} (62)
+#{{fb|CPV}} (68)
+#{{fb|GHA}} (70)
+#{{fb|GUI}} (82)
+#{{fb|ANG}} (83)
+#{{fb|GAB}} (85)
+#{{fb|UGA}} (87; co-hosts)
+#{{fb|BEN}} (89)
+#{{fb|ZAM}} (91)
+#{{fb|MOZ}} (98)
+#{{fb|EQG}} (103)
+#{{fb|MAD}} (106)
+#{{fb|COM}} (107)
+#{{fb|GAM}} (109)
+#{{fb|MTN}} (110)
+#{{fb|NIG}} (111)
+#{{fb|LBY}} (113)
+#{{fb|KEN}} (114; co-hosts)
+#{{fb|TAN}} (115; co-hosts)
+#{{fb|SDN}} (118)
+#{{fb|RWA}} (119)
+#{{fb|TOG}} (120)
+#{{fb|NAM}} (123)
+#{{fb|GNB}} (124)
+#{{fb|ZIM}} (129)
+#{{fb|SLE}} (130)
+#{{fb|MWI}} (131)
+#{{fb|CGO}} (132)
+#{{fb|BDI}} (140)
+#{{fb|BOT}} (141)
+#{{fb|CTA}} (145)
+{{div col end}}
+|{{ordered list|start=43
+|{{fb|LBR}} (146)
+|{{fb|ETH}} (147)
+|{{fb|LES}} (150)
+|{{fb|SWZ}} (164)
+|{{fb|SSD}} (170)
+|{{fb|MRI}} (179)
+|{{fb|CHA}} (181)
+|{{fb|ERI}} (183)
+|{{fb|STP}} (194)
+|{{fb|DJI}} (195)
+|{{fb|SOM}} (200)
+|{{fb|SEY}} (205)
+
+}}
+|}
+
+== Schedule ==
+The schedule of the qualifying tournament is as follows. 
+{| class="wikitable" style=white-space:nowrap
+|-
+!Round
+!Matchday
+!Dates
+!Matches
+|-
+!rowspan="2"|[[2027 Africa Cup of Nations qualification preliminary round|Preliminary round]]
+|First leg
+|25–27 March 2026
+|Team 1 vs. Team 2
+|-
+|Second leg
+|29–31 March 2026
+|Team 2 vs. Team 1
+|-
+!rowspan="6"|[[#Group stage|Group stage]]
+|Matchday 1
+|rowspan="2"|24 September – 6 October 2026
+|Team 1 vs. Team 2<hr>Team 3 vs. Team 4
+|-
+|Matchday 2
+|Team 2 vs. Team 3<hr>Team 4 vs. Team 1
+|-
+|Matchday 3
+|rowspan="2"|12–17 November 2026
+|Team 1 vs. Team 3<hr>Team 2 vs. Team 4
+|-
+|Matchday 4
+|Team 3 vs. Team 1<hr>Team 4 vs. Team 2
+|-
+|Matchday 5
+|rowspan="2"|22–30 March 2027
+|Team 2 vs. Team 1<hr>Team 4 vs. Team 3
+|-
+|Matchday 6
+|Team 3 vs. Team 2<hr>Team 1 vs. Team 4
+|}
+
+==Preliminary round==
+{{main|2027 Africa Cup of Nations qualification preliminary round}}
+The twelve teams were split into six ties which were played in home-and-away [[Two-legged tie|two-legged]] format.<ref>{{cite web |date=13 January 2026 |title=Road to AFCON Pamoja 2027 Kicks Off as Preliminary Round Draw Sets the Stage |url=https://en.africatopsports.com/2026/01/13/road-to-afcon-pamoja-2027-kicks-off-as-preliminary-round-draw-sets-the-stage/ |website=Africa Top Sports |access-date=13 January 2026 |archive-url=https://web.archive.org/web/20260417192051/https://en.africatopsports.com/2026/01/13/road-to-afcon-pamoja-2027-kicks-off-as-preliminary-round-draw-sets-the-stage/ |archive-date=17 April 2026 |url-status=dead}}</ref><ref>{{cite news |date=25 March 2026 |title=Road to TotalEnergies CAF Africa Cup of Nations PAMOJA 2027 begins as six nations eye progress from Preliminary Round |url=https://www.cafonline.com/afcon2025/news/road-to-totalenergies-caf-africa-cup-of-nations-pamoja-2027-begins-as-six-nations-eye-progress-from-preliminary-round/ |publisher=Confederation of African Football |access-date=25 March 2026}}</ref>
+{{#lst:2027 Africa Cup of Nations qualification preliminary round|Preliminary round}}
+
+==Group stage==
+===Draw===
+The group stage draw took place on 19 May 2026 at 15:00 ([[UTC+03:00|UTC+3]]) in [[Cairo]], Egypt. The 48 national teams involved were divided into twelve groups of four each, which consisted of the 42 teams that entered directly, in addition to the six winners of the preliminary round, and were seeded into four pots of twelve each based on the April 2026 [[FIFA Men's World Ranking|FIFA World Rankings]] (shown in parentheses).<ref>{{cite news |date=19 May 2026 |title=TotalEnergies CAF AFCON 2027 qualifying pots revealed ahead of Cairo draw |url=https://www.cafonline.com/afcon2025/news/totalenergies-caf-afcon-2027-qualifying-pots-revealed-ahead-of-cairo-draw/ |publisher=Confederation of African Football |access-date=19 May 2026}}</ref><ref>{{cite news |date=19 May 2026 |title=The Road to East Africa mapped out: The Qualifier Draw for the TotalEnergies CAF Africa Cup of Nations PAMOJA 2027 concluded |url=https://www.cafonline.com/afcon2025/news/the-road-to-east-africa-mapped-out-the-qualifier-draw-for-the-totalenergies-caf-africa-cup-of-nations-pamoja-2027-concluded/ |publisher=Confederation of African Football |access-date=19 May 2026}}</ref>
+
+Teams in '''bold''' qualified for the final tournament.
+
+{| class="wikitable"
+|-
+!width=25%| Pot 1
+!width=25%| Pot 2
+!width=25%| Pot 3
+!width=25%| Pot 4
+|-
+|
+'''{{fb|MAR}}''' (8)<br>'''{{fb|SEN}}''' (14)<br>{{fb|NGA}} (26)<br>{{fb|ALG}} (28)<br>{{fb|EGY}} (29)<br>{{fb|CIV}} (34)<br>{{fb|TUN}} (44)<br>'''{{fb|CMR}}''' (45)<br>{{fb|COD}} (46)<br>'''{{fb|MLI}}''' (52)<br>{{fb|RSA}} (60)<br>'''{{fb|BFA}}''' (62)
+|
+{{fb|CPV}} (69)<br>{{fb|GHA}} (74)<br>{{fb|GUI}} (80)<br>{{fb|GAB}} (87)<br>'''{{fb|UGA}}''' (88; co-hosts)<br>{{fb|ANG}} (89)<br>'''{{fb|BEN}}''' (90)<br>{{fb|ZAM}} (92)<br>{{fb|MOZ}} (101)<br>{{fb|MAD}} (104)<br>{{fb|EQG}} (105)<br>{{fb|COM}} (109)
+|
+'''{{fb|KEN}}''' (111; co-hosts)<br>{{fb|LBY}} (112)<br>'''{{fb|TAN}}''' (113; co-hosts)<br>{{fb|NIG}} (114)<br>{{fb|MTN}} (115)<br>{{fb|GAM}} (116)<br>{{fb|SDN}} (117)<br>{{fb|SLE}} (119)<br>{{fb|NAM}} (120)<br>{{fb|TOG}} (121)<br>{{fb|MWI}} (127)<br>{{fb|RWA}} (128)
+|
+{{fb|ZIM}} (130)<br>{{fb|GNB}} (132)<br>{{fb|CGO}} (133)<br>{{fb|CTA}} (139)<br>{{fb|LBR}} (140)<br>{{fb|BDI}} (142)<br>{{fb|ETH}} (144)<br>{{fb|LES}} (145)<br>{{fb|BOT}} (146)<br>{{fb|SSD}} (170)<br>{{fb|ERI}} (184)<br>{{fb|SOM}} (198)
+|}
+
+===Tiebreakers===
+The teams are ranked according to [[Three points for a win|points]] (3 points for a win, 1 point for a draw, 0 points for a loss). If tied on points, tiebreakers are applied in the following order (Regulations Article 14):
+#Points in head-to-head matches among tied teams;
+#[[Goal difference]] in head-to-head matches among tied teams;
+#Goals scored in head-to-head matches among tied teams;
+#[[Away goals rule|Away goals]] scored in head-to-head matches among tied teams;
+#If more than two teams are tied, and after applying all head-to-head criteria above, a subset of teams are still tied, all head-to-head criteria above will be reapplied exclusively to this subset of teams;
+#Goal difference in all group matches;
+#Goals scored in all group matches;
+#Away goals scored in all group matches;
+#Drawing of lots
+
+===Group A===
+{{main|2027 Africa Cup of Nations qualification Group A}}
+{{2027 Africa Cup of Nations qualification group tables|Group A|show_matches=yes}}
+
+===Group B===
+{{main|2027 Africa Cup of Nations qualification Group B}}
+{{2027 Africa Cup of Nations qualification group tables|Group B|show_matches=yes}}
+
+===Group C===
+{{main|2027 Africa Cup of Nations qualification Group C}}
+{{2027 Africa Cup of Nations qualification group tables|Group C|show_matches=yes}}
+
+===Group D===
+{{main|2027 Africa Cup of Nations qualification Group D}}
+{{2027 Africa Cup of Nations qualification group tables|Group D|show_matches=yes}}
+
+===Group E===
+{{main|2027 Africa Cup of Nations qualification Group E}}
+{{2027 Africa Cup of Nations qualification group tables|Group E|show_matches=yes}}
+
+===Group F===
+{{main|2027 Africa Cup of Nations qualification Group F}}
+{{2027 Africa Cup of Nations qualification group tables|Group F|show_matches=yes}}
+
+===Group G===
+{{main|2027 Africa Cup of Nations qualification Group G}}
+{{2027 Africa Cup of Nations qualification group tables|Group G|show_matches=yes}}
+
+===Group H===
+{{main|2027 Africa Cup of Nations qualification Group H}}
+{{2027 Africa Cup of Nations qualification group tables|Group H|show_matches=yes}}
+
+===Group I===
+{{main|2027 Africa Cup of Nations qualification Group I}}
+{{2027 Africa Cup of Nations qualification group tables|Group I|show_matches=yes}}
+
+===Group J===
+{{main|2027 Africa Cup of Nations qualification Group J}}
+{{2027 Africa Cup of Nations qualification group tables|Group J
+|show_matches=yes}}
+
+===Group K===
+{{main|2027 Africa Cup of Nations qualification Group K}}
+{{2027 Africa Cup of Nations qualification group tables|Group K|show_matches=yes}}
+
+===Group L===
+{{main|2027 Africa Cup of Nations qualification Group L}}
+{{2027 Africa Cup of Nations qualification group tables|Group L|show_matches=yes}}
+
+==Goalscorers==
+{{Goalscorers
+|goals=269 |matches=108 |ongoing=yes |updated=17 November 2026
+
+|5 goals=
+*{{fbicon|RSA}} [[Relebohile Mofokeng]]
+
+|4 goals=
+*{{fbicon|BDI}} [[Jean Claude Girumugisha]]
+*{{fbicon|ERI}} [[Ali Sulieman]]
+
+|3 goals=
+*{{fbicon|ANG}} [[Miro (footballer)|Miro]]
+*{{fbicon|BEN}} [[Rodolfo Aloko]]
+*{{fbicon|BEN}} [[Aiyegun Tosin]]
+*{{fbicon|BDI}} [[Bienvenue Kanakimana]]
+*{{fbicon|COD}} [[Yoane Wissa]]
+*{{fbicon|EGY}} [[Omar Marmoush]]
+*{{fbicon|ETH}} [[Abel Yalew]]
+*{{fbicon|GAB}} [[Denis Bouanga]]
+*{{fbicon|GAM}} [[Ebrima Colley]]
+*{{fbicon|GUI}} [[Yakhouba Gnagna Barry]]
+*{{fbicon|GNB}} [[Mama Baldé]]
+*{{fbicon|SEN}} [[Nicolas Jackson]]
+*{{fbicon|ZIM}} [[Marshall Munetsi]]
+
+|2 goals=
+*{{fbicon|BFA}} [[Aboubacar Camara (footballer, born 2006)|Aboubacar Camara]]
+*{{fbicon|BFA}} [[Elohim Kaboré]]
+*{{fbicon|BFA}} [[Lassina Traoré]]
+*{{fbicon|BDI}} [[Abdoul Karim Mpawenimana]]
+*{{fbicon|BOT}} [[Tumisang Orebonye]]
+*{{fbicon|COD}} [[Samuel Moutoussamy]]
+*{{fbicon|CMR}} [[Saidou Alioum]]
+*{{fbicon|EGY}} [[Mohamed Salah]]
+*{{fbicon|GAM}} [[Muhammed Badamosi]]
+*{{fbicon|GAM}} [[Musa Barrow]]
+*{{fbicon|GHA}} [[Felix Afena-Gyan]]
+*{{fbicon|GUI}} [[Mohamed Soumah]]
+*{{fbicon|GNB}} [[Franculino Djú]]
+*{{fbicon|CIV}} [[Malick Yalcouyé]]
+*{{fbicon|KEN}} [[Ryan Ogam]]
+*{{fbicon|LES}} [[Sera Motebang]]
+*{{fbicon|LBR}} [[Sylvanus Nimely]]
+*{{fbicon|LBY}} [[Ezoo El Maremi]]
+*{{fbicon|MLI}} [[Dorgeles Nene]]
+*{{fbicon|MLI}} [[Ange Martial Tia]]
+*{{fbicon|MTN}} [[Aboubakary Koïta]]
+*{{fbicon|MAR}} [[Achraf Hakimi]]
+*{{fbicon|MOZ}} [[Chamito]]
+*{{fbicon|NGA}} [[Tolu Arokodare]]
+*{{fbicon|SEN}} [[Ibrahim Mbaye]]
+*{{fbicon|SEN}} [[Pathé Mboup]]
+*{{fbicon|SLE}} [[Alie Conteh]]
+*{{fbicon|TOG}} [[Thibault Klidjé]]
+*{{fbicon|TUN}} [[Hazem Mastouri]]
+*{{fbicon|ZIM}} [[Tawanda Chirewa]]
+
+|1 goal=
+*{{fbicon|ALG}} [[Mohamed Belloumi]]
+*{{fbicon|ALG}} [[Ramy Bensebaini]]
+*{{fbicon|ALG}} [[Adil Boulbina]]
+*{{fbicon|ALG}} [[Anis Hadj Moussa]]
+*{{fbicon|ALG}} [[Jaouen Hadjam]]
+*{{fbicon|ALG}} [[Ibrahim Maza]]
+*{{fbicon|ANG}} [[Chico Banza]]
+*{{fbicon|ANG}} [[Mabululu]]
+*{{fbicon|ANG}} [[Felício Milson]]
+*{{fbicon|BEN}} [[Imourane Hassane]]
+*{{fbicon|BEN}} [[Ede Oloko]]
+*{{fbicon|BDI}} [[Bonfils-Caleb Bimenyimana]]
+*{{fbicon|BDI}} [[Jordi Liongola]]
+*{{fbicon|BOT}} [[Lebogang Ditsele]]
+*{{fbicon|BOT}} [[Thatayaone Kgamanyane]]
+*{{fbicon|BOT}} [[Losika Ratshukudu]]
+*{{fbicon|BOT}} [[Godfrey Tauyatswala]]
+*{{fbicon|CMR}} [[Bryan Mbeumo]]
+*{{fbicon|CMR}} [[Danny Namaso]]
+*{{fbicon|CMR}} [[Bil Nsongo]]
+*{{fbicon|CMR}} [[David Nyengue]]
+*{{fbicon|CMR}} [[Ryan Fosso]]
+*{{fbicon|CMR}} [[Aboubakar Nagida]]
+*{{fbicon|COD}} [[Edo Kayembe]]
+*{{fbicon|COD}} [[Chancel Mbemba]]
+*{{fbicon|COD}} [[Junior Kadile]]
+*{{fbicon|COM}} [[Warmed Omari]]
+*{{fbicon|COM}} [[Benjaloud Youssouf]]
+*{{fbicon|COM}} [[Ben-Chayeel Hamada]]
+*{{fbicon|CPV}} [[Gilson Benchimol]]
+*{{fbicon|CPV}} [[Dailon Livramento]]
+*{{fbicon|CPV}} [[Sidny Lopes Cabral]]
+*{{fbicon|CPV}} [[Derensili Sanches Fernandes]]
+*{{fbicon|CPV}} [[Ayoni Santos]]
+*{{fbicon|CPV}} [[Dje Tavares]]
+*{{fbicon|CTA}} [[Goduine Koyalipou]]
+*{{fbicon|CTA}} [[Louis Mafouta]]
+*{{fbicon|CGO}} [[Geltany Stalgout Bantsiele]]
+*{{fbicon|DJI}} [[Samuel Akinbinu]]
+*{{fbicon|EGY}} [[Hamza Abdelkarim]]
+*{{fbicon|EGY}} [[Ibrahim Adel]]
+*{{fbicon|EGY}} [[Mohamed Hany]]
+*{{fbicon|EGY}} [[Nasser Maher]]
+*{{fbicon|EGY}} [[Mostafa Ziko]]
+*{{fbicon|EQG}} [[Loren Zúñiga]]
+*{{fbicon|ERI}} [[Siem Eyob-Abraha]]
+*{{fbicon|ERI}} [[Maill Lundgren]]
+*{{fbicon|ERI}} [[Nahom Netabay]]
+*{{fbicon|ESW}} [[Justice Figuareido]]
+*{{fbicon|ETH}} [[Chernet Gugesa]]
+*{{fbicon|ETH}} [[Kenean Markneh]]
+*{{fbicon|GAB}} [[Rody Junior Effaghe]]
+*{{fbicon|GAB}} [[Alan Do Marcolino]]
+*{{fbicon|GAM}} [[Omar Colley]]
+*{{fbicon|GAM}} [[Yankuba Minteh]]
+*{{fbicon|GHA}} [[Jonas Adjetey]]
+*{{fbicon|GHA}} [[Ernest Nuamah]]
+*{{fbicon|GHA}} [[Jordan Ayew]]
+*{{fbicon|GUI}} [[Seydouba Cissé]]
+*{{fbicon|GUI}} [[Serhou Guirassy]]
+*{{fbicon|GNB}} [[Álvaro Djaló]]
+*{{fbicon|GNB}} [[Renato Nhaga]]
+*{{fbicon|GNB}} [[Mauro Rodrigues]]
+*{{fbicon|CIV}} [[Yann Gboho]]
+*{{fbicon|CIV}} [[Franck Kessié]]
+*{{fbicon|CIV}} [[Bazoumana Touré]]
+*{{fbicon|CIV}} [[Elye Wahi]]
+*{{fbicon|CIV}} [[Christ Inao Oulaï]]
+*{{fbicon|CIV}} [[Luck Zogbé]]
+*{{fbicon|KEN}} [[Michael Olunga]]
+*{{fbicon|KEN}} [[Mohammed Bajaber]]
+*{{fbicon|LES}} [[Lebohang Lesako]]
+*{{fbicon|LES}} [[Motlomelo Mkhwanazi]]
+*{{fbicon|LBR}} [[Ayouba Kosiah]]
+*{{fbicon|LBR}} [[Franklin Nyenetue]]
+*{{fbicon|LBR}} [[Kpah Sherman]]
+*{{fbicon|LBY}} [[Maruwan Alhibeeshi]]
+*{{fbicon|LBY}} [[Hamdou Elhouni]]
+*{{fbicon|LBY}} [[Ali Youssef (footballer, born 2001)|Ali Youssef]]
+*{{fbicon|MAD}} [[Warren Caddy]]
+*{{fbicon|MAD}} [[Nicolas Fontaine (footballer)|Nicolas Fontaine]]
+*{{fbicon|MAD}} [[Ehsan Kari]]
+*{{fbicon|MWI}} [[Babatunde Adepoju]]
+*{{fbicon|MWI}} [[Lloyd Njaliwa]]
+*{{fbicon|MLI}} [[Mamadou Camara]]
+*{{fbicon|MLI}} [[Kamory Doumbia]]
+*{{fbicon|MLI}} [[Moussa Yeo]]
+*{{fbicon|MLI}} [[Gaoussou Diarra]]
+*{{fbicon|MLI}} [[Modibo Sagnan]]
+*{{fbicon|MTN}} [[Dawda Camara]]
+*{{fbicon|MTN}} [[Mamadou Diallo (footballer, born 1996)|Mamadou Diallo]]
+*{{fbicon|MTN}} [[Mohamed Ali Diadié]]
+*{{fbicon|MAR}} [[Brahim Díaz]]
+*{{fbicon|MAR}} [[Youssef En-Nesyri]]
+*{{fbicon|MAR}} [[Noussair Mazraoui]]
+*{{fbicon|MAR}} [[Azzedine Ounahi]]
+*{{fbicon|MAR}} [[Ayoub Oufkir]]
+*{{fbicon|MAR}} [[Soufiane Rahimi]]
+*{{fbicon|MAR}} [[Yassir Zabiri]]
+*{{fbicon|MAR}} [[Abdellah Ouazane]]
+*{{fbicon|MOZ}} [[Geny Catamo]]
+*{{fbicon|MOZ}} [[Guima (footballer, born 1995)|Guima]]
+*{{fbicon|MOZ}} [[Witi]]
+*{{fbicon|MOZ}} [[Stanley Ratifo]]
+*{{fbicon|NAM}} [[Bethuel Muzeu]]
+*{{fbicon|NIG}} [[Mohamed Abdouramane]]
+*{{fbicon|NIG}} [[Oumar Sako]]
+*{{fbicon|NIG}} [[Daniel Sosah]]
+*{{fbicon|NGA}} [[George Ilenikhena]]
+*{{fbicon|NGA}} [[Moses Usor]]
+*{{fbicon|NGA}} [[Alhassan Yusuf]]
+*{{fbicon|RWA}} [[Abeddy Biramahire]]
+*{{fbicon|RWA}} [[Elie Iradukunda]]
+*{{fbicon|RWA}} [[Phanuel Kavita]]
+*{{fbicon|RWA}} [[Jojea Kwizera]]
+*{{fbicon|RWA}} [[Joy-Lance Mickels]]
+*{{fbicon|RWA}} [[Leroy-Jacques Mickels]]
+*{{fbicon|RWA}} [[Claude Niyomugabo]]
+*{{fbicon|SEN}} [[Boulaye Dia]]
+*{{fbicon|SEN}} [[El Hadji Malick Diouf]]
+*{{fbicon|SEN}} [[Paul Mendy]]
+*{{fbicon|SEY}} [[Brandon Labrosse]]
+*{{fbicon|SLE}} [[Samuel Bekoe]]
+*{{fbicon|SLE}} [[Sallieu Tarawallie]]
+*{{fbicon|SOM}} [[Bilal Njie]]
+*{{fbicon|RSA}} [[Samukelo Kabini]]
+*{{fbicon|RSA}} [[Ime Okon]]
+*{{fbicon|RSA}} [[Iqraam Rayners]]
+*{{fbicon|RSA}} [[Luther Singh]]
+*{{fbicon|RSA}} [[Sphephelo Sithole]]
+*{{fbicon|SSD}} [[Joseph Dhata]]
+*{{fbicon|SSD}} [[Bangasi Justin]]
+*{{fbicon|SSD}} [[Mangar Keer]]
+*{{fbicon|SSD}} [[Teng Kuol]]
+*{{fbicon|SSD}} [[Peter Maker]]
+*{{fbicon|SDN}} [[Abuaagla Abdalla]]
+*{{fbicon|SDN}} [[Mohamed Eisa]]
+*{{fbicon|SDN}} [[Yasin Hamed]]
+*{{fbicon|SDN}} [[Salah Adel]]
+*{{fbicon|SDN}} [[Al-Jezoli Nouh]]
+*{{fbicon|TAN}} [[Cyprian Kachwele]]
+*{{fbicon|TAN}} [[Alphonce Msanga]]
+*{{fbicon|TOG}} [[Dermane Karim]]
+*{{fbicon|TOG}} [[Kennedy Boateng (footballer, born 1996)|Kennedy Boateng]]
+*{{fbicon|TUN}} [[Adem Arous]]
+*{{fbicon|TUN}} [[Anis Ben Slimane]]
+*{{fbicon|UGA}} [[James Bogere]]
+*{{fbicon|UGA}} [[Rogers Mato]]
+*{{fbicon|UGA}} [[Arnold Vula]]
+*{{fbicon|ZAM}} [[Edward Chilufya]]
+*{{fbicon|ZAM}} [[Albert Kangwanda]]
+*{{fbicon|ZAM}} [[Eliya Mandanji]]
+*{{fbicon|ZAM}} [[Fashion Sakala]]
+*{{fbicon|ZIM}} [[Tawanda Maswanhise]]
+*{{fbicon|ZIM}} [[Thandolwenkosi Ngwenya]]
+
+|1 own goal =
+*{{fbicon|ALG}} [[Farès Chaïbi]] (against Burundi)
+*{{fbicon|ANG}} [[Kialonda Gaspar]] (against Malawi)
+*{{fbicon|BDI}} [[Akbar Muderi]] (against Zambia)
+*{{fbicon|CGO}} [[Melvin Zinga]] (against Cameroon)
+*{{fbicon|KEN}} [[Amos Wanjala]] (against South Africa)
+}}
+
+==Qualified teams==
+The following teams have qualified for the final tournament.
+{| class="wikitable sortable" style="text-align:left;"
+|-
+!rowspan=2|Team
+!rowspan=2|Qualification method
+!rowspan=2|Date of qualification
+!colspan=4 data-sort-type="number"|Appearance(s)
+!rowspan=2|Previous best performance{{efn|'''Bold''' text indicates they hosted that edition.}}
+!rowspan=2|{{abbr|[[FIFA Men's World Ranking|WR]]|[[FIFA Men's World Ranking|FIFA ranking]] at start of tournament.}}
+|-
+| {{fb|KEN}}
+| rowspan=3 align="center"|{{sort|H2|Co-hosts}}
+| rowspan=3 align="center"|{{dts|2023|9|27|addkey=1|format=dmy}}
+| align="center"|{{abbr|7th|Kenya's previous appearances came in 1972, 1988, 1990, 1992, 2004 and 2019.}}
+| align="center"| [[1972 African Cup of Nations|1972]]
+| align="center"| [[2019 Africa Cup of Nations|2019]] 
+| align="center"|1
+|{{sort|7|Group stage}} ([[1972 African Cup of Nations|1972]], [[1988 African Cup of Nations|1988]], [[1990 African Cup of Nations|1990]], [[1992 African Cup of Nations|1992]], [[2004 African Cup of Nations|2004]], [[2019 Africa Cup of Nations|2019]])
+| align="center"|TBD
+|-
+| {{fb|TAN}}
+| align="center"|{{abbr|5th|Tanzania's previous appearances came in 1980, 2019, 2023 and 2025.}}
+| align="center"| [[1980 African Cup of Nations|1980]]
+| align="center"| [[2025 Africa Cup of Nations|2025]] 
+| align="center"|3
+|{{sort|6|Round of 16}} ([[2025 Africa Cup of Nations|2025]])
+| align="center"|TBD
+|-
+| {{fb|UGA}}
+| align="center"|{{abbr|9th|Uganda's previous appearances came in 1962, 1968, 1974, 1976, 1978, 2017, 2019 and 2025.}}
+| align="center"| [[1962 African Cup of Nations|1962]] 
+| align="center"| [[2025 Africa Cup of Nations|2025]] 
+| align="center"|2
+|{{sort|2|Runners-up}} ([[1978 African Cup of Nations|1978]])
+| align="center"|TBD
+|-
+| {{fb|SEN}}
+| align="center"|{{sort|L1|[[2027 Africa Cup of Nations qualification Group J|Group J]] winners or runners-up}}
+| align="center"|{{dts|2026|11|17|addkey=1|format=dmy}}
+| align="center"|{{abbr|19th|Senegal's previous appearances came in 1965, 1968, 1986, 1990, 1992, 1994, 2000, 2002, 2004, 2006, 2008, 2012, 2015, 2017, 2019, 2021, 2023 and 2025.}}
+| align="center"|[[1965 African Cup of Nations|1965]]
+| align="center"|[[2025 Africa Cup of Nations|2025]]
+| align="center"|7
+| {{sort|1|'''Champions'''}} ([[2021 Africa Cup of Nations|2021]], [[2025 Africa Cup of Nations|2025]])
+| align="center"|TBD
+|-
+| {{fb|MLI}}
+| align="center"|{{sort|K1|[[2027 Africa Cup of Nations qualification Group K|Group K]] winners or runners-up}}
+| align="center"|{{dts|2026|11|17|addkey=1|format=dmy}}
+| align="center"|{{abbr|15th|Mali's previous appearances came in 1972, 1994, 2002, 2004, 2008, 2010, 2012, 2013, 2015, 2017, 2019, 2021, 2023 and 2025.}}
+| align="center"|[[1972 African Cup of Nations|1972]]
+| align="center"|[[2025 Africa Cup of Nations|2025]]
+| align="center"|11
+| {{sort|2|Runners-up}} ([[1972 Africa Cup of Nations|1972]])
+| align="center"|TBD
+|-
+| {{fb|CMR}}
+| align="center"|{{sort|G1|[[2027 Africa Cup of Nations qualification Group G|Group G]] winners or runners-up}}
+| align="center"|{{dts|2026|11|17|addkey=1|format=dmy}}
+| align="center"|{{abbr|23rd|Cameroon's previous appearances came in 1970, 1972, 1982, 1984, 1986, 1988, 1990, 1992, 1996, 1998, 2000, 2002, 2004, 2006, 2008, 2010, 2015, 2017, 2019, 2021, 2023 and 2025.}}
+| align="center"|[[1970 African Cup of Nations|1970]]
+| align="center"|[[2025 Africa Cup of Nations|2025]]
+| align="center"|7
+| {{sort|1|'''Champions'''}} ([[1984 Africa Cup of Nations|1984]], [[1988 Africa Cup of Nations|1988]], [[2000 Africa Cup of Nations|2000]], [[2002 Africa Cup of Nations|2002]], [[2017 Africa Cup of Nations|2017]])
+| align="center"|TBD
+|-
+| {{fb|BEN}}
+| align="center"|{{sort|F1|[[2027 Africa Cup of Nations qualification Group F|Group F]] winners or runners-up}}
+| align="center"|{{dts|2026|11|17|addkey=1|format=dmy}}
+| align="center"|{{abbr|6th|Benin's previous appearances came in 2004, 2008, 2010, 2019 and 2025.}}
+| align="center"|[[2004 African Cup of Nations|2004]]
+| align="center"|[[2025 Africa Cup of Nations|2025]]
+| align="center"|2
+| {{sort|5|Quarter-finals}} ([[2019 Africa Cup of Nations|2019]])
+| align="center"|TBD
+|-
+| {{fb|BFA}}
+| align="center"|{{sort|F1|[[2027 Africa Cup of Nations qualification Group F|Group F]] winners or runners-up}}
+| align="center"|{{dts|2026|11|17|addkey=1|format=dmy}}
+| align="center"|{{abbr|15th|Burkina Faso's previous appearances came in 1978, 1996, 1998, 2000, 2002, 2004, 2010, 2012, 2013, 2015, 2017, 2021, 2023 and 2025.}}
+| align="center"|[[1978 African Cup of Nations|1978]]
+| align="center"|[[2025 Africa Cup of Nations|2025]]
+| align="center"|4
+| {{sort|2|Runners-up}} ([[2013 Africa Cup of Nations|2013]])
+| align="center"|TBD
+|-
+| {{fb|MAR}}
+| align="center"|{{sort|F1|[[2027 Africa Cup of Nations qualification Group A|Group A]] winners or runners-up}}
+| align="center"|{{dts|2026|11|17|addkey=1|format=dmy}}
+| align="center"|{{abbr|21st|Morocco's previous appearances came in 1972, 1974, 1978, 1980, 1986, 1988, 1992, 1998, 2000, 2002, 2004, 2006, 2008, 2012, 2013, 2017, 2019, 2021, 2023 and 2025.}}
+| align="center"|[[1972 African Cup of Nations|1972]]
+| align="center"|[[2025 Africa Cup of Nations|2025]]
+| align="center"|6
+| {{sort|1|'''Champions'''}} ([[1976 Africa Cup of Nations|1976]])
+| align="center"|TBD
+|-
+|}
+:<div id="1"><sup>1</sup> '''Bold''' indicates champions for that year. ''Italics'' indicates hosts for that year.</div>
+
+== Footnotes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+{{2027 Africa Cup of Nations qualification}}
+{{2027 Africa Cup of Nations}}
+{{Africa Cup of Nations}}
+
+{{DEFAULTSORT:Africa Cup of Nations qualification}}
+[[Category:2027 Africa Cup of Nations qualification| ]]
+[[Category:2027 Africa Cup of Nations|Qualification]]
+[[Category:Africa Cup of Nations qualification|2027]]
+[[Category:2026 in African men's international football|Cup of Nations qualification]]
+[[Category:March 2026 sports events in Africa|Africa Cup of Nations qualification]]
+[[Category:September 2026 sports events in Africa|Africa Cup of Nations qualification]]
+[[Category:November 2026 sports events in Africa|Africa Cup of Nations qualification]]
+[[Category:March 2027 sports events in Africa|Africa Cup of Nations qualification]]
+[[Category:Current sports event qualifications]]

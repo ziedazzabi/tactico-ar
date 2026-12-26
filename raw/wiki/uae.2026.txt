@@ -1,0 +1,696 @@
+{{one source|date=September 2026}}
+{{Use dmy dates|date=June 2026}}
+{{Infobox football league season
+| name                      = UAE Pro League<br>دوري المحترفين الإماراتي
+| image                     = 
+| image_size                = 220px
+| alt                       = 
+| caption                   = 
+| season                    = 2026–27
+| country                   = {{flag|United Arab Emirates}}
+| num_teams                 = 14
+| dates                     = 14 August 2026 – TBC 
+| continental_cup1          = [[2027–28 AFC Champions League Elite|2027–28]]
+| continental_cup1_qualifiers= 
+| continental_cup2          = [[2027–28 AFC Champions League Two|2027–28]]
+| continental_cup2_qualifiers= 
+| continental_cup3          = [[2027–28 GFF Gulf Club Champions League|2027–28]]
+| continental_cup3_qualifiers=  
+| matches                   = <!-- no commas -->
+| matches_footnote          = 
+| goals                     =  117 (3.34 per match)
+| goals_footnote            = 
+| average_goals             = 
+| best_player               = 
+| top_goalscorer            = ''9 players'' (3 goals)
+| best_goalkeeper           = 
+| biggest_home_win          = [[Al Wasl F.C.|Al Wasl]] 5–1 [[United FC (Dubai)|United]] (15 August 2026)
+| biggest_away_win          = [[Khor Fakkan Club|Khor Fakkan]] 1–5 [[Shabab Al Ahli Club|Shabab Al Ahli]] (15 August 2026)
+| highest_scoring           = [[Ajman Club|Ajman]] 4–3 [[Hatta Club|Hatta]] (22 August 2026)<br />[[Al Wasl F.C.|Al Wasl]] 5–2 [[Khor Fakkan Club|Khor Fakkan]] (4 September 2026)<br />[[Sharjah FC|Sharjah]] 4–3 [[United FC (Dubai)|United]] (5 September 2026)
+| longest_winning_run       = 
+| longest_unbeaten_run      = 
+| longest_winless_run       = 
+| longest_losing_run        = 
+| highest_attendance        = 
+| lowest_attendance         = 
+| total_attendance          = 
+| average_attendance        = 
+| prev_season               = [[2025–26 UAE Pro League|2025–26]]
+| next_season               = [[2027–28 UAE Pro League|2027–28]]
+| updated                   = 
+| extra_information         = 
+}}
+
+The 2026–27 '''UAE Pro League''' (also known as '''ADNOC Pro League''' for sponsorship reasons) is the 52nd edition of the [[UAE Pro League]]. [[Al Ain FC|Al Ain]] are the defending champions.<ref>{{Cite web|title=UAE Pro League Holds 2025-26 Sports Season Draw for ADNOC Pro League, ADIB Cup|url=https://www.uaeproleague.ae/en/news-and-gallery/adnoc-pro-league-543#:~:text=The%20opening%20round%20will%20not,Al%20Nasr%2C%20and%20Al%20Dhafra|website=uaeproleague|access-date=5 November 2025 |date=5 November 2025}}</ref>
+
+== Teams ==
+
+14 teams will compete in the league - the top 12 teams from the [[2025–26 UAE Pro League|previous season]] and the 2 teams promoted from the [[2025–26 UAE First Division League]].
+
+===Team changes===
+{| class="wikitable"
+|-
+! Promoted from<br>[[2025–26 UAE First Division League]]
+! Relegated from<br>[[2025–26 UAE Pro League]]
+|-
+| [[Hatta Club|Hatta]]<br>[[United FC (Dubai)|United]]
+| [[Al Bataeh Club|Al Bataeh]]<br>[[Dibba FC|Dibba]]
+|}
+
+===Stadiums===
+
+{{Location map+
+|United Arab Emirates
+|float=right
+|width=440
+|caption=Locations of teams in the 2026–27 UAE Pro League
+|places=
+{{Location map~ |United Arab Emirates |lat=24.453835  |long=54.377401  |label=<small>[[Al Jazira Club|Al Jazira]]<br />[[Al Wahda FC|Al Wahda]]<br />[[Baniyas Club|Baniyas]]</small> |position=top}}
+{{Location map~ |United Arab Emirates |lat=25.074282  |long=55.188562  |label=<small>[[Al-Nasr SC (Dubai)|Al-Nasr]]<br />[[Al Wasl F.C.|Al Wasl]]<br />[[Shabab Al Ahli Club|Shabab Al Ahli]]<br />[[United FC (Dubai)|United]]</small> |position=bottom}}
+{{Location map~ |United Arab Emirates |lat=25.406463 |long=55.555504 |label=<small>[[Ajman Club|Ajman]]</small> |position=top}}
+{{Location map~ |United Arab Emirates |lat=24.22487 |long=55.745221 |label=<small>[[Al Ain FC|Al Ain]]</small>|position=left}}
+{{Location map~ |United Arab Emirates |lat=24.797557|long=56.120638 |label=<small>[[Hatta Club|Hatta]]</small>|position=below}}
+{{Location map~ |United Arab Emirates |lat=25.051296|long=56.354219 |label=<small>[[Kalba FC|Kalba]]</small>|position=top}}
+{{Location map~ |United Arab Emirates |lat=25.349172|long=56.347811 |label=<small>[[Khor Fakkan Club|Khor Fakkan]]</small>|position=top}}
+{{Location map~ |United Arab Emirates |lat=23.652035|long=53.704662|label=<small>[[Al Dhafra FC|Al Dhafra]]</small> |position=bottom}}
+{{Location map~ |United Arab Emirates |lat=24.976067|long=56.253604|label=<small>[[Sharjah FC|Sharjah]]</small>|position=left}}
+}}
+
+:Note: Table lists in alphabetical order.
+{| class="wikitable sortable"
+|-
+! Team
+! Location
+! Stadium
+! Capacity
+|-
+| [[Ajman Club|Ajman]]
+| [[Ajman]]
+| [[Ajman Stadium]]
+| style="text-align:center"|{{Nts|5,141}}
+|-
+| [[Al Ain FC|Al Ain]]
+| [[Al Ain]]
+| [[Hazza bin Zayed Stadium]]
+| style="text-align:center"|{{Nts|25,965}}
+|-
+| [[Al Dhafra FC|Al Dhafra]]
+| [[Madinat Zayed]]
+| [[Al Dhafra Stadium]]
+| style="text-align:center"|{{Nts|5,020}}
+|-
+| [[Al Jazira Club|Al Jazira]]
+| [[Abu Dhabi]]
+| [[Mohammed bin Zayed Stadium]]
+| style="text-align:center"|{{Nts|36,186}}
+|-
+| [[Al-Nasr SC (Dubai)|Al Nasr]]
+| [[Dubai]]
+| [[Al Maktoum Stadium]]
+| style="text-align:center"|{{gaps|15,058}}
+|-
+| [[Al Wahda FC|Al Wahda]]
+| [[Abu Dhabi]]
+| [[Al Nahyan Stadium]]
+| style="text-align:center"|{{Nts|15,894}}
+|-
+| [[Al Wasl F.C.|Al Wasl]]
+| [[Dubai]]
+| [[Zabeel Stadium]]
+| style="text-align:center"|{{Nts|8,439}}
+|-
+| [[Baniyas Club|Baniyas]]
+| [[Abu Dhabi]]
+| [[Baniyas Stadium]]
+| style="text-align:center"|{{Nts|6,927}}
+|-
+| [[Hatta Club|Hatta]]
+| [[Hatta, United Arab Emirates|Hatta]]
+| [[Hamdan Bin Rashid Stadium]]
+| style="text-align:center"|{{Nts|5,141}}
+|-
+| [[Kalba FC|Kalba]]
+| [[Kalba]]
+| [[Ittihad Kalba Stadium]]
+| style="text-align:center"|{{Nts|7,701}}
+|-
+| [[Khor Fakkan Club|Khor Fakkan]]
+| [[Khor Fakkan]]
+| [[Saqr bin Mohammed Al Qasimi Stadium]]
+| style="text-align:center"|{{gaps|6,132}}
+|-
+| [[Shabab Al Ahli Club|Shabab Al Ahli]]
+| [[Dubai]]
+| [[Rashid Stadium]]
+| style="text-align:center"|{{Nts|8,015}}
+|-
+| [[Sharjah FC|Sharjah]]
+| [[Sharjah]]
+| [[Sharjah Stadium (football)|Sharjah Stadium]]
+| style="text-align:center"|{{gaps|16,899}}
+|-
+| [[United FC (Dubai)|United]]
+| [[Dubai]]
+| [[Al Maktoum Stadium]]
+| style="text-align:center"|{{Nts|15,058}}
+|}
+
+===Personnel and kits===
+{| class="wikitable sortable"
+|-
+! Team
+! Manager
+! Captain
+! Kit manufacturer
+! Main sponsor
+|-
+| {{nowrap|Ajman}}
+| {{sort|Tufegdžić, Goran|{{flagicon|SRB}} {{nowrap|[[Goran Tufegdžić]]}}}}
+| {{sort|Al-Hosani, Ali|{{flagicon|UAE}} {{nowrap|[[Ali Al-Hosani]]}}}}
+| {{nowrap|[[Adidas]]}}
+| {{nowrap|[[Ajman Bank]]}}
+|-
+| {{nowrap|Al Ain}}
+| {{sort|Ivić, Vladimir|{{flagicon|SRB}} {{nowrap|[[Vladimir Ivić]]}}}}
+| {{sort|Eisa, Khalid|{{flagicon|UAE}} {{nowrap|[[Khalid Eisa]]}}}}                  
+| {{nowrap|[[Nike, Inc.|Nike]]}}
+| [[First Abu Dhabi Bank]]
+|-
+| {{nowrap|Al Dhafra}}
+| {{sort|Carteron, Patrice|{{flagicon|FRA}} {{nowrap|[[Patrice Carteron]]}}}}
+| {{sort|Al-Karbi, Abdullah|{{flagicon|UAE}} {{nowrap|[[Abdullah Al-Karbi]]}}}}
+| {{nowrap|[[Kelme (company)|Kelme]]}}
+| ''None''
+|-
+| {{nowrap|Al Jazira}}
+| {{sort|Olăroiu, Cosmin|{{flagicon|ROU}} {{nowrap|[[Cosmin Olăroiu]]}}}}
+| {{sort|Khasif, Ali|{{flagicon|UAE}} {{nowrap|[[Ali Khasif]]}}}}
+| {{nowrap|[[New Balance]]}}
+| [[Mubadala Investment Company|Mubadala]]
+|-
+| {{nowrap|Al Nasr}}
+| {{sort|Milojević, Milos|{{flagicon|SRB}} {{nowrap|[[Miloš Milojević (footballer)|Miloš Milojević]]}}}}
+| {{sort|Milivojević, Luka|{{flagicon|SRB}} {{nowrap|[[Luka Milivojević]]}}}}
+| {{nowrap|[[Puma (brand)|Puma]]}}
+| [[Emirates Islamic]]
+|-
+| {{nowrap|Al Wahda}}
+| {{sort|Chamusca, Péricles|{{flagicon|BRA}} {{nowrap|[[Péricles Chamusca]]}}}}
+| {{sort|Khribin, Omar|{{flagicon|SYR}} {{nowrap|[[Omar Khribin]]}}}}
+| {{nowrap|[[Adidas]]}}
+| {{nowrap|[[LEAD Development]]}}
+|-
+| {{nowrap|Al Wasl}}
+| {{sort|Vitória, Rui|{{flagicon|POR}} {{nowrap|[[Rui Vitória]]}}}}
+| {{sort|Lima, Fábio|{{flagicon|UAE}} {{nowrap|[[Fábio Lima (footballer, born 1993)|Fábio Lima]]}}}}
+| {{nowrap|[[Puma (brand)|Puma]]}}
+| [[HUNA Living]]
+|-
+| {{nowrap|Baniyas}}
+| {{sort|Al-Abdooli, Hassan|{{flagicon|UAE}} {{nowrap|[[Hassan Al-Abdooli]]}}}}
+| {{sort|Awana, Fawaz|{{flagicon|UAE}} {{nowrap|[[Fawaz Awana]]}}}}
+| {{nowrap|[[Macron (sportswear)|Macron]]}}
+| {{nowrap|[[Abu Dhabi Islamic Bank|ADIB]]}}
+|-
+| {{nowrap|Hatta}}
+| {{sort|Obaid, Waleed|{{flagicon|UAE}} {{nowrap|[[Waleed Obaid]]}}}}
+| {{sort|Ben Larbi, Firas|{{flagicon|TUN}} {{nowrap|[[Firas Ben Larbi]]}}}}
+| {{nowrap|[[Erreà]]}}
+| ''None''
+|-
+| {{nowrap|Kalba}}
+| {{sort|Sánchez, Victor|{{flagicon|ESP}} {{nowrap|[[Víctor Sánchez (footballer, born 1976)|Víctor Sánchez]]}}}}
+| {{sort|Nourollahi, Ahmad|{{flagicon|IRN}} {{nowrap|[[Ahmad Nourollahi]]}}}}
+| {{nowrap|[[Nike, Inc|Nike]]}}
+| {{nowrap|[[Sharjah Investment and Development Authority|Shurooq]]}}
+|-
+| {{nowrap|Khor Fakkan}}
+| {{sort|Al-Zarooni, Abdelmajeed|{{flagicon|UAE}} {{nowrap|[[Abdelmajeed Al-Zarooni]]}}}}
+| {{sort|Al-Hosani, Ahmed|{{flagicon|UAE}} {{nowrap|[[Ahmed Al-Hosani]]}}}}
+| {{nowrap|[[Macron (sportswear)|Macron]]}}
+| ''None''
+|-
+| {{nowrap|Shabab Al Ahli}}
+| {{sort|Jardine, André|{{flagicon|ESP}} {{nowrap|[[Míchel (footballer, born 1963)|Míchel]]}}}}
+| {{sort|Cartabia, Federico|{{flagicon|ARG}} {{nowrap|[[Federico Cartabia]]}}}}
+| {{nowrap|[[Nike, Inc|Nike]]}}
+| {{nowrap|[[Nissan]]}}
+|-
+| {{nowrap|Sharjah}}
+| {{sort|Morais, José|{{flagicon|POR}} {{nowrap|[[José Morais]]}}}}
+| {{sort|Al-Hosani, Adel|{{flagicon|UAE}} {{nowrap|[[Adel Al-Hosani]]}}}}
+| {{nowrap|[[Adidas]]}}
+| {{nowrap|[[SAIF Zone]]}}
+|-
+| {{nowrap|United}}
+| {{sort|Pirlo, Andrea|{{flagicon|ITA}} {{nowrap|[[Andrea Pirlo]]}}}}
+| {{sort|Ramadan, Othman|{{flagicon|JOR}} {{nowrap|[[Othman Ramadan]]}}}}
+| {{nowrap|[[Adidas]]}}
+| {{nowrap|[[Secton]]}}
+|-
+|}
+
+===Foreign players===
+All clubs can register foreigners as many as they want but can only include five professionals in each team rosters. Players under the age of 23 (U23) are not counted as professionals, and players who have received Emirati citizenship are deemed as local players.
+* Players name in '''bold''' indicates the player is registered during the mid-season transfer window.
+* Players in ''italics'' were out of the squad or left the club within the season, after the pre-season transfer window, or in the mid-season transfer window, and at least had one appearance.
+
+{| class="wikitable sortable" border="1" style="text-align: left; font-size:95%" style=white-space:nowrap
+|-
+! width="220" | Club
+! width="220" | Player 1
+! width="220" | Player 2
+! width="220" | Player 3
+! width="220" | Player 4
+! width="220" | Player 5
+! width="220" | Unregistered players
+! width="220" | Former players
+|-
+| Ajman
+| {{flagicon|BRA}} [[Carlinhos (footballer, born June 1994)|Carlinhos]]
+| {{flagicon|BRA}} [[Jobson (footballer, born 1995)|Jobson]]
+| {{flagicon|BRA}} [[Lourency]]
+| {{flagicon|MAR}} [[Walid Azaro]]
+| {{flagicon|MKD}} [[Gjoko Zajkov]]
+|
+| 
+|-
+| Al Ain
+| {{flagicon|AUT}} [[Valentino Lazaro]]
+| {{flagicon|EGY}} [[Ramy Rabia]]
+| {{flagicon|GRE}} [[Giorgos Giakoumakis]]
+| {{flagicon|MAR}} [[Soufiane Rahimi]]
+| {{flagicon|PAR}} [[Kaku (footballer)|Kaku]]
+| 
+|
+|-
+| Al Dhafra
+| {{flagicon|BRA}} [[Samir (footballer, born 1994)|Samir]]
+| {{flagicon|GUI}} [[Sory Kaba]]
+| {{flagicon|MAR}} [[Karim El Berkaoui]]
+| {{flagicon|MAR}} [[Mohamed El Khaloui]]
+| {{flagicon|SEN}} [[Dominique Mendy]]
+| {{flagicon|ALB}} [[Regi Lushkja]]
+| 
+|-
+| Al Jazira
+| {{flagicon|ALB}} [[Kristjan Asllani]]
+| {{flagicon|ANG}} [[Felício Milson]]
+| {{flagicon|BRA}} [[Malcom (footballer)|Malcom]]
+| {{flagicon|BRA}} [[Talisca]]
+| 
+| 
+| {{flagicon|COD}} ''[[Simon Banza]]''
+|-
+| Al Nasr
+| {{flagicon|AUS}} [[Ajdin Hrustic]]
+| {{flagicon|IRN}} [[Mehdi Ghayedi]]
+| {{flagicon|CIV}} [[Chris Bedia]]
+| {{flagicon|NOR}} [[Marius Høibråten]]
+| {{flagicon|ROU}} [[Marius Marin]]
+| {{flagicon|SRB}} [[Luka Milivojević]]
+| 
+|-
+| Al Wahda
+| {{flagicon|BEL}} [[Christian Benteke]]
+| {{flagicon|IRN}} [[Mohammad Ghorbani (footballer)|Mohammad Ghorbani]]
+| {{flagicon|MLI}} [[Moussa Diarra (footballer, born 2000)|Moussa Diarra]]
+| {{flagicon|SVN}} [[Adam Gnezda Čerin]]
+| {{flagicon|SYR}} [[Omar Khribin]]
+|
+|
+|-
+| Al Wasl
+| {{flagicon|BRA}} [[Matheus Saldanha]]
+| {{flagicon|IRN}} [[Mehdi Taremi]]
+| {{flagicon|MAR}} [[Soufiane Bouftini]]
+| {{flagicon|PER}} [[Renato Tapia]]
+| {{flagicon|SUI}} [[Cameron Puertas]]
+|
+|
+|-
+| Baniyas
+| {{flagicon|MLI}} [[Youssoufou Niakaté]]
+| {{flagicon|NGA}} [[Saviour Godwin]]
+| {{flagicon|SLE}} [[Alhassan Koroma]]
+| {{flagicon|UZB}} [[Azizjon Ganiev]]
+|
+|
+| 
+|-
+| Hatta
+| {{flagicon|BRA}} [[Bruno Leonardo]]
+| {{flagicon|COL}} [[Sebastián Pedroza]]
+| {{flagicon|HAI}} [[Dominique Simon]]
+| {{flagicon|TUN}} [[Firas Ben Larbi]]
+| {{flagicon|TUN}} [[Seifeddine Jaziri]]
+|
+| {{flagicon|LBN}} ''[[Mohamad Baker El Housseini]]''
+|-
+| Kalba
+| {{flagicon|FRA}} [[Ibrahim Cissé (footballer, born 1996)|Ibrahim Cissé]]
+| {{flagicon|GER}} [[Koray Günter]]
+| {{flagicon|GHA}} [[Benjamin Tetteh]]
+| {{flagicon|IRN}} [[Ahmad Nourollahi]]
+| {{flagicon|IRN}} [[Saman Ghoddos]]
+| 
+|
+|-
+| Khor Fakkan
+| {{flagicon|BOL}} [[Luis Haquín]]
+| {{flagicon|JAM}} [[Junior Flemmings]]
+| {{flagicon|MAR}} [[Selim Amallah]]
+| {{flagicon|MAR}} [[Tarik Tissoudali]]
+| {{flagicon|POR}} [[Aylton Boa Morte]]
+| {{flagicon|BOL}} [[Ramiro Vaca]]
+| 
+|-
+| Shabab Al Ahli
+| {{flagicon|BEL}} [[Wout Faes]]
+| {{flagicon|IRN}} [[Saeid Ezatolahi]]
+| {{flagicon|IRN}} [[Sardar Azmoun]]
+| {{flagicon|POR}} [[Jorge Fernandes (footballer, born 1997)|Jorge Fernandes]]
+| {{flagicon|SRB}} [[Nemanja Maksimović]]
+| 
+|
+|-
+| Sharjah
+| {{flagicon|BRA}} [[Igor Coronado]]
+| {{flagicon|CPV}} [[Diney (footballer, born 1995)|Diney]]
+| {{flagicon|DRC}} [[Charles Pickel]]
+| {{flagicon|TOG}} [[Kodjo Fo-Doh Laba]]
+| 
+|
+|
+|-
+| United
+| {{flagicon|CPV}} [[Willy Semedo]]
+| {{flagicon|GAB}} [[Shavy Babicka]]
+| {{flagicon|SEN}} [[Moustapha Name]]
+| {{flagicon|SUI}} [[Haris Seferovic]]
+| {{flagicon|SYR}} [[Mahmoud Dahoud]]
+|
+| 
+|}
+
+==League table==
+<!-- DON'T FORGET TO ENTER THE UPDATE DATE AFTER UPDATING THE LEAGUE TABLE -->
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.goal.com/en-om/team/al-dhafra/table/9wkvmovbahy9zam7zzp70pv7s Goal.com]
+
+<!--Update team positions here-->
+|team_order = JAZ, WAS, SAD, SHR, AIN, AJM, WAH, KAL, NAS, KHF, DHF, HAT, YAS, UFC
+
+|hth_JAZ = Al Jazira ahead of Al Wasl on head-to-head points (3–0).
+|hth_WAS = Al Jazira ahead of Al Wasl on head-to-head points (3–0).
+|hth_SHR = Ranked on overall goal difference: Sharjah +10, Al Ain +9.
+|hth_AIN = Ranked on overall goal difference: Sharjah +10, Al Ain +9.
+|hth_KHF = Head-to-head points: Khor Fakkan 7, Al Dhafra 6, Hatta 6, Baniyas 4, United 3. Al Dhafra ahead of Hatta on head-to-head goal difference (+2 vs 0).
+|hth_DHF = Head-to-head points: Khor Fakkan 7, Al Dhafra 6, Hatta 6, Baniyas 4, United 3. Al Dhafra ahead of Hatta on head-to-head goal difference (+2 vs 0).
+|hth_HAT = Head-to-head points: Khor Fakkan 7, Al Dhafra 6, Hatta 6, Baniyas 4, United 3. Al Dhafra ahead of Hatta on head-to-head goal difference (+2 vs 0).
+|hth_YAS = Head-to-head points: Khor Fakkan 7, Al Dhafra 6, Hatta 6, Baniyas 4, United 3. Al Dhafra ahead of Hatta on head-to-head goal difference (+2 vs 0).
+|hth_UFC = Head-to-head points: Khor Fakkan 7, Al Dhafra 6, Hatta 6, Baniyas 4, United 3. Al Dhafra ahead of Hatta on head-to-head goal difference (+2 vs 0).
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter).-->
+|update=23 December 2026
+
+|win_JAZ=7 |draw_JAZ=3 |loss_JAZ=0 |gf_JAZ=19|ga_JAZ=7  <!-- Al Jazira -->
+|win_WAS=7 |draw_WAS=3 |loss_WAS=2 |gf_WAS=29|ga_WAS=15 <!-- Al Wasl -->
+|win_SAD=7 |draw_SAD=1 |loss_SAD=2 |gf_SAD=19|ga_SAD=9  <!-- Shabab Al Ahli -->
+|win_SHR=6 |draw_SHR=2 |loss_SHR=2 |gf_SHR=21|ga_SHR=11 <!-- Sharjah -->
+|win_AIN=6 |draw_AIN=2 |loss_AIN=2 |gf_AIN=19|ga_AIN=10 <!-- Al Ain -->
+|win_AJM=4 |draw_AJM=3 |loss_AJM=4 |gf_AJM=22|ga_AJM=26 <!-- Ajman -->
+|win_WAH=4 |draw_WAH=2 |loss_WAH=4 |gf_WAH=11|ga_WAH=12 <!-- Al Wahda -->
+|win_KAL=3 |draw_KAL=3 |loss_KAL=5 |gf_KAL=15|ga_KAL=22 <!-- Kalba -->
+|win_NAS=3 |draw_NAS=2 |loss_NAS=5 |gf_NAS=13|ga_NAS=12 <!-- Al Nasr -->
+|win_DHF=3 |draw_DHF=0 |loss_DHF=8 |gf_DHF=13|ga_DHF=20 <!-- Al Dhafra -->
+|win_HAT=3 |draw_HAT=0 |loss_HAT=8 |gf_HAT=10|ga_HAT=22 <!-- Hatta -->
+|win_KHF=2 |draw_KHF=3 |loss_KHF=5 |gf_KHF=16|ga_KHF=24 <!-- Khor Fakkan -->
+|win_YAS=2 |draw_YAS=3 |loss_YAS=6 |gf_YAS=11|ga_YAS=18 <!-- Baniyas -->
+|win_UFC=2 |draw_UFC=3 |loss_UFC=6 |gf_UFC=16|ga_UFC=26 <!-- United FC -->
+
+<!--Update team qualifications here (defined below)-->
+
+|result1=CLGS |result2=CLGS |result3=CLPS |result4=ACL2GS
+|result13=REL |result14=REL
+
+<!--Team status-->
+<!-- No team has secured the title or suffered relegation yet; statuses are left blank. -->
+
+<!--Team definitions (wikilinks in table)-->
+
+|name_JAZ=[[Al Jazira Club|Al Jazira]]
+|name_SAD=[[Shabab Al Ahli Club|Shabab Al Ahli]]
+|name_WAS=[[Al Wasl F.C.|Al Wasl]]
+|name_AIN=[[Al Ain FC|Al Ain]]
+|name_WAH=[[Al Wahda FC|Al Wahda]]
+|name_SHR=[[Sharjah FC|Sharjah]]
+|name_AJM=[[Ajman Club|Ajman]]
+|name_NAS=[[Al-Nasr SC (Dubai)|Al Nasr]]
+|name_UFC=[[United FC (Dubai)|United]]
+|name_DHF=[[Al Dhafra FC|Al Dhafra]]
+|name_KAL=[[Ittihad Kalba FC|Kalba]]
+|name_KHF=[[Khor Fakkan Club|Khor Fakkan]]
+|name_HAT=[[Hatta Club|Hatta]]
+|name_YAS=[[Baniyas Club|Baniyas]]
+
+<!--Table settings and rules-->
+|show_limit=5
+
+|class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Head-to-head goals scored; 5) Goal difference; 6) Number of goals scored; 7) Disciplinary points; 8) Drawing of lots<ref>{{Cite web |url=https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/Extras/regulations/2526/ADNOC%20Pro%20League.pdf |title=Adnoc Pro League Competition Regulation 2025/2026 Season |language=EN |access-date=24 December 2026 |page=28}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+
+|col_CLGS=green1 |text_CLGS=Qualification for {{nowrap|[[2027–28 AFC Champions League Elite#League stage|AFC Champions League Elite league stage]]}}
+|col_CLPS=green2 |text_CLPS=Qualification for {{nowrap|[[2027–28 AFC Champions League Elite#Preliminary stage|AFC Champions League Elite preliminary stage]]}}
+|col_ACL2GS=blue1|text_ACL2GS=Qualification for {{nowrap|[[2027–28 AFC Champions League Two#Group stage|AFC Champions League Two group stage]]}}
+|col_REL=red1 |text_REL=Relegation to {{nowrap|{{season link|2027–28|UAE Division 1}}}}
+}}</onlyinclude>
+
+===Results===
+{{#invoke:sports results|main
+|update = 23 December 2026
+|source = [https://soccerway.com Soccerway]
+
+|matches_style=FBR|solid_cell=grey|a_note=yes
+|team1=AJM|team2=AIN|team3=JAZ|team4=NAS|team5=DHF|team6=WAH|team7=WAS|team8=YAS|team9=KAL|team10=KHF|team11=SAD|team12=SHR|team13=HAT|team14=UFC
+
+|name_AJM=[[Ajman Club|Ajman]]
+|match_AJM_AIN=
+|match_AJM_JAZ=0-3
+|match_AJM_NAS=
+|match_AJM_DHF=
+|match_AJM_WAH=2-0
+|match_AJM_WAS=2-2
+|match_AJM_YAS=1-1
+|match_AJM_KAL=
+|match_AJM_KHF=
+|match_AJM_SAD=
+|match_AJM_SHR=1-3
+|match_AJM_HAT=4-3
+|match_AJM_UFC=1-1
+
+|name_AIN=[[Al Ain FC|Al Ain]]
+|match_AIN_AJM=
+|match_AIN_JAZ=
+|match_AIN_NAS=2-1
+|match_AIN_DHF=2-1
+|match_AIN_WAH=
+|match_AIN_WAS=2-2
+|match_AIN_YAS=2-4
+|match_AIN_KAL=0-2
+|match_AIN_KHF=2-0
+|match_AIN_SAD=0-2
+|match_AIN_SHR=
+|match_AIN_HAT=4-0
+|match_AIN_UFC=
+
+|name_JAZ=[[Al Jazira Club|Al Jazira]]
+|match_JAZ_AJM=3-0
+|match_JAZ_AIN=2-1
+|match_JAZ_NAS=1-1
+|match_JAZ_DHF=
+|match_JAZ_WAH=
+|match_JAZ_WAS=2-1
+|match_JAZ_YAS=
+|match_JAZ_KAL=2-2
+|match_JAZ_KHF=
+|match_JAZ_SAD=1-3
+|match_JAZ_SHR=0-2
+|match_JAZ_HAT=0-2
+|match_JAZ_UFC=
+
+|name_NAS=[[Al-Nasr SC (Dubai)|Al Nasr]]
+|match_NAS_AJM=2-1
+|match_NAS_AIN=2-1
+|match_NAS_JAZ=1-1
+|match_NAS_DHF=
+|match_NAS_WAH=
+|match_NAS_WAS=
+|match_NAS_YAS=
+|match_NAS_KAL=2-2
+|match_NAS_KHF=
+|match_NAS_SAD=0-1
+|match_NAS_SHR=
+|match_NAS_HAT=2-0
+|match_NAS_UFC=4-1
+
+|name_DHF=[[Al Dhafra FC|Al Dhafra]]
+|match_DHF_AJM=
+|match_DHF_AIN=
+|match_DHF_JAZ=
+|match_DHF_NAS=1-0
+|match_DHF_WAH=
+|match_DHF_WAS=
+|match_DHF_YAS=0-1
+|match_DHF_KAL=1-3
+|match_DHF_KHF=0-2
+|match_DHF_SAD=0-2
+|match_DHF_SHR=1-3
+|match_DHF_HAT=2-1
+|match_DHF_UFC=5-1
+
+|name_WAH=[[Al Wahda FC|Al Wahda]]
+|match_WAH_AJM=2-3
+|match_WAH_AIN=0-0
+|match_WAH_JAZ=
+|match_WAH_NAS=1-0
+|match_WAH_DHF=
+|match_WAH_WAS=1-2
+|match_WAH_YAS=2-1
+|match_WAH_KAL=
+|match_WAH_KHF=3-2
+|match_WAH_SAD=
+|match_WAH_SHR=
+|match_WAH_HAT=0-2
+|match_WAH_UFC=1-1
+
+|name_WAS=[[Al Wasl F.C.|Al Wasl]]
+|match_WAS_AJM=
+|match_WAS_AIN=2-2
+|match_WAS_JAZ=
+|match_WAS_NAS=
+|match_WAS_DHF=4-2
+|match_WAS_WAH=
+|match_WAS_YAS=2-0
+|match_WAS_KAL=0-3
+|match_WAS_KHF=5-2
+|match_WAS_SAD=0-1
+|match_WAS_SHR=1-1
+|match_WAS_HAT=2-1
+|match_WAS_UFC=5-1
+
+|name_YAS=[[Baniyas Club|Baniyas]]
+|match_YAS_AJM=
+|match_YAS_AIN=2-4
+|match_YAS_JAZ=
+|match_YAS_NAS=2-1
+|match_YAS_DHF=
+|match_YAS_WAH=1-2
+|match_YAS_WAS=0-2
+|match_YAS_KAL=
+|match_YAS_KHF=0-0
+|match_YAS_SAD=1-3
+|match_YAS_SHR=
+|match_YAS_HAT=0-1
+|match_YAS_UFC=2-3
+
+|name_KAL=[[Ittihad Kalba FC|Kalba]]
+|match_KAL_AJM=
+|match_KAL_AIN=0-2
+|match_KAL_JAZ=2-2
+|match_KAL_NAS=2-2
+|match_KAL_DHF=
+|match_KAL_WAH=2-0
+|match_KAL_WAS=0-3
+|match_KAL_YAS=1-1
+|match_KAL_KHF=
+|match_KAL_SAD=
+|match_KAL_SHR=0-3
+|match_KAL_HAT=
+|match_KAL_UFC=
+
+|name_KHF=[[Khor Fakkan Club|Khor Fakkan]]
+|match_KHF_AJM=4-5
+|match_KHF_AIN=2-3
+|match_KHF_JAZ=1-1
+|match_KHF_NAS=
+|match_KHF_DHF=2-0
+|match_KHF_WAH=2-3
+|match_KHF_WAS=1-5
+|match_KHF_YAS=0-0
+|match_KHF_KAL=
+|match_KHF_SAD=
+|match_KHF_SHR=
+|match_KHF_HAT=
+|match_KHF_UFC=
+
+|name_SAD={{nobr|[[Shabab Al Ahli Club|Shabab Al Ahli]]}}
+|match_SAD_AJM=3-1
+|match_SAD_AIN=2-0
+|match_SAD_JAZ=3-1
+|match_SAD_NAS=
+|match_SAD_DHF=2-0
+|match_SAD_WAH=
+|match_SAD_WAS=1-0
+|match_SAD_YAS=
+|match_SAD_KAL=
+|match_SAD_KHF=5-1
+|match_SAD_SHR=
+|match_SAD_HAT=
+|match_SAD_UFC=1-1
+
+|name_SHR=[[Sharjah FC|Sharjah]]
+|match_SHR_AJM=3-1
+|match_SHR_JAZ=2-0
+|match_SHR_DHF=3-1
+|match_SHR_SAD=2-1
+|match_SHR_HAT=3-0
+|match_SHR_UFC=4-3
+|match_SHR_AIN=
+|match_SHR_NAS=
+|match_SHR_WAH=
+|match_SHR_WAS=
+|match_SHR_YAS=
+|match_SHR_KAL=
+|match_SHR_KHF=2-2
+
+|name_HAT=[[Hatta Club|Hatta]]
+|match_HAT_AJM=3-4
+|match_HAT_JAZ=0-2
+|match_HAT_NAS=0-2
+|match_HAT_DHF=1-2
+|match_HAT_WAH=2-0
+|match_HAT_YAS=1-0
+|match_HAT_KHF=1-2
+|match_HAT_SHR=0-3
+|match_HAT_AIN=
+|match_HAT_WAS=
+|match_HAT_KAL=2-1
+|match_HAT_SAD=
+|match_HAT_UFC=1-0
+
+|name_UFC=[[United FC (Dubai)|United]]
+|match_UFC_DHF=1-5
+|match_UFC_WAS=1-5
+|match_UFC_YAS=3-2
+|match_UFC_KAL=4-1
+|match_UFC_SAD=1-1
+|match_UFC_SHR=3-4
+|match_UFC_AJM=
+|match_UFC_AIN=
+|match_UFC_JAZ=0-1
+|match_UFC_NAS=
+|match_UFC_WAH=
+|match_UFC_KHF=
+|match_UFC_HAT=
+}}
+
+==References==
+{{reflist}}
+
+{{2026–27 in Asian football (AFC)}}
+[[Category:UAE Pro League seasons]]
+[[Category:2026–27 in Asian men's top-tier association football leagues]]
+[[Category:Current association football seasons|UAE]]

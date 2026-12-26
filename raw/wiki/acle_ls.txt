@@ -1,0 +1,2464 @@
+{{Short description|Football tournament group stage}}
+
+The '''[[2026–27 AFC Champions League Elite]] league stage''' began on 14 September 2026 and will end on 16 February 2027.<ref name="calendar">{{cite web|url=https://assets.the-afc.com/downloads/calendars/AFC-Competitions-Calendar-(Jul-2026-Jun-2027)-upd-29Jul.pdf|title=AFC Competitions Calendar (Jul 2026 - Jun 2027)|website=the-AFC.com|publisher=Asian Football Confederation|access-date=30 July 2026}}</ref><ref name="cal-rev">{{cite web|title=ACL Elite LS - Match Schedule (updated)|url=https://assets.the-afc.com/2026-27_ACL_Elite/Downloads/Match_Schedule/AFC-Champions-League-Elite-202627---League-Stage-Match-Schedule---Sep6upd.pdf|date=12 October 2026|access-date=4 November 2026|website=the-AFC.com|publisher=Asian Football Confederation}}</ref>
+
+==Draw==
+The draw for the league stage was held on 18 August 2026 in [[Kuala Lumpur]], [[Malaysia]].
+
+===Seeding===
+For each region, teams will be seeded into four pots and each club will play two matches against the clubs from each pot.<ref>{{cite web|url=https://www.the-afc.com/en/about_afc/committees.html/news/japan-to-host-afc-u23-asian-cup-2028%E2%84%A2|title=Japan to host AFC U23 Asian Cup 2028™|website=the-AFC.com|publisher=Asian Football Confederation|date=30 July 2026|access-date=30 July 2026}}</ref>
+
+{|class="wikitable" style=white-space:nowrap
+!width="20%" |Region
+!width="20%" |Pot 1
+!width="20%" |Pot 2
+!width="20%" |Pot 3
+!width="20%" |Pot 4
+|-
+!West Region
+|
+*{{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]] {{small|(ACL)}}
+*{{fbaicon|UAE}} [[Al Ain FC|Al Ain]] {{small|(UAE 1)}}
+*{{fbaicon|QAT}} [[Al Sadd SC|Al Sadd]] {{small|(QAT 1)}}
+*{{fbaicon|IRN}} [[Esteghlal FC|Esteghlal]] {{small|(IRN 1)}}
+|
+*{{fbaicon|UZB}} [[FC Neftchi Fergana|Neftchi]] {{small|(UZB 1)}}
+*{{fbaicon|IRQ}} [[Al-Quwa Al-Jawiya]] {{small|(IRQ 1)}}
+*{{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]] {{small|(KSA 2)}}
+*{{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]] {{small|(UAE 2)}}
+|
+*{{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]] {{small|(QAT 2)}}
+*{{fbaicon|IRN}} [[Tractor SC|Tractor]] {{small|(IRN 2)}}
+*{{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]] {{small|(KSA 3)}}
+*{{fbaicon|UAE}} [[Al Wasl F.C.|Al Wasl]] {{small|(UAE 3)}}
+|
+*{{fbaicon|QAT}} [[Al-Shamal SC|Al-Shamal]] {{small|(QAT 3)}}
+*{{fbaicon|KSA}} [[Al Qadsiah FC|Al-Qadsiah]] {{small|(KSA 4)}}
+*{{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]] {{small|(KSA 5)<sup>({{Small|[[2026–27 AFC Champions League Elite#Preliminary stage|PS]]}})</sup>}}
+*{{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]] {{small|(UZB 2)<sup>({{Small|[[2026–27 AFC Champions League Elite#Preliminary stage|PS]]}})</sup>}}
+|-
+!East Region
+|
+*{{fbaicon|JPN}} [[Kashima Antlers]] {{small|(JPN 1)}}
+*{{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]] {{small|(KOR 1)}}
+*{{fbaicon|THA}} [[Buriram United F.C.|Buriram United]] {{small|(THA 1)}}
+*{{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]] {{small|(CHN 1)}}
+|
+*{{fbaicon|AUS}} [[Newcastle Jets FC|Newcastle Jets]] {{small|(AUS 1)}}
+*{{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] {{small|(MAS 1)}}
+*{{fbaicon|JPN}} [[Vissel Kobe]] {{small|(JPN 2)}}
+*{{fbaicon|KOR}} [[Daejeon Hana Citizen]] {{small|(KOR 2)}}
+|
+*{{fbaicon|THA}} [[Port F.C.|Port]] {{small|(THA 2)}}
+*{{fbaicon|CHN}} [[Beijing Guoan F.C.|Beijing Guoan]] {{small|(CHN 2)}}
+*{{fbaicon|JPN}} [[Kashiwa Reysol]] {{small|(JPN 3)}}
+*{{fbaicon|KOR}} [[Pohang Steelers]] {{small|(KOR 3)}}
+|
+*{{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]] {{small|(THA 3)}}
+*{{fbaicon|JPN}} [[Kyoto Sanga FC|Kyoto Sanga]] {{small|(JPN 4)}}
+*{{fbaicon|JPN}} [[Gamba Osaka]] {{small|(JPN 5)<sup>({{Small|[[2026–27 AFC Champions League Elite#Preliminary stage|PS]]}})</sup>}}
+*{{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]] {{small|(VIE 1)<sup>({{Small|[[2026–27 AFC Champions League Elite#Preliminary stage|PS]]}})</sup>}}
+|}
+
+===Grid result===
+Each team is drawn a position in the draw grid for their region: column A–D for West and E–H for East. Teams from Pot 1 are drawn into positions 1, while teams from Pot 2 were drawn into positions 2, and so on. 
+
+Teams in each column play matches with their adjacent columns in each region. They play the teams on the right-hand side at home and the ones on the left-hand side away. Teams from the last column play teams from the first column at home, and teams from the first column play teams from the last column away.<ref>{{Cite web |title=AFC Champions League Elite 2026/27™: Expanded #ACLElite set for League Stage Draw |url=https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/expanded-aclelite-set-league-stage-draw |access-date=August 12, 2026 |website=the-AFC.com |publisher=Asian Football Confederation |language=en|date=August 12, 2026}}</ref>
+
+{|class="wikitable" style=white-space:nowrap
+!width="4%"|Column
+!width="12%"|A
+!width="12%"|B
+!width="12%"|C
+!width="12%"|D
+|rowspan="6"|
+!width="12%"|E
+!width="12%"|F
+!width="12%"|G
+!width="12%"|H
+|-
+!Number
+!colspan="4"|West Region
+!colspan="4"|East Region
+|-
+!1
+|{{fbaicon|UAE}} [[Al Ain FC|Al Ain]]
+|{{fbaicon|IRN}} [[Esteghlal FC|Esteghlal]]
+|{{fbaicon|QAT}} [[Al Sadd SC|Al Sadd]]
+|{{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|{{fbaicon|THA}} [[Buriram United F.C.|Buriram United]]
+|{{fbaicon|JPN}} [[Kashima Antlers]]
+|{{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]
+|{{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|-
+!2
+|{{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|{{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+|{{fbaicon|UZB}} [[FC Neftchi Fergana|Neftchi]]
+|{{fbaicon|IRQ}} [[Al-Quwa Al-Jawiya]]
+|{{fbaicon|KOR}} [[Daejeon Hana Citizen]]
+|{{fbaicon|JPN}} [[Vissel Kobe]]
+|{{fbaicon|AUS}} [[Newcastle Jets FC|Newcastle Jets]]
+|{{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|-
+!3
+|{{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|{{fbaicon|IRN}} [[Tractor SC|Tractor]]
+|{{fbaicon|UAE}} [[Al Wasl F.C.|Al Wasl]]
+|{{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+|{{fbaicon|THA}} [[Port F.C.|Port]]
+|{{fbaicon|CHN}} [[Beijing Guoan F.C.|Beijing Guoan]]
+|{{fbaicon|KOR}} [[Pohang Steelers]]
+|{{fbaicon|JPN}} [[Kashiwa Reysol]]
+|-
+!4
+|{{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]]
+|{{fbaicon|KSA}} [[Al Qadsiah FC|Al-Qadsiah]]
+|{{fbaicon|QAT}} [[Al-Shamal SC|Al-Shamal]]
+|{{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+|{{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]
+|{{fbaicon|JPN}} [[Kyoto Sanga FC|Kyoto Sanga]]
+|{{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
+|{{fbaicon|JPN}} [[Gamba Osaka]]
+|}
+
+==Schedule==
+The schedule of the league stage is as follows:
+
+{|class="wikitable" style="text-align:center;white-space:nowrap
+!Round
+!Dates (West region)
+!Dates (East region)
+|-
+|Matchday 1
+|14–15 September 2026
+|15–16 September 2026
+|-
+|Matchday 2
+|12–13 October 2026
+|13–14 October 2026
+|-
+|Matchday 3
+|26–27 October 2026
+|27–28 October 2026
+|-
+|Matchday 4
+|2–3 November 2026
+|3–4 November 2026
+|-
+|Matchday 5
+|23–24 November 2026
+|24–25 November 2026
+|-
+|Matchday 6
+|7–8 December 2026
+|1–2 December 2026
+|-
+|Matchday 7
+|8–9 February 2027
+|9–10 February 2027
+|-
+|Matchday 8
+|15 February 2027
+|16 February 2027
+|}
+
+==League stage==
+===West Region===
+{{2026–27 AFC Champions League Elite league stage tables|West Region|teamwidth=240}}
+
+====Results summary====
+<onlyinclude>{{#invoke:transcludable section|main|section=Results summary West|text={{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 1|Matchday 1]]
+|[[FC Neftchi Fergana|Neftchi]]|UZB|1–0|[[Al-Quwa Al-Jawiya]]|IRQ
+|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE|1–0|[[Tractor S.C.|Tractor]]|IRN
+|[[Al-Shamal SC|Al-Shamal]]|QAT|1–1|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA
+|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|1–1|[[Pakhtakor FC|Pakhtakor]]|UZB
+|[[Esteghlal F.C.|Esteghlal]]|IRN|3–0|[[Al Sadd SC|Al Sadd]]|QAT
+|[[Al-Qadsiah FC|Al-Qadsiah]]|KSA|2–1|[[Al Wasl FC|Al Wasl]]|UAE
+|[[Al Ain FC|Al Ain]]|UAE|4–0|[[Al-Nassr FC|Al-Nassr]]|KSA
+|[[Al Hilal SFC|Al-Hilal]]|KSA|2–1|[[Al-Gharafa SC|Al-Gharafa]]|QAT
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 2|Matchday 2]]
+|[[Pakhtakor FC|Pakhtakor]]|UZB|1–1|[[Al-Qadsiah FC|Al-Qadsiah]]|KSA
+|[[Tractor S.C.|Tractor]]|IRN|0–0|[[Al-Shamal SC|Al-Shamal]]|QAT
+|[[Al Wasl FC|Al Wasl]]|UAE|1–3|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA
+|[[Al-Quwa Al-Jawiya]]|IRQ|1–4|[[Al Ain FC|Al Ain]]|UAE
+|[[Al-Nassr FC|Al-Nassr]]|KSA|3–1|[[FC Neftchi Fergana|Neftchi]]|UZB
+|[[Al-Gharafa SC|Al-Gharafa]]|QAT|1–2|[[Esteghlal F.C.|Esteghlal]]|IRN
+|[[Al Sadd SC|Al Sadd]]|QAT|0–2|[[Al Hilal SFC|Al-Hilal]]|KSA
+|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA|1–2|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 3|Matchday 3]]
+|[[FC Neftchi Fergana|Neftchi]]|UZB|1–2|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA
+|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|2–1|[[Al-Gharafa SC|Al-Gharafa]]|QAT
+|[[Al Ain FC|Al Ain]]|UAE|2–1|[[Tractor S.C.|Tractor]]|IRN
+|[[Al-Quwa Al-Jawiya]]|IRQ|1–0|[[Pakhtakor FC|Pakhtakor]]|UZB
+|[[Al-Qadsiah FC|Al-Qadsiah]]|KSA|1–1|[[Al Sadd SC|Al Sadd]]|QAT
+|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE|2–0|[[Esteghlal F.C.|Esteghlal]]|IRN
+|[[Al-Shamal SC|Al-Shamal]]|QAT|3–1|[[Al Hilal SFC|Al-Hilal]]|KSA
+|[[Al-Nassr FC|Al-Nassr]]|KSA|27 Dec|[[Al Wasl FC|Al Wasl]]|UAE
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 4|Matchday 4]]
+|[[Pakhtakor FC|Pakhtakor]]|UZB|2–6|[[Al-Nassr FC|Al-Nassr]]|KSA
+|[[Tractor S.C.|Tractor]]|IRN|2–2|[[FC Neftchi Fergana|Neftchi]]|UZB
+|[[Al Wasl FC|Al Wasl]]|UAE|4–3|[[Al-Quwa Al-Jawiya]]|IRQ
+|[[Al Sadd SC|Al Sadd]]|QAT|0–0|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA
+|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA|1–4|[[Al Ain FC|Al Ain]]|UAE
+|[[Al-Gharafa SC|Al-Gharafa]]|QAT|0–5|[[Al-Qadsiah FC|Al-Qadsiah]]|KSA
+|[[Esteghlal F.C.|Esteghlal]]|IRN|1–0|[[Al-Shamal SC|Al-Shamal]]|QAT
+|[[Al Hilal SFC|Al-Hilal]]|KSA|2–0|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 5|Matchday 5]]
+|[[FC Neftchi Fergana|Neftchi]]|UZB|2–2|[[Al Hilal SFC|Al-Hilal]]|KSA
+|[[Al Ain FC|Al Ain]]|UAE|1–1|[[Esteghlal F.C.|Esteghlal]]|IRN
+|[[Tractor S.C.|Tractor]]|IRN|1–5|[[Al Wasl FC|Al Wasl]]|UAE
+|[[Al-Shamal SC|Al-Shamal]]|QAT|3–2|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA
+|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA|2–0|[[Pakhtakor FC|Pakhtakor]]|UZB
+|[[Al-Quwa Al-Jawiya]]|IRQ|2–1|[[Al-Gharafa SC|Al-Gharafa]]|QAT
+|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE|1–5|[[Al-Qadsiah FC|Al-Qadsiah]]|KSA
+|[[Al-Nassr FC|Al-Nassr]]|KSA|2–1|[[Al Sadd SC|Al Sadd]]|QAT
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 6|Matchday 6]]
+|[[Pakhtakor FC|Pakhtakor]]|UZB|3–2|[[Tractor S.C.|Tractor]]|IRN
+|[[Al Wasl FC|Al Wasl]]|UAE|4–2|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA
+|[[Al-Qadsiah FC|Al-Qadsiah]]|KSA|3–2|[[Al-Shamal SC|Al-Shamal]]|QAT
+|[[Esteghlal F.C.|Esteghlal]]|IRN|1–1|[[FC Neftchi Fergana|Neftchi]]|UZB
+|[[Al Hilal SFC|Al-Hilal]]|KSA|1–0|[[Al Ain FC|Al Ain]]|UAE
+|[[Al Sadd SC|Al Sadd]]|QAT|6–1|[[Al-Quwa Al-Jawiya]]|IRQ
+|[[Al-Gharafa SC|Al-Gharafa]]|QAT|1–3|[[Al-Nassr FC|Al-Nassr]]|KSA
+|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|4–0|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 7|Matchday 7]]
+|[[Pakhtakor FC|Pakhtakor]]|UZB|v|[[Esteghlal F.C.|Esteghlal]]|IRN
+|[[Tractor S.C.|Tractor]]|IRN|v|[[Al Sadd SC|Al Sadd]]|QAT
+|[[Al Ain FC|Al Ain]]|UAE|v|[[Al-Qadsiah FC|Al-Qadsiah]]|KSA
+|[[Al-Quwa Al-Jawiya]]|IRQ|v|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE
+|[[Al-Nassr FC|Al-Nassr]]|KSA|v|[[Al-Shamal SC|Al-Shamal]]|QAT
+|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA|v|[[Al-Gharafa SC|Al-Gharafa]]|QAT
+|[[FC Neftchi Fergana|Neftchi]]|UZB|v|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA
+|[[Al Wasl FC|Al Wasl]]|UAE|v|[[Al Hilal SFC|Al-Hilal]]|KSA
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 8|Matchday 8]]
+|[[Al-Ahli Saudi FC|Al-Ahli]]|KSA|v|[[Al Ain FC|Al Ain]]|UAE
+|[[Al Sadd SC|Al Sadd]]|QAT|v|[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]|KSA
+|[[Esteghlal F.C.|Esteghlal]]|IRN|v|[[Al Wasl FC|Al Wasl]]|UAE
+|[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE|v|[[Al-Nassr FC|Al-Nassr]]|KSA
+|[[Al-Gharafa SC|Al-Gharafa]]|QAT|v|[[Tractor S.C.|Tractor]]|IRN
+|[[Al Hilal SFC|Al-Hilal]]|KSA|v|[[Pakhtakor FC|Pakhtakor]]|UZB
+|[[Al-Shamal SC|Al-Shamal]]|QAT|v|[[Al-Quwa Al-Jawiya]]|IRQ
+|[[Al-Qadsiah FC|Al-Qadsiah]]|KSA|v|[[FC Neftchi Fergana|Neftchi]]|UZB
+}}
+{{columns-end}}
+}}</onlyinclude>
+
+====Matches====
+=====Matchday 1=====
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|14|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Neftchi Fergana|Neftchi]] {{fbaicon|UZB}}
+|score      = 1–0
+|team2      = {{fbaicon|IRQ}} [[Al-Quwa Al-Jawiya]]
+|goals1     =
+*[[Zoran Marušić|Marušić]] {{goal|83}}
+|goals2     =
+|stadium    = [[Istiqlol Stadium]], [[Fergana]]
+|referee    = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 17,250
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683565
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|14|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}}
+|score      = 1–0
+|team2      = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|goals1     =
+*[[Yuri César]] {{goal|23}}
+|goals2     =
+|stadium    = [[Rashid Stadium]], [[Dubai]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 1,293
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683566
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|14|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Shamal SC|Al-Shamal]] {{fbaicon|QAT}}
+|score      = 1–1
+|team2      = {{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+|goals1     =
+*[[Baghdad Bounedjah|Bounedjah]] {{goal|63}}
+|goals2     =
+*[[Georginio Wijnaldum|Wijnaldum]] {{goal|90+4}}
+|stadium    = [[Al Bayt Stadium]], [[Al Khor]]
+|referee    = Ahmad Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 4,069
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683567
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|14|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ahli Saudi FC|Al-Ahli]] {{fbaicon|KSA}}
+|score      = 1–1
+|team2      = {{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]]
+|goals1     =
+*[[Firas Al-Buraikan|Al-Buraikan]] {{goal|90+3}}
+|goals2     =
+*[[Flamarion (footballer, born 1996)|Flamarion]] {{goal|86}}
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = Abdullah Jamali ([[Kuwait Football Association|Kuwait]])
+|attendance = 15,145
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683568
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|14|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Esteghlal F.C.|Esteghlal]] {{fbaicon|IRN}}
+|score      = 3–0
+|team2      = {{fbaicon|QAT}} [[Al Sadd SC|Al Sadd]]
+|goals1     = 
+*[[Jasir Asani|Asani]] {{goal|9}}
+*[[Saeid Saharkhizan|Saharkhizan]] {{goal|47}}
+*[[Esmaeil Gholizadeh|Gholizadeh]] {{goal|90+5}}
+|goals2     = 
+|stadium    = [[Basra International Stadium]], [[Basra]] (Iraq){{refn|group=note|name=Esteghlal|Esteghlal played their home match at [[Basra International Stadium]] in [[Basra]], [[Iraq]], instead of their regular home ground, the [[Azadi Stadium]] in [[Tehran]], [[Iran]], due to the [[2025–2026 Iran massacres|2025–2026 Iranian protesters massacres]] and [[2026 Iran war]].}}
+|referee    = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+|attendance = 7,892
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683569
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|14|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Qadsiah FC|Al-Qadsiah]] {{fbaicon|KSA}}
+|score      = 2–1
+|team2      = {{fbaicon|UAE}} [[Al Wasl FC|Al Wasl]]
+|goals1     =
+*[[Julián Quiñones|Quiñones]] {{goal|57}}
+*[[Mateo Retegui|Retegui]] {{goal|61}}
+|goals2     =
+*[[Leandro Spadacio|Spadacio]] {{goal|90+6}}
+|stadium    = [[Prince Mohamed bin Fahd Stadium]], [[Dammam]]
+|referee    = Zaid Thamer Mohammed ([[Iraq Football Association|Iraq]])
+|attendance = 7,013
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683570
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|15|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Ain FC|Al Ain]] {{fbaicon|UAE}}
+|score      = 4–0
+|team2      = {{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+|goals1     =
+*[[Houssine Rahimi|H. Rahimi]] {{goal|25||63}}
+*[[Soufiane Rahimi|S. Rahimi]] {{goal|72}}
+*[[Giorgos Giakoumakis|Giakoumakis]] {{goal|85}}
+|goals2     =
+|stadium    = [[Hazza bin Zayed Stadium]], [[Al Ain]]
+|referee    = [[Ilgiz Tantashev]] ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 17,433
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683571
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|15|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al Hilal SFC|Al-Hilal]] {{fbaicon|KSA}}
+|score      = 2–1
+|team2      = {{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|goals1     =
+*[[Rúben Neves|Neves]] {{goal|45+3|pen.}}
+*[[Sergej Milinković-Savić|Milinković-Savić]] {{goal|73}}
+|goals2     =
+*[[Alaa Aldeen Hassan|Hassan]] {{goal|90+2}}
+|stadium    = [[Kingdom Arena]], [[Riyadh]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 20,140
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683572
+}}
+
+=====Matchday 2=====
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|12|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[Pakhtakor FC|Pakhtakor]] {{fbaicon|UZB}}
+|score      = 1–1
+|team2      = {{fbaicon|KSA}} [[Al-Qadsiah FC|Al-Qadsiah]]
+|goals1     =
+*[[Dostonbek Khamdamov|Khamdamov]] {{goal|89|pen.}}
+|goals2     =
+*[[Tijjani Reijnders|Reijnders]] {{goal|35}}
+|stadium    = [[Pakhtakor Central Stadium]], [[Tashkent]]
+|referee    = Choi Hyun-jai ([[Korea Football Association|South Korea]])
+|attendance = 2,650
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683581
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|12|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Tractor S.C.|Tractor]] {{fbaicon|IRN}}
+|score      = 0–0
+|team2      = {{fbaicon|QAT}} [[Al-Shamal SC|Al-Shamal]]
+|goals1     = 
+|goals2     = 
+|stadium    = [[Sultan Qaboos Sports Complex]], [[Muscat]] (Oman){{refn|group=note|name=Tractor|Tractor played their home match at the [[Sultan Qaboos Sports Complex]] in [[Muscat]], Oman, instead of their regular home ground, the [[Sahand Stadium]] in [[Tabriz]], Iran, due to the [[2025–2026 Iran massacres|2025–2026 Iranian protesters massacres]] and [[2026 Iran war]].}}
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 750
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683582
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|12|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wasl FC|Al Wasl]] {{fbaicon|UAE}}
+|score      = 1–3
+|team2      = {{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|goals1     =
+*[[Pedro Malheiro|Malheiro]] {{goal|45+3}}
+|goals2     =
+*[[Roger Ibañez|Ibañez]] {{goal|20}}
+*[[Francisco Trincão|Trincão]] {{goal|58}}
+*[[Firas Al-Buraikan|Al-Buraikan]] {{goal|90+1}}
+|stadium    = [[Zabeel Stadium]], [[Dubai]]
+|referee    = [[Abdulrahman Al-Jassim]] ([[Qatar Football Association|Qatar]])
+|attendance = 6,585
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683583
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|12|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Quwa Al-Jawiya]] {{fbaicon|IRQ}}
+|score      = 1–4
+|team2      = {{fbaicon|UAE}} [[Al Ain FC|Al Ain]]
+|goals1     =
+*[[Mohammed Jawad (footballer)|Jawad]] {{goal|89}}
+|goals2     =
+*[[Kaku (footballer)|Kaku]] {{goal|13}}
+*[[Saed Al-Rosan|Al-Rosan]] {{goal|18|o.g.}}
+*[[Houssine Rahimi|H. Rahimi]] {{goal|23||43}}
+|stadium    = [[Basra International Stadium]], [[Basra]]{{refn|group=note|name=AQAJ|Al-Quwa Al-Jawiya played their home match at the [[Basra International Stadium]] in [[Basra]], instead of their regular home ground, the [[Al-Madina Stadium]] in [[Baghdad]], which did not meet AFC requirements.}}
+|referee    = Jin Jingyuan ([[Chinese Football Association|China]])
+|attendance = 4,762
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683584
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|12|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
+|score      = 1–2
+|team2      = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|goals1     =
+*[[Ferjani Sassi|Sassi]] {{goal|48}}
+|goals2     =
+*[[Jasir Asani|Asani]] {{goal|37}}
+*[[Hossein Goudarzi|Goudarzi]] {{goal|60}}
+|stadium    = [[Thani bin Jassim Stadium]], [[Al Gharrafa]]
+|referee    = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+|attendance = 2,783
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683586
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|12|df=y}}
+|time       = {{UTZ|22:15|3}}
+|team1      = [[Al-Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
+|score      = 3–1
+|team2      = {{fbaicon|UZB}} [[FC Neftchi Fergana|Neftchi]]
+|goals1     =
+*[[Ângelo Gabriel|Ângelo]] {{goal|33}}
+*[[Cristiano Ronaldo|Ronaldo]] {{goal|42}}
+*[[Anvarjon Gofurov|Gofurov]] {{goal|78|o.g.}}
+|goals2     =
+*[[Alisher Odilov|Odilov]] {{goal|51}}
+|stadium    = [[King Saud University Stadium]], [[Riyadh]]
+|referee    = [[Ma Ning (referee)|Ma Ning]] ([[Chinese Football Association|China]])
+|attendance = 7,108
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683585
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|13|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Sadd SC|Al Sadd]] {{fbaicon|QAT}}
+|score      = 0–2
+|team2      = {{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+|goals1     =
+|goals2     =
+*[[Ollie Watkins|Watkins]] {{goal|40}}
+*[[Rúben Neves|Neves]] {{goal|65|pen.}}
+|stadium    = [[Jassim bin Hamad Stadium]], [[Al Rayyan]]
+|referee    = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|attendance = 11,223
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683587
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|13|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ittihad Club (Jeddah)|Al-Ittihad]] {{fbaicon|KSA}}
+|score      = 1–2
+|team2      = {{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|goals1     =
+*[[Richard Ríos|Ríos]] {{goal|66}}
+|goals2     =
+*[[Sardar Azmoun|Azmoun]] {{goal|7||16}}
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = [[Ilgiz Tantashev]] ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 26,515
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683588
+}}
+
+=====Matchday 3=====
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|26|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Neftchi Fergana|Neftchi]] {{fbaicon|UZB}}
+|score      = 1–2
+|team2      = {{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+|goals1     =
+*[[Jamshid Iskanderov|Iskanderov]] {{goal|17|pen.}}
+|goals2     =
+*[[Houssem Aouar|Aouar]] {{goal|34}}
+*[[Youssef En-Nesyri|En-Nesyri]] {{goal|90+1}}
+|stadium    = [[Istiqlol Stadium]], [[Fergana]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 17,250
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683597
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|26|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Ahli Saudi FC|Al-Ahli]] {{fbaicon|KSA}}
+|score      = 2–1
+|team2      = {{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|goals1     =
+*[[Ivan Toney|Toney]] {{goal|4}}
+*[[Matheus Gonçalves|Gonçalves]] {{goal|86}}
+|goals2     =
+*[[Florinel Coman|F. Coman]] {{goal|53}}
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = [[Ma Ning (referee)|Ma Ning]] ([[Chinese Football Association|China]])
+|attendance = 7,998
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683598
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|26|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Ain FC|Al Ain]] {{fbaicon|UAE}}
+|score      = 2–1
+|team2      = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|goals1     =
+*[[Ramy Rabia|Rabia]] {{goal|21}}
+*[[Houssine Rahimi|H. Rahimi]] {{goal|70}}
+|goals2     =
+*[[Tibor Halilović|Halilović]] {{goal|55}}
+|stadium    = [[Hazza bin Zayed Stadium]], [[Al Ain]]
+|referee    = Abdullah Jamali ([[Kuwait Football Association|Kuwait]])
+|attendance = 8,177
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683599
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|26|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Quwa Al-Jawiya]] {{fbaicon|IRQ}}
+|score      = 1–0
+|team2      = {{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]]
+|goals1     =
+*[[Saad Abdul-Amir|Abdul-Amir]] {{goal|70}}
+|goals2     =
+|stadium    = [[Al-Madina Stadium|Al-Madina International Stadium]], [[Baghdad]]
+|referee    = Salman Falahi ([[Qatar Football Association|Qatar]])
+|attendance = 4,372
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683600
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|26|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Qadsiah FC|Al-Qadsiah]] {{fbaicon|KSA}}
+|score      = 1–1
+|team2      = {{fbaicon|QAT}} [[Al Sadd SC|Al Sadd]]
+|goals1     =
+*[[Julián Quiñones|Quiñones]] {{goal|84}}
+|goals2     =
+*[[Akram Afif|Afif]] {{goal|74}}
+|stadium    = [[Prince Mohamed bin Fahd Stadium]], [[Dammam]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 7,812
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683602
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|27|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}}
+|score      = 2–0
+|team2      = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|goals1     =
+*[[Mateusão]] {{goal|69}}
+*[[Juan Alvina|Alvina]] {{goal|84}}
+|goals2     =
+|stadium    = [[Rashid Stadium]], [[Dubai]]
+|referee    = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 2,725
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683603
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|27|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Shamal SC|Al-Shamal]] {{fbaicon|QAT}}
+|score      = 3–1
+|team2      = {{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+|goals1     =
+*[[Wesley Saïd|Saïd]] {{goal|8}}
+*[[Baghdad Bounedjah|Bounedjah]] {{goal|48}}
+*[[Mohamed Ali Ben Romdhane|Ben Romdhane]] {{goal|54}}
+|goals2     =
+*[[Salem Al-Dawsari|S. Al-Dawsari]] {{goal|32}}
+|stadium    = [[Al Bayt Stadium]], [[Al Khor]]
+|referee    = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+|attendance = 6,283
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683604
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|27|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
+|score      = 
+|team2      = {{fbaicon|UAE}} [[Al Wasl FC|Al Wasl]]
+|goals1     =
+|goals2     =
+|stadium    = [[King Saud University Stadium]], [[Riyadh]]
+|referee    = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|attendance = 
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683601
+}}
+
+=====Matchday 4=====
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|2|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[Pakhtakor FC|Pakhtakor]] {{fbaicon|UZB}}
+|score      = 2–6
+|team2      = {{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+|goals1     =
+*[[Flamarion (footballer, born 1996)|Flamarion]] {{goal|36}}
+*[[Dostonbek Khamdamov|Khamdamov]] {{goal|75}}
+|goals2     =
+*[[Abdullah Al-Hamdan|Al-Hamdan]] {{goal|15}}
+*[[João Félix|Félix]] {{goal|17||32}}
+*[[Abdulelah Al-Amri|Al-Amri]] {{goal|53}}
+*[[Abdulrahman Ghareeb|Ghareeb]] {{goal|62}}
+*[[Ângelo Gabriel|Ângelo]] {{goal|79}}
+|stadium    = [[Pakhtakor Central Stadium]], [[Tashkent]]
+|referee    = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+|attendance = 28,153
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683612
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|2|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Tractor S.C.|Tractor]] {{fbaicon|IRN}}
+|score      = 2–2
+|team2      = {{fbaicon|UZB}} [[FC Neftchi Fergana|Neftchi]]
+|goals1     =
+*[[Tomislav Štrkalj|Štrkalj]] {{goal|82}}
+*[[Masoud Kasemayn|Kasemayn]] {{goal|90+9}}
+|goals2     =
+*[[Stipe Perica|Perica]] {{goal|55}}
+*[[Vladimir Jovović|Jovović]] {{goal|90+4}}
+|stadium    = [[Sultan Qaboos Sports Complex]], [[Muscat]] (Oman){{refn|group=note|name=Tractor}}
+|referee    = Choi Hyun-jai ([[Korea Football Association|South Korea]])
+|attendance = 1,244
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683613
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|2|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wasl FC|Al Wasl]] {{fbaicon|UAE}}
+|score      = 4–3
+|team2      = {{fbaicon|IRQ}} [[Al-Quwa Al-Jawiya]]
+|goals1     =
+*[[Mehdi Taremi|Taremi]] {{goal|6}}
+*[[Nicolás Giménez (footballer, born 1996)|Giménez]] {{goal|17|pen.|67}}
+*[[Pedro Malheiro|Malheiro]] {{goal|45+1}}
+|goals2     =
+*[[Al-Hareth Hatem|Hatem]] {{goal|21}}
+*[[Haythem Jouini|Jouini]] {{goal|55}}
+*[[Murad Mohammed|M. Mohammed]] {{goal|80}}
+|stadium    = [[Zabeel Stadium]], [[Dubai]]
+|referee    = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 1,059
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683614
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|2|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Sadd SC|Al Sadd]] {{fbaicon|QAT}}
+|score      = 0–0
+|team2      = {{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|goals1     =
+|goals2     =
+|stadium    = [[Jassim bin Hamad Stadium]], [[Al Rayyan]]
+|referee    = [[Ilgiz Tantashev]] ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 7,913
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683615
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|2|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ittihad Club (Jeddah)|Al-Ittihad]] {{fbaicon|KSA}}
+|score      = 1–4
+|team2      = {{fbaicon|UAE}} [[Al Ain FC|Al Ain]]
+|goals1     =
+*[[Marwan Al-Sahafi|Al-Sahafi]] {{goal|53}}
+|goals2     =
+*[[Kaku (footballer)|Kaku]] {{goal|17}}
+*[[Rafael Rodrigues|Rodrigues]] {{goal|42}}
+*[[Jan-Carlo Simić|Simić]] {{goal|58|o.g.}}
+*[[Matías Palacios|Palacios]] {{goal|90|pen.}}
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = [[Abdulrahman Al-Jassim]] ([[Qatar Football Association|Qatar]])
+|attendance = 34,090
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683616
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|2|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
+|score      = 0–5
+|team2      = {{fbaicon|KSA}} [[Al-Qadsiah FC|Al-Qadsiah]]
+|goals1     =
+|goals2     =
+*[[Mohammed Abu Al-Shamat|Al-Shamat]] {{goal|17}}
+*[[Julián Quiñones|Quiñones]] {{goal|26||45}}
+*[[Yasser Al-Shahrani|Al-Shahrani]] {{goal|43}}
+*[[Mohammed al-Qahtani (football)|Al-Qahtani]] {{goal|81}}
+|stadium    = [[Thani bin Jassim Stadium]], [[Al Gharrafa]]
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|attendance = 430
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683617
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|3|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Esteghlal F.C.|Esteghlal]] {{fbaicon|IRN}}
+|score      = 1–0
+|team2      = {{fbaicon|QAT}} [[Al-Shamal SC|Al-Shamal]]
+|goals1     =
+*[[Jasir Asani|Asani]] {{goal|90+1}}
+|goals2     =
+|stadium    = [[Basra International Stadium]], [[Basra]] (Iraq){{refn|group=note|name=Esteghlal}}
+|referee    = Asker Nadjafaliev ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 7,121
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683618
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|3|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al Hilal SFC|Al-Hilal]] {{fbaicon|KSA}}
+|score      = 2–0
+|team2      = {{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|goals1     =
+*[[Ollie Watkins|Watkins]] {{goal|6||46}}
+|goals2     =
+|stadium    = [[Kingdom Arena]], [[Riyadh]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 17,855
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683619
+}}
+
+=====Matchday 5=====
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|23|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Neftchi Fergana|Neftchi]] {{fbaicon|UZB}}
+|score      = 2–2
+|team2      = {{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+|goals1     =
+*[[Abror Ismoilov|Ismoilov]] {{goal|50}}
+*[[Yusuf Akçiçek|Akçiçek]] {{goal|70|o.g.}}
+|goals2     =
+*[[Ollie Watkins|Watkins]] {{goal|21}}
+*[[Gabriel Martinelli|Martinelli]] {{goal|28}}
+|stadium    = [[Istiqlol Stadium]], [[Fergana]]
+|referee    = Abdullah Jamali ([[Kuwait Football Association|Kuwait]])
+|attendance = 18,867
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683628
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|23|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Ain FC|Al Ain]] {{fbaicon|UAE}}
+|score      = 1–1
+|team2      = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|goals1     =
+*[[Matías Palacios|Palacios]] {{goal|58}}
+|goals2     =
+*[[Saman Fallah|Fallah]] {{goal|51}}
+|stadium    = [[Hazza bin Zayed Stadium]], [[Al Ain]]
+|referee    = Choi Hyun-jai ([[Korea Football Association|South Korea]])
+|attendance = 9,144
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683629
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|23|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Tractor S.C.|Tractor]] {{fbaicon|IRN}}
+|score      = 1–5
+|team2      = {{fbaicon|UAE}} [[Al Wasl FC|Al Wasl]]
+|goals1     =
+*[[Amirhossein Hosseinzadeh|Hosseinzadeh]] {{goal|72}}
+|goals2     =
+*[[Mehdi Taremi|Taremi]] {{goal|44||73}}
+*[[Brahian Palacios|Palacios]] {{goal|55}}
+*[[Gabriel Vareta|Vareta]] {{goal|61}}
+*[[Renato Júnior|Renato]] {{goal|90+3}}
+|stadium    = [[Sultan Qaboos Sports Complex]], [[Muscat]] (Oman){{refn|group=note|name=Tractor}}
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 1,315
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683630
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|23|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Shamal SC|Al-Shamal]] {{fbaicon|QAT}}
+|score      = 3–2
+|team2      = {{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|goals1     =
+*[[Baghdad Bounedjah|Bounedjah]] {{goal|62}}
+*[[Tiago Silva (footballer, born 1993)|Silva]] {{goal|72}}
+*[[Álex Collado|Collado]] {{goal|90+1}}
+|goals2     =
+*[[Firas Al-Buraikan|Al-Buraikan]] {{goal|11}}
+*[[Ivan Toney|Toney]] {{goal|58}}
+|stadium    = [[Al Bayt Stadium]], [[Al Khor]]
+|referee    = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|attendance = 4,811
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683631
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|23|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ittihad Club (Jeddah)|Al-Ittihad]] {{fbaicon|KSA}}
+|score      = 2–0
+|team2      = {{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]]
+|goals1     =
+*[[Muhannad Al-Shanqeeti|Al-Shanqeeti]] {{goal|7}}
+*[[George Ilenikhena|Ilenikhena]] {{goal|47}}
+|goals2     =
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 15,252
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683632
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|23|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Quwa Al-Jawiya]] {{fbaicon|IRQ}}
+|score      = 2–1
+|team2      = {{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|goals1     =
+*[[Murad Mohammed|M. Mohammed]] {{goal|54}}
+*[[Al-Hareth Hatem|Hatem]] {{goal|77}}
+|goals2     =
+*[[Yousef Saaed Ahmed|Y. Ahmed]] {{goal|47}}
+|stadium    = [[Basra International Stadium]], [[Basra]]{{refn|group=note|name=AQAJ}}
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 2,375
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683633
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|24|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}}
+|score      = 1–5
+|team2      = {{fbaicon|KSA}} [[Al-Qadsiah FC|Al-Qadsiah]]
+|goals1     =
+*[[Mateusão]] {{goal|71}}
+|goals2     =
+*[[Julián Quiñones|Quiñones]] {{goal|3||13}}
+*[[Tijjani Reijnders|Reijnders]] {{goal|61||77}}
+*[[Abdullah Al-Salem (footballer)|Al-Salem]] {{goal|86}}
+|stadium    = [[Rashid Stadium]], [[Dubai]]
+|referee    = Ahmad Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 1,059
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683634
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|24|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
+|score      = 2–1
+|team2      = {{fbaicon|QAT}} [[Al Sadd SC|Al Sadd]]
+|goals1     =
+*[[Cristiano Ronaldo|Ronaldo]] {{goal|13|pen.}}
+*[[João Félix|Félix]] {{goal|52}}
+|goals2     =
+*[[Mohammed Waad|Waad]] {{goal|22}}
+|stadium    = [[King Saud University Stadium]], [[Riyadh]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 16,428
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683635
+}}
+
+=====Matchday 6=====
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|7|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[Pakhtakor FC|Pakhtakor]] {{fbaicon|UZB}}
+|score      = 3–2
+|team2      = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|goals1     =
+*[[Stephen Chinedu|Chinedu]] {{goal|12}}
+*[[Oybek Bozorov|Bozorov]] {{goal|15||77}}
+|goals2     =
+*[[Shahriyar Moghanlou|Moghanlou]] {{goal|33}}
+*[[Milad Zakipour|Zakipour]] {{goal|66}}
+|stadium    = [[Pakhtakor Central Stadium]], [[Tashkent]]
+|referee    = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+|attendance = 500
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683652
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|7|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wasl FC|Al Wasl]] {{fbaicon|UAE}}
+|score      = 4–2
+|team2      = {{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+|goals1     =
+*[[Adryelson]] {{goal|31}}
+*[[Mehdi Taremi|Taremi]] {{goal|40}}
+*[[Nicolás Giménez (footballer, born 1996)|Giménez]] {{goal|49||55|pen.}}
+|goals2     =
+*[[Steven Bergwijn|Bergwijn]] {{goal|47}}
+*[[George Ilenikhena|Ilenikhena]] {{goal|66}}
+|stadium    = [[Zabeel Stadium]], [[Dubai]]
+|referee    = [[Yusuke Araki]] ([[Japan Football Association|Japan]])
+|attendance = 2,840
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683653
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|7|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Qadsiah FC|Al-Qadsiah]] {{fbaicon|KSA}}
+|score      = 3–2
+|team2      = {{fbaicon|QAT}} [[Al-Shamal SC|Al-Shamal]]
+|goals1     =
+*[[Julián Quiñones|Quiñones]] {{goal|16}}
+*[[Mateo Retegui|Retegui]] {{goal|45+3||46}}
+|goals2     =
+*[[Baghdad Bounedjah|Bounedjah]] {{goal|49}}
+*[[Álex Collado|Collado]] {{goal|60}}
+|stadium    = [[Prince Mohamed bin Fahd Stadium]], [[Dammam]]
+|referee    = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|attendance = 4,159
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683654
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|7|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Esteghlal F.C.|Esteghlal]] {{fbaicon|IRN}}
+|score      = 1–1
+|team2      = {{fbaicon|UZB}} [[FC Neftchi Fergana|Neftchi]]
+|goals1     =
+*[[Jasir Asani|Asani]] {{goal|77}}
+|goals2     =
+*[[Khurshid Giyosov|Giyosov]] {{goal|90+1}}
+|stadium    = [[Basra International Stadium]], [[Basra]] (Iraq){{refn|group=note|name=Esteghlal}}
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 7,126
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683655
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|7|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al Hilal SFC|Al-Hilal]] {{fbaicon|KSA}}
+|score      = 1–0
+|team2      = {{fbaicon|UAE}} [[Al Ain FC|Al Ain]]
+|goals1     =
+*[[Ollie Watkins|Watkins]] {{goal|88}}
+|goals2     =
+|stadium    = [[Kingdom Arena]], [[Riyadh]]
+|referee    = [[Ilgiz Tantashev]] ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 24,935
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683656
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|7|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al Sadd SC|Al Sadd]] {{fbaicon|QAT}}
+|score      = 6–1
+|team2      = {{fbaicon|IRQ}} [[Al-Quwa Al-Jawiya]]
+|goals1     =
+*[[Yusuf Abdurisag|Abdurisag]] {{goal|7||43}}
+*[[Mohamed Camara (footballer, born January 2000)|Camara]] {{goal|9}}
+*[[Akram Afif|Afif]] {{goal|37}}
+*[[Roberto Firmino|Firmino]] {{goal|41}}
+*[[Claudinho (footballer, born 1997)|Claudinho]] {{goal|80|pen.}}
+|goals2     =
+*[[Abbas Fawzi|Fawzi]] {{goal|25}}
+|stadium    = [[Jassim bin Hamad Stadium]], [[Al Rayyan]]
+|referee    = Abdullah Jamali ([[Kuwait Football Association|Kuwait]])
+|attendance = 3,129
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683657
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|8|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
+|score      = 1–3
+|team2      = {{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+|goals1     =
+*[[Ayoub Al-Oui|Al-Oui]] {{goal|72}}
+|goals2     =
+*[[Amro Surag|Surag]] {{goal|50|o.g.}}
+*[[João Félix|Félix]] {{goal|89}}
+*[[Rakan Al-Ghamdi|Al-Ghamdi]] {{goal|90+6}}
+|stadium    = [[Thani bin Jassim Stadium]], [[Al Gharrafa]]
+|referee    = Choi Hyun-jai ([[Korea Football Association|South Korea]])
+|attendance = 25,124
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683658
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|8|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ahli Saudi FC|Al-Ahli]] {{fbaicon|KSA}}
+|score      = 4–0
+|team2      = {{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|goals1     =
+*[[Eduard Spertsyan|Spertsyan]] {{goal|17}}
+*[[Galeno]] {{goal|61}}
+*[[Firas Al-Buraikan|Al-Buraikan]] {{goal|75}}
+*[[Ivan Toney|Toney]] {{goal|90+4|pen.}}
+|goals2     =
+|stadium    = [[Prince Abdullah Al-Faisal Sports City Stadium]], [[Jeddah]]
+|referee    = [[Abdulrahman Al-Jassim]] ([[Qatar Football Association|Qatar]])
+|attendance = 14,530
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683659
+}}
+
+=====Matchday 7=====
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|8|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[Pakhtakor FC|Pakhtakor]] {{fbaicon|UZB}}
+|score      = 
+|team2      = {{fbaicon|IRN}} [[Esteghlal F.C.|Esteghlal]]
+|goals1     =
+|goals2     =
+|stadium    = [[Pakhtakor Central Stadium]], [[Tashkent]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|8|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Tractor S.C.|Tractor]] {{fbaicon|IRN}}
+|score      = 
+|team2      = {{fbaicon|QAT}} [[Al Sadd SC|Al Sadd]]
+|goals1     =
+|goals2     =
+|stadium    = [[Sultan Qaboos Sports Complex]], [[Muscat]] (Oman){{refn|group=note|name=Tractor}}
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|8|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Ain FC|Al Ain]] {{fbaicon|UAE}}
+|score      = 
+|team2      = {{fbaicon|KSA}} [[Al-Qadsiah FC|Al-Qadsiah]]
+|goals1     =
+|goals2     =
+|stadium    = [[Hazza bin Zayed Stadium]], [[Al Ain]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|8|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Quwa Al-Jawiya]] {{fbaicon|IRQ}}
+|score      = 
+|team2      = {{fbaicon|UAE}} [[Shabab Al Ahli Club|Shabab Al Ahli]]
+|goals1     =
+|goals2     =
+|stadium    = [[Basra International Stadium]], [[Basra]]{{refn|group=note|name=AQAJ}}
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|8|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
+|score      = 
+|team2      = {{fbaicon|QAT}} [[Al-Shamal SC|Al-Shamal]]
+|goals1     =
+|goals2     =
+|stadium    = [[King Saud University Stadium]], [[Riyadh]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|8|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ittihad Club (Jeddah)|Al-Ittihad]] {{fbaicon|KSA}}
+|score      = 
+|team2      = {{fbaicon|QAT}} [[Al-Gharafa SC|Al-Gharafa]]
+|goals1     =
+|goals2     =
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|9|df=y}}
+|time       = {{UTZ|18:45|5}}
+|team1      = [[FC Neftchi Fergana|Neftchi]] {{fbaicon|UZB}}
+|score      = 
+|team2      = {{fbaicon|KSA}} [[Al-Ahli Saudi FC|Al-Ahli]]
+|goals1     =
+|goals2     =
+|stadium    = [[Istiqlol Stadium]], [[Fergana]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|9|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Al Wasl FC|Al Wasl]] {{fbaicon|UAE}}
+|score      = 
+|team2      = {{fbaicon|KSA}} [[Al Hilal SFC|Al-Hilal]]
+|goals1     =
+|goals2     =
+|stadium    = [[Zabeel Stadium]], [[Dubai]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+
+=====Matchday 8=====
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|15|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Ahli Saudi FC|Al-Ahli]] {{fbaicon|KSA}}
+|score      = 
+|team2      = {{fbaicon|UAE}} [[Al Ain FC|Al Ain]]
+|goals1     =
+|goals2     =
+|stadium    = [[King Abdullah Sports City Stadium]], [[Jeddah]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|15|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al Sadd SC|Al Sadd]] {{fbaicon|QAT}}
+|score      = 
+|team2      = {{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+|goals1     =
+|goals2     =
+|stadium    = [[Jassim bin Hamad Stadium]], [[Al Rayyan]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|15|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Esteghlal F.C.|Esteghlal]] {{fbaicon|IRN}}
+|score      = 
+|team2      = {{fbaicon|UAE}} [[Al Wasl FC|Al Wasl]]
+|goals1     =
+|goals2     =
+|stadium    = [[Basra International Stadium]], [[Basra]] (Iraq){{refn|group=note|name=Esteghlal}}
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|15|df=y}}
+|time       = {{UTZ|20:00|4}}
+|team1      = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}}
+|score      = 
+|team2      = {{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
+|goals1     =
+|goals2     =
+|stadium    = [[Rashid Stadium]], [[Dubai]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|15|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
+|score      = 
+|team2      = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
+|goals1     =
+|goals2     =
+|stadium    = [[Thani bin Jassim Stadium]], [[Al Gharrafa]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|15|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al Hilal SFC|Al-Hilal]] {{fbaicon|KSA}}
+|score      = 
+|team2      = {{fbaicon|UZB}} [[Pakhtakor FC|Pakhtakor]]
+|goals1     =
+|goals2     =
+|stadium    = [[Kingdom Arena]], [[Riyadh]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|15|df=y}}
+|time       = {{UTZ|19:00|3}}
+|team1      = [[Al-Shamal SC|Al-Shamal]] {{fbaicon|QAT}}
+|score      = 
+|team2      = {{fbaicon|IRQ}} [[Al-Quwa Al-Jawiya]]
+|goals1     =
+|goals2     =
+|stadium    = [[Al Bayt Stadium]], [[Al Khor]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|15|df=y}}
+|time       = {{UTZ|21:15|3}}
+|team1      = [[Al-Qadsiah FC|Al-Qadsiah]] {{fbaicon|KSA}}
+|score      = 
+|team2      = {{fbaicon|UZB}} [[FC Neftchi Fergana|Neftchi]]
+|goals1     =
+|goals2     =
+|stadium    = [[Prince Mohamed bin Fahd Stadium]], [[Dammam]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+
+===East Region===
+{{2026–27 AFC Champions League Elite league stage tables|East Region|teamwidth=240}}
+
+====Results summary====
+<onlyinclude>{{#invoke:transcludable section|main|section=Results summary East|text={{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_1_2|Matchday 1]]
+|[[Kashima Antlers]]|JPN|7–1|[[Newcastle Jets FC|Newcastle Jets]]|AUS
+|[[Daejeon Hana Citizen]]|KOR|1–0|[[Kyoto Sanga FC|Kyoto Sanga]]|JPN
+|[[Gamba Osaka]]|JPN|4–1|[[Cong An Hanoi FC|Công An Hà Nội]]|VIE
+|[[Ratchaburi F.C.|Ratchaburi]]|THA|4–6|[[Shanghai Port F.C.|Shanghai Port]]|CHN
+|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS|1–1|[[Buriram United F.C.|Buriram United]]|THA
+|[[Beijing Guoan F.C.|Beijing Guoan]]|CHN|3–1|[[Pohang Steelers]]|KOR
+|[[Jeonbuk Hyundai Motors]]|KOR|2–1|[[Kashiwa Reysol]]|JPN
+|[[Port F.C.|Port]]|THA|1–2|[[Vissel Kobe]]|JPN
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_2_2|Matchday 2]]
+|[[Newcastle Jets FC|Newcastle Jets]]|AUS|1–3|[[Gamba Osaka]]|JPN
+|[[Kyoto Sanga FC|Kyoto Sanga]]|JPN|1–0|[[Ratchaburi F.C.|Ratchaburi]]|THA
+|[[Pohang Steelers]]|KOR|0–2|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|1–1|[[Daejeon Hana Citizen]]|KOR
+|[[Buriram United F.C.|Buriram United]]|THA|0–1|[[Beijing Guoan F.C.|Beijing Guoan]]|CHN
+|[[Cong An Hanoi FC|Công An Hà Nội]]|VIE|0–1|[[Kashima Antlers]]|JPN
+|[[Vissel Kobe]]|JPN|2–0|[[Jeonbuk Hyundai Motors]]|KOR
+|[[Kashiwa Reysol]]|JPN|5–1|[[Port F.C.|Port]]|THA
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_3_2|Matchday 3]]
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|2–3|[[Cong An Hanoi FC|Công An Hà Nội]]|VIE
+|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS|3–0|[[Port F.C.|Port]]|THA
+|[[Daejeon Hana Citizen]]|KOR|0–1|[[Vissel Kobe]]|JPN
+|[[Kyoto Sanga FC|Kyoto Sanga]]|JPN|5–2|[[Newcastle Jets FC|Newcastle Jets]]|AUS
+|[[Beijing Guoan F.C.|Beijing Guoan]]|CHN|2–2|[[Jeonbuk Hyundai Motors]]|KOR
+|[[Ratchaburi F.C.|Ratchaburi]]|THA|0–0|[[Kashiwa Reysol]]|JPN
+|[[Kashima Antlers]]|JPN|3–0|[[Pohang Steelers]]|KOR
+|[[Gamba Osaka]]|JPN|1–1|[[Buriram United F.C.|Buriram United]]|THA
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_4_2|Matchday 4]]
+|[[Newcastle Jets FC|Newcastle Jets]]|AUS|2–4|[[Shanghai Port F.C.|Shanghai Port]]|CHN
+|[[Jeonbuk Hyundai Motors]]|KOR|2–0|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS
+|[[Vissel Kobe]]|JPN|3–2|[[Ratchaburi F.C.|Ratchaburi]]|THA
+|[[Kashiwa Reysol]]|JPN|2–0|[[Daejeon Hana Citizen]]|KOR
+|[[Port F.C.|Port]]|THA|7–4|[[Beijing Guoan F.C.|Beijing Guoan]]|CHN
+|[[Cong An Hanoi FC|Công An Hà Nội]]|VIE|0–0|[[Kyoto Sanga FC|Kyoto Sanga]]|JPN
+|[[Pohang Steelers]]|KOR|3–3|[[Gamba Osaka]]|JPN
+|[[Buriram United F.C.|Buriram United]]|THA|0–0|[[Kashima Antlers]]|JPN
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_5_2|Matchday 5]]
+|[[Newcastle Jets FC|Newcastle Jets]]|AUS|1–2|[[Kashiwa Reysol]]|JPN
+|[[Daejeon Hana Citizen]]|KOR|3–2|[[Beijing Guoan F.C.|Beijing Guoan]]|CHN
+|[[Kyoto Sanga FC|Kyoto Sanga]]|JPN|1–0|[[Pohang Steelers]]|KOR
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|3–1|[[Buriram United F.C.|Buriram United]]|THA
+|[[Ratchaburi F.C.|Ratchaburi]]|THA|1–1|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS
+|[[Cong An Hanoi FC|Công An Hà Nội]]|VIE|3–1|[[Vissel Kobe]]|JPN
+|[[Kashima Antlers]]|JPN|3–0|[[Jeonbuk Hyundai Motors]]|KOR
+|[[Gamba Osaka]]|JPN|2–0|[[Port F.C.|Port]]|THA
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_6_2|Matchday 6]]
+|[[Vissel Kobe]]|JPN|1–0|[[Newcastle Jets FC|Newcastle Jets]]|AUS
+|[[Kashiwa Reysol]]|JPN|5–0|[[Cong An Hanoi FC|Công An Hà Nội]]|VIE
+|[[Pohang Steelers]]|KOR|2–1|[[Shanghai Port F.C.|Shanghai Port]]|CHN
+|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS|3–1|[[Daejeon Hana Citizen]]|KOR
+|[[Beijing Guoan F.C.|Beijing Guoan]]|CHN|0–1|[[Ratchaburi F.C.|Ratchaburi]]|THA
+|[[Buriram United F.C.|Buriram United]]|THA|1–0|[[Kyoto Sanga FC|Kyoto Sanga]]|JPN
+|[[Jeonbuk Hyundai Motors]]|KOR|1–0|[[Gamba Osaka]]|JPN
+|[[Port F.C.|Port]]|THA|1–1|[[Kashima Antlers]]|JPN
+}}
+{{columns-end}}
+{{columns-start|num=2}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_7_2|Matchday 7]]
+|[[Newcastle Jets FC|Newcastle Jets]]|AUS|v|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS
+|[[Shanghai Port F.C.|Shanghai Port]]|CHN|v|[[Port F.C.|Port]]|THA
+|[[Daejeon Hana Citizen]]|KOR|v|[[Kashima Antlers]]|JPN
+|[[Kyoto Sanga FC|Kyoto Sanga]]|JPN|v|[[Jeonbuk Hyundai Motors]]|KOR
+|[[Ratchaburi F.C.|Ratchaburi]]|THA|v|[[Gamba Osaka]]|JPN
+|[[Cong An Hanoi FC|Công An Hà Nội]]|VIE|v|[[Beijing Guoan F.C.|Beijing Guoan]]|CHN
+|[[Vissel Kobe]]|JPN|v|[[Pohang Steelers]]|KOR
+|[[Kashiwa Reysol]]|JPN|v|[[Buriram United F.C.|Buriram United]]|THA
+}}
+{{column}}
+{{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday_8_2|Matchday 8]]
+|[[Kashima Antlers]]|JPN|v|[[Ratchaburi F.C.|Ratchaburi]]|THA
+|[[Jeonbuk Hyundai Motors]]|KOR|v|[[Shanghai Port F.C.|Shanghai Port]]|CHN
+|[[Buriram United F.C.|Buriram United]]|THA|v|[[Vissel Kobe]]|JPN
+|[[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]|MAS|v|[[Cong An Hanoi FC|Công An Hà Nội]]|VIE
+|[[Port F.C.|Port]]|THA|v|[[Kyoto Sanga FC|Kyoto Sanga]]|JPN
+|[[Beijing Guoan F.C.|Beijing Guoan]]|CHN|v|[[Newcastle Jets FC|Newcastle Jets]]|AUS
+|[[Gamba Osaka]]|JPN|v|[[Daejeon Hana Citizen]]|KOR
+|[[Pohang Steelers]]|KOR|v|[[Kashiwa Reysol]]|JPN
+}}
+{{columns-end}}
+}}</onlyinclude>
+
+====Matches====
+=====Matchday 1=====
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|15|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kashima Antlers]] {{fbaicon|JPN}}
+|score      = 7–1
+|team2      = {{fbaicon|AUS}} [[Newcastle Jets FC|Newcastle Jets]]
+|goals1     =
+*[[Aleksandar Čavrić|Čavrić]] {{goal|11||16||42}}
+*[[James Delianov|Delianov]] {{goal|19|o.g.}}
+*[[Homare Tokuda|Tokuda]] {{goal|40||56}}
+*[[Kyosuke Tagawa|Tagawa]] {{goal|73}}
+|goals2     =
+*[[Patrick Wood|P. Wood]] {{goal|79}}
+|stadium    = [[Kashima Soccer Stadium]], [[Kashima, Ibaraki|Kashima]]
+|referee    = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 5,761
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683573
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|15|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Daejeon Hana Citizen]] {{fbaicon|KOR}}
+|score      = 1–0
+|team2      = {{fbaicon|JPN}} [[Kyoto Sanga FC|Kyoto Sanga]]
+|goals1     =
+*[[Victor Bobsin|Bobsin]] {{goal|78}}
+|goals2     =
+|stadium    = [[Daejeon World Cup Stadium]], [[Daejeon]]
+|referee    = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+|attendance = 7,998
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683574
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|15|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gamba Osaka]] {{fbaicon|JPN}}
+|score      = 4–1
+|team2      = {{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]
+|goals1     =
+*[[Takashi Usami|Usami]] {{goal|29||67}}
+*[[Yusei Toshida|Toshida]] {{goal|58}}
+*[[Koshiro Sumi|Sumi]] {{goal|90+3}}
+|goals2     =
+*[[Brayan Perea|Perea]] {{goal|79}}
+|stadium    = [[Suita City Football Stadium]], [[Suita]]
+|referee    = Asker Nadjafaliev ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 8,800
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683575
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|15|df=y}}
+|time       = {{UTZ|17:00|7}}
+|team1      = [[Ratchaburi F.C.|Ratchaburi]] {{fbaicon|THA}}
+|score      = 4–6
+|team2      = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|goals1     =
+*[[Njiva Rakotoharimalala|Rakotoharimalala]] {{goal|71||84||90+5}}
+*[[Ekanit Panya|Ekanit]] {{goal|90+6}}
+|goals2     =
+*[[Prince Ampem|Ampem]] {{goal|31||36||45+1}}
+*[[Wu Lei]] {{goal|51}}
+*[[Jaume Grau|Grau]] {{goal|86}}
+*[[Leonardo (footballer, born 1997)|Leonardo]] {{goal|90+7}}
+|stadium    = [[Dragon Solar Park|Ratchaburi Stadium]], [[Ratchaburi province|Ratchaburi]]
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|attendance = 2,974
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683576
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|15|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] {{fbaicon|MAS}}
+|score      = 1–1
+|team2      = {{fbaicon|THA}} [[Buriram United F.C.|Buriram United]]
+|goals1     =
+*[[Óscar Arribas|Arribas]] {{goal|26}}
+|goals2     =
+*[[Stefan Schimmer|Schimmer]] {{goal|43}}
+|stadium    = [[Sultan Ibrahim Stadium]], [[Iskandar Puteri]]
+|referee    = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 32,325
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683577
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|15|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Beijing Guoan F.C.|Beijing Guoan]] {{fbaicon|CHN}}
+|score      = 3–1
+|team2      = {{fbaicon|KOR}} [[Pohang Steelers]]
+|goals1     =
+*[[Chadrac Akolo|Akolo]] {{goal|2}}
+*[[Zhang Xizhe]] {{goal|12}}
+*[[Jeremy Dudziak|Dudziak]] {{goal|46}}
+|goals2     =
+*[[Jakob Tranziska|Tranziska]] {{goal|6|pen.}}
+|stadium    = [[Workers' Stadium]], [[Beijing]]
+|referee    = [[Abdulrahman Al-Jassim]] ([[Qatar Football Association|Qatar]])
+|attendance = 27,999
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683578
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|16|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Jeonbuk Hyundai Motors]] {{fbaicon|KOR}}
+|score      = 2–1
+|team2      = {{fbaicon|JPN}} [[Kashiwa Reysol]]
+|goals1     =
+*[[Tiago Orobó|T. Orobó]] {{goal|48}}
+*[[Italo (footballer, born October 2002)|Italo]] {{goal|69}}
+|goals2     =
+*[[Kenshin Yuba|Yuba]] {{goal|30}}
+|stadium    = [[Jeonju World Cup Stadium]], [[Jeonju]]
+|referee    = [[Alireza Faghani]] ([[Football Australia|Australia]])
+|attendance = 4,694
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683579
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|9|16|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Port F.C.|Port]] {{fbaicon|THA}}
+|score      = 1–2
+|team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
+|goals1     =
+*[[Ren Komatsu|Komatsu]] {{goal|45+4|o.g.}}
+|goals2     =
+*[[Ren Komatsu|Komatsu]] {{goal|10}}
+*[[Yoshinori Muto|Muto]] {{goal|61}}
+|stadium    = [[Thammasat Stadium]], [[Pathum Thani province|Pathum Thani]]{{refn|group=note|name=Port|Port played their home match at the [[Thammasat Stadium]] and [[True BG Stadium|Pathum Thani Stadium]] in [[Pathum Thani province|Pathum Thani]], instead of their regular home ground, the [[PAT Stadium]] in [[Bangkok]], which did not meet AFC requirements.}}
+|referee    = Choi Hyun-jai ([[Korean Football Association|South Korea]])
+|attendance = 1,779
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683580
+}}
+
+=====Matchday 2=====
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|13|df=y}}
+|time       = {{UTZ|18:45|11}}
+|team1      = [[Newcastle Jets FC|Newcastle Jets]] {{fbaicon|AUS}}
+|score      = 1−3
+|team2      = {{fbaicon|JPN}} [[Gamba Osaka]]
+|goals1     =
+*[[Nikos Vergos|Vergos]] {{goal|32}}
+|goals2     =
+*[[Yusei Toshida|Toshida]] {{goal|40}}
+*[[Deniz Hümmet|Hümmet]] {{goal|73}}
+*[[Welton Felipe (footballer, born 1997)|Welton]] {{goal|86}}
+|stadium    = [[Newcastle International Sports Centre]], [[Newcastle, New South Wales|Newcastle]]
+|referee    = Ahmad Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 3,219
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683589
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|13|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kyoto Sanga FC|Kyoto Sanga]] {{fbaicon|JPN}}
+|score      = 1–0
+|team2      = {{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
+|goals1     =
+*[[Temma Matsuda|Matsuda]] {{goal|88}}
+|goals2     =
+|stadium    = [[Sanga Stadium by Kyocera]], [[Kameoka, Kyoto|Kameoka]]
+|referee    = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+|attendance = 4,582
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683590
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|13|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Pohang Steelers]] {{fbaicon|KOR}}
+|score      = 0–2
+|team2      = {{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|goals1     =
+|goals2     =
+*[[Marcos Guilherme|M. Guilherme]] {{goal|49||89}}
+|stadium    = [[Pohang Steel Yard]], [[Pohang]]
+|referee    = [[Adham Makhadmeh]] ([[Jordan Football Association|Jordan]])
+|attendance = 2,594
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683591
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|13|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score      = 1–1
+|team2      = {{fbaicon|KOR}} [[Daejeon Hana Citizen]]
+|goals1     =
+*[[Prince Ampem|Ampem]] {{goal|49}}
+|goals2     =
+*[[Diogo de Oliveira]] {{goal|54}}
+|stadium    = [[Pudong Football Stadium]], [[Shanghai]]
+|referee    = Mohammed Al-Hoish ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 12,013
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683592
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|13|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Buriram United F.C.|Buriram United]] {{fbaicon|THA}}
+|score      = 0−1
+|team2      = {{fbaicon|CHN}} [[Beijing Guoan F.C.|Beijing Guoan]]
+|goals1     =
+|goals2     =
+*[[Fábio Abreu|Abreu]] {{goal|88}}
+|stadium    = [[Buriram Stadium]], [[Buriram province|Buriram]]
+|referee    = [[Alireza Faghani]] ([[Football Australia|Australia]])
+|attendance = 24,380
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683593
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|13|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Cong An Hanoi FC|Công An Hà Nội]] {{fbaicon|VIE}}
+|score      = 0−1
+|team2      = {{fbaicon|JPN}} [[Kashima Antlers]]
+|goals1     =
+|goals2     =
+*[[Leygley Adou|Nguyễn Adou Leygley Minh]] {{goal|61|o.g.}}
+|stadium    = [[Hàng Đẫy Stadium]], [[Hanoi]]
+|referee    = [[Mooud Bonyadifard]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 5,168
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683594
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|14|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Vissel Kobe]] {{fbaicon|JPN}}
+|score      = 2−0
+|team2      = {{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]
+|goals1     =
+*[[Yuya Osako|Osako]] {{goal|11}}
+*[[Yuya Kuwasaki|Kuwasaki]] {{goal|68}}
+|goals2     =
+|stadium    = [[Noevir Stadium Kobe]], [[Kobe]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 7,136
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683595
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|14|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kashiwa Reysol]] {{fbaicon|JPN}}
+|score      = 5−1
+|team2      = {{fbaicon|THA}} [[Port F.C.|Port]]
+|goals1     =
+*[[Tojiro Kubo|Kubo]] {{goal|3}}
+*[[Yuki Kakita|Kakita]] {{goal|10}}
+*[[Riki Harakawa|Harakawa]] {{goal|15|pen.}}
+*[[Koya Yuruki|Yuruki]] {{goal|26}}
+*[[Hinata Yamauchi|Yamauchi]] {{goal|28}}
+|goals2     =
+*[[Manuel Bihr|Bihr]] {{goal|64}}
+|stadium    = [[Sankyo Frontier Kashiwa Stadium]], [[Kashiwa]]
+|referee    = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|attendance = 7,993
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683596
+}}
+
+=====Matchday 3=====
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|27|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score      = 2–3
+|team2      = {{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]
+|goals1     =
+*[[Prince Ampem|Ampem]] {{goal|44}}
+*[[Miguel Campos|Campos]] {{goal|60}}
+|goals2     =
+*[[Brayan Perea|Perea]] {{goal|35||69}}
+*[[Léo Artur|Artur]] {{goal|49}}
+|stadium    = [[Pudong Football Stadium]], [[Shanghai]]
+|referee    = Choi Hyun-jai ([[Korean Football Association|South Korea]])
+|attendance = 10,399
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683605
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|27|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] {{fbaicon|MAS}}
+|score      = 3–0
+|team2      = {{fbaicon|THA}} [[Port F.C.|Port]]
+|goals1     =
+*[[Jonathan Silva (footballer)|Silva]] {{goal|53}}
+*[[Bérgson]] {{goal|62}}
+*[[Stoichkov (Spanish footballer)|Stoichkov]] {{goal|86}}
+|goals2     =
+|stadium    = [[Sultan Ibrahim Stadium]], [[Iskandar Puteri]]
+|referee    = [[Alireza Faghani]] ([[Football Australia|Australia]])
+|attendance = 19,174
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683606
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|27|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Daejeon Hana Citizen]] {{fbaicon|KOR}}
+|score      = 0–1
+|team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
+|goals1     =
+|goals2     =
+*[[Ren Komatsu|Komatsu]] {{goal|83}}
+|stadium    = [[Daejeon World Cup Stadium]], [[Daejeon]]
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 6,278
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683637
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|27|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kyoto Sanga FC|Kyoto Sanga]] {{fbaicon|JPN}}
+|score      = 5–2
+|team2      = {{fbaicon|AUS}} [[Newcastle Jets FC|Newcastle Jets]]
+|goals1     =
+*[[Hisashi Appiah Tawiah|Tawiah]] {{goal|45+6}}
+*[[Alex Souza|A. Souza]] {{goal|56||84}}
+*[[Marco Túlio (footballer, born March 1998)|Túlio]] {{goal|60}}
+*[[Rafael Elias|Elias]] {{goal|67}}
+|goals2     =
+*[[Patrick Wood|P. Wood]] {{goal|13|pen.|45+2|pen.}}
+|stadium    = [[Sanga Stadium by Kyocera]], [[Kameoka, Kyoto|Kameoka]]
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|attendance = 4,205
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683607
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|27|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Beijing Guoan F.C.|Beijing Guoan]] {{fbaicon|CHN}}
+|score      = 2–2
+|team2      = {{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]
+|goals1     =
+*[[Jeremy Dudziak|Dudziak]] {{goal|34}}
+*[[Wang Gang (footballer)|Wang Gang]] {{goal|52}}
+|goals2     =
+*[[Bruno Mota (footballer, born 1996)|Mota]] {{goal|2}}
+*[[Lee Yeong-jae]] {{goal|64}}
+|stadium    = [[Workers' Stadium]], [[Beijing]]
+|referee    = [[Mooud Bonyadifard]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 27,638
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683608
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|27|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Ratchaburi F.C.|Ratchaburi]] {{fbaicon|THA}}
+|score      = 0–0
+|team2      = {{fbaicon|JPN}} [[Kashiwa Reysol]]
+|goals1     =
+|goals2     =
+|stadium    = [[Dragon Solar Park]], [[Ratchaburi province|Ratchaburi]]
+|referee    = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 3,613
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683609
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|28|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kashima Antlers]] {{fbaicon|JPN}}
+|score      = 3–0
+|team2      = {{fbaicon|KOR}} [[Pohang Steelers]]
+|goals1     =
+*[[Ryuta Koike|Koike]] {{goal|69}}
+*[[Aleksandar Čavrić|Čavrić]] {{goal|75}}
+*[[Matheus Bueno|Bueno]] {{goal|87}}
+|goals2     =
+|stadium    = [[Kashima Soccer Stadium]], [[Kashima, Ibaraki|Kashima]]
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 5,676
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683610
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|10|28|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gamba Osaka]] {{fbaicon|JPN}}
+|score      = 1–1
+|team2      = {{fbaicon|THA}} [[Buriram United F.C.|Buriram United]]
+|goals1     =
+*[[Takashi Usami|Usami]] {{goal|66}}
+|goals2     =
+*[[Eduardo Mancha|Mancha]] {{goal|39}}
+|stadium    = [[Suita City Football Stadium]], [[Suita]]
+|referee    = Zaid Thamer Mohammed ([[Iraq Football Association|Iraq]])
+|attendance = 10,215
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683611
+}}
+
+=====Matchday 4=====
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|3|df=y}}
+|time       = {{UTZ|18:45|11}}
+|team1      = [[Newcastle Jets FC|Newcastle Jets]] {{fbaicon|AUS}}
+|score      = 2–4
+|team2      = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|goals1     =
+*[[Patrick Wood|P. Wood]] {{goal|58}}
+*[[Xavier Bertoncello|Bertoncello]] {{goal|80}}
+|goals2     =
+*[[Leonardo (footballer, born 1997)|Leonardo]] {{goal|23}}
+*[[Thomas Aquilina|Aquilina]] {{goal|26|o.g.}}
+*[[Prince Ampem|Ampem]] {{goal|51}}
+*[[Li Xinxiang]] {{goal|86}}
+|stadium    = [[Newcastle International Sports Centre]], [[Newcastle, New South Wales|Newcastle]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 1,614
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683620
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|3|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Jeonbuk Hyundai Motors]] {{fbaicon|KOR}}
+|score      = 2–0
+|team2      = {{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|goals1     =
+*[[Bruno Mota (footballer, born 1996)|Mota]] {{goal|22}}
+*[[Italo (footballer, born October 2002)|Italo]] {{goal|45+3|pen.}}
+|goals2     =
+|stadium    = [[Jeonju World Cup Stadium]], [[Jeonju]]
+|referee    = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 3,370
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683621
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|3|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Vissel Kobe]] {{fbaicon|JPN}}
+|score      = 3–2
+|team2      = {{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
+|goals1     =
+*[[Kento Hamasaki|Hamasaki]] {{goal|34}}
+*[[Erik (footballer, born 1994)|Erik]] {{goal|83}}
+*[[Tetsushi Yamakawa|Yamakawa]] {{goal|88}}
+|goals2     =
+*[[Phongsakorn Sangkasopha|Phongsakorn]] {{goal|64}}
+*[[Ekanit Panya|Ekanit]] {{goal|82}}
+|stadium    = [[Noevir Stadium Kobe]], [[Kobe]]
+|referee    = Ahmad Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 7,370
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683622
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|3|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kashiwa Reysol]] {{fbaicon|JPN}}
+|score      = 2–0
+|team2      = {{fbaicon|KOR}} [[Daejeon Hana Citizen]]
+|goals1     = 
+*[[Keita Endō|K. Endō]] {{goal|47}}
+*[[Shōta Fujio|Fujio]] {{goal|57}}
+|goals2     = 
+|stadium    = [[Sankyo Frontier Kashiwa Stadium]], [[Kashiwa]]
+|referee    = [[Alireza Faghani]] ([[Football Australia|Australia]])
+|attendance = 10,166
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683623
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|3|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Port F.C.|Port]] {{fbaicon|THA}}
+|score      = 7–4
+|team2      = {{fbaicon|CHN}} [[Beijing Guoan F.C.|Beijing Guoan]]
+|goals1     =
+*[[Jude Soonsup-Bell|Soonsup-Bell]] {{goal|17||19}}
+*[[Bordin Phala|Bordin]] {{goal|29||78||81}}
+*[[Teerasak Poeiphimai|Teerasak]] {{goal|90+1||90+5}}
+|goals2     =
+*[[Chadrac Akolo|Akolo]] {{goal|5}}
+*[[Dawhan]] {{goal|23||41}}
+*[[Noboru Shimura|Shimura]] {{goal|37|o.g.}}
+|stadium    = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani province|Pathum Thani]]{{refn|group=note|name=Port}}
+|referee    = Salman Falahi ([[Qatar Football Association|Qatar]])
+|attendance = 1,492
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683624
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|3|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Cong An Hanoi FC|Công An Hà Nội]] {{fbaicon|VIE}}
+|score      = 0–0
+|team2      = {{fbaicon|JPN}} [[Kyoto Sanga FC|Kyoto Sanga]]
+|goals1     =
+|goals2     =
+|stadium    = [[Hàng Đẫy Stadium]], [[Hanoi]]
+|referee    = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|attendance = 6,129
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683625
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|4|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Pohang Steelers]] {{fbaicon|KOR}}
+|score      = 3–3
+|team2      = {{fbaicon|JPN}} [[Gamba Osaka]]
+|goals1     =
+*[[Wanderson (footballer, born 1989)|Wanderson]] {{goal|55}}
+*[[Jorge Teixeira (footballer, born 1999)|J. Teixeira]] {{goal|77}}
+*[[Kim Gwang-won (footballer)|Kim Gwang-won]] {{goal|89}}
+|goals2     =
+*[[Ryotaro Meshino|Meshino]] {{goal|34}}
+*[[Eli Adams|Adams]] {{goal|69}}
+*[[Koshiro Sumi|Sumi]] {{goal|79}}
+|stadium    = [[Pohang Steel Yard]], [[Pohang]]
+|referee    = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 2,853
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683626
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|4|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Buriram United F.C.|Buriram United]] {{fbaicon|THA}}
+|score      = 0–0
+|team2      = {{fbaicon|JPN}} [[Kashima Antlers]]
+|goals1     =
+|goals2     =
+|stadium    = [[Buriram Stadium]], [[Buriram province|Buriram]]
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 18,090
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683627
+}}
+
+=====Matchday 5=====
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|24|df=y}}
+|time       = {{UTZ|18:45|11}}
+|team1      = [[Newcastle Jets FC|Newcastle Jets]] {{fbaicon|AUS}}
+|score      = 1–2
+|team2      = {{fbaicon|JPN}} [[Kashiwa Reysol]]
+|goals1     = 
+*[[Zach Clough|Clough]] {{goal|24}}
+|goals2     =
+*[[Hinata Yamauchi|Yamauchi]] {{goal|7}}
+*[[Kenshin Yuba|Yuba]] {{goal|70}}
+|stadium    = [[Central Coast Stadium]], [[Gosford]]{{refn|group=note|name=Jets|Newcastle Jets played their Matchday 5 game at the [[Central Coast Stadium]] in [[Gosford]], instead of their regular home ground, the [[Newcastle International Sports Centre]] in [[Newcastle, New South Wales|Newcastle]], due to the venue being unavailable during that time.}}
+|referee    = Qasim Al-Hatmi ([[Oman Football Association|Oman]])
+|attendance = 809
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683636
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|24|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Daejeon Hana Citizen]] {{fbaicon|KOR}}
+|score      = 3–2
+|team2      = {{fbaicon|CHN}} [[Beijing Guoan F.C.|Beijing Guoan]]
+|goals1     =
+*[[Um Won-sang]] {{goal|25}}
+*[[João Victor (footballer, born 1999)|João Victor]] {{goal|32}}
+*[[Masatoshi Ishida (footballer)|Ishida]] {{goal|42}}
+|goals2     =
+*[[Béni Nkololo|Nkololo]] {{goal|36}}
+*[[Chadrac Akolo|Akolo]] {{goal|53}}
+|stadium    = [[Daejeon World Cup Stadium]], [[Daejeon]]
+|referee    = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
+|attendance = 3,948
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683638
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|24|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kyoto Sanga FC|Kyoto Sanga]] {{fbaicon|JPN}}
+|score      = 1–0
+|team2      = {{fbaicon|KOR}} [[Pohang Steelers]]
+|goals1     =
+*[[Masaya Okugawa|Okugawa]] {{goal|71}}
+|goals2     =
+|stadium    = [[Sanga Stadium by Kyocera]], [[Kameoka, Kyoto|Kameoka]]
+|referee    = [[Alex King (referee)|Alex King]] ([[Football Australia|Australia]])
+|attendance = 4,471
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683639
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|24|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score      = 3–1
+|team2      = {{fbaicon|THA}} [[Buriram United F.C.|Buriram United]]
+|goals1     =
+*[[Liu Zhurun]] {{goal|31}}
+*[[Prince Ampem|Ampem]] {{goal|50||69}}
+|goals2     =
+*[[Lucas Ahijado|Ahijado]] {{goal|43}}
+|stadium    = [[Pudong Football Stadium]], [[Shanghai]]
+|referee    = [[Khalid Al-Turais]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 12,031
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683640
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|24|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Ratchaburi F.C.|Ratchaburi]] {{fbaicon|THA}}
+|score      = 1–1
+|team2      = {{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|goals1     =
+*[[Njiva Rakotoharimalala|Rakotoharimalala]] {{goal|56}}
+|goals2     =
+*[[Marcos Guilherme|M. Guilherme]] {{goal|36}}
+|stadium    = [[Dragon Solar Park]], [[Ratchaburi province|Ratchaburi]]
+|referee    = [[Ilgiz Tantashev]] ([[Uzbekistan Football Association|Uzbekistan]])
+|attendance = 2,552
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683641
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|24|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Cong An Hanoi FC|Công An Hà Nội]] {{fbaicon|VIE}}
+|score      = 3–1
+|team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
+|goals1     =
+*[[Stefan Mauk|Mauk]] {{goal|45}}
+*[[Brayan Perea|Perea]] {{goal|49||57}}
+|goals2     =
+*[[Erik (footballer, born 1994)|Erik]] {{goal|53}}
+|stadium    = [[Hàng Đẫy Stadium]], [[Hanoi]]
+|referee    = [[Mooud Bonyadifard]] ([[Football Federation Islamic Republic of Iran|Iran]])
+|attendance = 5,689
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683642
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|25|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kashima Antlers]] {{fbaicon|JPN}}
+|score      = 3–0
+|team2      = {{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]
+|goals1     =
+*[[Ryoya Ogawa|Ogawa]] {{goal|17}}
+*[[Kaito Chida|Chida]] {{goal|60}}
+*[[Yuma Suzuki|Y. Suzuki]] {{goal|73}}
+|goals2     =
+|stadium    = [[Kashima Soccer Stadium]], [[Kashima, Ibaraki|Kashima]]
+|referee    = Adam Kersey ([[Football Australia|Australia]])
+|attendance = 4,691
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683643
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|11|25|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Gamba Osaka]] {{fbaicon|JPN}}
+|score      = 2–0
+|team2      = {{fbaicon|THA}} [[Port F.C.|Port]]
+|goals1     =
+*[[Yusei Toshida|Toshida]] {{goal|71}}
+*[[Deniz Hümmet|Hümmet]] {{goal|90+6}}
+|goals2     =
+|stadium    = [[Suita City Football Stadium]], [[Suita]]
+|referee    = [[Kim Jong-hyeok]] ([[Korea Football Association|South Korea]])
+|attendance = 5,698
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683644
+}}
+
+=====Matchday 6=====
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|1|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Vissel Kobe]] {{fbaicon|JPN}}
+|score      = 1–0
+|team2      = {{fbaicon|AUS}} [[Newcastle Jets FC|Newcastle Jets]]
+|goals1     =
+*[[Yuta Goke|Goke]] {{goal|44}}
+|goals2     =
+|stadium    = [[Noevir Stadium Kobe]], [[Kobe]]
+|referee    = Salman Falahi ([[Qatar Football Association|Qatar]])
+|attendance = 6,332
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683645
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|1|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kashiwa Reysol]] {{fbaicon|JPN}}
+|score      = 5–0
+|team2      = {{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]
+|goals1     =
+*[[Yusuke Segawa|Segawa]] {{goal|30}}
+*[[Yusei Yamanouchi|Yamanouchi]] {{goal|45+2}}
+*[[Mao Hosoya|Hosoya]] {{goal|56||70}}
+*[[Keita Endō|K. Endō]] {{goal|59}}
+|goals2     =
+|stadium    = [[Sankyo Frontier Kashiwa Stadium]], [[Kashiwa]]
+|referee    = [[Omar Al-Ali]] ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 9,076
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683646
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|1|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Pohang Steelers]] {{fbaicon|KOR}}
+|score      = 2–1
+|team2      = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|goals1     =
+*[[An Jae-jun (footballer, born 2001)|An Jae-jun]] {{goal|18||23}}
+|goals2     =
+*[[Jaume Grau|Grau]] {{goal|90+1}}
+|stadium    = [[Pohang Steel Yard]], [[Pohang]]
+|referee    = Zaid Thamer Mohammed ([[Iraq Football Association|Iraq]])
+|attendance = 2,320
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683647
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|1|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] {{fbaicon|MAS}}
+|score      = 3–1
+|team2      = {{fbaicon|KOR}} [[Daejeon Hana Citizen]]
+|goals1     =
+*[[Óscar Arribas|Arribas]] {{goal|3}}
+*[[Stoichkov (Spanish footballer)|Stoichkov]] {{goal|72}}
+*[[Marcos Guilherme|M. Guilherme]] {{goal|80}}
+|goals2     =
+*[[João Victor (footballer, born 1999)|João Victor]] {{goal|35}}
+|stadium    = [[Sultan Ibrahim Stadium]], [[Iskandar Puteri]]
+|referee    = Adel Al-Naqbi ([[United Arab Emirates Football Association|United Arab Emirates]])
+|attendance = 20,957
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683648
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|1|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Beijing Guoan F.C.|Beijing Guoan]] {{fbaicon|CHN}}
+|score      = 0–1
+|team2      = {{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
+|goals1     =
+|goals2     =
+*[[Phongsakorn Sangkasopha|Phongsakorn]] {{goal|19}}
+|stadium    = [[Workers' Stadium]], [[Beijing]]
+|referee    = [[Nazmi Nasaruddin]] ([[Football Association of Malaysia|Malaysia]])
+|attendance = 20,881
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683649
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|1|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Buriram United F.C.|Buriram United]] {{fbaicon|THA}}
+|score      = 1–0
+|team2      = {{fbaicon|JPN}} [[Kyoto Sanga FC|Kyoto Sanga]]
+|goals1     =
+*[[Alexandru Tudorie|Tudorie]] {{goal|63}}
+|goals2     =
+|stadium    = [[Buriram Stadium]], [[Buriram province|Buriram]]
+|referee    = Sadullo Gulmurodi ([[Tajikistan Football Federation|Tajikistan]])
+|attendance = 16,092
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683650
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|2|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Jeonbuk Hyundai Motors]] {{fbaicon|KOR}}
+|score      = 1–0
+|team2      = {{fbaicon|JPN}} [[Gamba Osaka]]
+|goals1     =
+*[[Bruno Mota (footballer, born 1996)|Mota]] {{goal|49}}
+|goals2     =
+|stadium    = [[Jeonju World Cup Stadium]], [[Jeonju]]
+|referee    = [[Majed Al-Shamrani]] ([[Saudi Arabian Football Federation|Saudi Arabia]])
+|attendance = 4,888
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683651
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2026|12|2|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Port F.C.|Port]] {{fbaicon|THA}}
+|score      = 1–1
+|team2      = {{fbaicon|JPN}} [[Kashima Antlers]]
+|goals1     =
+*[[Jude Soonsup-Bell|Soonsup-Bell]] {{goal|86}}
+|goals2     =
+*[[Léo Ceará|Ceará]] {{goal|89}}
+|stadium    = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani province|Pathum Thani]]{{refn|group=note|name=Port}}
+|referee    = Ahmad Al-Ali ([[Kuwait Football Association|Kuwait]])
+|attendance = 1,790
+|report     = https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683688
+}}
+
+=====Matchday 7=====
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|9|df=y}}
+|time       = {{UTZ|18:45|11}}
+|team1      = [[Newcastle Jets FC|Newcastle Jets]] {{fbaicon|AUS}}
+|score      = 
+|team2      = {{fbaicon|MAS}} [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]]
+|goals1     =
+|goals2     =
+|stadium    = [[Newcastle International Sports Centre]], [[Newcastle, New South Wales|Newcastle]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|9|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Shanghai Port F.C.|Shanghai Port]] {{fbaicon|CHN}}
+|score      = 
+|team2      = {{fbaicon|THA}} [[Port F.C.|Port]]
+|goals1     =
+|goals2     =
+|stadium    = [[Pudong Football Stadium]], [[Shanghai]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|9|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Daejeon Hana Citizen]] {{fbaicon|KOR}}
+|score      = 
+|team2      = {{fbaicon|JPN}} [[Kashima Antlers]]
+|goals1     =
+|goals2     =
+|stadium    = [[Daejeon World Cup Stadium]], [[Daejeon]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|9|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kyoto Sanga FC|Kyoto Sanga]] {{fbaicon|JPN}}
+|score      = 
+|team2      = {{fbaicon|KOR}} [[Jeonbuk Hyundai Motors]]
+|goals1     =
+|goals2     =
+|stadium    = [[Sanga Stadium by Kyocera]], [[Kameoka, Kyoto|Kameoka]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|9|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Ratchaburi F.C.|Ratchaburi]] {{fbaicon|THA}}
+|score      = 
+|team2      = {{fbaicon|JPN}} [[Gamba Osaka]]
+|goals1     =
+|goals2     =
+|stadium    = [[Dragon Solar Park]], [[Ratchaburi province|Ratchaburi]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|9|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Cong An Hanoi FC|Công An Hà Nội]] {{fbaicon|VIE}}
+|score      = 
+|team2      = {{fbaicon|CHN}} [[Beijing Guoan F.C.|Beijing Guoan]]
+|goals1     =
+|goals2     =
+|stadium    = [[Hàng Đẫy Stadium]], [[Hanoi]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|10|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Vissel Kobe]] {{fbaicon|JPN}}
+|score      = 
+|team2      = {{fbaicon|KOR}} [[Pohang Steelers]]
+|goals1     =
+|goals2     =
+|stadium    = [[Noevir Stadium Kobe]], [[Kobe]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|10|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Kashiwa Reysol]] {{fbaicon|JPN}}
+|score      = 
+|team2      = {{fbaicon|THA}} [[Buriram United F.C.|Buriram United]]
+|goals1     =
+|goals2     =
+|stadium    = [[Sankyo Frontier Kashiwa Stadium]], [[Kashiwa]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+
+=====Matchday 8=====
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|16|df=y}}
+|time       = {{UTZ|15:00|9}}
+|team1      = [[Kashima Antlers]] {{fbaicon|JPN}}
+|score      = 
+|team2      = {{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
+|goals1     =
+|goals2     =
+|stadium    = [[Kashima Soccer Stadium]], [[Kashima, Ibaraki|Kashima]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|16|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Jeonbuk Hyundai Motors]] {{fbaicon|KOR}}
+|score      = 
+|team2      = {{fbaicon|CHN}} [[Shanghai Port F.C.|Shanghai Port]]
+|goals1     =
+|goals2     =
+|stadium    = [[Jeonju World Cup Stadium]], [[Jeonju]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|16|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Buriram United F.C.|Buriram United]] {{fbaicon|THA}}
+|score      = 
+|team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
+|goals1     =
+|goals2     =
+|stadium    = [[Buriram Stadium]], [[Buriram province|Buriram]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|16|df=y}}
+|time       = {{UTZ|20:15|8}}
+|team1      = [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] {{fbaicon|MAS}}
+|score      = 
+|team2      = {{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]
+|goals1     =
+|goals2     =
+|stadium    = [[Sultan Ibrahim Stadium]], [[Iskandar Puteri]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|16|df=y}}
+|time       = {{UTZ|19:15|7}}
+|team1      = [[Port F.C.|Port]] {{fbaicon|THA}}
+|score      = 
+|team2      = {{fbaicon|JPN}} [[Kyoto Sanga FC|Kyoto Sanga]]
+|goals1     =
+|goals2     =
+|stadium    = [[True BG Stadium|Pathum Thani Stadium]], [[Pathum Thani province|Pathum Thani]]{{refn|group=note|name=Port}}
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|16|df=y}}
+|time       = {{UTZ|18:00|8}}
+|team1      = [[Beijing Guoan F.C.|Beijing Guoan]] {{fbaicon|CHN}}
+|score      = 
+|team2      = {{fbaicon|AUS}} [[Newcastle Jets FC|Newcastle Jets]]
+|goals1     =
+|goals2     =
+|stadium    = [[Workers' Stadium]], [[Beijing]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|16|df=y}}
+|time       = {{UTZ|16:00|9}}
+|team1      = [[Gamba Osaka]] {{fbaicon|JPN}}
+|score      = 
+|team2      = {{fbaicon|KOR}} [[Daejeon Hana Citizen]]
+|goals1     =
+|goals2     =
+|stadium    = [[Suita City Football Stadium]], [[Suita]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+----
+{{#invoke:Football box|main
+|date       = {{Start date|2027|2|16|df=y}}
+|time       = {{UTZ|19:00|9}}
+|team1      = [[Pohang Steelers]] {{fbaicon|KOR}}
+|score      = 
+|team2      = {{fbaicon|JPN}} [[Kashiwa Reysol]]
+|goals1     =
+|goals2     =
+|stadium    = [[Pohang Steel Yard]], [[Pohang]]
+|referee    = 
+|attendance = 
+|report     = 
+}}
+
+==See also==
+*[[2026–27 AFC Champions League Two group stage]]
+*[[2026–27 AFC Challenge League group stage]]
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{Reflist}}
+
+==External links==
+*{{Official website|https://www.the-afc.com/en/club/afc_champions_league_elite/home.html}}
+
+{{2026–27 in Asian football (AFC)}}
+
+[[Category:2026–27 AFC Champions League Elite]]

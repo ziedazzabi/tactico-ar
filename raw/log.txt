@@ -1,0 +1,100 @@
+2026-12-26T09:38:00.412Z
+خطأ eng.1: HTTP 400
+خطأ esp.1: HTTP 400
+خطأ ita.1: HTTP 400
+خطأ ger.1: HTTP 400
+خطأ fra.1: HTTP 400
+خطأ por.1: HTTP 400
+خطأ ned.1: HTTP 400
+خطأ tur.1: HTTP 400
+خطأ ksa.1: HTTP 400
+خطأ uefa.champions: HTTP 400
+خطأ uefa.europa: HTTP 400
+خطأ uefa.europa.conf: HTTP 400
+خطأ afc.champions: HTTP 400
+خطأ afc.cup: HTTP 400
+خطأ caf.champions: HTTP 400
+خطأ caf.confed: HTTP 400
+خطأ bel.1: HTTP 400
+خطأ gre.1: HTTP 400
+خطأ sco.1: HTTP 400
+خطأ aut.1: HTTP 400
+خطأ den.1: HTTP 400
+خطأ nor.1: HTTP 400
+خطأ jpn.1: HTTP 400
+خطأ chn.1: HTTP 400
+خطأ aus.1: HTTP 400
+خطأ rsa.1: HTTP 400
+خطأ afc.asian.cup: HTTP 400
+خطأ caf.nations: HTTP 400
+خطأ caf.nations_qual: HTTP 400
+خطأ eng.12025: HTTP 400
+خطأ esp.12025: HTTP 400
+خطأ ita.12025: HTTP 400
+خطأ ger.12025: HTTP 400
+خطأ fra.12025: HTTP 400
+خطأ por.12025: HTTP 400
+خطأ ned.12025: HTTP 400
+خطأ tur.12025: HTTP 400
+خطأ ksa.12025: HTTP 400
+خطأ uefa.champions2025: HTTP 400
+خطأ uefa.champions2024: HTTP 400
+خطأ uefa.champions2023: HTTP 400
+خطأ uefa.europa2025: HTTP 400
+خطأ uefa.europa2024: HTTP 400
+خطأ uefa.europa2023: HTTP 400
+خطأ uefa.europa.conf2025: HTTP 400
+خطأ uefa.europa.conf2024: HTTP 400
+خطأ uefa.europa.conf2023: HTTP 400
+خطأ afc.champions2025: HTTP 400
+خطأ afc.champions2024: HTTP 400
+خطأ afc.champions2023: HTTP 400
+خطأ afc.cup2025: HTTP 400
+خطأ afc.cup2024: HTTP 400
+خطأ afc.cup2023: HTTP 400
+خطأ caf.champions2025: HTTP 400
+خطأ caf.champions2024: HTTP 400
+خطأ caf.champions2023: HTTP 400
+خطأ caf.confed2025: HTTP 400
+خطأ caf.confed2024: HTTP 400
+خطأ caf.confed2023: HTTP 400
+خطأ bel.12025: HTTP 400
+خطأ gre.12025: HTTP 400
+خطأ sco.12025: HTTP 400
+خطأ aut.12025: HTTP 400
+خطأ den.12025: HTTP 400
+خطأ nor.12025: HTTP 400
+خطأ jpn.12025: HTTP 400
+خطأ chn.12025: HTTP 400
+خطأ aus.12025: HTTP 400
+خطأ rsa.12025: HTTP 400
+wiki acle: 2026-12-09T21:26:04Z
+wiki acle_ls: 2026-12-24T15:48:52Z
+wiki acle_ko: 2026-12-09T21:26:04Z
+wiki cafcl: 2026-12-22T15:24:10Z
+wiki cafcl_gs: 2026-12-24T12:38:33Z
+wiki cafcl_ko: لا صفحة
+wiki ucl: 2026-12-15T17:33:18Z
+wiki ucl_lp: 2026-12-25T06:51:19Z
+wiki ucl_ko: 2026-12-17T13:35:43Z
+wiki uel: 2026-12-12T15:14:11Z
+wiki uel_lp: 2026-12-24T21:12:40Z
+wiki asiancup: 2026-12-24T12:04:32Z
+wiki asiancup_ko: لا صفحة
+wiki afcon: 2026-12-15T02:41:21Z
+wiki afcon_q: 2026-11-29T03:19:25Z
+wiki uae.2026: 2026-12-24T00:44:28Z
+wiki uae.2025: 2026-12-13T14:48:54Z
+wiki egy.2026: 2026-12-24T21:09:53Z
+wiki egy.2025: 2026-12-22T13:28:15Z
+wiki qat.2026: 2026-12-13T15:05:40Z
+wiki qat.2025: 2026-12-13T14:45:51Z
+wiki mar.2026: 2026-12-23T04:12:01Z
+wiki mar.2025: 2026-12-13T14:40:02Z
+wiki tun.2026: 2026-12-25T15:39:46Z
+wiki tun.2025: 2026-12-13T14:34:22Z
+wiki alg.2026: 2026-12-25T20:47:52Z
+wiki alg.2025: 2026-12-13T14:30:27Z
+wiki ksa.2026: 2026-12-25T02:21:57Z
+wiki ksa.2025: 2026-12-23T00:11:50Z
+intl 50095

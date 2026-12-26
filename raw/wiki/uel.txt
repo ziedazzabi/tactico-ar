@@ -1,0 +1,875 @@
+{{Short description|56th season of the UEFA club football tournament}}
+{{Use dmy dates|date=August 2025}}
+{{Use British English|date=July 2025}}
+{{Infobox international football competition
+|name           = UEFA Europa League
+|year           = 2026–27
+|image          = Waldstadion match Eintracht Frankfurt - Wolfsburg 2023-24.jpg
+|image_size     = 275
+|caption        = The [[Waldstadion (Frankfurt)|Waldstadion]] in [[Frankfurt]] will host the final
+|dates          = {{nowrap|''Qualifying:''<br />9 July – 27 August 2026<br />''Competition proper:''<br />16 September 2026 – 26 May 2027}}
+|num_teams      = ''Competition proper:'' 25''+11''<br />''Total:'' 45''+31''
+|associations   = 41
+|champions_other = 
+|count          = 
+|runner_up_other = 
+|matches        = 108
+|goals          = 341
+|attendance     = {{#invoke:Football attendance summation|main|groups=leaguephase}}
+|top_scorer     = [[Bryan Linssen]] ([[NEC Nijmegen|NEC]])<br>6 goals
+|best_player    = 
+|best_young_player = 
+|prev_season    = [[2025–26 UEFA Europa League|2025–26]]
+|next_season    = ''2027–28''
+|updated        = 10 December 2026
+}}
+
+The '''2026–27 UEFA Europa League''' is the 56th season of Europe's secondary club [[Association football|football]] tournament organised by [[UEFA]], and the 18th season since it was renamed from the UEFA Cup to the [[UEFA Europa League]].
+
+As the reigning champions, [[Aston Villa F.C.|Aston Villa]] automatically qualified for the [[2026–27 UEFA Champions League#League phase|Champions League league phase]], and are unable to defend their title as the new format does not allow clubs to transfer from the [[UEFA Champions League|Champions League]] into the Europa League from the league phase onwards.
+
+==Association team allocation==
+A total of 76 teams from 41 of the 55 [[UEFA]] member associations are participating in the 2026–27 UEFA Europa League. The association ranking based on the [[UEFA coefficient#Men's association coefficient|UEFA association coefficients]] was used to determine the number of participating teams for each association:<ref name="regulations">{{cite web|url=https://documents.uefa.com/r/Regulations-of-the-UEFA-Europa-League-2026/27-Online |title=Regulations of the UEFA Europa League, 2026/27 Season|publisher=[[UEFA]]|year=2026 |access-date=1 March 2026}}</ref>
+*The title holders of the [[2025–26 UEFA Conference League]] received an entry into the Europa League (if they did not qualify for the Champions League or Europa League via league position).
+*Associations 1–12 each have two teams.
+*Associations 13–33 (except [[Russian Football Union|Russia]]) {{Cref2|Note RUS}} each have one team.
+*Teams eliminated from the [[2026–27 UEFA Champions League]] qualifying phase and play-off round (except from the first qualifying round) were transferred to the Europa League.
+
+===Association ranking===
+For the 2026–27 UEFA Europa League, the associations were allocated places according to their 2025 [[UEFA coefficient#Men's association coefficient|UEFA association coefficients]], which took into account their performance in European competitions from 2020–21 to 2024–25.<ref name="country coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/country/#/yr/2025 |title=Association coefficients 2024/25 |website=[[UEFA]] |date=July 2018 |publisher=Union of European Football Associations |access-date=1 June 2025}}</ref>
+
+Apart from the allocation based on the association coefficients, associations could have additional teams participating in the Europa League, as noted below:
+*{{small|(UCL)}} – Additional teams transferred from the UEFA Champions League
+*{{small|(CON)}} – Additional teams transferred from the UEFA Conference League
+
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+<!-- DO NOT CHANGE RANKINGS! THEY ARE FINAL AND CORRECT!! -->
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+{|
+|+'''Association ranking for 2026–27 UEFA Europa League'''
+|-valign=top style="font-size:90%"
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!1
+|{{fba|ENG}}
+|align=right|115.196
+|align=center rowspan=12|2
+|{{nowrap|{{small|+1 ([[2025–26 UEFA Conference League|CON]])}}}}
+|-
+!2
+|{{fba|ITA}}
+|align=right|97.231
+|
+|-
+!3
+|{{fba|ESP}}    
+|align=right|94.453
+|
+|-
+!4
+|{{fba|GER}}
+|align=right|86.331
+|
+|-
+!5
+|{{fba|FRA}}
+|align=right|73.093
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!6
+|{{fba|NED}}
+|align=right|67.150
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!7
+|{{fba|POR}}
+|align=right|62.266
+|
+|-
+!8
+|{{fba|BEL}}
+|align=right|56.850
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!9
+|{{fba|CZE}}
+|align=right|44.100
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!10
+|{{fba|TUR}}
+|align=right|43.900
+|
+|-
+!11
+|{{fba|NOR}}
+|align=right|39.687
+|
+|-
+!12
+|{{fba|GRE}}
+|align=right|39.312
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!13
+|{{fba|AUT}}
+|align=right|36.450
+|align=center rowspan=7|1
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!14
+|{{fba|SCO}}
+|align=right|35.550
+|{{small|+2 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!15
+|{{fba|POL}}
+|align=right|35.000
+|{{small|+2 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!16
+|{{fba|DEN}}
+|align=right|33.981
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!17
+|{{fba|SUI}}
+|align=right|33.625
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!18
+|{{fba|ISR}}
+|align=right|31.625
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!19
+|{{fba|CYP}}
+|align=right|27.537
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|}
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!20
+|{{fba|SWE}}
+|align=right|27.125
+|align=center rowspan=6|1
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!21
+|{{fba|CRO}}
+|align=right|27.025
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!22
+|{{fba|SRB}}
+|align=right|25.500
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!23
+|{{fba|UKR}}
+|align=right|24.400
+|
+|-
+!24
+|{{fba|HUN}}
+|align=right|24.000
+|
+|-
+!25
+|{{fba|ROU}}
+|align=right|23.250
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!26
+|{{fba|RUS}}
+|align=right|22.632
+|align=center rowspan=1|0
+|{{Cref2|Note RUS}}
+|-
+!27
+|{{fba|SVK}}
+|align=right|21.250
+|align=center rowspan=7|1
+|
+|-
+!28
+|{{fba|SVN}}
+|align=right|20.343
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!29
+|{{fba|BUL}}
+|align=right|19.875
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!30
+|{{fba|AZE}}
+|align=right|19.625
+|
+|-
+!31
+|{{fba|IRL}}
+|align=right|14.968
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!32
+|{{fba|MDA}}
+|align=right|14.500
+|
+|-
+!33
+|{{fba|ISL}}
+|align=right|13.520
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!34
+|{{fba|BIH}}
+|align=right|13.031
+|align=center rowspan=5|0
+|
+|-
+!35
+|{{fba|ARM}}
+|align=right|12.250
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!36
+|{{fba|LVA}}
+|align=right|12.250
+|
+|-
+!37
+|{{fba|KOS}}
+|align=right|12.041
+|
+|-
+!38
+|{{fba|FIN}}
+|align=right|11.750
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|}
+|
+{| class="wikitable"
+|-
+!Rank
+!Association
+!Coeff.
+!Teams
+!Notes
+|-
+!39
+|{{fba|KAZ}}
+|align=right|11.125
+|align=center rowspan=17|0
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!40
+|{{fba|FRO}}
+|align=right|10.750
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!41
+|{{fba|MLT}}
+|align=right|8.500
+|
+|-
+!42
+|{{fba|NIR}}
+|align=right|8.333
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!43
+|{{fba|LTU}}
+|align=right|8.250
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!44
+|{{fba|LIE}}
+|align=right|8.000
+|
+|-
+!45
+|{{fba|EST}}
+|align=right|7.957
+|
+|-
+!46
+|{{fba|ALB}}
+|align=right|7.875
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!47
+|{{fba|MNE}}
+|align=right|7.208
+|
+|-
+!48
+|{{fba|LUX}}
+|align=right|6.875
+|
+|-
+!49
+|{{fba|WAL}}
+|align=right|6.791
+|
+|-
+!50
+|{{fba|GEO}}
+|align=right|6.625
+|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}
+|-
+!51
+|{{fba|MKD}}
+|align=right|6.166
+|
+|-
+!52
+|{{fba|BLR}}
+|align=right|6.000
+|
+|-
+!53
+|{{fba|AND}}
+|align=right|5.498
+|
+|-
+!54
+|{{fba|GIB}}
+|align=right|5.457
+|{{nowrap|{{small|+1 ([[2026–27 UEFA Champions League|UCL]])}}}}
+|-
+!55
+|{{fba|SMR}}
+|align=right|2.498
+|
+|}
+|}
+
+===Distribution===
+{| class="wikitable"
+|-
+!colspan=2|
+!Teams entering in this round
+!Teams advancing from the previous round
+!Teams transferred from Champions League
+|-
+!colspan=2|First qualifying round<br/> (12 teams)
+|
+* 12 domestic cup winners from associations 21–33 (except Russia){{Cref2|Note RUS}}
+|
+|
+|-
+!colspan=2|Second qualifying round<br/> (18 teams)
+|
+* 5 domestic cup winner from associations 16–20
+* 6 domestic league third-placed teams from associations 7–12
+* 1 domestic league fourth-placed team from association 6
+|
+* 6 winners from the first qualifying round
+|
+|-
+!rowspan=2|Third qualifying round<br/> (26 teams)
+!Champions Path<br/> (12 teams)
+|
+|
+|
+* 12 losers from Champions League second qualifying round (Champions Path)
+|-
+!Main Path<br/> (14 teams)
+|
+* 3 domestic cup winners from associations 13–15
+|
+* 9 winners from second qualifying round
+|
+* 2 losers from Champions League second qualifying round (League Path)
+|-
+!colspan=2|Play-off round<br/>(24 teams)
+|
+* 5 domestic cup winners from associations 8–12
+|
+* 13 winners from third qualifying round
+|
+* 6 losers from Champions League third qualifying round (Champions Path)
+|-
+!colspan=2|League phase<br/> (36 teams)
+|
+* [[UEFA Conference League]] title holders
+* 7 domestic cup winners from associations 1–7
+* 5 domestic league fifth-placed teams from associations 1–5
+|
+* 12 winners from play-off round
+|
+* 5 losers from Champions League play-off round (Champions Path)
+* 4 losers from Champions League third qualifying round (League Path)
+* 2 losers from Champions League play-off round (League Path)
+|-
+!colspan=2|Knockout phase play-offs<br />(16 teams)
+|
+|
+* 16 teams ranked 9–24 from the league phase
+|
+|-
+!colspan=2|Round of 16<br />(16 teams)
+|
+|
+* 8 teams ranked 1–8 from the league phase
+* 8 winners from the knockout phase play-offs
+|
+|}
+
+The information here reflects the ongoing suspension of Russia in European football, and so the following changes to the default access list were made:
+*The cup winners of association 16 (Denmark) entered the second qualifying round instead of the first qualifying round.
+
+As the Europa League title holders ([[Aston Villa F.C.|Aston Villa]]) qualified for the Champions League via their domestic league's standard berth allocation, the following changes to the default access list were made:
+
+* The cup winners of associations 17 to 20 (Switzerland, Israel, Cyprus, Sweden) entered the second qualifying round instead of the first qualifying round.
+
+===Teams===
+The labels in the parentheses show how each team qualified for the place of its starting round:
+*CON: Conference League title holders
+*CW: Cup winners
+*3rd, 4th, 5th, etc.: League position of the previous season
+*CL: Transferred from the Champions League
+**CH/LP PO: Losers from the play-off round (Champions/League Path)
+**CH/LP Q3: Losers from the third qualifying round (Champions/League Path)
+**CH/LP Q2: Losers from the second qualifying round (Champions/League Path)
+
+The third qualifying round was divided into Champions Path (CH) and Main Path (MP).
+<!--''CC: 2026 [[UEFA coefficient#Men's club coefficient|UEFA club coefficients]].''<ref name="club coefficients">{{cite web |url=https://www.uefa.com/nationalassociations/uefarankings/club/#/yr/2026 |title=Club coefficients 2025/26|website=UEFA.com|publisher=Union of European Football Associations }}</ref>-->
+{| class="wikitable"
+|+Qualified teams for 2026–27 UEFA Europa League
+|-
+!colspan=2|Entry round
+!colspan=4|Teams
+|-
+!colspan=2 rowspan=6|[[#League phase|League phase]]
+|style="min-width:16.3em"|{{fbaicon|ENG}} [[Crystal Palace F.C.|Crystal Palace]] {{small|([[2025–26 UEFA Conference League|CON]])}}
+|style="min-width:16.3em"|{{fbaicon|ENG}} [[AFC Bournemouth|Bournemouth]] {{small|([[2025–26 Premier League|6th]])}}
+|style="min-width:16.3em"|{{fbaicon|ENG}} [[Sunderland A.F.C.|Sunderland]] {{small|([[2025–26 Premier League|7th]])}}
+|style="min-width:16.3em"|{{fbaicon|ITA}} [[AC Milan|Milan]] {{small|([[2025–26 Serie A|5th]])}}
+|-
+|{{fbaicon|ITA}} [[Juventus FC|Juventus]] {{small|([[2025–26 Serie A|6th]])}}
+|{{fbaicon|ESP}} [[Real Sociedad]] {{small|([[2025–26 Copa del Rey|CW]])}}
+|{{fbaicon|ESP}} [[RC Celta de Vigo|Celta Vigo]] {{small|([[2025–26 La Liga|6th]])}}
+|{{fbaicon|GER}} [[TSG 1899 Hoffenheim|TSG Hoffenheim]] {{small|([[2025–26 Bundesliga|5th]])}}
+|-
+|{{fbaicon|GER}} [[Bayer 04 Leverkusen|Bayer Leverkusen]] {{small|([[2025–26 Bundesliga|6th]])}}
+|{{fbaicon|FRA}} [[Olympique de Marseille|Marseille]] {{small|([[2025–26 Ligue 1|5th]])}}
+|{{fbaicon|FRA}} [[Stade Rennais FC|Rennes]] {{small|([[2025–26 Ligue 1|6th]])}}
+|{{fbaicon|NED}} [[AZ Alkmaar|AZ]] {{small|([[2025–26 KNVB Cup|CW]])}}
+|-
+|{{fbaicon|POR}} [[S.C.U. Torreense|Torreense]] {{small|([[2025–26 Taça de Portugal|CW]])}}
+|{{fbaicon|SCO}} [[Celtic F.C.|Celtic]] {{small|([[2026–27 UEFA Champions League#Play-off round|CL CH PO]])}}
+|{{fbaicon|ISR}} [[Hapoel Be'er Sheva F.C.|Hapoel Be'er Sheva]] {{small|([[2026–27 UEFA Champions League#Play-off round|CL CH PO]])}}
+|{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]] {{small|([[2026–27 UEFA Champions League#Play-off round|CL CH PO]])}}
+|-
+|{{fbaicon|SVN}} [[NK Celje|Celje]] {{small|([[2026–27 UEFA Champions League#Play-off round|CL CH PO]])}}
+|{{fbaicon|BUL}} [[PFC Levski Sofia|Levski Sofia]] {{small|([[2026–27 UEFA Champions League#Play-off round|CL CH PO]])}}
+|{{fbaicon|FRA}} [[Olympique Lyonnais|Lyon]] {{small|([[2026–27 UEFA Champions League#Play-off round|CL LP PO]])}}
+|{{fbaicon|NED}} [[NEC Nijmegen|NEC]] {{small|([[2026–27 UEFA Champions League#Play-off round|CL LP PO]])}}
+|-
+|{{fbaicon|BEL}} [[Royale Union Saint-Gilloise|Union Saint-Gilloise]] {{small|([[2026–27 UEFA Champions League#Third qualifying round|CL LP Q3]])}}
+|{{fbaicon|CZE}} [[AC Sparta Prague|Sparta Prague]] {{small|([[2026–27 UEFA Champions League#Third qualifying round|CL LP Q3]])}}
+|{{fbaicon|GRE}} [[Olympiacos F.C.|Olympiacos]] {{small|([[2026–27 UEFA Champions League#Third qualifying round|CL LP Q3]])}}
+|{{fbaicon|AUT}} [[SK Sturm Graz|Sturm Graz]] {{small|([[2026–27 UEFA Champions League#Third qualifying round|CL LP Q3]])}}
+|-
+!colspan=6|
+|-
+!colspan=2 rowspan=3|[[#Play-off round|Play-off round]]
+|{{fbaicon|BEL}} [[Sint-Truidense VV|Sint-Truiden]] {{small|([[2025–26 Belgian Pro League|3rd]])}}
+|{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]] {{small|([[2025–26 Czech First League|3rd]])}}{{Cref2|Note CZE}}
+|{{fbaicon|TUR}} [[Trabzonspor]] {{small|([[2025–26 Turkish Cup|CW]])}}
+|{{fbaicon|NOR}} [[Lillestrøm SK|Lillestrøm]] {{small|([[2025 Norwegian Football Cup|CW]])}}
+|-
+|{{fbaicon|GRE}} [[OFI Crete F.C.|OFI]] {{small|([[2025–26 Greek Football Cup|CW]])}}
+|{{fbaicon|DEN}} [[Aarhus Gymnastikforening|AGF]] {{small|([[2026–27 UEFA Champions League#Third qualifying round|CL CH Q3]])}}
+|{{fbaicon|SWE}} [[Mjällby AIF]] {{small|([[2026–27 UEFA Champions League#Third qualifying round|CL CH Q3]])}}
+|{{fbaicon|SRB}} [[Red Star Belgrade]] {{small|([[2026–27 UEFA Champions League#Third qualifying round|CL CH Q3]])}}
+|-
+|{{fbaicon|ARM}} [[FC Ararat-Armenia|Ararat-Armenia]] {{small|([[2026–27 UEFA Champions League#Third qualifying round|CL CH Q3]])}}
+|{{fbaicon|KAZ}} [[FC Kairat|Kairat]] {{small|([[2026–27 UEFA Champions League#Third qualifying round|CL CH Q3]])}}
+|{{fbaicon|LTU}} [[FK Kauno Žalgiris|Kauno Žalgiris]] {{small|([[2026–27 UEFA Champions League#Third qualifying round|CL CH Q3]])}}
+|
+|-
+!colspan=6|
+|-
+!rowspan=5|[[#Third qualifying round|Third qualifying round]]
+!rowspan=3|{{Abbr|CH|Champions Path}}
+|{{fbaicon|POL}} [[Lech Poznań]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|SUI}} [[FC Thun|Thun]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|CYP}} [[AC Omonia|Omonia]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|ROU}} [[CS Universitatea Craiova|Universitatea Craiova]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|-
+|{{fbaicon|IRL}} [[Shamrock Rovers F.C.|Shamrock Rovers]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|ISL}} [[Knattspyrnufélagið Víkingur|Víkingur Reykjavík]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|FIN}} [[Kuopion Palloseura|KuPS]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|FRO}} [[Klaksvíkar Ítróttarfelag|KÍ]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|-
+|{{fbaicon|NIR}} [[Larne F.C.|Larne]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|ALB}} [[KF Egnatia|Egnatia]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|GEO}} [[FC Iberia 1999|Iberia 1999]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|{{fbaicon|GIB}} [[Lincoln Red Imps F.C.|Lincoln Red Imps]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL CH Q2]])}}
+|-
+!rowspan=2|{{Abbr|MP|Main Path}}
+|{{fbaicon|AUT}} [[FC Red Bull Salzburg|Red Bull Salzburg]] {{small|([[2025–26 Austrian Football Bundesliga|3rd]])}}
+|{{fbaicon|SCO}} [[Rangers F.C.|Rangers]] {{small|([[2025–26 Scottish Premiership|3rd]])}}
+|{{fbaicon|POL}} [[Jagiellonia Białystok]] {{small|([[2025–26 Ekstraklasa|3rd]])}}
+|{{fbaicon|SCO}} [[Heart of Midlothian F.C.|Heart of Midlothian]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL LP Q2]])}}
+|-
+|{{fbaicon|POL}} [[Górnik Zabrze]] {{small|([[2026–27 UEFA Champions League#Second qualifying round|CL LP Q2]])}}
+|colspan=3|
+|-
+!colspan=6|
+|-
+!colspan=2 rowspan=3|[[#Second qualifying round|Second qualifying round]]
+|{{fbaicon|NED}} [[FC Twente|Twente]] {{small|([[2025–26 Eredivisie|4th]])}}
+|{{fbaicon|POR}} [[S.L. Benfica|Benfica]] {{small|([[2025–26 Primeira Liga|3rd]])}}
+|{{fbaicon|BEL}} [[RSC Anderlecht|Anderlecht]] {{small|([[2025–26 Belgian Pro League|4th]])}}
+|{{fbaicon|CZE}} [[FC Hradec Králové|Hradec Králové]] {{small|([[2025–26 Czech First League|4th]])}}{{Cref2|Note CZE}}
+|-
+|{{fbaicon|TUR}} [[Beşiktaş J.K.|Beşiktaş]] {{small|([[2025–26 Süper Lig|4th]])}}
+|{{fbaicon|NOR}} [[Tromsø IL|Tromsø]] {{small|([[2025 Eliteserien|3rd]])}}
+|{{fbaicon|GRE}} [[PAOK FC|PAOK]] {{small|([[2025–26 Super League Greece|3rd]])}}
+|{{fbaicon|DEN}} [[FC Midtjylland|Midtjylland]] {{small|([[2025–26 Danish Cup|CW]])}}
+|-
+|{{fbaicon|SUI}} [[FC St. Gallen|St. Gallen]] {{small|([[2025–26 Swiss Cup|CW]])}}
+|{{fbaicon|ISR}} [[Maccabi Tel Aviv F.C.|Maccabi Tel Aviv]] {{small|([[2025–26 Israel State Cup|CW]])}}
+|{{fbaicon|CYP}} [[Pafos FC|Pafos]] {{small|([[2025–26 Cypriot Cup|CW]])}}
+|{{fbaicon|SWE}} [[Hammarby Fotboll|Hammarby IF]] {{small|([[2025 Allsvenskan|2nd]])}}
+|-
+!colspan=6|
+|-
+!colspan=2 rowspan=3|[[#First qualifying round|First qualifying round]]
+|{{fbaicon|CRO}} [[HNK Hajduk Split|Hajduk Split]] {{small|([[2025–26 Croatian Football League|2nd]])}}
+|{{fbaicon|SRB}} [[FK Vojvodina|Vojvodina]] {{small|([[2025–26 Serbian SuperLiga|2nd]])}}
+|{{fbaicon|UKR}} [[FC Dynamo Kyiv|Dynamo Kyiv]] {{small|([[2025–26 Ukrainian Cup|CW]])}}
+|{{fbaicon|HUN}} [[Ferencvárosi TC|Ferencváros]] {{small|([[2025–26 Magyar Kupa|CW]])}}
+|-
+|{{fbaicon|ROU}} [[FC Universitatea Cluj|Universitatea Cluj]] {{small|([[2025–26 Liga I|2nd]])}}
+|{{fbaicon|SVK}} [[MŠK Žilina|Žilina]] {{small|([[2025–26 Slovak Cup|CW]])}}
+|{{fbaicon|SVN}} [[NK Aluminij|Aluminij]] {{small|([[2025–26 Slovenian Football Cup|CW]])}}
+|{{fbaicon|BUL}} [[PFC CSKA Sofia|CSKA Sofia]] {{small|([[2025–26 Bulgarian Cup|CW]])}}
+|-
+|{{fbaicon|AZE}} [[Qarabağ FK|Qarabağ]] {{small|([[2025–26 Azerbaijan Premier League|2nd]])}}
+|{{fbaicon|IRL}} [[Derry City F.C.|Derry City]] {{small|([[2025 League of Ireland Premier Division|2nd]])}}
+|{{fbaicon|MDA}} [[FC Sheriff Tiraspol|Sheriff Tiraspol]] {{small|([[2025–26 Moldovan Cup|CW]])}}
+|{{fbaicon|ISL}} [[Vestri (men's football)|Vestri]] {{small|([[2025 Icelandic Men's Football Cup|CW]])}}
+|}
+
+Two teams not playing in a national top division are taking part in the competition: [[S.C.U. Torreense|Torreense]] ([[2026–27 Liga Portugal 2|2nd tier]]), [[Vestri (men's football)|Vestri]] ([[2026 1. deild karla|2nd tier]]).
+
+'''Notes'''
+{{Cnote2 Begin|liststyle=disc}}
+{{Cnote2|Note CZE|'''Czech Republic (CZE):''' [[MFK Karviná|Karviná]] originally qualified for the play-off round as Czech Cup winners, but were disqualified for their involvement in a [[2026 Czech football match-fixing scandal|match-fixing scandal]]. Viktoria Plzeň, who originally qualified for the second qualifying round, were subsequently promoted to the play-off round, with Hradec Králové moving up from the Conference League to replace them. Jablonec subsequently took Hradec Králové's Conference League spot.<!--<ref>https://disciplinary.uefa.com/02a7-210235a9ffb1-94d355b2f32c-1000/</ref>--><ref>{{cite web |title=MFK Karviná ineligible to participate in UEFA club competitions and replacements |website=UEFA.com |publisher=Union of European Football Associations |date=2 July 2026 |url=https://www.uefa.com/uefaeuropaleague/news/02a7-2102415476f1-9ae4d180640b-1000--mfk-karvina-ineligible-to-participate-in-uefa-club-competiti/ |access-date=3 July 2026}}</ref>}}
+{{Cnote2|Note RUS|'''Russia (RUS):''' On 28 February 2022, Russian football clubs and national teams were suspended from FIFA and UEFA competitions due to the [[Russian invasion of Ukraine]].<ref>{{cite news |url=https://www.bbc.com/sport/athletics/60560567 |title=Ukraine crisis: FIFA and UEFA suspend all Russian clubs and national teams |website=BBC Sport |publisher=British Broadcasting Corporation |date=28 February 2022 |access-date=28 February 2022}}</ref> The tables reflect Russia's ongoing suspension from UEFA competitions.<ref name="rus-susp-22/23">{{cite press release|url=https://www.uefa.com/news-media/news/0275-150c9887cacb-882c686f407f-1000/ |title=UEFA decisions for upcoming competitions relating to the ongoing suspension of Russian national teams and clubs |publisher=UEFA|date=2 May 2022 |access-date=2 May 2022}}</ref>}}
+{{Cnote2 end}}
+
+==Schedule==
+The schedule of the competition is as follows.<ref name=circular>{{cite magazine |url=https://editorial.uefa.com/resources/029d-1ea02fc38447-640d13cb2154-1000/20250901_circular_2025_49_en.zip |title=UEFA Circular Letter No49: Men's international match calendar and access list for the 2026/27 season |magazine=UEFA Circular Letter |publisher=[[UEFA|Union of European Football Associations]] |date=1 September 2025 |access-date=22 April 2026}}</ref> Matches are scheduled for Thursdays, apart from the final, which takes place on a Wednesday, though exceptionally can take place on Tuesdays or Wednesdays due to scheduling conflicts.
+
+{| class="wikitable" style="text-align:center"
+|+Schedule for 2026–27 UEFA Europa League
+|-
+!Phase
+!Round
+!Draw date
+!First leg
+!Second leg
+|-
+|rowspan="3"|Qualifying
+|First qualifying round
+|16 June 2026
+|9 July 2026
+|16 July 2026
+|-
+|Second qualifying round
+|17 June 2026
+|23 July 2026
+|30 July 2026
+|-
+|Third qualifying round
+|20 July 2026
+|6 August 2026
+|13 August 2026
+|-
+|Play-offs
+|Play-off round
+|3 August 2026
+|20 August 2026
+|27 August 2026
+|-
+|rowspan="8"|League phase
+|Matchday 1
+|rowspan="8"|28 August 2026
+|colspan="2"|16–17 September 2026
+|-
+|Matchday 2
+|colspan="2"|15 October 2026
+|-
+|Matchday 3
+|colspan="2"|22 October 2026
+|-
+|Matchday 4
+|colspan="2"|5 November 2026
+|-
+|Matchday 5
+|colspan="2"|26 November 2026
+|-
+|Matchday 6
+|colspan="2"|10 December 2026
+|-
+|Matchday 7
+|colspan="2"|21 January 2027
+|-
+|Matchday 8
+|colspan="2"|28 January 2027
+|-
+|rowspan="5"|Knockout phase
+|Knockout round play-offs
+|rowspan="1"|29 January 2027
+|18 February 2027
+|25 February 2027
+|-
+|Round of 16
+|26 February 2027
+|11 March 2027
+|18 March 2027
+|-
+|Quarter-finals
+|rowspan="3" {{N/a}}
+|8 April 2027
+|15 April 2027
+|-
+|Semi-finals
+|29 April 2027
+|6 May 2027
+|-
+|Final
+|colspan="2"|26 May 2027 at [[Waldstadion (Frankfurt)|Waldstadion]], [[Frankfurt]]
+|}
+
+==Qualifying rounds==
+{{main|1=2026–27 UEFA Europa League qualifying|l1=2026–27 UEFA Europa League qualifying rounds}}
+
+===First qualifying round===
+{{#lst:2026–27 UEFA Europa League qualifying|Q1}}
+
+===Second qualifying round===
+{{#lst:2026–27 UEFA Europa League qualifying|Q2}}
+
+===Third qualifying round===
+{{#lst:2026–27 UEFA Europa League qualifying|Q3}}
+
+==Play-off round==
+{{main|1=2026–27 UEFA Europa League qualifying#Play-off round|l1=2026–27 UEFA Europa League play-off round}}
+{{#lst:2026–27 UEFA Europa League qualifying|PO}}
+
+==League phase==
+{{main|2026–27 UEFA Europa League league phase}}
+<!-- MAIN MAP -->
+<div style="position:relative; float:right; width:660px; max-width:100%; margin-left:1em; overflow:visible; box-sizing:border-box;">
+{{Location map+ |Europe|width=570 |float=right |caption=Location of teams in the 2026–27 UEFA Europa League league phase |places=
+
+<!--Armenia-->
+{{Location map~|Europe|lat=40.1316|long=44.3319|label_size=80|label=[[FC Ararat-Armenia|Ararat-Armenia]]|position=left}}
+
+<!--Austria-->
+{{Location map~|Europe|lat=47.046111|long=15.454444|label_size=80|label=[[SK Sturm Graz|Sturm]]|position=top}}
+{{Location map~|Europe|lat=47.81626|long=12.99823|label_size=80|label=[[FC Red Bull Salzburg|Salzburg]]|position=left}}
+
+<!--Bulgaria-->
+{{Location map~|Europe|lat=42.698334|long=23.319941|label_size=80|label=[[PFC Levski Sofia|Levski]]|position=right}}
+
+<!--Croatia-->
+{{Location map~|Europe|lat=45.818858|long=16.018078|label_size=80|label=[[GNK Dinamo Zagreb|Dinamo]]|position=right}}
+
+<!--Cyprus-->
+{{location map~|Europe|lat=35.166667|long=33.366667|label_size=80|label=[[AC Omonia|Omonia]]|position=top}}
+
+<!--Czechia-->
+{{Location map~|Europe|lat=50.03042|long=14.28182|label_size=80|label=[[AC Sparta Prague|Sparta]]|position=right}}
+{{Location map~|Europe|lat=49.75|long=13.385556|label_size=80|label=[[FC Viktoria Plzeň|Plzeň]]|position=left}}
+
+<!--England-->
+{{Location map~|Europe|lat= 50.735278|long= -1.838333|label_size=80|label={{nowrap|[[AFC Bournemouth|Bournemouth]]}}|position=left}}
+{{Location map~|Europe|lat=51.3770|long=-0.0957|label_size=80|label=[[Crystal Palace F.C.|Crystal Palace]]|position=top}}
+{{Location map~|Europe|lat=54.906|long=-1.381|label_size=80|label=[[Sunderland A.F.C.|Sunderland]]|position=right}}
+
+<!--France-->
+{{Location map~|Europe|lat=43.2697|long=5.3958|label_size=80|label=[[Olympique de Marseille|Marseille]]|position=bottom}}
+{{Location map~|Europe|lat=48.107385|long=-1.712821|label_size=80|label=[[Stade Rennais FC|Rennes]]|position=left}}
+{{Location map~|Europe|lat=45.7485|long=4.8467|label_size=80|label=[[Olympique Lyonnais|Lyon]]|position=top}}
+
+<!--Germany-->
+{{Location map~|Europe|lat=51.038056|long=7.001944|label_size=80|label=[[Bayer 04 Leverkusen|Leverkusen]]|position=right}}
+{{Location map~|Europe|lat=49.2386|long=8.8885|label_size=80|label=[[TSG 1899 Hoffenheim|Hoffenheim]]|position=left}}
+
+<!--Greece-->
+{{Location map~|Europe|lat=37.9461|long=23.6644|label_size=80|label=[[Olympiacos F.C.|Olympiacos]]|position=left}}
+{{Location map~|Europe|lat=35.337 |long=25.114|label_size=80|label=[[OFI Crete F.C.|OFI]]|position=left}}
+
+<!--Hungary-->
+{{Location map~|Europe|lat=47.4979|long=19.0402|label_size=80|label=[[Ferencvárosi TC|Ferencváros]]|position=right}}
+
+<!--Israel-->
+{{Location map~|Europe|lat=33.37315|long=34.779361|label_size=80|label={{nowrap|[[Hapoel Be'er Sheva F.C.|H. Be'er Sheva]]}}<br>{{small|(see insert)}}|position=right}}
+{{Location map~|Europe|lat=32.45315|long=34.779361|mark=Arrow full down.svg|position=right}}
+
+<!--Italy-->
+{{Location map~|Europe|lat=45.109444|long=7.641111|label_size=80|label=[[Juventus FC|Juventus]]|position=bottom}}
+{{Location map~|Europe|lat=45.484461|long=9.147675|label_size=80|label=[[AC Milan|Milan]]|position=right}}
+
+<!--Netherlands-->
+{{Location map~|Europe|lat=52.612778|long=4.742222|label_size=80|label=[[AZ Alkmaar|AZ]]|position=top}}
+{{Location map~|Europe|lat=51.822451|long=5.837236|label_size=80|label=[[NEC Nijmegen|NEC]]|position=right}}
+
+<!--Norway-->
+{{Location map~|Europe|lat=59.9625|long=11.0635|label_size=80|label=[[Lillestrøm SK|Lillestrøm]]|position=right}}
+
+<!--Poland-->
+{{Location map~|Europe|lat=53.105972|long=23.149306|label_size=80|label=[[Jagiellonia Białystok|Jagiellonia]]|position=left}}
+{{Location map~|Europe|lat=52.3975|long=16.857778|label_size=80|label=[[Lech Poznań|Lech]]|position=left}}
+
+<!--Portugal-->
+{{Location map~|Europe|lat=38.7|long=-9.183333|label_size=80|label=[[S.L. Benfica|Benfica]]|position=bottom}}
+{{location map~|Europe|lat=39.0948969|long=-9.2592028|label_size=80|label=[[S.C.U. Torreense|Torreense]]|position=right}}
+
+<!--Scotland-->
+{{location map~|Europe|lat=55.84971|long=-4.20559|label_size=80|label=[[Celtic F.C.|Celtic]]|position=right}}
+
+<!--Slovenia-->
+{{Location map~|Europe|lat=46.246667|long=15.27|label_size=80|label=[[NK Celje|Celje]]|position=left}}
+
+<!--Spain-->
+{{Location map~|Europe|lat=42.211842|long=-8.739711|label_size=80|label={{nowrap|[[RC Celta de Vigo|Celta]]}}|position=right}}
+{{Location map~|Europe|lat=43.30138|long=-1.97362|label_size=80|label=[[Real Sociedad]]|position=top}}
+
+<!--Turkey-->
+{{Location map~|Europe|lat=41.074435|long=28.765670|label_size=80|label=[[Beşiktaş J.K.|Beşiktaş]]|position=right}}
+
+<!--Belgium-->
+{{Location map~|Europe|lat=50.846667|long=4.3525|label_size=80|label='''Brussels'''|mark=Black pog.svg|position=bottom}}
+
+{{Location map~|Europe|mark=TransparentPlaceholder.png|marksize=1|lat=60.5|long=-20|label_size=80|label=
+{{nowrap|'''Brussels teams'''}}<br />
+[[File:Red pog.svg|8px]] [[RSC Anderlecht|Anderlecht]]<br />
+[[File:Red pog.svg|8px]] [[Royale Union Saint-Gilloise|Union SG]]
+|position=right}}
+
+}}
+
+<!-- ISRAEL MAP / Picture in Picture style -->
+<div style="position:absolute; top:4px; right:4px; z-index:10; background:white; overflow:visible;">
+{{Location map+|Israel|width=100|float=none|caption=|places=
+{{Location map~|Israel|lat=31.27315|long=34.779361|label_size=80|label={{nowrap|[[Hapoel Be'er Sheva F.C.|H. Be'er Sheva]]}}|position=left}}
+}}
+</div>
+
+</div>
+
+[[FC Ararat-Armenia|Ararat-Armenia]], [[AFC Bournemouth|Bournemouth]], [[NK Celje|Celje]], [[Crystal Palace F.C.|Crystal Palace]], [[Jagiellonia Białystok]], [[Lillestrøm SK|Lillestrøm]], [[NEC Nijmegen|NEC]], [[OFI Crete F.C.|OFI]], [[Sunderland A.F.C.|Sunderland]] and [[S.C.U. Torreense|Torreense]] are making their debut appearances since the introduction of the group stage (although NEC had previously appeared in the UEFA Cup group stage). 
+
+Ararat-Armenia, Bournemouth, Lillestrøm, OFI, Sunderland and Torreense are making their debut appearances in a major UEFA competition group or league phase, with Bournemouth and Torreense qualifying for European football for the first time in their history.
+ 
+Ararat-Armenia became the first team from Armenia to play in the Europa League group stage or league phase. 
+
+A total of 22 national associations are being represented in the league phase.
+{{Clear}}
+===Table===
+{{:2026–27 UEFA Europa League league phase|transcludesection=Table}}
+
+===Results===
+{{:2026–27 UEFA Europa League league phase|show_matches=only|matches_format=series_split}}
+
+==Statistics==
+Statistics exclude qualifying rounds and play-off round.
+
+''Table correct as of 10 December 2026''
+
+===Top goalscorers===
+{|class="wikitable" style="text-align:center;white-space:nowrap"
+|-
+!Rank<ref>{{cite web|url=https://www.uefa.com/uefaeuropaleague/statistics/players/?sortBy=goals|title=UEFA Europa League – Top Scorers|website=UEFA.com|publisher=Union of European Football Associations|access-date=10 December 2026}}</ref>!!Player!!Team!!Goals!!Minutes played
+|-
+|1
+|align="left"|{{flagicon|NED}} [[Bryan Linssen]]
+|align="left"|{{fbaicon|NED}} [[NEC Nijmegen|NEC]]
+|6
+|523
+|-
+|rowspan="2"|2
+|align="left"|{{flagicon|FRA}} [[Randal Kolo Muani]]
+|align="left"|{{fbaicon|ITA}} [[Juventus FC|Juventus]]
+|rowspan="2"|5
+|304
+|-
+|align="left"|{{flagicon|COL}} [[Camilo Durán]]
+|align="left"|{{fbaicon|SCO}} [[Celtic F.C.|Celtic]]
+|402
+|-
+|rowspan="7"|4
+|align="left"|{{flagicon|BRA}} [[Rayan (footballer, born 2006)|Rayan]]
+|align="left"|{{fbaicon|ENG}} [[Bournemouth F.C.|Bournemouth]]
+|rowspan="7"|4
+|160
+|-
+|align="left"|{{flagicon|CZE}} [[Christophe Kabongo]]
+|align="left"|{{fbaicon|CZE}} [[FC Viktoria Plzeň|Viktoria Plzeň]]
+|318
+|-
+|align="left"|{{flagicon|KOS}} [[Fisnik Asllani]]
+|align="left"|{{fbaicon|GER}} [[TSG 1899 Hoffenheim|TSG Hoffenheim]]
+|335
+|-
+|align="left"|{{flagicon|CIV}} [[Oumar Diakité]]
+|align="left"|{{fbaicon|AUT}} [[SK Sturm Graz|Sturm Graz]]
+|343
+|-
+|align="left"|{{flagicon|GRE}} [[Taxiarchis Fountas]]
+|align="left"|{{fbaicon|GRE}} [[OFI Crete F.C.|OFI]]
+|367
+|-
+|align="left"|{{flagicon|ITA}} [[Alphadjo Cisse]]
+|align="left"|{{fbaicon|ITA}} [[AC Milan|Milan]]
+|427
+|-
+|align="left"|{{flagicon|CRO}} [[Dion Drena Beljo]]
+|align="left"|{{fbaicon|CRO}} [[GNK Dinamo Zagreb|Dinamo Zagreb]]
+|430
+|}
+
+==See also==
+*[[2026–27 UEFA Champions League]]
+*[[2026–27 UEFA Conference League]]
+*[[2026–27 UEFA Women's Champions League]]
+*[[2026–27 UEFA Women's Europa Cup]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*{{Official website|https://www.uefa.com/uefaeuropaleague/}}
+
+{{UEFA Europa League seasons}}
+{{2026–27 in European football (UEFA)}}
+{{2026–27 European club competitions}}
+
+{{DEFAULTSORT:UEFA Europa League}}
+[[Category:2026–27 UEFA Europa League| ]]
+[[Category:UEFA Europa League seasons|2026–27]]
+[[Category:2026–27 in European men's continental football|2]]
+[[Category:Current association football seasons]]

@@ -1,0 +1,1626 @@
+{{Short description|Association football competition}}
+{{Use dmy dates|date=April 2023}}
+{{Infobox international football competition
+| name = AFC Asian Cup
+| year = 2027
+| other_titles =AFC Asian Cup Saudi Arabia 2027
+| image = 2027 AFC Asian Cup logo.svg
+| image_size = 160
+| caption = 
+| host_country = Saudi Arabia
+| dates = 23 December 2027 – 21 January 2028
+| num_teams = 24
+| confederations = 1
+| venues = 8
+| cities = 3
+| prev_season = [[2023 AFC Asian Cup|2023]]
+| next_season = ''[[2032 AFC Asian Cup|2032]]''
+}}
+
+The '''2027 AFC Asian Cup''' will be the 19th edition of the [[AFC Asian Cup]], the quadrennial international men's [[association football|football]] championship of Asia organised by the [[Asian Football Confederation]] (AFC). The tournament will involve 24 national teams after the expansion in [[2019 AFC Asian Cup|2019]]. 
+
+Originally scheduled to be held in [[Saudi Arabia]] from 7 January to 5 February 2027,<ref name=2027host>{{cite news|url=https://www.the-afc.com/en/about_afc/afc_congress/news/saudi_arabia_confirmed_as_hosts_of_the_afc_asian_cup_2027.html|publisher=Asian Football Confederation|title=Saudi Arabia confirmed as hosts of the AFC Asian Cup 2027.|date=1 February 2023|access-date=2 February 2023}}</ref> the tournament was postponed to start from 23 December 2027 to 21 January 2028 due to "exceptional ⁠circumstances" associated with the [[Houthi–Saudi conflict]] and the [[2026 Iran war]].<ref>{{Cite news |date=2026-11-03 |title=Asian Cup postponed until December 2027, AFC says |url=https://www.reuters.com/sports/soccer/asian-cup-postponed-until-december-2027-afc-says-2026-11-03/ |access-date=2026-11-03 |work=Reuters |language=en}}</ref><ref>{{Cite web |title=Important update on AFC Asian Cup Saudi Arabia 2027™ |url=https://www.the-afc.com/en/national/afc_asian_cup.html/news/important-update-afc-asian-cup-saudi-arabia-2027%E2%84%A2 |access-date=2026-11-03 |website=the-AFC |language=en}}</ref> The tournament will then switch back to even-numbered years (as was the case from [[1956 AFC Asian Cup|1956]] to [[2004 AFC Asian Cup|2004]]) from the [[2032 AFC Asian Cup|2032]] edition onwards.<ref>{{cite news | url=https://www.the-afc.com/en/more/afc_news.html/news/afc-announces-discontinuation-of-bidding-process-for-afc-asian-cup-2031-and-2035-1?fbclid=IwY2xjawQpsuVleHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeDZ8bAnqeWkfGxJepNVOAqzhEdUXfB3Xj838Bpn9svc78zIJp0vDwetIKOBw_aem_xxjMIMF4HfVLICMnnR30uQ | title=AFC announces discontinuation of bidding process for AFC Asian Cup™ 2031 and 2035 | publisher=Asian Football Confederation | date=20 March 2026 | access-date=20 March 2026}}</ref><ref>{{cite news |last1=Church |first1=Michael |title=AFC halts bidding process for 2031, 2035 Asian Cup finals |url=https://www.reuters.com/sports/soccer/afc-halts-bidding-process-2031-2035-asian-cup-finals-2026-03-20/ |website=Reuters |date=20 March 2026 |access-date=20 March 2026}}</ref><ref>{{cite web | url=https://assets.the-afc.com/downloads/asian-cup/AFC-Asian-Cup-2032-Bidding-Regulations.pdf | title=AFC Asian Cup 2032 Bidding Regulations | publisher=Asian Football Confederation| date=3 September 2026 | accessdate=3 September 2026}}</ref>
+
+[[Qatar national football team|Qatar]] are the two-time defending champions, having won their first two titles in [[2019 AFC Asian Cup|2019]] and 2023.
+
+== Host selection ==
+{{main|2027 AFC Asian Cup bids}}
+AFC confirmed the list of member associations expressed their interests to host 2027 Asian Cup before the 30 June 2020 deadline,<ref>{{cite news|url=https://www.aseanfootball.org/v3/five-member-associations-express-interest-to-host-2027-afc-asian-cup/|title=Five Member Associations express interest to host 2027 AFC Asian Cup|publisher=ASEAN Football Federation|date=2 July 2020}}</ref> and they gave their necessary letters of undertaking in November.<ref>{{cite news |title=All five 2027 Asian Cup bidders meet latest deadline to submit documents |url=https://www.insidethegames.biz/articles/1100729/2027-asia-cup-latest-deadline |website=Inside the Games |publisher=Dunsar Media Company Limited |date=13 November 2020}}</ref> On 17 October 2022, the AFC Executive Committee announced that the host of the 2027 AFC Asian Cup would be chosen by the AFC Congress at its next meeting on 1 February 2023 in [[Manama]], Bahrain.<ref>{{cite news|url=https://www.the-afc.com/en/about_afc/committees/executive_committee/news/qatar_to_host_afc_asian_cup_2023_india_and_saudi_arabia_shortlisted_for_2027_edition.html|title=Qatar to host AFC Asian Cup 2023; India and Saudi Arabia shortlisted for 2027 edition|publisher=Asian Football Confederation|date=17 October 2022|access-date=17 October 2022}}</ref><ref>{{cite news |title=AFC Executive Committee (term 2023-2027): Final list of candidates confirmed |url=https://www.the-afc.com/en/about_afc/afc_congress/news/afc_executive_committee_term_2023-2027_final_list_of_candidates_confirmed.html |access-date=24 January 2023 |publisher=Asian Football Confederation|date=1 December 2022}}</ref> However, India, one of the last two bidders, withdrew on 5 December,<ref>{{cite web|url=https://www.the-aiff.com/article/aiff-statement-29|title=AIFF Statement|publisher=All India Football Federation|date=5 December 2022|access-date=5 December 2022}}</ref> leaving Saudi Arabia as the only remaining bidder. On 1 February, the AFC confirmed that Saudi Arabia won the bid and would host the tournament for the first time.<ref name=2027host/>
+
+== Venues ==
+{{OSM Location map|nolabels=1|width=340|height=315|coord={{coord|23.440|46.8}}|zoom=4|shapeD=circle|mark-sizeD=8|label-sizeD=12,background,outline|label-posD=west|shape-colorD=#005430|caption=Location of the host cities of the 2027 AFC Asian Cup.|label1='''[[Riyadh]]'''|mark-coord1={{Coord|24.86|46.696}}|label-pos1=southwest|mark-title1=[[Riyadh]]|mark-description1=[[King Fahd Sports City Stadium]] and 4 other venues|label2='''[[Jeddah]]'''|mark-coord2={{Coord|21.7632|39.1643}}|mark-title2=[[Jeddah]]|mark-description2=[[King Abdullah Sports City]] and [[Prince Abdullah Al-Faisal Sports City Stadium]]|label3='''[[Khobar]]'''|mark-coord3={{Coord|26.365|50.181}}|label-pos3=east|mark-title3=[[Khobar]]|mark-description3=[[Aramco Stadium]]}}
+
+The tournament will be played across eight stadiums in the cities of [[Riyadh]], [[Jeddah]], and [[Khobar]].<ref>{{cite news|url=https://www.the-afc.com/en/national/afc_asian_cup.html/news/dates-for-afc-asian-cup-saudi-arabia-2027%E2%84%A2-recommended|title=Two-year countdown: Dates for AFC Asian Cup Saudi Arabia 2027 confirmed|publisher=Asian Football Confederation|date=7 January 2025|accessdate=7 January 2025}}</ref><ref>{{cite web |title=AFC announces schedule, venues for 2027 Asian Cup in Saudi Arabia |url=https://www.argaam.com/en/article/articledetail/id/1780704 |access-date=11 December 2025|website=ArgaamPlus}}</ref><ref>{{cite news |title=Football chiefs set dates, name the eight stadiums for 2027 Asian Cup in Saudi Arabia |work=Arab News |date=8 January 2025 |url=https://www.arabnews.com/node/2585622/sport |access-date=11 December 2025}}</ref>
+
+{| class="wikitable sortable" style="text-align:center"
+|+
+! City
+! Stadium
+! Capacity
+! Image
+|-
+! rowspan="5" | [[Riyadh]]
+| [[King Fahd Sports City Stadium]]
+| '''70,000'''<br /><small>(after renovation)</small>
+| [[File:Flag of None.svg|200px]]
+|-
+| [[King Saud University Stadium]]
+| '''25,000'''
+| [[File:Inside King Saud University Stadium.jpg|200px]]
+|-
+| [[Kingdom Arena]]
+| '''30,000'''
+| [[File:Kingdom Arena during Al Hilal vs Al Ahli.jpg|200px]]
+|-
+| {{ill|Imam Mohammed University Stadium|ar|ملعب جامعة الإمام محمد بن سعود|lt=Imam Mohammad Ibn Saud University Stadium}}
+| '''21,000'''<br /><small>(after renovation)</small>
+| [[File:Flag of None.svg|200px]]
+|-
+| [[Al-Shabab Club Stadium|Al Shabab Stadium]]
+| '''14,000'''
+| [[File:Flag of None.svg|200px]]
+|-
+! rowspan="2" | [[Jeddah]]
+| [[King Abdullah Sports City Stadium]]
+| '''60,000'''
+| [[File:Jawhara Stadium.jpg|200px]]
+|-
+| [[Prince Abdullah Al-Faisal Sports City Stadium|Prince Abdullah Al Faisal Sports City Stadium]]
+| '''27,000'''
+| [[File:Prince Abdullah Al-Faisal Sports City.jpg|200px]]
+|-
+! [[Khobar]]
+| [[Aramco Stadium]]
+| '''45,000'''
+| [[File:Flag of None.svg|200px]]
+|}
+
+== Teams ==
+{{main|2027 AFC Asian Cup qualification}}
+
+[[File:2027 AFC Asian Cup qualification map.svg|thumb|Qualification status {{legend|#0000ff|Teams qualified}}{{legend|#ff0000|Teams failed to qualify}}{{legend|#000000|Withdrew or excluded}}{{legend|#dadada|Not an AFC member}}]]
+
+The first two rounds of qualification acted as part of the [[2026 FIFA World Cup qualification (AFC)|Asian qualification]] for the [[2026 FIFA World Cup]]. Saudi Arabia, which received automatic qualification for the Asian Cup as host, also participated in the qualifiers to qualify for the 2026 World Cup.<ref>{{cite web |url=http://www.the-afc.com/executive-committee/exco-approves-expanded-afc-asian-cup-finals |title=ExCo approves expanded AFC Asian Cup finals  |publisher=Asian Football Confederation |date=16 April 2014 |url-status=dead |archive-url=https://web.archive.org/web/20150503231420/http://www.the-afc.com/executive-committee/exco-approves-expanded-afc-asian-cup-finals |archive-date=3 May 2015}}</ref>
+
+The [[Northern Mariana Islands national football team|Northern Mariana Islands]], whose football association became the 47th full AFC member during the confederation's 30th Congress on 9 December 2020,<ref>{{cite news | url=https://www.the-afc.com/en/about_afc/afc_congress/afc_congress_2020/news/afc_congress_approves_nmifa’s_membership.html  | title=AFC Congress approves NMIFA's membership | publisher=Asian Football Confederation| date=10 December 2020 | access-date=20 March 2021}}</ref> was only eligible to enter the qualification tournament for the Asian Cup, but was ultimately excluded.<ref>{{cite news|url=https://www.the-afc.com/en/national/afc_asian_cup/news/six_teams_to_contest_qualifiers_playoff_for_saudi_arabia_2027.html|title=Six teams to contest Qualifiers Playoff for Saudi Arabia 2027|publisher=Asian Football Confederation|date=2 May 2024|access-date=2 May 2024}}</ref>
+
+=== Qualified teams ===
+[[Singapore national football team|Singapore]] qualified on merit for the first time, having only previously appeared in [[1984 AFC Asian Cup|1984]] as hosts.<ref>{{cite web |last=Lee |first=David |url=https://www.straitstimes.com/sport/football/singapore-secure-historic-asian-cup-qualification-with-spirited-comeback-2-1-win-over-hong-kong |title=Singapore secure historic Asian Cup qualification with spirited comeback 2-1 win over Hong Kong |work=The Straits Times |date=18 November 2025 }}</ref><ref name="h751">{{cite web | last=Mohan | first=Matthew | title=Asian Cup 'milestone' belongs to all of Singapore, say matchwinner Ilhan Fandi and Gavin Lee | website=Channel News Asia | date=19 November 2025 | url=https://www.channelnewsasia.com/singapore/asian-cup-singapore-lions-hong-kong-football-win-milestone-ilhan-fandi-gavin-lee-5475116 | access-date=19 November 2025}}</ref> [[Iran national football team|Iran]] extended their qualification record, having qualified 16 straight times for every edition since 1968. None of the South Asian national teams qualified, a first since 2015 and only the second time since 2007. No new teams qualified for this edition, the first since 2011 and only the second time since 1992.
+
+{| class="wikitable sortable" style="text-align: left;"
+|-
+!rowspan=2| Team
+!rowspan=2| Method of<br/>qualification
+!rowspan=2| Date of<br/>qualification
+!colspan=3| Appearances
+!rowspan=2| Previous best<br/>performance
+|-
+! data-sort-type="number"|Total
+! First
+! Last
+|-
+| {{fb|KSA}} || {{sort|*Hosts|Hosts}} || {{sort|01|1 February 2023}} || {{center|12th}} || {{center|[[1984 AFC Asian Cup|1984]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|01|'''Winners''' ([[1984 AFC Asian Cup|1984]], [[1988 AFC Asian Cup|1988]], [[1996 AFC Asian Cup|1996]])}}
+|-
+| {{fb|AUS}} || {{sort|2I1|[[2026 FIFA World Cup qualification – AFC second round#Group I|Second round Group I]] winners}} || {{sort|02|26 March 2024}} || {{center|6th}} || {{center|[[2007 AFC Asian Cup|2007]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|01|'''Winners''' ([[2015 AFC Asian Cup|2015]])}}
+|-
+| {{fb|IRQ}} || {{sort|2F1|[[2026 FIFA World Cup qualification – AFC second round#Group F|Second round Group F]] winners}} || {{sort|02|26 March 2024}} || {{center|11th}} || {{center|[[1972 AFC Asian Cup|1972]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|01|'''Winners''' ([[2007 AFC Asian Cup|2007]])}}
+|-
+| {{fb|IRN}} || {{sort|2E1|[[2026 FIFA World Cup qualification – AFC second round#Group E|Second round Group E]] winners}} || {{sort|02|26 March 2024}} || {{center|16th}} || {{center|[[1968 AFC Asian Cup|1968]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|01|'''Winners''' ([[1968 AFC Asian Cup|1968]], [[1972 AFC Asian Cup|1972]], [[1976 AFC Asian Cup|1976]])}}
+|-
+| {{fb|UZB}} || {{sort|2E2|[[2026 FIFA World Cup qualification – AFC second round#Group E|Second round Group E]] runners-up}} || {{sort|02|26 March 2024}} || {{center|9th}} || {{center|[[1996 AFC Asian Cup|1996]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|04|Fourth place ([[2011 AFC Asian Cup|2011]])}}
+|-
+| {{fb|QAT}} || {{sort|2A1|[[2026 FIFA World Cup qualification – AFC second round#Group A|Second round Group A]] winners}} || {{sort|02|26 March 2024}} || {{center|12th}} || {{center|[[1980 AFC Asian Cup|1980]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|01|'''Winners''' ([[2019 AFC Asian Cup|2019]], [[2023 AFC Asian Cup|2023]])}}
+|-
+| {{fb|UAE}} || {{sort|2H1|[[2026 FIFA World Cup qualification – AFC second round#Group H|Second round Group H]] winners}} || {{sort|02|26 March 2024}} || {{center|12th}} || {{center|[[1980 AFC Asian Cup|1980]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|02|Runners-up ([[1996 AFC Asian Cup|1996]])}}
+|-
+| {{fb|JPN}} || {{sort|2B1|[[2026 FIFA World Cup qualification – AFC second round#Group B|Second round Group B]] winners}} || {{sort|03|2 April 2024}} || {{center|11th}} || {{center|[[1988 AFC Asian Cup|1988]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|01|'''Winners''' ([[1992 AFC Asian Cup|1992]], [[2000 AFC Asian Cup|2000]], [[2004 AFC Asian Cup|2004]], [[2011 AFC Asian Cup|2011]])}}
+|-
+| {{fb|KOR}} || {{sort|2C1|[[2026 FIFA World Cup qualification – AFC second round#Group C|Second round Group C]] winners}} || {{sort|04|6 June 2024}} || {{center|16th}} || {{center|[[1956 AFC Asian Cup|1956]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|01|'''Winners''' ([[1956 AFC Asian Cup|1956]], [[1960 AFC Asian Cup|1960]])}}
+|-
+|{{fb|OMA}} || {{Sort|2D1|[[2026 FIFA World Cup qualification – AFC second round#Group D|Second round Group D]] winners}} || {{sort|04|6 June 2024}} || {{center|6th}} || {{center|[[2004 AFC Asian Cup|2004]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|06|Round of 16 ([[2019 AFC Asian Cup|2019]])}}
+|-
+| {{fb|PLE}} || {{sort|2I2|[[2026 FIFA World Cup qualification – AFC second round#Group I|Second round Group I]] runners-up}} || {{sort|04|6 June 2024}} || {{center|4th}} || {{center|[[2015 AFC Asian Cup|2015]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|06|Round of 16 ([[2023 AFC Asian Cup|2023]])}}
+|-
+|{{fb|BHR}} || {{sort|2H2|[[2026 FIFA World Cup qualification – AFC second round#Group H|Second round Group H]] runners-up}} || {{sort|04|6 June 2024}} || {{center|8th}} || {{center|[[1988 AFC Asian Cup|1988]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{Sort|04|Fourth place ([[2004 AFC Asian Cup|2004]])}}
+|-
+|{{fb|JOR}} || {{sort|2G1|[[2026 FIFA World Cup qualification – AFC second round#Group G|Second round Group G]] winners}} || {{sort|04|6 June 2024}} || {{center|6th}} || {{center|[[2004 AFC Asian Cup|2004]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|02|Runners-up ([[2023 AFC Asian Cup|2023]])}}
+|-
+|{{fb|CHN}} || {{sort|2C2|[[2026 FIFA World Cup qualification – AFC second round#Group C|Second round Group C]] runners-up}} || {{sort|05|11 June 2024}} || {{center|14th}} || {{center|[[1976 AFC Asian Cup|1976]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|02|Runners-up ([[1984 AFC Asian Cup|1984]], [[2004 AFC Asian Cup|2004]])}}
+|-
+|{{fb|IDN}} || {{sort|2F2|[[2026 FIFA World Cup qualification – AFC second round#Group F|Second round Group F]] runners-up}} || {{sort|05|11 June 2024}} || {{center|6th}} || {{center|[[1996 AFC Asian Cup|1996]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|06|Round of 16 ([[2023 AFC Asian Cup|2023]])}}
+|-
+|{{fb|PRK}} || {{Sort|2B2|[[2026 FIFA World Cup qualification – AFC second round#Group B|Second round Group B]] runners-up}} || {{sort|05|11 June 2024}} || {{center|6th}} || {{center|[[1980 AFC Asian Cup|1980]]}} || {{center|[[2019 AFC Asian Cup|2019]]}} || {{Sort|04|Fourth place ([[1980 AFC Asian Cup|1980]])}}
+|-
+|{{fb|KUW}} || {{sort|2A2|[[2026 FIFA World Cup qualification – AFC second round#Group A|Second round Group A]] runners-up}} || {{sort|05|11 June 2024}} || {{center|11th}} || {{center|[[1972 AFC Asian Cup|1972]]}} || {{center|[[2015 AFC Asian Cup|2015]]}} || {{sort|01|'''Winners''' ([[1980 AFC Asian Cup|1980]])}}
+|-
+|{{fb|KGZ}} || {{sort|2D2|[[2026 FIFA World Cup qualification – AFC second round#Group D|Second round Group D]] runners-up}} || {{sort|05|11 June 2024}} || {{center|3rd}} || {{center|[[2019 AFC Asian Cup|2019]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|06|Round of 16 ([[2019 AFC Asian Cup|2019]])}}
+|-
+|{{fb|SYR}} || {{sort|3E1|[[2027 AFC Asian Cup qualification – third round#Group E|Third round Group E]] winners}} || {{nowrap|{{sort|06|14 October 2025}}}} || {{center|8th}} || {{center|[[1980 AFC Asian Cup|1980]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|06|Round of 16 ([[2023 AFC Asian Cup|2023]])}}
+|-
+|{{fb|SGP}} || {{sort|3C1|[[2027 AFC Asian Cup qualification – third round#Group C|Third round Group C]] winners}} || {{nowrap|{{sort|07|18 November 2025}}}} || {{center|2nd}} || colspan=2|{{center|[[1984 AFC Asian Cup|1984]]}} || {{sort|07|Group stage ([[1984 AFC Asian Cup|1984]])}}
+|-
+|{{fb|VIE}} || {{sort|3F1|[[2027 AFC Asian Cup qualification – third round#Group F|Third round Group F]] winners}} || {{nowrap|{{sort|08|17 March 2026}}}}{{efn-ua|On 26 September 2025, FIFA [[Malaysian football naturalisation scandal|sanctioned]] the [[Football Association of Malaysia]] and seven players for using falsified eligibility documents. These players played in two [[2027 AFC Asian Cup qualification – third round|qualification matches]] against Nepal and Vietnam.<ref>{{cite news |title=FIFA sanctions Football Association of Malaysia and seven players |url=https://inside.fifa.com/legal/judicial-bodies/news/fifa-sanctions-football-association-of-malaysia-and-seven-players |publisher=FIFA |date=26 September 2025 |access-date=28 September 2025}}</ref> On 5 March 2026, the [[Court of Arbitration for Sport|CAS]] upheld the sanctions, and the AFC overturned Malaysia's wins against Nepal (on 25 March 2025) and Vietnam (on 10 June 2025) to 0–3 defeats on 17 March 2026.<ref>{{cite press release |date=17 March 2026 |title=VVC 20260317DC01 |url=https://assets.the-afc.com/downloads/disciplinary-matters/List-of-the-AFC-DEC-Decision-17-March-2026.pdf |archive-url=https://web.archive.org/web/20260317070058/https://assets.the-afc.com/downloads/disciplinary-matters/List-of-the-AFC-DEC-Decision-17-March-2026.pdf |archive-date=17 March 2026 |publisher=Asian Football Confederation |quote=2. The AFC Asian Cup 2027 (Qualifiers Final Round) match between Malaysia and Nepal which took place on 25 March 2025 is forfeited by Malaysia. Accordingly, applying Article 25.1 of the AFC Disciplinary and Ethics Code, Malaysia shall be considered to have lost the AFC Asian Cup 2027 (Qualifiers Final Round) match between Malaysia and Nepal which took place on 25 March 2025 by a score of 0–3. 3. The AFC Asian Cup 2027 (Qualifiers Final Round) match between Malaysia and Vietnam which took place on 10 June 2025 is forfeited by Malaysia. Accordingly, applying Article 25.1 of the AFC Disciplinary and Ethics Code, Malaysia shall be considered to have lost the AFC Asian Cup 2027 (Qualifiers Final Round) match between Malaysia and Vietnam which took place on 10 June 2025 by a score of 0–3.}}</ref> The decision effectively qualified Vietnam and eliminated Malaysia, and this date represents the day that the decision was announced.}} || {{center|6th}} || {{center|[[1956 AFC Asian Cup|1956]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|04|Fourth place ([[1956 AFC Asian Cup|1956]], [[1960 AFC Asian Cup|1960]])}}{{efn-ua|Both as [[South Vietnam national football team|South Vietnam]]}}
+|-
+|{{fb|THA}} || {{sort|3D1|[[2027 AFC Asian Cup qualification – third round#Group D|Third round Group D]] winners}} || {{nowrap|{{sort|09|31 March 2026}}}} || {{center|9th}} || {{center|[[1972 AFC Asian Cup|1972]]}} || {{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|03|Third place ([[1972 AFC Asian Cup|1972]])}}
+|-
+|{{fb|TJK}} || {{sort|3A1|[[2027 AFC Asian Cup qualification – third round#Group A|Third round Group A]] winners}} || {{nowrap|{{sort|09|31 March 2026}}}} || {{center|2nd}} || colspan=2|{{center|[[2023 AFC Asian Cup|2023]]}} || {{sort|05|Quarter-finals ([[2023 AFC Asian Cup|2023]])}}
+|-
+|{{fb|YEM}} || {{sort|3B1|[[2027 AFC Asian Cup qualification – third round#Group B|Third round Group B]] winners}} || {{nowrap|{{sort|10|4 June 2026}}}} || {{center|2nd{{efn-ua|name=C|Yemen once qualified for the [[1976 AFC Asian Cup]] as [[South Yemen national football team|South Yemen]], but according to FIFA and the AFC, the previous records of Yemen are registered as [[Yemen national football team|North Yemen]] instead.}}}} || colspan=2|{{center|[[2019 AFC Asian Cup|2019]]}} || {{sort|07|Group stage}} ([[2019 AFC Asian Cup|2019]])
+|}
+
+=== Draw ===
+The draw was originally supposed to be held on 11 April 2026,<ref>{{cite news |title=The Asian Football Confederation Announces the Date for the 2027 AFC Asian Cup Draw |url=https://www.ysscores.com/en/news/13878621/The-Asian-Football-Confederation-Announces-the-Date-for-the-2027-AFC-Asian-Cup-Draw |website=YSscores |access-date=11 February 2026 |date=25 December 2025}}</ref> but was postponed until 9 May 2026 (at the [[At-Turaif District]] in [[Diriyah]]) amidst concerns over the [[2026 Iran war]].<ref>{{cite news |title=New date for AFC Asian Cup Saudi Arabia 2027 Final Draw confirmed |url=https://www.the-afc.com/en/national/afc_asian_cup.html/news/new-date-for-afc-asian-cup-saudi-arabia-2027%E2%84%A2-final-draw-confirmed|publisher=Asian Football Confederation|access-date=15 April 2026 |date=15 April 2026}}</ref>
+
+{| class="wikitable" style="white-space: nowrap;"
+|+From the April 2026 [[FIFA Men's World Ranking|FIFA World Rankings]]<ref>{{cite web|url=https://inside.fifa.com/fifa-rankings/world-ranking/men?dateId=FRS_Male_Football_20260119|title=FIFA World Rankings|publisher=FIFA|access-date=1 April 2026}}</ref>
+|-
+!width=25%| Pot 1
+!width=25%| Pot 2
+!width=25%| Pot 3
+!width=25%| Pot 4
+|-
+|{{fb|KSA}} (61) ''(hosts)''<br>{{fb|JPN}} (18)<br>{{fb|IRN}} (21)<br>{{fb|KOR}} (25)<br>{{fb|AUS}} (27)<br>{{fb|UZB}} (50)
+|{{fb|QAT}} (55)<br>{{fb|IRQ}} (57)<br>{{fb|JOR}} (63)<br>{{fb|UAE}} (68)<br>{{fb|OMA}} (79)<br>{{fb|SYR}} (84)
+|{{fb|BHR}} (91)<br>{{fb|THA}} (93)<br>{{fb|CHN}} (94)<br>{{fb|PLE}} (95)<br>{{fb|VIE}} (99)<br>{{fb|TJK}} (103)<br>
+|{{fb|KGZ}} (107)<br>{{fb|PRK}} (118)<br>{{fb|IDN}} (122)<br>{{fb|KUW}} (134)<br>{{fb|SIN}} (147)<br>{{fb|YEM}} (149)
+|}
+
+====Draw result====
+The groups were confirmed following the draw:
+
+{| class="wikitable" style="display:inline-table;"
+|-
+|+ [[#Group A|Group A]]
+|-
+! {{Tooltip|Pos|Position}} ||width=140|Team
+|-
+| align=center| A1 || {{fb|KSA}}
+|-
+| align=center| A2 || {{fb|KUW}}
+|-
+| align=center| A3 || {{fb|OMA}}
+|-
+| align=center| A4 || {{fb|PLE}}
+|}
+
+{| class="wikitable" style="display:inline-table;"
+|-
+|+ [[#Group B|Group B]]
+|-
+! {{Tooltip|Pos|Position}} ||width=140|Team
+|-
+| align=center| B1 || {{fb|UZB}}
+|-
+| align=center| B2 || {{fb|BHR}}
+|-
+| align=center| B3 || {{fb|PRK}}
+|-
+| align=center| B4 || {{fb|JOR}}
+|}
+
+{| class="wikitable" style="display:inline-table;"
+|-
+|+ [[#Group C|Group C]]
+|-
+! {{Tooltip|Pos|Position}} ||width=140|Team
+|-
+| align=center| C1 || {{fb|IRN}}
+|-
+| align=center| C2 || {{fb|SYR}}
+|-
+| align=center| C3 || {{fb|KGZ}}
+|-
+| align=center| C4 || {{fb|CHN}}
+|}
+
+{| class="wikitable" style="display:inline-table;"
+|-
+|+ [[#Group D|Group D]]
+|-
+! {{Tooltip|Pos|Position}} ||width=140|Team
+|-
+| align=center| D1 || {{fb|AUS}}
+|-
+| align=center| D2 || {{fb|TJK}}
+|-
+| align=center| D3 || {{fb|IRQ}}
+|-
+| align=center| D4 || {{fb|SIN}}
+|}
+
+{| class="wikitable" style="display:inline-table;"
+|-
+|+ [[#Group E|Group E]]
+|-
+! {{Tooltip|Pos|Position}} ||width=140|Team
+|-
+| align=center| E1 || {{fb|KOR}}
+|-
+| align=center| E2 || {{fb|UAE}}
+|-
+| align=center| E3 || {{fb|VIE}}
+|-
+| align=center| E4 || {{fb|YEM}}
+|}
+
+{| class="wikitable" style="display:inline-table;"
+|-
+|+ [[#Group F|Group F]]
+|-
+! {{Tooltip|Pos|Position}} ||width=140|Team
+|-
+| align=center| F1 || {{fb|JPN}}
+|-
+| align=center| F2 || {{fb|QAT}}
+|-
+| align=center| F3 || {{fb|THA}}
+|-
+| align=center| F4 || {{fb|IDN}}
+|}
+
+==Officiating==
+On 24 September 2026, the AFC announced the list of 24 referees, 41 assistant referees, and 11 video match officials for the tournament.<ref>{{cite news|url=https://www.the-afc.com/en/about_afc/referees.html/news/record-76-match-officials-confirmed-for-afc-asian-cup-saudi-arabia-2027%E2%84%A2|title=Record 76 match officials confirmed for AFC Asian Cup Saudi Arabia 2027™|publisher=Asian Football Confederation|date=24 September 2026|access-date=24 September 2026}}</ref><ref>{{cite web|url=https://assets.the-afc.com/2027_AFC_Asian_Cup/Appointment-of-Match-Officials-_AFC-Asian-Cup-Saudi-Arabia-2027.pdf|title=List of Appointed Match Officials|publisher=Asian Football Confederation|date=24 September 2026|access-date=24 September 2026}}</ref>
+
+;Referees
+{{colbegin|colwidth=18em}}
+*{{fbaicon|AUS}} [[Alex King (referee)|Alex King]]
+*{{fbaicon|AUS}} [[Alireza Faghani]]
+*{{fbaicon|BHR}} [[Ammar Mahfoodh]]
+*{{fbaicon|CHN}} [[Ma Ning (referee)|Ma Ning]]
+*{{fbaicon|IRN}} [[Mooud Bonyadifard]]
+*{{fbaicon|IRQ}} [[Zaid Thamer Mohammed]]
+*{{fbaicon|JPN}} [[Yusuke Araki]]
+*{{fbaicon|JOR}} [[Adham Makhadmeh]]
+*{{fbaicon|KUW}} [[Abdullah Jamali]]
+*{{fbaicon|KUW}} [[Ahmad Al-Ali]]
+*{{fbaicon|LTU}} [[Donatas Rumšas]]
+*{{fbaicon|MAS}} [[Nazmi Nasaruddin]]
+*{{fbaicon|OMA}} [[Qasim Al-Hatmi]]
+*{{fbaicon|QAT}} [[Abdulrahman Al-Jassim]]
+*{{fbaicon|QAT}} [[Salman Falahi]]
+*{{fbaicon|KSA}} [[Mohammed Al-Hoish]]
+*{{fbaicon|KSA}} [[Khalid Al-Turais]]
+*{{fbaicon|KOR}} [[Choi Hyun-jai]]
+*{{fbaicon|KOR}} [[Kim Jong-hyeok]]
+*{{fbaicon|KOR}} [[Kim Yu-jeong]]
+*{{fbaicon|UAE}} [[Omar Al-Ali]]
+*{{fbaicon|UAE}} [[Adel Al-Naqbi]]
+*{{fbaicon|UZB}} [[Asker Nadjafaliev]]
+*{{fbaicon|UZB}} [[Ilgiz Tantashev]]
+{{colend}}
+
+;Assistant referees
+{{colbegin|colwidth=18em}}
+*{{fbaicon|AUS}} George Lakrindis
+*{{fbaicon|AUS}} James Andrew Lindsay
+*{{fbaicon|AUS}} Andrew Meimarakis
+*{{fbaicon|BHR}} Abdulla Al-Rowaimi
+*{{fbaicon|BHR}} Mohamed Salman
+*{{fbaicon|CHN}} Luo Zheng
+*{{fbaicon|CHN}} Zhou Fei
+*{{fbaicon|IRN}} Bahman Abdollahiharouni
+*{{fbaicon|IRN}} Farhad Moravveji
+*{{fbaicon|IRQ}} Ameer Al-Windawi
+*{{fbaicon|IRQ}} Hayder Ubaydee
+*{{fbaicon|JPN}} Ando Kohei
+*{{fbaicon|JPN}} Watanabe Kota
+*{{fbaicon|JOR}} Mohammad Al-Kalaf
+*{{fbaicon|JOR}} Ahmad Al-Roalle
+*{{fbaicon|KUW}} Ahmad Abbas
+*{{fbaicon|KUW}} Ali Jraq
+*{{fbaicon|KUW}} Saoud Al-Shemali
+*{{fbaicon|LTU}} Aleksandr Radiuš
+*{{fbaicon|LTU}} Dovydas Sužiedelis
+*{{fbaicon|MAS}} Mohamad Mu Azi Bin Zainal Abidin
+*{{fbaicon|MAS}} Mohamad Zairul Bin Khalil Tan
+*{{fbaicon|OMA}} Hamed Al-Ghafri
+*{{fbaicon|OMA}} Nasser Ambusaidi
+*{{fbaicon|PLE}} [[Heba Saadia]]
+*{{fbaicon|QAT}} Majid Al-Shammari
+*{{fbaicon|QAT}} Saoud Al-Maqaleh
+*{{fbaicon|QAT}} Taleb Al-Marri
+*{{fbaicon|KSA}} Zaid Al-Shammari
+*{{fbaicon|KSA}} Abdulrahim Al-Shammari
+*{{fbaicon|KSA}} Saad Al-Subaie
+*{{fbaicon|KOR}} Cheon Jin-hee
+*{{fbaicon|KOR}} Jang Jong-pil
+*{{fbaicon|KOR}} Park Kyun-yong
+*{{fbaicon|UAE}} Jasem Al-Ali
+*{{fbaicon|UAE}} Sabet Al-Ali
+*{{fbaicon|UAE}} Mohamed Al-Hammadi
+*{{fbaicon|UZB}} Timur Gaynullin
+*{{fbaicon|UZB}} Bakhtiyorkhuja Shavkatov
+*{{fbaicon|UZB}} Andrey Tsapenko
+*{{fbaicon|VIE}} Hà Thị Phượng
+{{colend}}
+
+;Video match officials
+{{colbegin|colwidth=18em}}
+*{{fbaicon|AUS}} [[Shaun Evans (referee)|Shaun Evans]]
+*{{fbaicon|CHN}} [[Fu Ming]]
+*{{fbaicon|ITA}} [[Marco Di Bello]]
+*{{fbaicon|JPN}} [[Jumpei Iida]]
+*{{fbaicon|QAT}} [[Khamis Al-Marri]]
+*{{fbaicon|KSA}} [[Abdullah Al-Shehri]]
+*{{fbaicon|SGP}} [[Muhammad Taqi (referee)|Muhammad Taqi]]
+*{{fbaicon|KOR}} [[Kim Woo-sung (referee)|Kim Woo-sung]]
+*{{fbaicon|THA}} [[Sivakorn Pu-udom]]
+*{{fbaicon|UAE}} [[Mohammed Obaid Khadim]]
+*{{fbaicon|UZB}} [[Firdavs Norsafarov]]
+{{colend}}
+
+== Group stage ==
+
+{{Hatnote|All times are local, [[Saudi Arabia Standard Time|SAST]] ([[UTC+03:00|UTC+3]]).}}
+
+=== Group A ===
+{{main|2027 AFC Asian Cup Group A}}
+{{2027 AFC Asian Cup group tables|Group A|only_pld_pts=no_hide_class_rules}}
+
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|KSA}}
+|score      = Match 1
+|team2      = {{fb|PLE}}
+|goals1     =
+|goals2     =
+|stadium    = [[King Fahd Sports City Stadium]]
+|location   = [[Riyadh]]
+|attendance =
+|referee    =
+|report     =
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|KUW}}
+|score      = Match 3
+|team2      = {{fb|OMA}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[King Saud University Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+----
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|PLE}}
+|score      = Match 13
+|team2      = {{fb|KUW}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Aramco Stadium]]
+|location   = [[Khobar]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|OMA}}
+|score      = Match 15
+|team2      = {{fb|KSA}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[King Fahd Sports City Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+----
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|OMA}}
+|score      = Match 27
+|team2      = {{fb|PLE}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[King Saud University Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|KSA}}
+|score      = Match 28
+|team2      = {{fb|KUW}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[King Abdullah Sports City Stadium]]
+|location   = [[Jeddah]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+
+=== Group B ===
+{{main|2027 AFC Asian Cup Group B}}
+{{2027 AFC Asian Cup group tables|Group B|only_pld_pts=no_hide_class_rules}}
+
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|BHR}}
+|score      = Match 2
+|team2      = {{fb|PRK}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Imam Mohammad Ibn Saud Islamic University|Imam Mohammad Ibn Saud University Stadium]] 
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       =
+|team1      = {{fb-rt|UZB}}
+|score      = Match 4
+|team2      = {{fb|JOR}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[King Abdullah Sports City Stadium]]
+|location   = [[Jeddah]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+----
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|PRK}}
+|score      = Match 14
+|team2      = {{fb|UZB}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Kingdom Arena]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|JOR}}
+|score      = Match 16
+|team2      = {{fb|BHR}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[King Abdullah Sports City Stadium]]
+|location   = [[Jeddah]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+----
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|PRK}}
+|score      = Match 25
+|team2      = {{fb|JOR}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Imam Mohammad Ibn Saud Islamic University|Imam Mohammad Ibn Saud University Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|UZB}}
+|score      = Match 26
+|team2      = {{fb|BHR}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Prince Abdullah Al-Faisal Sports City Stadium|Prince Abdullah Al Faisal Sports City Stadium]]
+|location   = [[Jeddah]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+
+=== Group C ===
+{{main|2027 AFC Asian Cup Group C}}
+{{2027 AFC Asian Cup group tables|Group C|only_pld_pts=no_hide_class_rules}}
+
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|IRN}}
+|score      = Match 6
+|team2      = {{fb|CHN}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Kingdom Arena]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|SYR}}
+|score      = Match 7
+|team2      = {{fb|KGZ}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[King Fahd Sports City Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+----
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|KGZ}}
+|score      = Match 17
+|team2      = {{fb|IRN}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Al-Shabab Club Stadium|Al Shabab Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|CHN}}
+|score      = Match 19
+|team2      = {{fb|SYR}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Prince Abdullah Al-Faisal Sports City Stadium|Prince Abdullah Al Faisal Sports City Stadium]]
+|location   = [[Jeddah]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+----
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|IRN}}
+|score      = Match 29
+|team2      = {{fb|SYR}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[King Fahd Sports City Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|KGZ}}
+|score      = Match 30
+|team2      = {{fb|CHN}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Kingdom Arena]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+
+=== Group D ===
+{{main|2027 AFC Asian Cup Group D}}
+{{2027 AFC Asian Cup group tables|Group D|only_pld_pts=no_hide_class_rules}}
+
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|AUS}}
+|score      = Match 5
+|team2      = {{fb|SGP}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Aramco Stadium]]
+|location   = [[Khobar]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|TJK}}
+|score      = Match 9
+|team2      = {{fb|IRQ}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Al-Shabab Club Stadium|Al Shabab Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+----
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|IRQ}}
+|score      = Match 18
+|team2      = {{fb|AUS}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[King Saud University Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|SGP}}
+|score      = Match 20
+|team2      = {{fb|TJK}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Imam Mohammad Ibn Saud Islamic University|Imam Mohammad Ibn Saud University Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+----
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|AUS}}
+|score      = Match 31
+|team2      = {{fb|TJK}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Al-Shabab Club Stadium|Al Shabab Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|IRQ}}
+|score      = Match 32
+|team2      = {{fb|SGP}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Aramco Stadium]]
+|location   = [[Khobar]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+
+=== Group E ===
+{{main|2027 AFC Asian Cup Group E}}
+{{2027 AFC Asian Cup group tables|Group E|only_pld_pts=no_hide_class_rules}}
+
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|KOR}}
+|score      = Match 8
+|team2      = {{fb|YEM}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[King Abdullah Sports City Stadium]]
+|location   = [[Jeddah]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|UAE}}
+|score      = Match 11
+|team2      = {{fb|VIE}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Imam Mohammad Ibn Saud Islamic University|Imam Mohammad Ibn Saud University Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+----
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|VIE}}
+|score      = Match 21
+|team2      = {{fb|KOR}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Kingdom Arena]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|YEM}}
+|score      = Match 22
+|team2      = {{fb|UAE}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[King Fahd Sports City Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+----
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|KOR}}
+|score      = Match 35
+|team2      = {{fb|UAE}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Imam Mohammad Ibn Saud Islamic University|Imam Mohammad Ibn Saud University Stadium]]
+|location   = [[Riyadh]]
+|attendance =
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|VIE}}
+|score      = Match 36
+|team2      = {{fb|YEM}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Prince Abdullah Al-Faisal Sports City Stadium|Prince Abdullah Al Faisal Sports City Stadium]]
+|location   = [[Jeddah]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+
+=== Group F ===
+{{main|2027 AFC Asian Cup Group F}}
+{{2027 AFC Asian Cup group tables|Group F|only_pld_pts=no_hide_class_rules}}
+
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|JPN}}
+|score      = Match 10
+|team2      = {{fb|IDN}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Prince Abdullah Al-Faisal Sports City Stadium|Prince Abdullah Al Faisal Sports City Stadium]]
+|location   = [[Jeddah]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+| date = TBA
+| time = 
+| team1 = {{fb-rt|QAT}}
+| score = Match 12
+| team2 = {{fb|THA}}
+| goals1 = 
+| goals2 = 
+| stadium = [[King Saud University Stadium|King Saud University Stadium]]
+| location = [[Riyadh]]
+| attendance = 
+| referee = 
+| report = 
+| event = 
+| round = 
+| score1 = 
+| score2 = 
+}}
+----
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|THA}}
+|score      = Match 23
+|team2      = {{fb|JPN}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Al-Shabab Club Stadium|Al Shabab Stadium]]
+|location   = [[Riyadh]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|IDN}}
+|score      = Match 24
+|team2      = {{fb|QAT}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[Aramco Stadium]]
+|location   = [[Khobar]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+----
+{{Football box
+| date = TBA
+| time = 
+| team1 = {{fb-rt|JPN}}
+| score = Match 33
+| team2 = {{fb|QAT}}
+| goals1 = 
+| goals2 = 
+| stadium = [[King Saud University Stadium|King Saud University Stadium]]
+| location = [[Riyadh]]
+| attendance = 
+| referee = 
+| report = 
+| event = 
+| round = 
+| score1 = 
+| score2 = 
+}}
+{{Football box
+|date       = TBA
+|time       = 
+|team1      = {{fb-rt|THA}}
+|score      = Match 34
+|team2      = {{fb|IDN}}
+|goals1     = 
+|goals2     = 
+|stadium    = [[King Abdullah Sports City Stadium]]
+|location   = [[Jeddah]]
+|attendance = 
+|referee    = 
+|report     = 
+}}
+
+=== Ranking of third-placed teams ===
+The four best third-placed teams from the six groups advanced to the knockout stage along with the six group winners and six runners-up.
+
+{{2027 AFC Asian Cup group tables|3rd place}}
+
+== Knockout stage ==
+<!--{{main|2027 AFC Asian Cup knockout stage}}-->
+In the knockout stage, [[Overtime (sports)#Association football|extra time]] and a [[penalty shoot-out (association football)|penalty shoot-out]] will be used to decide the winner if necessary.
+{| class="wikitable" style="text-align:center"
+|-
+! colspan="6" |Third-placed teams<br>qualify from groups
+! rowspan="16" |
+!1A<br>vs
+!1B<br>vs
+!1C<br>vs
+!1D<br>vs
+|-
+|'''A'''||'''B'''||'''C'''||'''D'''|| || ||3C||3D||3A||3B
+|-
+|'''A'''||'''B'''||'''C'''|| ||'''E'''|| ||3C||3A||3B||3E
+|-
+|'''A'''||'''B'''||'''C'''|| || ||'''F'''||3C||3A||3B||3F
+|-
+|'''A'''||'''B'''|| ||'''D'''||'''E'''|| ||3D||3A||3B||3E
+|-
+|'''A'''||'''B'''|| ||'''D'''|| ||'''F'''||3D||3A||3B||3F
+|-
+|'''A'''||'''B'''|| || ||'''E'''||'''F'''||3E||3A||3B||3F
+|-
+|'''A'''|| ||'''C'''||'''D'''||'''E'''|| ||3C||3D||3A||3E
+|-
+|'''A'''|| ||'''C'''||'''D'''|| ||'''F'''||3C||3D||3A||3F
+|-
+|'''A'''|| ||'''C'''|| ||'''E'''||'''F'''||3C||3A||3F||3E
+|-
+|'''A'''|| || ||'''D'''||'''E'''||'''F'''||3D||3A||3F||3E
+|-
+| ||'''B'''||'''C'''||'''D'''||'''E'''|| ||3C||3D||3B||3E
+|-
+| ||'''B'''||'''C'''||'''D'''|| ||'''F'''||3C||3D||3B||3F
+|-
+| ||'''B'''||'''C'''|| ||'''E'''||'''F'''||3E||3C||3B||3F
+|-
+| ||'''B'''|| ||'''D'''||'''E'''||'''F'''||3E||3D||3B||3F
+|-
+| || ||'''C'''||'''D'''||'''E'''||'''F'''||3C||3D||3F||3E
+|}
+
+=== Bracket ===
+{{#invoke:RoundN|N16
+|style=white-space:nowrap|widescore=yes|bold_winner=high|3rdplace=no
+|RD1=[[#Round of 16|Round of 16]]
+|RD2=[[#Quarter-finals|Quarter-finals]]
+|RD3=[[#Semi-finals|Semi-finals]]
+|RD4=[[#Final|Final]]
+<!-- Date-Place|Team 1|Score 1|Team 2|Score 2 -->
+<!--Round of 16-->
+| TBA – [[Kingdom Arena|Riyadh (Kingdom)]] |<!--{{fb|}}-->Runner-up Group A||<!--{{fb|}}-->Runner-up Group C|
+| TBA – [[Imam Mohammad Ibn Saud Islamic University|Riyadh (Imam Mohammad)]] |<!--{{fb|}}-->Winner Group D||<!--{{fb|}}-->Third Group B/E/F|
+| TBA –  [[Al-Shabab Club Stadium|Riyadh (Al Shabab)]] |<!--{{fb|}}-->Winner Group B||<!--{{fb|}}-->Third Group A/C/D|
+| TBA – [[King Fahd Sports City Stadium|Riyadh (King Fahd)]] |<!--{{fb|}}-->Winner Group F||<!--{{fb|}}-->Runner-up Group E|
+| TBA – [[King Abdullah Sports City Stadium|Jeddah (King Abdullah)]] |<!--{{fb|}}-->Winner Group C||<!--{{fb|}}-->Third Group A/B/F|
+| TBA – [[King Saud University Stadium|Riyadh (King Saud)]] |<!--{{fb|}}-->Winner Group E||<!--{{fb|}}-->Runner-up Group D|
+| TBA – [[Aramco Stadium|Khobar]]|<!--{{fb|}}-->Winner Group A||<!--{{fb|}}-->Third Group C/D/E|
+| TBA – [[Prince Abdullah Al-Faisal Sports City Stadium|Jeddah (Prince Abdullah)]] |<!--{{fb|}}-->Runner-up Group B||<!--{{fb|}}-->Runner-up Group F|
+<!--Quarter-finals-->
+| TBA – [[Kingdom Arena|Riyadh (Kingdom)]] |<!--{{fb|}}-->Winner Match 37||<!--{{fb|}}-->Winner Match 39|
+| TBA – [[King Abdullah Sports City Stadium|Jeddah (King Abdullah)]]|<!--{{fb|}}-->Winner Match 38||<!--{{fb|}}-->Winner Match 41|
+| TBA – [[King Fahd Sports City Stadium|Riyadh (King Fahd)]] |<!--{{fb|}}-->Winner Match 44||<!--{{fb|}}-->Winner Match 43|
+| TBA – [[Aramco Stadium|Khobar]]|<!--{{fb|}}-->Winner Match 40||<!--{{fb|}}-->Winner Match 42|
+<!--Semi-finals-->
+| TBA – [[Aramco Stadium|Khobar]]|<!--{{fb|}}-->Winner Match 46||<!--{{fb|}}-->Winner Match 45|
+| TBA – [[King Abdullah Sports City Stadium|Jeddah (King Abdullah)]] |<!--{{fb|}}-->Winner Match 47||<!--{{fb|}}-->Winner Match 48|
+<!--Final-->
+| TBA – [[King Fahd Sports City Stadium|Riyadh (King Fahd)]] |<!--{{fb|}}-->Winner Match 49||<!--{{fb|}}-->Winner Match 50|
+}}<section end="Bracket" />
+''All times are local, [[Saudi Arabia Standard Time|SAST]] ([[UTC+03:00|UTC+3]]).''
+
+=== Round of 16 ===
+{{Football box
+| date = TBA
+| time = 
+| team1 = Runner-up Group A <!--{{fb-rt|}}-->
+| score = Match 37
+| aet = 
+| team2 = Runner-up Group C <!--{{fb-rt|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[Kingdom Arena]]
+| location = [[Riyadh]]
+| attendance = 
+| referee = 
+| report = 
+}}
+----
+{{Football box
+| date = TBA
+| time = 
+| team1 = Winner Group B <!--{{fb-rt|}}-->
+| score = Match 38
+| aet = 
+| team2 = Third Group A/C/D <!--{{fb-rt|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[Al-Shabab Club Stadium|Al Shabab Stadium]]
+| location = [[Riyadh]]
+| attendance = 
+| referee = 
+| report = 
+}}
+----
+{{Football box
+| date = TBA
+| time = 
+| team1 = Winner Group D <!--{{fb-rt|}}-->
+| score = Match 39
+| aet = 
+| team2 = Third Group B/E/F <!--{{fb|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[Imam Mohammad Ibn Saud Islamic University|Imam Mohammad Ibn Saud University Stadium]]
+| location = [[Riyadh]]
+| attendance = 
+| referee = 
+| report = 
+}}
+----
+{{Football box
+| date = TBA
+| time = 
+| team1 = Winner Group A <!--{{fb-rt|}}-->
+| score = Match 40
+| aet = 
+| team2 = Third Group C/D/E <!--{{fb|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[Aramco Stadium]]
+| location = [[Khobar]]
+| attendance = 
+| referee = 
+| report = 
+}}
+----
+{{Football box
+| date = TBA
+| time = 
+| team1 = Winner Group F <!--{{fb-rt|}}-->
+| score = Match 41
+| aet = 
+| team2 = Runner-up Group E <!--{{fb|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[King Fahd Sports City Stadium]]
+| location = [[Riyadh]]
+| attendance = 
+| referee = 
+| report = 
+}}
+----
+{{Football box
+| date = TBA
+| time = 
+| team1 = Runner-up Group B <!--{{fb-rt|}}-->
+| score = Match 42
+| aet = 
+| team2 = Runner-up Group F <!--{{fb|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[Prince Abdullah Al-Faisal Sports City Stadium|Prince Abdullah Al Faisal Sports City Stadium]]
+| location = [[Jeddah]]
+| attendance = 
+| referee = 
+| report = 
+}}
+----
+{{Football box
+| date = TBA
+| time = 
+| team1 = Winner Group E <!--{{fb-rt|}}-->
+| score = Match 43
+| aet = 
+| team2 = Runner-up Group D<!--{{fb|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[King Saud University Stadium]]
+| location = [[Riyadh]]
+| attendance = 
+| referee = 
+| report = 
+}}
+----
+{{Football box
+| date = TBA
+| time = 
+| team1 = Winner Group C <!--{{fb-rt|}}-->
+| score = Match 44
+| aet = 
+| team2 = Third Group A/B/F <!--{{fb|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[King Abdullah Sports City Stadium]]
+| location = [[Jeddah]]
+| attendance = 
+| referee = 
+| report = 
+}}
+
+=== Quarter-finals ===
+{{Football box
+| date = TBA
+| time = 
+| team1 = Winner Match 38 <!--{{fb-rt|}}-->
+| score = Match 45
+| aet = 
+| team2 = Winner Match 41 <!--{{fb|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[King Abdullah Sports City Stadium]]
+| location = [[Jeddah]]
+| attendance = 
+| referee = 
+| report = 
+}}
+----
+{{Football box
+| date = TBA
+| time = 
+| team1 = Winner Match 37 <!--{{fb-rt|}}-->
+| score = Match 46
+| aet = 
+| team2 = Winner Match 39 <!--{{fb|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[Kingdom Arena]]
+| location = [[Riyadh]]
+| attendance = 
+| referee = 
+| report = 
+}}
+----
+{{Football box
+| date = TBA
+| time = 
+| team1 = Winner Match 44 <!--{{fb-rt|}}-->
+| score = Match 47
+| aet = 
+| team2 = Winner Match 43 <!--{{fb|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[King Fahd Sports City Stadium]]
+| location = [[Riyadh]]
+| attendance = 
+| referee = 
+| report = 
+}}
+----
+{{Football box
+| date = TBA
+| time = 
+| team1 = Winner Match 40 <!--{{fb-rt|}}-->
+| score = Match 48
+| aet = 
+| team2 = Winner Match 42 <!--{{fb|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[Aramco Stadium]]
+| location = [[Khobar]]
+| attendance = 
+| referee = 
+| report = 
+}}
+
+=== Semi-finals ===
+{{Football box
+| date = TBA
+| time = 
+| team1 = Winner Match 46 <!--{{fb-rt|}}-->
+| score = Match 49
+| aet = 
+| team2 = Winner Match 45 <!--{{fb|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[Aramco Stadium]]
+| location = [[Khobar]]
+| attendance = 
+| referee = 
+| report = 
+}}
+----
+{{Football box
+| date = TBA
+| time = 
+| team1 = Winner Match 47 <!--{{fb-rt|}}-->
+| score = Match 50
+| aet = 
+| team2 = Winner Match 48 <!--{{fb|}}-->
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| stadium = [[King Abdullah Sports City Stadium]]
+| location = [[Jeddah]]
+| attendance = 
+| referee = 
+| report = 
+}}
+
+=== Final ===
+<!--{{main|2027 AFC Asian Cup final}}-->
+{{Football box
+| date = TBA
+| time =
+| team1 = <!--{{fb-rt|}}-->Winner Match 49
+| score = Match 51
+| aet = 
+| team2 = <!--{{fb|}}-->Winner Match 50
+| goals1 = 
+| goals2 = 
+| penaltyscore = 
+| penalties1 = 
+| penalties2 = 
+| stadium = [[King Fahd Sports City Stadium]]
+| location = [[Riyadh]]
+| attendance = 
+| referee = 
+| report = 
+}}
+
+== Marketing ==
+=== Brand ===
+The official logo was unveiled on 24 January 2026. It consists of a wordmark and a trophy symbol derived from [[Najdi architecture|Najdi stepped geometry]], an architectural and decorative style native to Saudi Arabia. This geometric form, traditionally found in carved patterns, [[Al Sadu]] textiles, and regional ornamentation, is characterized by a stepped structure that emphasizes rhythm and balance. The logo is accompanied by decorative patterns referencing Najdi architectural motifs and traditional Saudi craftsmanship, commonly used in homes and doorways, symbolizing hospitality.<ref>{{cite news|url=https://www.the-afc.com/en/national/afc_asian_cup.html/news/new-afc-asian-cup-saudi-arabia-2027%E2%84%A2-brand-built-to-inspire|title=New AFC Asian Cup Saudi Arabia 2027 brand built to inspire|publisher=Asian Football Confederation|access-date=24 January 2026}}</ref>
+
+The tournament slogan, ''Ahlan Asia'' ({{Langx|ar|أهلاً آسيا|links=no}}), which translates to "Welcome Asia", was revealed on 9 May 2026 during the final draw.<ref>{{cite web|title=AFC Asian Cup Saudi Arabia 2027™ primed for spectacular showdowns|url=https://www.the-afc.com/en/national/afc_asian_cup.html/news/afc-asian-cup-saudi-arabia-2027%E2%84%A2-primed-for-spectacular-showdowns|publisher=Asian Football Confederation|date=9 May 2026}}</ref>
+
+=== Sponsorship ===
+''[[EA Sports FC]]'' became the official licensed product for the 2027 Asian Cup, replacing [[Konami]]'s ''[[eFootball]]'' which served the role for the 2023 edition.
+
+'''Official Global Partners'''
+* [[Credit Saison]]
+* [[Neom]]<ref>{{cite news |title=AFC and NEOM announce global multi-year partnership extension |url=https://www.the-afc.com/en/more/afc_news/news/afc_and_neom_announce_global_multi-year_partnership_extension.html |access-date=12 July 2024 |publisher=Asian Football Confederation}}</ref>
+* [[Qatar Airways]]<ref>{{cite news |title=AFC and Qatar Airways announce global partnership |url=https://www.the-afc.com/en/more/afc_news/news/afc_and_qatar_airways_announce_global_partnership.html |access-date=8 March 2024 |publisher=Asian Football Confederation}}</ref>
+* [[Saudi Tourism Authority|Visit Saudi]]
+
+'''Official Global Supporters'''
+* [[Aspire Zone#Aspetar|Aspetar]]<ref>{{cite news|title=AFC announces ASPETAR as Official Medical Partner|url=https://www.the-afc.com/en/more/afc_news.html/news/afc-announces-aspetar-as-official-medical-partner|date=20 April 2026|publisher=Asian Football Confederation}}</ref>
+* [[Albaik]]<ref>{{cite news|url=https://www.the-afc.com/en/more/afc_news.html/news/albaik%E2%84%A2%EF%B8%8F-named-official-global-supporter-of-afc-asian-cup-saudi-arabia-2027%E2%84%A2-1|title=ALBAIK™ named Official Global Supporter of AFC Asian Cup Saudi Arabia 2027™|publisher=Asian Football Confederation}}</ref>
+* [[Kelme (company)|Kelme]]<ref>{{cite news |title=AFC and KELME extend multi-year partnership |url=https://www.the-afc.com/en/more/afc_news.html/news/afc-and-kelme-extend-multi-year-partnership |access-date=20 November 2024 |publisher=Asian Football Confederation}}</ref>
+* [[Midea Group]]<ref>{{cite news |title=Midea becomes Global Supporter of the AFC's National Team Competitions |url=https://www.the-afc.com/en/more/afc_news.html/news/midea-becomes-global-supporter-of-the-afc%E2%80%99s-national-team-competitions |access-date=5 June 2025 |publisher=Asian Football Confederation }}</ref>
+* [[Saudi Aramco]]<ref>{{cite news|title=Aramco named Official Global Supporter of AFC Asian Cup Saudi Arabia 2027|url=https://www.the-afc.com/en/more/afc_news.html/news/aramco-named-official-global-supporter-of-afc-asian-cup-saudi-arabia-2027%E2%84%A2-1|date=6 May 2026|publisher=Asian Football Confederation }}</ref>
+* [[Visa Inc.]]<ref>{{cite news|title=Visa named Official Global Supporter of AFC Asian Cup Saudi Arabia 2027 and AFC U23 Asian Cup Saudi Arabia 2026|url=https://www.the-afc.com/en/more/afc_news.html/news/visa-named-official-global-supporter-of-afc-asian-cup-saudi-arabia-2027%E2%84%A2-and-afc-u23-asian-cup-saudi-arabia-2026%E2%84%A2|date=19 January 2026|publisher=Asian Football Confederation}}</ref> 
+
+'''Official Regional Partners'''
+* [[Alrajhi Bank]] (For Saudi Arabia, in conjunction with Visa)<ref>{{cite news |title=Alrajhi Bank named Official Regional Partner of AFC Asian Cup Saudi Arabia 2027™ |url=https://www.the-afc.com/en/more/afc_news.html/news/alrajhi-bank-named-official-regional-partner-of-afc-asian-cup-saudi-arabia-2027%E2%84%A2 |access-date=16 September 2026 |publisher=Asian Football Confederation}}</ref>
+* [[APA Hotel]] (For Japan)
+* [[Kirin Company]] (For Japan)
+
+== Broadcasting rights ==
+For the countries without broadcasting rights, the tournament is still available free via AFC Asian Cup Youtube channel.<ref>{{Cite web |title=AFC Asian Cup 2027 Where to Watch |url=https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html |access-date=2026-10-26 |website=[[Asian Football Confederation|AFC]] |language=en}}</ref>
+{| class="wikitable sortable"
+|-
+!Territory
+!Broadcaster(s)
+!Ref.
+|-
+|In-flight/In-ship
+|Sport 24
+|
+|-
+|Afghanistan
+|[[Ariana Television Network|ATN]]
+|
+|-
+| rowspan="2" |Africa
+|[[Azam TV]]
+| rowspan="2" |
+|-
+|[[Z Sports]] (Portuguese)
+|-
+|Armenia
+| rowspan="5" |[[Start (streaming service)|TV Start]]
+| rowspan="5" |
+|-
+|Azerbaijan
+|-
+|Belarus
+|-
+|Georgia
+|-
+|Russia
+|-
+|Australia
+|[[Network 10]]
+|<ref>{{cite web |title=Guide: AFC Competitions on 10 Play and Paramount+ |date=27 September 2023 |url=https://10play.com.au/football/articles/guide-afc-competitions-on-10-play-and-paramount/tpa230905hsqxu |publisher=10play.com.au |access-date=24 November 2023}}</ref>
+|-
+|United States
+| rowspan="3"| [[Paramount+]]
+| rowspan="3"| <ref>{{cite news |title=AFC announces US media rights partnership with CBS Sports |url=https://www.the-afc.com/en/more/afc_news.html/news/afc-announces-exclusive-us-media-rights-partnership-with-cbs-sports-1 |access-date=10 July 2026 |publisher=Asian Football Confederation}}</ref>
+|-
+|Canada
+|-
+|Mexico
+|-
+|Austria
+| rowspan="7" |[[Sportdigital]]
+| rowspan="7" |
+|-
+|Germany
+|-
+|Switzerland
+|-
+|Slovakia
+|-
+|Czechia
+|-
+|Liechtenstein
+|-
+|Luxembourg
+|-
+|Bangladesh
+| rowspan="5" |Tapmad
+| rowspan="5" |
+|-
+|Bhutan
+|-
+|Nepal
+|-
+|Pakistan
+|-
+|Sri Lanka
+|-
+|Bosnia and Herzegovina
+| rowspan="6" |[[Arena Sport]]
+| rowspan="6" |
+|-
+|Montenegro
+|-
+|North Macedonia
+|-
+|Serbia
+|-
+|Kosovo
+|-
+|Greece
+|-
+|Brunei
+| rowspan="2" |[[Astro SuperSport|Astro Sports]]
+| rowspan="2" |<ref>{{cite news |title=Astro renews partnership with AFC as Official Media Partner in Malaysia until 2028/29|date=24 June 2026 |url=https://www.the-afc.com/en/more/afc_news.html/news/astro-renews-partnership-with-afc-as-official-media-partner-in-malaysia-until-202829|publisher=Asian Football Confederation|access-date=24 June 2026}}</ref>
+|-
+|Malaysia
+|-
+|Bulgaria
+|[[Nova Sport (Bulgaria)|Nova Sport]]
+|
+|-
+|Caribbean
+| rowspan="2" |[[ESPN International|ESPN]]
+| rowspan="2" |
+|-
+|Latin America
+|-
+| rowspan="3" |China
+|[[China Media Group|CMG]]
+| rowspan="3" |<ref>{{cite news |title=Migu appointed Official Media Partner of AFC’s national team and club competitions in China PR from 2025/26 to 2028/29|date=18 November 2026|url=https://www.the-afc.com/en/more/afc_news.html/news/migu-appointed-official-media-partner-of-afc%E2%80%99s-national-team-and-club-competitions-in-china-pr-from-202526-to-202829|publisher=Asian Football Confederation|access-date=7 September 2026}}</ref>
+|-
+|[[China Mobile|Migu]]
+|-
+|[[IQIYI]]
+|-
+|Croatia
+| rowspan="5" |[[Sport Klub]]
+| rowspan="5" |
+|-
+|Slovenia
+|-
+|Romania
+|-
+|Hungary
+|-
+|Poland
+|-
+|Estonia
+| rowspan="5" |Poverkhnost
+| rowspan="5" |
+|-
+|Latvia
+|-
+|Lithuania
+|-
+|Moldova
+|-
+|Ukraine
+|-
+|Netherlands
+| rowspan="5" |[[Triller TV]]
+| rowspan="5" |
+|-
+|United Kingdom
+|-
+|France
+|-
+|Belgium
+|-
+|Ireland
+|-
+|Italy
+|[[OneFootball]]
+|
+|-
+|Portugal
+| rowspan="2" |[[LaLiga+]]
+| rowspan="2" |
+|-
+|Spain
+|-
+|Denmark
+| rowspan="5" |[[MTV Urheilu|C More Sports]]
+| rowspan="5" |
+|-
+|Sweden
+|-
+|Finland
+|-
+|Norway
+|-
+|Iceland
+|-
+| Uzbekistan
+| rowspan="4" |Saran Media International
+| rowspan="4" |
+|-
+|Turkmenistan
+|-
+|Tajikistan
+|-
+|Kyrgyzstan
+|-
+|Cambodia
+|[[Hang Meas HDTV|Hang Meas]]
+|
+|-
+|Hong Kong
+|[[I-CABLE HOY]]
+|<ref>{{cite news |title=HOY will continue delivering free-to-air coverage of Asia's flagship national team and club competitions to fans across Hong Kong, China|date=19 August 2026|url=https://www.the-afc.com/en/more/afc_news.html/news/hoy-renews-partnership-afc-official-media-partner-hong-kong-china|publisher=Asian Football Confederation|access-date=7 September 2026}}</ref>
+|-
+|India
+|[[FanCode]]
+|<ref>{{cite news |title=AFC partners with Fancode to stream Asian football competitions in India|date=11 June 2024 |url=https://www.the-afc.com/en/more/afc_news/news/afc_partners_with_fancode_to_stream_asian_football_competitions_in_india.html |publisher=AFC |access-date=12 June 2024}}</ref>
+|-
+|Indonesia
+| rowspan="2" |[[Media Nusantara Citra|MNC Media]]
+| rowspan="2" |<ref>{{cite news |date=September 23, 2024 |title=MNC Media dan AFC Resmi Perpanjang Kerja Sama Hak Siar |url=https://mnc.co.id/id/news-events/news/mnc-media-dan-afc-resmi-perpanjang-kerja-sama-hak-siar |website=MNC Media |access-date=11 December 2025 |archive-date=22 December 2025 |archive-url=https://web.archive.org/web/20251222231321/https://mnc.co.id/id/news-events/news/mnc-media-dan-afc-resmi-perpanjang-kerja-sama-hak-siar |url-status=dead }}</ref>
+|-
+|East Timor
+|-
+|Japan
+|[[DAZN]]
+|<ref>{{cite news|url=https://www.the-afc.com/en/more/afc_news/news/afc_agrees_extensive_rights_deal_with_dazn_in_japan_with_selected_matches_also_available_on_tv_asahi.html|title=AFC agrees extensive rights deal with DAZN in Japan with selected matches also available on TV Asahi|date=20 August 2021|access-date=10 May 2026|publisher=AFC}}</ref>
+|-
+|Kazakhstan
+|Quest Media
+|
+|-
+|Laos
+|Unitel
+|
+|-
+| rowspan="2" |Macau
+|[[TDM (Macau)|TDM]]
+| rowspan="2" |
+|-
+|M Plus
+|-
+|Myanmar
+|[[Canal+ (Myanmar)|Canal+]]
+|
+|-
+|Mongolia
+|[[Premier Sports]]
+|
+|-
+|MENA
+|[[beIN Sports]]
+|<ref>{{cite news |title=AFC and beIN MEDIA GROUP agree landmark new long-term deal in MENA up to 2032 |url=https://www.the-afc.com/en/more/afc_news/news/afc_and_bein_media_group_agree_landmark_new_long-term_deal_in_mena_up_to_2032_1.html |access-date=25 September 2026 |publisher=Asian Football Confederation}}</ref>
+|-
+| rowspan="4" |Philippines
+|[[ABS-CBN]]
+| rowspan="4" |
+|-
+|[[GMA Network Inc.|GMA Network]]
+|-
+|[[TAP Sports]]
+|-
+|[[TV5 (Philippine TV network)|TV5]]
+|-
+|Pacific
+|[[PacificAus TV]]
+|
+|-
+|South Korea
+|[[Coupang Play]]
+|<ref>{{cite news |title=AFC confirms media rights deal for the 2025-2028 cycle with Korea Republic's Coupang Play |url=https://www.the-afc.com/en/more/afc_news/news/afc_confirms_media_rights_deal_for_the_2025-2028_cycle_with_korea_republic%E2%80%99s_coupang_play.html |access-date=13 January 2024 |publisher=Asian Football Confederation}}</ref>
+|-
+|Singapore
+|[[Mediacorp]]
+|
+|-
+|Taiwan
+|ELTA
+|
+|-
+|Thailand
+|[[BG Pathum United F.C.|BG Sports]]
+|<ref>{{cite news |title=BG Sports to become home of AFC competitions in Thailand |url=https://www.the-afc.com/en/more/afc_news.html/news/bg-sports-to-become-home-of-afc-competitions-in-thailand|access-date=7 January 2026 |publisher=Asian Football Confederation}}</ref>
+|-
+|Türkiye
+|[[D-Smart]]
+|
+|-
+| rowspan="2" |Vietnam
+|[[Viettel|TV360]]
+|<ref>{{cite web |last=niên |first=Báo Thanh |date=29 December 2025 |title=AFC and Viettel sign historic agreement, TV360 acquires full broadcasting rights for Asian football in Vietnam |url=https://www.vietnam.vn/en/afc-va-viettel-ky-thoa-thuan-lich-su-tv360-so-huu-tron-ven-ban-quyen-bong-da-chau-a-tai-viet-nam |access-date=29 December 2025 |website=vietnam.vn }}</ref>
+|-
+|[[Vietnam Television|VTV]]
+|<ref>{{Cite web |date=27 October 2026 |title=Thêm kênh phát trực tiếp Asian Cup 2027 có đội tuyển Việt Nam: VTV nhập cuộc, song hành cùng TV360 |url=https://thanhnien.vn/them-kenh-phat-truc-tiep-asian-cup-2027-co-doi-tuyen-viet-nam-vtv-nhap-cuoc-song-hanh-cung-tv360-185261027191302414.htm |website=[[Thanh Niên]] Newspaper}}</ref>
+|}
+
+==Discipline==
+A player or team official is automatically suspended for the next match of the tournament for the following offenses:
+* Receiving a red card (red card suspensions may be extended for serious offenses).
+* Receiving two yellow cards in the tournament;{{efn-ua|As yellow cards are not carried forward to [[Penalty shoot-out (association football)|penalty shoot-outs]], players may be shown two yellow cards in the same match without being sent off. However, this would result in a suspension for accumulating two yellow cards during the tournament.}}
+
+The following suspensions will be served during the tournament:
+{| class="wikitable sortable plainrowheaders"
+|+ Tournament suspensions for players and team officials
+|-
+! Player
+! Offense(s)
+! Suspension(s)
+|-
+| {{#invoke:flag|fbicon|VIE}} [[Nguyễn Đình Bắc]]
+| {{sent off|0}} in [[2026 AFC U-23 Asian Cup]] vs {{fbu|23|KOR|name=South Korea U-23}} (23 January 2026)
+| Group E vs {{fb|UAE}} (matchday 1)<br>Group E vs {{fb|KOR}} (matchday 2){{efn-ua|Nguyễn Đình Bắc was handed a two-match ban, since he no longer participates in any U-23 tournaments, the suspension has been transferred to the national team level.<ref>{{cite web |author=QH|url=https://thethao247.vn/406-chinh-thuc-afc-ra-phan-quyet-cuoi-ve-dinh-bac-dt-viet-nam-lam-nguy-c1-d439209.html |title=CHÍNH THỨC: AFC ra phán quyết cuối về Đình Bắc, ĐT Việt Nam lâm nguy |work=thethao247.vn |publisher=Thể Thao 24/7 |date=7 October 2026 |access-date=7 October 2026|language=vi}}</ref>}}
+|-
+| {{#invoke:flag|fbicon|QAT}} [[Assim Madibo]]
+| {{sent off|0}} in [[2026 FIFA World Cup Group B#Canada vs Qatar|2026 FIFA World Cup]] vs {{fb|CAN}} (18 June 2026)
+| Group F vs {{fb|THA}} (matchday 1)<br>Group F vs {{fb|IDN}} (matchday 2)<br>Group F vs {{fb|JPN}} (matchday 3){{efn-ua|Madibo was handed a five-match ban, of which one was served during the final group game vs Bosnia and Herzegovina. If Qatar fails to reach the round of 16, the final match of the suspension will be carried over to the next competitive match.<ref>{{cite web |author=Staff |url=https://www.straitstimes.com/sport/football/qatars-madibo-given-five-match-ban-for-tackle-that-injured-canadas-kone |title=Qatar's Madibo given five-match ban for tackle that injured Canada's Kone |work=StraitsTimes |date=24 June 2026 |access-date=24 June 2026}}</ref>}}
+|}
+
+== See also ==
+*[[Football in Saudi Arabia]]
+
+== Notes ==
+{{notelist-ua}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[https://www.the-afc.com/en/national/afc_asian_cup.html AFC Asian Cup], the-AFC.com
+{{2027 AFC Asian Cup}}
+{{AFC Asian Cup}}
+
+{{DEFAULTSORT:AFC Asian Cup}}
+[[Category:2027 AFC Asian Cup| ]]
+[[Category:AFC Asian Cup tournaments|2027]]
+[[Category:2027 in Asian men's continental football|Asian Cup]]
+[[Category:2027 in Asian men's international football|Asian Cup]]
+[[Category:2028 in Asian men's continental football|Asian Cup]]
+[[Category:2028 in Asian men's international football|Asian Cup]]
+[[Category:2028 in Asian football|Asian Cup]]
+[[Category:2027 in Saudi Arabian sport]]
+[[Category:International association football competitions hosted by Saudi Arabia|2027]]
+[[Category:2020s in Riyadh]]
+[[Category:Sports competitions in Riyadh]]
+[[Category:Sport in Jeddah]]
+[[Category:Sport in Khobar]]
+[[Category:Scheduled association football competitions]]
+[[Category:Sports events affected by the 2026 Iran war]]

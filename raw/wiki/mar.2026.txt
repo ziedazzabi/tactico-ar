@@ -1,0 +1,959 @@
+{{Short description|Moroccan football league season}}
+{{Infobox football league season
+| name = [[Botola Pro]]
+| season = 2026–27
+| dates = 24 September 2026 – TBD 2027
+| image = 
+| caption = 
+| champions = 
+| relegated = 
+| continental_cup1 = [[CAF Champions League]]
+| continental_cup1_qualifiers = 
+| continental_cup2 = [[CAF Confederation Cup]]
+| continental_cup2_qualifiers = 
+| top_goalscorer = Imad Riahi<br/>Abderrazak Ennakouss<br>{{small|(6 goals each)}}
+| biggest_home_win = [[Difaâ El Jadidi|DH Jadida]] 4–1 [[MA Tétouan]]<br>{{small|(17 Oct 2026)}}
+| biggest_away_win = [[Difaâ El Jadidi|DH Jadida]] 2–6 [[COD Meknes]]<br>{{small|(26 Sep 2026)}}
+| highest_scoring = [[Difaâ El Jadidi|DH Jadida]] 2–6 [[COD Meknes]]<br>{{small|(26 Sep 2026)}}
+| matches = 55
+| goals = 122
+| longest_winning_run = [[KAC Marrakech]]<br>{{small|(3 games)}}
+| longest_unbeaten_run = [[KAC Marrakech]]<br>{{small|(7 games)}}
+| longest_winless_run = [[MA Tétouan]]<br/>[[RCA Zemamra]]<br>{{small|(7 games each)}}
+| longest_losing_run = [[WS Temara]]<br/>[[MA Tétouan]]<br>{{small|(4 games each)}}
+| highest_attendance = 
+| lowest_attendance = 
+| average_attendance = 
+| prev_season = [[2025–26 Botola Pro|2025–26]]
+| next_season = ''2027–28''
+| updated = 9 November 2026
+}}
+The '''2026–27 Botola Pro''', also known as '''Botola Pro Inwi''' for sponsorship reasons, is the 70th season of the [[Botola Pro]], the highest tier [[Association football|football]] league of [[Morocco]]. The fixtures were released on 28 August 2026, and the season began on 24 September 2026.<ref>{{cite news
+|url=https://mapsport.ma/a-la-une/botola-pro-inwi-2026-2027-les-competitions-debuteront-le-24-septembre-prochain/
+|title=Botola Pro « Inwi » (2026-2027): Les compétitions débuteront le 24 septembre prochain
+|publisher=MAP Sport
+|date=28 August 2026
+}}</ref>
+
+[[MAS Fez]] are the [[2025-26 Botola Pro|defending champions]],<ref>{{cite web|url=https://www.worldfootball.net/competition/co1129/morocco-botola-pro-1/records-winners-list/|title=Botola Pro 1 Winners: All Champions & Title Holders|publisher=worldfootball.net|access-date=3 September 2026}}</ref> and [[MA Tétouan]], [[WS Témara]] and [[US Amal Tiznit]] are the three newly promoted teams.
+
+==Summary==
+===Developments===
+The 2026–27 season introduced several changes to the financial and administrative framework of the Botola Pro. The prize money for the champions was increased from [[Moroccan dirham|MAD]] 6 million to MAD 10 million, while the prizes for the teams finishing second through fourth were also increased. For clubs finishing from fifth to sixteenth, a new merit-based system was introduced, with financial incentives linked in part to sporting performance and the development and integration of young players. The league also introduced a digital system to monitor the playing time of players under the age of 21 through the electronic match sheet, with additional financial incentives for clubs that give greater opportunities to young players.<ref name="Belkchour-reforms">{{cite news
+|url=https://medias24.com/2026/09/01/botola-pro-belkchour-devoile-le-calendrier-les-reformes-et-annonce-une-prime-de-10-mdh-pour-le-vainqueur-1746341/
+|title=Botola Pro: Belkchour dévoile le calendrier, les réformes et annonce une prime de 10 MDH pour le vainqueur
+|publisher=Médias24
+|date=1 September 2026
+}}</ref><ref>{{cite news
+|url=https://en.le360.ma/sports/professional-football-league-raises-botola-pro-title-prize-ahead-of-new-season_L56ARDXZMRAFXCNPCFDVUZFWUY/
+|title=Professional Football League raises Botola Pro title prize ahead of new season
+|publisher=Le360
+|date=30 August 2026
+}}</ref>
+
+The league retained its 16-team format for the 2026–27 season despite proposals to expand the competition to 20 clubs.<ref>{{cite news
+|url=https://medias24.com/2026/08/21/football-les-championnats-professionnels-maintiennent-le-format-a-16-clubs-1742295/
+|title=Football. Les championnats professionnels maintiennent le format à 16 clubs
+|publisher=Médias24
+|date=21 August 2026
+}}</ref> In addition, the LNFP adopted a medical-joker system for the season, allowing clubs to replace players in cases of medically confirmed injuries under specified conditions.<ref>{{cite news
+|url=https://m.elbotola.com/fr/article/2026-02-26-18-01-477.html
+|title=La Ligue annonce l'approbation de modifications réglementaires et légales pour garantir la régularité du Championnat professionnel
+|publisher=Elbotola
+|date=26 February 2026
+}}</ref> Promotion to the top division was also made subject to compliance with the league's licensing requirements, including infrastructure, administrative management and financial conditions, rather than sporting performance alone.<ref name="Belkchour-reforms"/>
+
+== Teams ==
+A total of 16 teams will contest this league, including 13 from the [[2025-26 Botola Pro|previous edition]] and 3 teams promoted from the [[2025-26 Botola Pro 2]].
+
+=== Team changes ===
+The following teams will change division after [[2025–26 Botola Pro]]:<ref>{{cite news |last=Bouaichi |first=Chaimae |title=Wydad Temara to Botola Pro Fisrt Division. |url=https://www.moroccoworldnews.com/2026/06/322833/botola-pro-wydad-temara-secure-promotion-to-moroccos-fisrt-division/ |work=Morocco World News |date=22 June 2026}}</ref><ref>{{cite news |last1=Chadid |first1=Ikram |title=Moghreb Tetouan returns to the Botola Pro. |url=https://www.moroccoworldnews.com/2026/06/326166/moghreb-tetouan-returns-to-the-botola-pro/ |work=Morocco World News |date=28 June 2026}}</ref><ref>{{cite news |last=Chadid |first=Ikram |title=Olympic Safi Relegated as Botola Pro Title Race Goes to Final Day.|url=https://www.moroccoworldnews.com/2026/07/326941/olympique-safi-relegated-as-botola-pro-title-race-goes-to-final-day/ |work=Morocco World News |date=2 July 2026}}</ref><ref>{{cite news |title=A victory was not enough: US Yacoub El Mansour are leaving the top flight|url=https://radiomars.ma/%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1-%D9%84%D9%85-%D9%8A%D8%B4%D9%81%D8%B9-%D9%84%D9%87-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D8%B9%D9%82%D9%88%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1-%D9%8A/ |language=ar |work=Radio Mars|date=5 July 2026}}</ref><ref>{{cite news |title=Amal Tiznit secures historic promotion to Botola Pro as Union Touarga avoids relegation. |url=https://en.hespress.com/142381-amal-tiznit-secures-historic-promotion-to-botola-pro-as-union-touarga-avoids-relegation.html |work=Hesspress |date=22 July 2026}}</ref>
+
+{| class="wikitable"
+|-
+! {{increase}} Promoted from [[2025–26 Botola Pro 2]]
+! {{decrease}} Relegated from [[2025–26 Botola Pro]]
+|-
+| 
+* [[MA Tétouan]] {{Small|''(after a year)''}}
+* [[WS Temara]] {{Small|''(first time)''}}
+* [[US Amal Tiznit]] {{small|''(first time)''}}
+| 
+* [[US Yacoub El Mansour|US Yacoub Mansour]] {{Small|''(after a year)''}}
+* [[Olympic Club Safi|OC Safi]] {{Small|''(after 22 years)''}}
+* [[Olympic Dcheira]] {{small|''(after a year)''}}
+|}
+
+=== Stadium and locations ===
+
+{| class="wikitable sortable"
+! width="180px" | Team name
+! width="45px" | Acronym
+! width="120px" |Location
+! width="190px" | Stadium
+! Capacity
+|-
+| align="center" | [[AS FAR (football club)|AS FAR]]
+| align="center" | ASFAR
+| [[Rabat]]
+| [[Prince Moulay Abdellah Stadium]]
+| align="center" | 69,000
+|-
+| align="center" | [[COD Meknes]]
+| align="center" | CODM
+| [[Meknes]]
+| [[Meknes Honor Stadium|Honneur Stadium]]
+| align="center" | 20,000
+|-
+| align="center" | [[Difaâ El Jadidi|DH Jadida]]
+| align="center" | DHJ
+| [[El Jadida]]
+| [[Ben M'Hamed El Abdi Stadium|El Abdi Stadium]]
+| align="center" | 10,000
+|-
+| align="center" | [[Fath Union Sport|FUS Rabat]]
+| align="center" | FUS
+| [[Rabat]]
+| [[Moulay Hassan Stadium]]
+| align="center" | 22,000
+|-
+| align="center" | [[Hassania Agadir|HUS Agadir]]
+| align="center" | HUSA
+| [[Agadir]]
+| [[El Bachir Stadium]]{{efn|[[Adrar Stadium]] was under construction.}}
+| align="center" | 10,000
+|-
+| align="center" | [[IR Tanger]]
+| align="center" | IRT
+| [[Tangier]]
+| [[Tangier Grand Stadium|Grand Stadium]]
+| align="center" | 75,000
+|-
+| align="center" | [[Maghreb Fez|MAS Fez]]
+| align="center" | MAS
+| [[Fez, Morocco|Fez]]
+| [[El Bachir Stadium]]{{efn|[[Fez Stadium]] was closed or was under construction.}}
+| align="center" | 20,000
+|-
+| align="center" | [[KAC Marrakech]]
+| align="center" | KACM
+| [[Marrakesh]]
+| [[El Harti Stadium]]{{efn|[[Marrakesh Stadium]] is under construction.}}
+| align="center" | 10,000
+|-
+| align="center" | [[MA Tétouan]]
+| align="center" | MAT
+| [[Tétouan]]
+| [[Saniat Rmel Stadium]]
+| align="center" | 7,000
+|-
+| align="center" | [[Raja CA]]
+| align="center" | RCA
+| [[Casablanca]]
+| [[Mohammed V Stadium]]
+| align="center" | 45,891
+|-
+| align="center" | [[RCA Zemamra]]
+| align="center" | RCAZ
+| [[Zemamra]]
+| [[Ahmed Choukri Stadium]]
+| align="center" | 2,500
+|-
+| align="center" | [[RS Berkane]]
+| align="center" | RSB
+| [[Berkane]]
+| [[Berkane Municipal Stadium]]
+| align="center" | 15,000
+|-
+| align="center" | [[US Amal Tiznit]]
+| align="center" | USAT
+| [[Tiznit]]
+| [[Berrechid Municipal Stadium]]{{efn|Their home stadium does not meet requiments.}}
+| align="center" | 10,000
+|-
+| align="center" | [[UTS Rabat]]
+| align="center" | UTS
+|[[Rabat]]
+|[[Al Medina Stadium]]
+| align="center" | 18,000
+|-
+| align="center" | [[Wydad AC]]
+| align="center" | WAC
+| [[Casablanca]]
+| [[Mohammed V Stadium]]
+| align="center" | 45,891
+|-
+| align="center" | [[WS Temara]]
+| align="center" | WST
+| [[Temara]]
+| [[Rabat Olympic Stadium]]{{efn|Their home stadium does not meet requiments.}}
+| align="center" | 21,000
+|}
+
+{| class="wikitable"
+|-
+!
+![[Regions of Morocco]]
+! width="45px" |Number of teams
+!Teams
+|-
+| rowspan="2" |1
+|[[Casablanca-Settat]]|| rowspan="2" align="center" |4||[[Difaâ El Jadidi|DH Jadida]], [[Raja CA]], [[RCA Zemamra]], [[Wydad AC]]
+|-
+|[[Rabat-Salé-Kénitra]]||[[AS FAR (football club)|AS FAR]], [[Fath Union Sport|FUS Rabat]], [[UTS Rabat]], [[WS Temara]]
+|-
+|rowspan=3|3
+|[[Fez-Meknes]]|| rowspan="3" align="center" |2||[[COD Meknes]], [[Maghreb Fez|MAS Fez]]
+|-
+|[[Souss-Massa]]||[[Hassania Agadir|HUS Agadir]], [[US Amal Tiznit]]
+|-
+|[[Tangier-Tétouan-Al Hoceima]]||[[IR Tanger]], [[MA Tétouan]]
+|-
+| rowspan="5" |6
+|[[Marrakesh-Safi]]|| rowspan="3" align="center" |1||[[KAC Marrakech]]
+|-
+|[[Oriental (Morocco)|Oriental]]||[[RS Berkane]]
+|}
+
+{{Location map+ |Morocco |width=550     |float=above    |caption=Locations of the 2026–27 Botola Pro teams |places=
+{{Location map~ |Morocco |lat=35.766667 |long=-5.8      |label=[[IR Tanger|IRT]]                       |position=left}}
+{{Location map~ |Morocco |lat=35.566667 |long=-5.366667 |label=[[Moghreb Tétouan|MAT]]                 |position=right}}
+{{Location map~ |Morocco |lat=34.927306 |long=-2.326083 |label=[[RS Berkane|RSB]]                      |position=left}}
+{{Location map~ |Morocco |lat=34.020882 |long=-6.841650 |label=[[AS FAR|FAR]]                          |position=top}}
+{{Location map~ |Morocco |lat=34.020882 |long=-6.841650 |label=[[FUS Rabat|FUS]]                       |position=right}}
+{{Location map~ |Morocco |lat=34.020882 |long=-6.841650 |label=[[UTS Rabat|UTS]]                       |position=bottom}}
+{{Location map~ |Morocco |lat=33.9355188 |long=-6.9316852 |label=[[Wydad Temara|WST]]                  |position=left}}
+{{Location map~ |Morocco |lat=33.891389 |long=-5.539167 |label=[[COD Meknès|CODM]]                     |position=bottom}}
+{{Location map~ |Morocco |lat=34.002778 |long=-4.968889 |label=[[Maghreb Fez|MAS]]                     |position=right}}
+{{Location map~ |Morocco |lat=33.533333 |long=-7.583333 |label=[[Wydad Casablanca|WAC]]                |position=bottom}}
+{{Location map~ |Morocco |lat=33.533333 |long=-7.583333 |label=[[Raja Casablanca|RCA]]                 |position=left}}
+{{Location map~ |Morocco |lat=32.627687 |long=-8.708308 |label=[[RCA Zemamra|RCAZ]]                    |position=right}}
+{{Location map~ |Morocco |lat=33.241610 |long=-8.493245 |label=[[Difaâ Hassani El Jadidi|DHJ]]         |position=left}}
+{{Location map~ |Morocco |lat=31.3748   |long=-8.032    |label=[[KAC Marrakech|KACM]]                  |position=left}}
+{{Location map~ |Morocco |lat=30.433333 |long=-9.6      |label=[[Hassania Agadir|HUSA]]                |position=top}}
+{{Location map~ |Morocco |lat=29.7      |long=-9.728    |label=[[US Amal Tiznit|USAT]]
+|position=right}}
+}}
+
+=== Personnel and kits ===
+{| class="wikitable sortable" style="text-align: left;"
+! Team
+! Head coach
+! Captain
+! Kit manufacturer
+! Shirt sponsors (front)
+|-
+|AS FAR
+|{{flagicon|POR}} [[Pedro Gonçalves (football manager)|Pedro Gonçalves]]
+|TBD
+|{{flagicon|GER}} [[Puma (brand)|Puma]]
+| 
+|-
+|COD Meknes
+|{{flagicon|POR}} [[Jorge Paixão]]
+|{{flagicon|MAR}} Adnane Berdad
+|{{flagicon|MAR}} [[AB Sport]]
+|[[Biougnach]]
+|-
+|DH El Jadida
+|{{flagicon|POR}} [[Ricardo Chéu]]
+|{{flagicon|MAR}} Marouane Lemzaouri
+|{{flagicon|GER}} [[Jako]]
+|[[OCP Group|OCP]], Mazagan
+|-
+|FUS Rabat
+|{{flagicon|POR}} [[Ricardo Formosinho]]
+|{{flagicon|MAR}} Amine El Msane
+|{{flagicon|ESP}} [[Joma]]
+|Novec, Cosumar
+|-
+|HUS Agadir
+|{{flagicon|MAR}} Hilal Et-Tair
+|{{flagicon|MAR}} Badreddine Abyir
+|{{flagicon|GER}} Puma
+|[[Akwa Group|Afriquia]]
+|-
+|IR Tanger
+|{{flagicon|ALG}} [[Abdelhak Benchikha]]
+|{{flagicon|MAR}} Mohamed Saoud
+|{{flagicon|ESP}} [[Joma]]
+|[[Tanger Med]]
+|-
+|KAC Marrakech
+|{{flagicon|MAR}} [[Youssef Safri]]
+|{{flagicon|MAR}} Mohamed Jemjami
+|{{flagicon|MAR}} AB Sport
+|Visit Marrakech, Pickalbatros
+|-
+|MAS Fez
+|{{flagicon|MAR}} [[Amine El Karma]]
+|{{flagicon|MAR}} [[Salaheddine Chihab]]
+|{{flagicon|USA}} [[Nike, Inc.|Nike]]
+|[[TGCC]], [[VitrA (sanitaryware)|VitrA]]
+|-
+|MA Tétouan
+|{{flagicon|MAR}} Barae Jroundi
+|TBD
+|{{flagicon|MAR}} [[Comba Sport]]
+|[[Tanger Med]]
+|-
+|Raja CA
+|{{flagicon|MAR}} [[Abdelkrim Jinani]]
+|{{flagicon|MAR}} [[Badr Benoun]]
+|{{flagicon|ENG}} [[Umbro]]
+|[[Changan Automobile|Changan]], Nor'Dar, [[Marsa Maroc]], Pare-Brise Express
+|-
+|RCA Zemamra
+|{{flagicon|MAR}} Youssef Anis
+|{{flagicon|MAR}} Zakaria Bahrou
+|{{flagicon|MAR}} Bang Sports
+|IGASERG, BH Medical Groupe
+|-
+|RS Berkane
+|{{Flag icon|Cabo Verde}} [[Bubista]]
+|{{flagicon|MAR}} [[Munir Mohamedi]]
+|{{flagicon|MAR}} Bang Sports
+|Thé Dahmiss, [[Viva]], [[:fr:Afriquia Gaz|National Gaz]]
+|-
+|US Amal Tiznit
+|{{flagicon|MAR}} [[Abderrahim Chkilit]]
+|{{flagicon|MAR}} Abderrahmane Bifinzi
+|{{flagicon|MAR}} Bang Sports
+|Garcia, Kayna, Nor'Dar
+|-
+|UTS Rabat
+|{{flagicon|MAR}} [[Abdel Zamrat]]
+|{{flagicon|MAR}} Redouan Ait Lamkadem
+|{{flagicon|ITA}} Macron
+|
+|-
+|WS Temara
+|{{Flagicon|MAR}} [[Abdessalam Benjelloun]]
+|TBD
+|{{flagicon|MAR}} Bang Sports
+|
+|-
+|Wydad AC
+|{{flagicon|TUN}} [[Nasreddine Nabi]]
+|TBD
+|{{flagicon|ITA}} [[Kappa (brand)|Kappa]]
+|Ingelec
+|}
+
+=== Managerial changes ===
+{| class="wikitable"
+|+
+!Teams
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+
+|-
+|[[Wydad AC]]
+|{{flagicon|MAR}} [[Adil Hermach]] (caretaker)
+| rowspan="2" |End of Caretaker role
+|5 July 2026
+| rowspan="12" |''Pre-season''
+|{{flagicon|POR}} [[Paulo Sérgio (footballer, born 1968)|Paulo Sérgio]]
+|26 July 2026<ref>{{cite news|url=https://snrtnews.com/fr/article/le-wydad-annonce-la-signature-avec-le-nouvel-entraineur-portugais-paulo-sergio-bento-brito|title=Le Wydad annonce la signature avec le nouvel entraîneur portugais Paulo Sérgio Bento Brito|publisher=SNRT News|date=26 July 2026|access-date=3 September 2026}}</ref>
+|-
+|[[COD Meknes]]
+|{{flagicon|MAR}} Mohamed Aziz (Caretaker)
+|5 July 2026
+|{{flagicon|POR}} [[Jorge Paixão]]
+|26 July 2026<ref>{{cite news|url=https://m.elbotola.com/fr/article/2026-07-27-16-15-112.html|title=Officiel : Le C.O. Meknès annonce la nomination du Portugais Jorge Pexão comme nouvel entraîneur|publisher=Elbotola|date=27 July 2026|access-date=3 September 2026}}</ref>
+|-
+|[[AS FAR]]
+|{{flagicon|POR}} [[Alexandre Santos (football manager)|Alexandre Santos]]
+|Signed by [[Kuwait SC]]
+|7 July 2026
+|{{flagicon|POR}} [[Pedro Gonçalves (football manager)|Pedro Gonçalves]]
+|9 July 2026<ref>{{cite web|url=https://as-far.ma/fr/actualite/589|title=Nouveau chapitre : Pedro Valdemar Soares Gonçalves nommé à la tête de l'AS FAR|publisher=AS FAR|date=16 July 2026|access-date=3 September 2026}}</ref>
+|-
+|[[KAC Marrakech]]
+|{{flagicon|MAR}} [[Hicham Dmiai]]
+| rowspan="2" |End of contract
+|11 July 2026
+|{{flagicon|MAR}} [[Reda Hakam]]
+|12 July 2026<ref>{{cite news|url=https://snrtnews.com/fr/article/football-reda-hakam-nouvel-entraineur-du-kawkab-athletique-club-de-marrakech-155276|title=Football: Reda Hakam, nouvel entraîneur du Kawkab Athlétique Club de Marrakech|publisher=SNRT News|date=14 July 2026|access-date=3 September 2026}}</ref>
+|-
+|[[MAS Fez]]
+|{{flagicon|ESP}} [[Pablo Franco]]
+|14 July 2026
+|{{flagicon|POR}} [[Rui Almeida]]
+|16 July 2026<ref>{{cite news|url=https://www.infobae.com/espana/agencias/2026/07/17/club-marroqui-mas-de-fez-ficha-a-portugues-rui-almeida-tras-salida-de-espanol-pablo-franco/|title=Club marroquí MAS de Fez ficha a portugués Rui Almeida tras salida de español Pablo Franco|publisher=Infobae|date=17 July 2026|access-date=3 September 2026}}</ref>
+|-
+|[[Difaâ Hassani El Jadidi|DH El-Jadida]]
+|{{flagicon|POR}} [[Rui Almeida]]
+|Signed by [[MAS Fez]]
+|16 July 2026
+|{{flagicon|POR}} [[Ricardo Chéu]]
+|17 July 2026<ref>{{cite news|url=https://m.elbotola.com/fr/article/2026-07-17-17-56-815.html|title=Officiel : Le Difaâ Hassani El Jadidi s'offre les services du coach portugais Ricardo Chéu|publisher=Elbotola|date=17 July 2026|access-date=3 September 2026}}</ref>
+|-
+|[[RS Berkane]]
+|{{flagicon|TUN}} [[Mouin Chaâbani]]
+|Signed by {{flagicon|TUN}} [[Tunisia national football team|Tunisia]]
+|17 July 2026
+|{{Flag icon|Cabo Verde}} [[Bubista]]
+|4 August 2026<ref>{{cite news|url=https://snrtnews.com/fr/article/bubista-le-stratege-du-cap-vert-aux-commandes-de-la-renaissance-de-berkane-156505|title=Bubista: Le stratège du Cap-Vert aux commandes de la Renaissance de Berkane|publisher=SNRT News|date=6 August 2026|access-date=3 September 2026}}</ref>
+|-
+|KAC Marrakech
+|{{flagicon|MAR}} [[Reda Hakam]]
+|Mutual consent
+|17 July 2026
+|{{flagicon|MAR}} [[Youssef Safri]]
+|21 July 2026<ref>{{cite news|url=https://m.elbotola.com/fr/article/2026-07-21-13-10-278.html|title=Officiel : Le Kawkab Marrakech annonce la nomination de Youssef Safri|publisher=Elbotola|date=21 July 2026|access-date=3 September 2026}}</ref>
+|-
+|[[FUS Rabat]]
+|{{flagicon|MAR}} [[Said Chiba]]
+| rowspan="2" |End of Contract
+|23 July 2026
+|{{flagicon|POR}} [[Ricardo Formosinho]]<ref>{{cite news|url=https://en.le360.ma/sports/fus-appoint-ricardo-formosinho-as-new-head-coach_UBZ5IV7BB5AY5LGJSXX4W55C4A/|title=FUS appoint Ricardo Formosinho as new head coach|first=Magda|last=Soltani|work=Le360|date=28 July 2026|access-date=30 August 2026}}</ref>
+|27 July 2026
+|-
+|[[UTS Rabat]]
+|{{flagicon|MAR}} Mimoun Moukhtari
+|12 August 2026
+|{{Flagicon|ITA}} [[Guglielmo Arena]]
+|12 August 2026<ref>{{cite news|url=https://m.elbotola.com/fr/article/2026-08-13-11-54-761.html|title=Officiel : Guglielmo Arena succède à Mokhtar Mimouni à l'Union Touarga|publisher=Elbotola|date=13 August 2026|access-date=3 September 2026}}</ref>
+|-
+|[[Raja CA]]
+|{{flagicon|TUN}} [[Nasreddine Nabi]]
+|Mutual consent
+|31 August 2026
+|{{flagicon|ESP}} [[Paco Jémez]]
+|31 August 2026<ref>{{cite news|url=https://m.elbotola.com/fr/article/2026-08-31-10-50-662.html|title=EXCLUSIF : Le Raja Casablanca recrute l'Espagnol Paco Jémez, présentation imminente|publisher=Elbotola|date=31 August 2026|access-date=3 September 2026}}</ref>
+|-
+|[[MA Tétouan]]
+|{{flagicon|MAR}} [[Abdelkrim Jinani]]
+|End of Contract
+|4 September 2026
+|{{flagicon|MAR}} [[Amine El Karma]]
+|5 September 2026
+|-
+|Wydad AC
+|{{flagicon|POR}} [[Paulo Sérgio (footballer, born 1968)|Paulo Sérgio]]
+| rowspan="4" |Sacked
+|20 October 2026
+|9th
+|{{flagicon|TUN}} [[Nasreddine Nabi]]
+|23 October 2026
+|-
+|[[RCA Zemamra]]
+|{{flagicon|MAR}} Mehdi Mrani Alaoui
+|27 October 2026
+|16th
+|{{flagicon|MAR}} Youssef Anis
+|29 October 2026
+|-
+|Raja CA
+|{{flagicon|ESP}} [[Paco Jémez]]
+|2 November 2026
+|13th
+|{{flagicon|MAR}} [[Abdelkrim Jinani]]
+|4 November 2026
+|-
+|MAS Fez
+|{{flagicon|POR}} [[Rui Almeida]]
+|4 November 2026
+|8th
+|{{flagicon|MAR}} [[Amine El Karma]]
+|5 November 2026
+|-
+|MA Tétouan
+|{{flagicon|MAR}} [[Amine El Karma]]
+|Mutual agreement
+|4 November 2026
+|15th
+|{{flagicon|MAR}} [[Barae Jroundi]]
+|14 November 2026
+|-
+|UTS Rabat
+|{{Flagicon|ITA}} [[Guglielmo Arena]]
+|Terminated
+|19 November 2026
+|9th
+|{{flagicon|MAR}} [[Abdel Zamrat]]
+|19 November 2026
+|}
+
+==League table==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://frmf.ma/botola-pro/d1/classement FRMF.ma]
+<!--Update team positions here-->
+|team_order = KACM, CODM, IRT, WAC, HUSA, RSB, ASFAR, FUS, RCA, MAS, WST, DHJ, UTS, USAT, MAT, RCAZ
+
+<!--Head-to-head-->
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update= 21 December 2026
+|win_ASFAR=4 |draw_ASFAR=2 |loss_ASFAR=2 |gf_ASFAR=10 |ga_ASFAR=6 <!-- AS FAR -->
+|win_CODM=6  |draw_CODM=2  |loss_CODM=2  |gf_CODM=15  |ga_CODM=8  <!-- COD Meknes -->
+|win_DHJ=3   |draw_DHJ=2   |loss_DHJ=4   |gf_DHJ=16   |ga_DHJ=18   <!-- Difaâ El Jadida -->
+|win_FUS=3   |draw_FUS=4   |loss_FUS=3   |gf_FUS=9    |ga_FUS=8    <!-- FUS Rabat -->
+|win_HUSA=4  |draw_HUSA=3  |loss_HUSA=4  |gf_HUSA=18  |ga_HUSA=17  <!-- HUS Agadir -->
+|win_IRT=5   |draw_IRT=2   |loss_IRT=4   |gf_IRT=11   |ga_IRT=12   <!-- IR Tanger -->
+|win_KACM=6  |draw_KACM=2  |loss_KACM=2  |gf_KACM=11  |ga_KACM=8   <!-- KAC Marrakech -->
+|win_MAS=3   |draw_MAS=3   |loss_MAS=2   |gf_MAS=6    |ga_MAS=5    <!-- MAS Fez -->
+|win_MAT=1   |draw_MAT=4   |loss_MAT=5   |gf_MAT=4    |ga_MAT=12   <!-- MA Tétouan -->
+|win_RCA=3   |draw_RCA=3   |loss_RCA=2   |gf_RCA=9    |ga_RCA=8    <!-- Raja CA -->
+|win_RCAZ=0  |draw_RCAZ=4  |loss_RCAZ=7  |gf_RCAZ=8   |ga_RCAZ=18  <!-- RCA Zemamra -->
+|win_RSB=3   |draw_RSB=5   |loss_RSB=0   |gf_RSB=10   |ga_RSB=5   <!-- RS Berkane -->
+|win_USAT=2  |draw_USAT=3  |loss_USAT=4  |gf_USAT=10  |ga_USAT=14  <!-- US Amal Tiznit -->
+|win_UTS=3   |draw_UTS=2   |loss_UTS=6   |gf_UTS=6    |ga_UTS=9    <!-- UTS Rabat -->
+|win_WAC=4   |draw_WAC=3   |loss_WAC=2   |gf_WAC=10   |ga_WAC=7   <!-- Wydad AC -->
+|win_WST=3   |draw_WST=2   |loss_WST=4   |gf_WST=12   |ga_WST=10  <!-- WS Temara -->
+
+<!--Update team qualifications here (defined below)-->
+|result1=CCL |result2=CCL |result3=CCC |result13=PRO |result14=PRO |result15=REL |result16=REL
+
+<!--Team definitions (wikilinks in table)-->
+|name_MAS= [[MAS Fez]]
+|name_RSB= [[RS Berkane]]
+|name_RCA= [[Raja CA]]
+|name_ASFAR= [[AS FAR (football club)|AS FAR]]
+|name_WAC= [[Wydad AC]]
+|name_DHJ= [[Difaâ Hassani El Jadidi|DH El Jadida]]
+|name_IRT= [[IR Tanger]]
+|name_FUS= [[FUS Rabat]]
+|name_CODM= [[COD Meknes]]
+|name_KACM= [[KAC Marrakech]]
+|name_RCAZ= [[RCA Zemamra]]
+|name_HUSA= [[Hassania Agadir|HUS Agadir]]
+|name_UTS= [[UTS Rabat]]
+|name_MAT= [[MA Tétouan]]
+|name_WST= [[WS Temara]]
+|name_USAT= [[US Amal Tiznit]]
+
+<!--status-->
+
+<!--Points deductions-->
+|adjust_points_WST=-1
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2a) Head-to-head goal difference if they are two teams with equal points; 2b) Goal difference if they are more than two teams with equal points; 3) Number of wins; 4) Goals scored; 5) Play-off between involved teams.
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CCL=green1 |text_CCL={{nowrap|Qualification for [[CAF Champions League|Champions League]]}}
+|col_CCC=blue1 |text_CCC={{nowrap|Qualification for [[CAF Confederation Cup|Confederation Cup]]}}
+|col_PRO=red2 |text_PRO=Qualification to relegation play-offs
+|col_REL=red1 |text_REL=Relegation to [[Botola Pro 2]]
+
+<!--Notes-->
+|note_WST=1 point deduction
+}}</onlyinclude>
+
+== Results ==
+{{#invoke:sports results|main|source=[https://frmf.ma//botola-pro/d1/resultats FRMF.ma]
+|update=9 November 2026
+|a_note=yes
+|matches_style=FBR
+|team1=MAS |team2=RSB |team3=RCA |team4=ASFAR |team5=WAC |team6=DHJ |team7=IRT |team8=FUS |team9=CODM ||team10=KACM |team11=RCAZ |team12=HUSA |team13=UTS |team14=MAT |team15=WST |team16=USAT
+
+|name_MAS=[[MAS Fez]]
+|name_RSB=[[RS Berkane]]
+|name_RCA=[[Raja CA]]
+|name_ASFAR=[[AS FAR (football club)|AS FAR]]
+|name_WAC=[[Wydad AC]]
+|name_DHJ=[[Difaâ Hassani El Jadidi|DH El Jadida]]
+|name_IRT=[[IR Tanger]]
+|name_FUS=[[FUS Rabat]]
+|name_CODM=[[COD Meknes]]
+|name_KACM=[[KAC Marrakech]]
+|name_RCAZ=[[RCA Zemamra]]
+|name_HUSA=[[Hassania Agadir|HUS Agadir]]
+|name_UTS=[[UTS Rabat]]
+|name_MAT=[[MA Tétouan]]
+|name_WST=[[WS Temara]]
+|name_USAT=[[US Amal Tiznit]]
+
+|match_MAS_RSB=0-0{{efn|Played in Mohammedia}}
+|match_MAS_RCA=0-0{{efn|Played in Meknes}}
+|match_MAS_ASFAR=
+|match_MAS_WAC=
+|match_MAS_DHJ=
+|match_MAS_IRT=
+|match_MAS_FUS=1-0{{efn|Played in Mohammedia}}
+|match_MAS_CODM=
+|match_MAS_KACM=
+|match_MAS_RCAZ=2-1
+|match_MAS_HUSA=
+|match_MAS_UTS=
+|match_MAS_MAT=
+|match_MAS_WST=
+|match_MAS_USAT=
+
+|match_RSB_MAS=
+|match_RSB_RCA=2-0
+|match_RSB_ASFAR=
+|match_RSB_WAC=
+|match_RSB_DHJ=
+|match_RSB_IRT=
+|match_RSB_FUS=
+|match_RSB_CODM=
+|match_RSB_KACM=
+|match_RSB_RCAZ=2-2
+|match_RSB_HUSA=
+|match_RSB_UTS=
+|match_RSB_MAT=
+|match_RSB_WST=
+|match_RSB_USAT=
+
+|match_RCA_MAS=
+|match_RCA_RSB=
+|match_RCA_ASFAR=
+|match_RCA_WAC=
+|match_RCA_DHJ=
+|match_RCA_IRT=2-0
+|match_RCA_FUS=
+|match_RCA_CODM=
+|match_RCA_KACM=
+|match_RCA_RCAZ=1-0
+|match_RCA_HUSA=1-1
+|match_RCA_UTS=
+|match_RCA_MAT=
+|match_RCA_WST=
+|match_RCA_USAT=
+
+|match_ASFAR_MAS=
+|match_ASFAR_RSB=
+|match_ASFAR_RCA=1-2
+|match_ASFAR_WAC=
+|match_ASFAR_DHJ=3-1
+|match_ASFAR_IRT=2-0
+|match_ASFAR_FUS=
+|match_ASFAR_CODM=
+|match_ASFAR_KACM=
+|match_ASFAR_RCAZ=
+|match_ASFAR_HUSA=
+|match_ASFAR_UTS=
+|match_ASFAR_MAT=
+|match_ASFAR_WST=1-0
+|match_ASFAR_USAT=
+
+|match_WAC_MAS=
+|match_WAC_RSB=
+|match_WAC_RCA=
+|match_WAC_ASFAR=
+|match_WAC_DHJ=
+|match_WAC_IRT=
+|match_WAC_FUS=
+|match_WAC_CODM=0-0
+|match_WAC_KACM=
+|match_WAC_RCAZ=
+|match_WAC_HUSA=
+|match_WAC_UTS=
+|match_WAC_MAT=1-0
+|match_WAC_WST=3–0{{efn|The Wydad AC v WS Temara match originally finished as a 1–3 win for WS Temara. However, on 7 November 2026, the LNFP awarded the match as a 3–0 win to Wydad as WS Temara fielded the ineligible player Imad Babassa.}}
+|match_WAC_USAT=1-1
+
+|match_DHJ_MAS=
+|match_DHJ_RSB=
+|match_DHJ_RCA=
+|match_DHJ_ASFAR=
+|match_DHJ_WAC=0-2
+|match_DHJ_IRT=
+|match_DHJ_FUS=
+|match_DHJ_CODM=2–6
+|match_DHJ_KACM=
+|match_DHJ_RCAZ=
+|match_DHJ_HUSA=
+|match_DHJ_UTS=1-1
+|match_DHJ_MAT=4-1
+|match_DHJ_WST=
+|match_DHJ_USAT=
+
+|match_IRT_MAS=2-1
+|match_IRT_RSB=
+|match_IRT_RCA=
+|match_IRT_ASFAR=
+|match_IRT_WAC=
+|match_IRT_DHJ=
+|match_IRT_FUS=
+|match_IRT_CODM=
+|match_IRT_KACM=
+|match_IRT_RCAZ=1-0
+|match_IRT_HUSA=
+|match_IRT_UTS=
+|match_IRT_MAT=1-1
+|match_IRT_WST=
+|match_IRT_USAT=
+
+|match_FUS_MAS=
+|match_FUS_RSB=
+|match_FUS_RCA=1-1
+|match_FUS_ASFAR=
+|match_FUS_WAC=
+|match_FUS_DHJ=
+|match_FUS_IRT=
+|match_FUS_CODM=
+|match_FUS_KACM=
+|match_FUS_RCAZ=
+|match_FUS_HUSA=1-0
+|match_FUS_UTS=
+|match_FUS_MAT=
+|match_FUS_WST=
+|match_FUS_USAT=0-1
+
+|match_CODM_MAS=
+|match_CODM_RSB=
+|match_CODM_RCA=
+|match_CODM_ASFAR=0-0
+|match_CODM_WAC=
+|match_CODM_DHJ=
+|match_CODM_IRT=
+|match_CODM_FUS=
+|match_CODM_KACM=0-1
+|match_CODM_RCAZ=
+|match_CODM_HUSA=
+|match_CODM_UTS=1-0
+|match_CODM_MAT=
+|match_CODM_WST=
+|match_CODM_USAT=
+
+|match_KACM_MAS=
+|match_KACM_RSB=
+|match_KACM_RCA=
+|match_KACM_ASFAR=
+|match_KACM_WAC=2-1
+|match_KACM_DHJ=1-1
+|match_KACM_IRT=2-1
+|match_KACM_FUS=
+|match_KACM_CODM=
+|match_KACM_RCAZ=
+|match_KACM_HUSA=2-3
+|match_KACM_UTS=
+|match_KACM_MAT=
+|match_KACM_WST=
+|match_KACM_USAT=
+
+|match_RCAZ_MAS=
+|match_RCAZ_RSB=
+|match_RCAZ_RCA=
+|match_RCAZ_ASFAR=
+|match_RCAZ_WAC=
+|match_RCAZ_DHJ=
+|match_RCAZ_IRT=
+|match_RCAZ_FUS=0-1
+|match_RCAZ_CODM=
+|match_RCAZ_KACM=
+|match_RCAZ_HUSA=2-5
+|match_RCAZ_UTS=
+|match_RCAZ_MAT=
+|match_RCAZ_WST=1-1
+|match_RCAZ_USAT=
+
+|match_HUSA_MAS=1-2{{efn|Played in Mohammedia}}
+|match_HUSA_RSB=2-2{{efn|Played in Mohammedia}}
+|match_HUSA_RCA=
+|match_HUSA_ASFAR=2-2{{efn|Played in Mohammedia}}
+|match_HUSA_WAC=
+|match_HUSA_DHJ=
+|match_HUSA_IRT=
+|match_HUSA_FUS=
+|match_HUSA_CODM=
+|match_HUSA_KACM=
+|match_HUSA_RCAZ=
+|match_HUSA_UTS=
+|match_HUSA_MAT=
+|match_HUSA_WST=
+|match_HUSA_USAT=
+
+|match_UTS_MAS=
+|match_UTS_RSB=0-0
+|match_UTS_RCA=
+|match_UTS_ASFAR=
+|match_UTS_WAC=0-1
+|match_UTS_DHJ=
+|match_UTS_IRT=
+|match_UTS_FUS=2–1
+|match_UTS_CODM=
+|match_UTS_KACM=
+|match_UTS_RCAZ=
+|match_UTS_HUSA=
+|match_UTS_MAT=
+|match_UTS_WST=
+|match_UTS_USAT=0-2
+
+|match_MAT_MAS=
+|match_MAT_RSB=0-0
+|match_MAT_RCA=
+|match_MAT_ASFAR=
+|match_MAT_WAC=
+|match_MAT_DHJ=
+|match_MAT_IRT=
+|match_MAT_FUS=0-0
+|match_MAT_CODM=0-1
+|match_MAT_KACM=
+|match_MAT_RCAZ=
+|match_MAT_HUSA=
+|match_MAT_UTS=
+|match_MAT_WST=0-3
+|match_MAT_USAT=
+
+|match_WST_MAS=1-0
+|match_WST_RSB=
+|match_WST_RCA=
+|match_WST_ASFAR=
+|match_WST_WAC=
+|match_WST_DHJ=
+|match_WST_IRT=
+|match_WST_FUS=
+|match_WST_CODM=
+|match_WST_KACM=0-1
+|match_WST_RCAZ=
+|match_WST_HUSA=
+|match_WST_UTS=0-1
+|match_WST_MAT=
+|match_WST_USAT=
+
+|match_USAT_MAS=
+|match_USAT_RSB=
+|match_USAT_RCA=
+|match_USAT_ASFAR=
+|match_USAT_WAC=
+|match_USAT_DHJ=2-5{{efn|Played in Mohammedia}}
+|match_USAT_IRT=1–3{{efn|Played in Mohammedia}}
+|match_USAT_FUS=
+|match_USAT_CODM=1-2{{efn|Played in Berrechid}}
+|match_USAT_KACM=0-1{{efn|Played in Berrechid}}
+|match_USAT_RCAZ=
+|match_USAT_HUSA=
+|match_USAT_UTS=
+|match_USAT_MAT=
+|match_USAT_WST=
+}}
+
+==Season statistics==
+{{updated|9 November 2026}}
+===Top scorers===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals
+|-
+|rowspan="2" |1
+|align="left"|{{#invoke:flag|icon|MAR}} [[Imad Riahi]]
+|align="left"|HUS Agadir
+|rowspan="2" |6
+|-
+|align="left"|{{#invoke:flag|icon|MAR}} [[Abderrazak Ennakouss]]
+|align="left"|DH El Jadida
+|-
+|rowspan="2" |3
+|align="left"|{{#invoke:flag|icon|MAR}} [[Youssef El Fahli]]
+|align="left"|AS FAR
+|rowspan="2" |5
+|-
+|align="left"|{{#invoke:flag|icon|MAR}} [[Zakaria Essalhi]]
+|align="left"|US Amal Tiznit
+|-
+|rowspan="2" |5
+|align="left"|{{#invoke:flag|icon|CGO}} [[Silvère Ganvoula]]
+|align="left"|Wydad AC
+|rowspan="2" |4
+|-
+|align="left"|{{#invoke:flag|icon|MAR}} [[Saleh Al Sellami]]
+|align="left"|KAC Marrakech
+|}
+
+===Hat-tricks===
+{| class="wikitable"
+|-
+! Player !! For !! Against !! Result !! Date
+|-
+|{{#invoke:flag|icon|MAR}} Abderrazak Ennakouss<sup>4</sup>
+|DH El Jadida
+|US Amal Tiznit
+|2–5 (A)
+|10 October 2026
+|}
+
+===Clean sheets===
+{| class="wikitable" style="text-align:center"
+!Rank
+!Player
+!Club
+!Clean<br>sheets
+|-
+|1
+|align="left"|{{#invoke:flag|icon|MAR}} [[Anas Zniti]]
+|align="left"|COD Meknes
+|4
+|-
+|rowspan="6"|2
+|align="left"|{{#invoke:flag|icon|MAR}} [[Munir El Kajoui]]
+|align="left"|RS Berkane
+|rowspan="6"|3
+|-
+|align="left"|{{#invoke:flag|icon|MAR}} [[El Mehdi Al Harrar]]
+|align="left"|Raja CA
+|-
+|align="left"|{{#invoke:flag|icon|MAR}} [[Amine El Ouaad]]
+|align="left"|KAC Marrakech
+|-
+|align="left"|{{#invoke:flag|icon|MAR}} [[Ahmed Reda Tagnaouti]]
+|align="left"|AS FAR
+|-
+|align="left"|{{#invoke:flag|icon|MAR}} [[Ayoub Lakred]]
+|align="left"|FUS Rabat
+|-
+|align="left"|{{#invoke:flag|icon|MAR}} [[Salaheddine Chihab]]
+|align="left"|MAS Fez
+|}
+
+===Discipline===
+====Player====
+* Most yellow cards: '''4'''
+**{{#invoke:flag|icon|MAR}} Achraf Harmach (MAS Fez)
+**{{#invoke:flag|icon|MAR}} Noureddine Oussama (MAS Fez)
+**{{#invoke:flag|icon|MAR}} Ayoub El Khaffi (DH El-Jadida)
+
+* Most red cards: '''1'''
+**''12 players''
+
+====Club====
+* Most yellow cards: '''26'''
+**DH El-Jadida
+
+* Fewest yellow cards: '''10'''
+**RCA Zemamra
+
+* Most red cards: '''2'''
+**KAC Marrakech
+
+* Fewest red cards: '''0'''
+**''6 clubs''
+
+==See also==
+*[[2026–27 Botola Pro 2]]
+*[[2026–27 CAF Champions League]]
+*[[2026–27 CAF Confederation Cup]]
+
+== Notes==
+{{notelist|2}}
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://frmf.ma/botola-pro/d1 FRMF.ma]
+
+{{Botola seasons}}
+{{2026–27 in African football (CAF)}}
+{{Botola 1}}
+{{Football in Morocco}}
+{{Portal bar|Association football|Morocco}}
+
+{{DEFAULTSORT:2026-27 Botola}}
+[[Category:2026–27 in Moroccan football]]
+[[Category:2026–27 in African association football leagues|Morocco]]
+[[Category:Current association football seasons|Morocco]]
+[[Category:Botola seasons]]
+[[Category:Botola]]

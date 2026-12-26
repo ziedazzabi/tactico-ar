@@ -1,0 +1,1368 @@
+{{Use dmy dates|date=June 2026}}
+{{Infobox football league season
+| name = [[Saudi Pro League]]<br>دوري روشن السعودي
+| image = 
+| image_size = 220px
+| alt = 
+| caption = 
+| season = 2026–27
+| country = Saudi Arabia
+| dates = 13 August 2026 – 29 May 2027
+| champions = 
+| relegated = 
+| continental_cup1 = [[2027–28 AFC Champions League Elite|AFC Champions League Elite]]
+| continental_cup1_qualifiers = 
+| continental_cup2 = [[2027–28 AFC Champions League Two|AFC Champions League Two]]
+| continental_cup2_qualifiers = 
+| continental_cup3 = [[2027–28 GFF Gulf Club Champions League|GFF Gulf Club Champions League]]
+| continental_cup3_qualifiers = 
+| matches = 144<!-- no commas -->
+| goals = 440
+| top_goalscorer = [[Ivan Toney]]<br>(20 goals)
+| best_goalkeeper = [[Yassine Bounou]]<br>(9 clean sheets)
+| biggest_home_win = {{nowrap|[[Al-Ahli Saudi FC|Al-Ahli]] 5–0 [[Al-Riyadh SC|Al-Riyadh]]}}<br>(4 September 2026)
+{{nowrap|[[Al-Shabab Club|Al-Shabab]] 6–1 [[Al-Ahli Saudi FC|Al-Ahli]]}}<br>(30 October 2026)
+| biggest_away_win = {{nowrap|[[Al-Taawoun FC|Al-Taawoun]] 0–6 [[Al-Hilal SFC|Al-Hilal]]}}<br>(12 September 2026)<br>{{nowrap|Al-Riyadh 0-6 [[Al-Qadsiah FC|Al-Qadsiah]]}}<br>(29 October 2026)
+| highest_scoring = {{nowrap|[[Al-Nassr FC|Al-Nassr]] 5–3 [[Al-Kholood Club|Al-Kholood]]}}<br>(29 October 2026)<br>{{nowrap|[[Al-Riyadh FC|Al-Riyadh]] 2–6 [[Al-Hazem FC|Al-Hazem]]}}<br>(5 December 2026)<br>{{nowrap|[[Al-Ittihad Club (Jeddah) |Al-Ittihad]] 4–4 [[Al Shabab Club|Al-Shabab]]}}<br>(21 December 2026)
+| longest_winning_run = 7 matches<br>Al-Hilal
+| longest_unbeaten_run = 10 matches<br>Al-Hilal
+| longest_winless_run = 16 matches<br>Ahba
+| longest_losing_run = 5 matches<br>Al-Kholood
+| highest_attendance = 47,661<br>[[Al-Ittihad Club (Jeddah)|Al-Ittihad]] 2–1 Al-Nassr<br>(5 September 2026)
+| lowest_attendance = 608<br>Al-Faisaly 3–2 Al-Kholood (15 October 2026)
+| total_attendance = 230,678
+| average_attendance = 7,689
+| prev_season = [[2025–26 Saudi Pro League|2025–26]]
+| next_season = [[2027–28 Saudi Pro League|2027–28]]
+| updated = 21 December 2026
+}}
+
+The 2026–27 '''Saudi Pro League''' (known as the '''[[Roshn]] Saudi League''' for sponsorship reasons) is the 70th season of the [[Saudi Pro League|top-tier Saudi football league]], established in 1957, and the 19th season since it was rebranded as the '''Saudi Pro League''' in [[2008–09 Saudi Pro League|2008]].
+
+The league started on 13 August 2026 and is scheduled to end on 29 May 2027.<ref>{{cite web |url=https://spa.gov.sa/ |title=رياضي / رابطة الدوري السعودي للمحترفين تكشف الروزنامة السنوية لموسم 2026-2027 |publisher=Saudi Press Agency |language=ar}}</ref> It will feature a break from 24 December to 7 February, as the country hosts the [[2027 AFC Asian Cup]].<ref>{{cite web|url=https://aawsat.com/node/5237374|title=روزنامة الموسم الكروي الجديد: 46 يوماً توقف من أجل «الآسيوية»... والجولة 27 تخنق الأندية|newspaper=Asharq Al-Awsat|language=ar}}</ref>
+
+The summer registration period for players began on 22 July and ended on 6 September, while the winter period is set for 3 to 31 January 2027.<ref>{{cite web|url=https://arriyadiyah.com/892614/%D8%B5%D9%8A%D9%81%D9%8A%D8%A9-%D8%B1%D9%88%D8%B4%D9%86-%D8%AA%D9%86%D8%B7%D9%84%D9%82-22-%D9%8A%D9%88%D9%84%D9%8A%D9%88..-%D9%88%D8%A7%D9%84%D8%B4%D8%AA%D9%88%D9%8A%D8%A9-3-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1|title=صيفية روشن تنطلق 22 يوليو.. والشتوية 3 يناير|website=Arriyadiyah|language=ar}}</ref>
+
+== Teams ==
+
+18 teams will compete in the league - the top 15 teams from the previous season and the 3 teams promoted from the FD League.
+
+=== Teams who were promoted to the Pro League ===
+On 11 May 2026, [[Abha Club|Abha]] became the first team to be promoted following their dominant run in the second tier. They were crowned champions of the [[Saudi First Division League]]. Abha returned to the top flight of Saudi football after a brief absence.
+
+On 20 May 2026, [[Al-Faisaly FC|Al-Faisaly]] became the second club to be promoted, sealing their automatic qualification spot. Al-Faisaly returned to the [[Saudi Pro League|Roshn Saudi League]] after spending four consecutive seasons in the second tier.
+
+On 28 May 2026, [[Diriyah Club|Diriyah]] became the third and final club to be promoted after winning the promotion play-offs final. This marked Diriyah's historic first-ever appearance in the top flight of Saudi Arabian football.
+
+=== Teams who were relegated to the FD league ===
+On 23 April 2026, [[Al-Najma SC (Saudi Arabia)|Al-Najma]] were the first to be relegated following a 2–1 defeat to [[Al-Taawoun FC|Al-Taawoun]], ending their 1 season stint in the Pro League.
+
+On 3 May 2026, [[Al-Okhdood Club|Al-Okhdood]] were the second to be relegated following a 4–0 defeat to [[Al Ahli Saudi FC|Al-Ahli]], going down after 4 seasons in the Pro League.
+
+On 21 May 2026, [[Damac Club|Damac]] were the final team to be relegated, following a 4–1 loss to [[Al Nassr FC|Al Nassr]] on the final matchday of the season, concluding their 7 season run in the Pro League.
+
+===Stadiums===
+{{Multiple image
+| perrow            = 3/2
+| total_width       = 400
+| align             = right
+| image1            = King_Abdullah_Stadium_Jeddah_Saudi_Arabia_050.jpg
+| image2            = Al_Fateh_Sports_Club_Stadium.jpg
+| image3            = Prince Salman Bin Abdulaziz Sport City Stadium 2010.jpg
+| image4            = Al-Hazm Club Stadium.JPG
+| image5            = Al-Shabab (6445780803).jpg
+| image6            = King_Abdullah_Sports_City_(Buraidah).jpg
+| image7            = Prince_Abdullah_Al-Faisal_Sports_City.jpg
+| image8            = 2 King Khalid stadium.jpg
+| image9            = Entire_King_Saud_University_Stadium.jpg
+}}
+
+
+{{Location map+
+|Saudi Arabia
+|float=right
+|width=440
+|caption=Locations of teams in the 2026–27 Saudi Pro League
+|places=
+{{Location map~ |Saudi Arabia |lat=21.54333  |long=39.17278  |label=<small>[[Al-Ahli Saudi FC|Al-Ahli]]<br />[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]</small> |position=left}}
+{{Location map~ |Saudi Arabia |lat=24.68800  |long=46.72243  |label=<small>[[Al-Hilal Saudi FC|Al-Hilal]]<br />[[Al-Nassr FC|Al-Nassr]]<br />[[Al-Riyadh SC|Al-Riyadh]]<br />[[Al Shabab Club|Al-Shabab]]</small> |position=bottom}}
+{{Location map~ |Saudi Arabia
+|lat=26.283333 |long=50.2      |label=<small>[[Al-Ettifaq Club|Al-Ettifaq]]</small> |position=right}}
+{{Location map~ |Saudi Arabia |lat=26.70150|long=50.15000  |label=<small>[[Al Qadsiah FC|Al-Qadsiah]]</small>|position=top}}
+{{Location map~|Saudi Arabia|lat=26.2394|long=50.0370|label=<small>[[Al-Khaleej Club|Al-Khaleej]]</small>|position=below}}
+{{Location map~|Saudi Arabia|lat=26.3260|long=43.9750|label=<small>[[Al-Taawoun FC|Al-Taawoun]]</small>|position=right}}
+{{Location map~|Saudi Arabia|lat=25.3470|long=49.5850|label=<small>[[Al-Fateh SC|Al-Fateh]]</small>|position=right}}
+{{Location map~ |Saudi Arabia |lat=25.995687|long=45.316519|label=<small>[[Al-Faisaly FC|Al-Faisaly]]</small> |position=bottom}}
+{{Location map~|Saudi Arabia||lat=25.903889|long=45.345556|label=<small>[[Al-Fayha FC|Al-Fayha]]</small>|position=left}}
+{{Location map~|Saudi Arabia|lat=25.5900|long=43.5000|label=<small>[[Al-Hazem FC|Al-Hazem]]</small>|position=left}}
+{{Location map~ |Saudi Arabia |lat=28.397222 |long=36.578889 |label=<small>[[Neom SC|Neom]]</small>|position=top}}
+{{Location map~|Saudi Arabia|lat=18.2164|long=42.5053|label=<small>[[Abha Club|Abha]]</small>|position=right}}
+{{Location map~|Saudi Arabia|lat=24.5920|long=46.6750|label=<small>[[Diriyah Club|Diriyah]]</small>|position=below}}
+}}
+
+:Note: Table lists in alphabetical order.
+{| class="wikitable sortable"
+|-
+! Team
+! Location
+! Stadium
+! Capacity
+|-
+| [[Abha Club|Abha]]
+| [[Abha]]
+| [[Prince Sultan bin Abdulaziz Sports City Stadium|Al-Mahalah Stadium]]<br>[[Damac Club Stadium]] {{small|([[Khamis Mushait]])}}
+| style="text-align:center"|{{gaps|20,000}}<ref>{{cite web |title=Prince Sultan Sport City Stadium (Mahalah) |url=https://www.kooora.com/?showstadiums=1&stadium=4463 |access-date=16 August 2026 |archive-url=https://web.archive.org/web/20200911202407/https://www.kooora.com/%3Fshowstadiums%3D1%26stadium%3D4463 |archive-date=11 September 2020 |url-status=dead}}</ref><br>{{gaps|5,000}}
+|-
+| [[Al-Ahli Saudi FC|Al-Ahli]]
+| [[Jeddah]]
+| [[King Abdullah Sports City Stadium]]<br>[[Prince Abdullah Al-Faisal Sports City Stadium|Al-Faisal Stadium]]
+| style="text-align:center"|{{Nts|60,342<br>27,000}}
+|-
+| [[Al-Ettifaq Club|Al-Ettifaq]]
+| [[Dammam]]
+| [[Al-Ettifaq Club Stadium|EGO Stadium]]
+| style="text-align:center"|{{Nts|12,984}}
+|-
+| [[Al Faisaly FC|Al-Faisaly]]
+| [[Harmah]]
+| [[Al-Majma'ah Sports City Stadium]] {{small|([[Al Majma'ah|Al-Majma'ah]])}}
+| style="text-align:center"|{{gaps|7,000}}
+|-
+| [[Al Fateh SC|Al-Fateh]]
+|  [[Al-Mubarraz]]
+| Maydan Tamweel Aloula
+| style="text-align:center"|{{Nts|11,851}}
+|-
+| [[Al-Fayha Club|Al-Fayha]]
+| [[Majmaah]]
+| [[Majmaah Sports City Stadium]]
+| style="text-align:center"|{{Nts|6,843}}
+|-
+| [[Al-Hazem FC|Al-Hazem]]
+| [[Ar Rass]]
+| [[Al-Hazem Club Stadium]]
+| style="text-align:center"|{{Nts|5,100}}
+|-
+| [[Al Hilal SFC|Al-Hilal]]
+| [[Riyadh]]
+| [[Kingdom Arena]]
+| style="text-align:center"|{{Nts|26,090}}
+|-
+| [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+| [[Jeddah]]
+| [[King Abdullah Sports City Stadium]]<br>[[Prince Abdullah Al-Faisal Sports City Stadium|Al-Faisal Stadium]]
+| style="text-align:center"|{{Nts|60,342<br>27,000}}
+|-
+| [[Al-Khaleej FC|Al-Khaleej]]
+| [[Saihat]]
+| [[Prince Mohamed bin Fahd Stadium]] {{small|([[Dammam]])}}
+| style="text-align:center"|{{Nts|22,042}}
+|-
+| [[Al-Kholood Club|Al-Kholood]]
+| [[Ar Rass]]
+| [[Al-Hazem Club Stadium]]
+| style="text-align:center"|{{gaps|5,100}}
+|-
+| [[Al-Nassr FC|Al-Nassr]]
+| [[Riyadh]]
+| Al-Awwal Park
+| style="text-align:center"|{{Nts|26,004}}
+|-
+| [[Al Qadsiah FC|Al-Qadsiah]]
+| [[Khobar]]
+| [[Prince Mohamed bin Fahd Stadium]] {{small|([[Dammam]])}}<br>[[Aramco Stadium]]
+| style="text-align:center"|{{gaps|22,042<br>47,000}}
+|-
+| [[Al-Riyadh SC|Al-Riyadh]]
+| [[Riyadh]]
+| SHG Arena
+|style="text-align:center"|{{Nts|13,537}}
+|-
+| [[Al Shabab Club|Al-Shabab]]
+| [[Riyadh]]
+| SHG Arena
+| style="text-align:center"|{{Nts|13,537}}
+|-
+| [[Al Taawoun FC|Al-Taawoun]]
+| [[Buraidah]]
+| King Abdullah Sports City Stadium Buraidah<br>Al-Taawoun Stadium
+| style="text-align:center"|{{Nts|30,180<br>5,624}}
+|-
+| [[Diriyah Club|Diriyah]]
+| [[Diriyah]]
+| [[Al-Shabab Club Stadium|SHG Arena]]<br>[[King Saud University Stadium|Al-Awwal Park]]
+| style="text-align:center"|{{Nts|13,537<br>26,004}}
+|-
+| [[Neom SC|Neom]]
+| [[Tabuk, Saudi Arabia|Tabuk]]
+| [[King Khalid Sport City Stadium]]
+| style="text-align:center"|{{gaps|12,000}}<ref>{{cite web |title=مدينة الملك خالد.. 30 عاماً في خدمة الشباب والرياضة |work=جريدة الرياض |url=https://www.alriyadh.com/1512030}}</ref>
+|}
+
+=== Personnel and kits ===
+{| class="wikitable sortable"
+|-
+! Team
+! Manager
+! Captain
+! Kit manufacturer
+! Main sponsor
+! Other sponsors
+|-
+| {{nowrap|Abha}}
+| {{sort|Zekri, Noureddine|{{flagicon|ALG}} {{nowrap|[[Noureddine Zekri]]}}}}
+| {{sort|Sami, Zakaria|{{flagicon|KSA}} {{nowrap|[[Zakaria Sami]]}}}}
+| {{nowrap|Offside}}
+| {{nowrap|Yelo}}
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Ahli}}
+| {{sort|Pušić, Marino|{{flagicon|BIH}} {{nowrap|[[Marino Pušić]]}}}}
+| {{sort|Mendy, Édouard|{{flagicon|SEN}} {{nowrap|[[Édouard Mendy]]}}}}                     
+| {{nowrap|[[Adidas]]}}
+| [[Red Sea Global]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Public Investment Fund|Saudi Investment Recycling Company]], Neoleap
+* '''Back:''' [[Public Investment Fund|Kayanee]], Cenomi
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Ettifaq}}
+| {{sort|Papas, Arthur|{{flagicon|AUS}} {{nowrap|[[Arthur Papas]]}}}}
+| {{sort|Khattab, Abdullah|{{flagicon|KSA}} {{nowrap|[[Abdullah Khattab]]}}}}
+| {{nowrap|[[Jako]]}}
+| Kammelna
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Aldyar Alarabiya, Tameeni Insurance
+* '''Back:''' Mouwasat Hospital, Xplere, [[Enterprise Rent-A-Car]]
+* '''Sleeves:''' Saudi Qaid Transport Company
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Fateh}}
+| {{sort|Sellami, Jamal|{{flagicon|MAR}} {{nowrap|[[Jamal Sellami]]}}}}
+| {{sort|Al-Fuhaid, Mohammed|{{flagicon|KSA}} {{nowrap|[[Mohammed Al-Fuhaid]]}}}}
+| {{nowrap|Offside}}
+| ''None''
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Fuchsia Bakery, Tameeni Insurance
+* '''Back:''' Tamweel Aloula, Dallah Hospitals
+* '''Sleeves:''' Orinex, Freshly Kitchen
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Faisaly}}
+| {{sort|Dahmane, Mohamed|{{flagicon|TUN}} {{nowrap|[[Mohamed Dahmane]] (caretaker)}}}}
+| {{sort|Barnawi, Yassin|{{flagicon|KSA}} {{nowrap|[[Yassin Barnawi]]}}}}
+| {{nowrap|[[Adidas]]}}
+| {{nowrap|[[Aldrees Petroleum and Transport Services Company|Aldrees]], Yelo}}
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Fayha}}
+| {{sort|Carille, Fábio|{{flagicon|BRA}} {{nowrap|[[Fábio Carille]]}}}}
+| {{sort|Al-Khaibari, Sami|{{flagicon|KSA}} {{nowrap|[[Sami Al-Khaibari]]}}}}
+| HH Sports
+| {{nowrap|Basic Electronics Company}}
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Tameeni Insurance
+* '''Back:''' Al Romaih Investment
+* '''Sleeves:''' Morabaha Marina Financing Company
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Hazem}}
+| {{sort|Kadri, Jalel|{{flagicon|TUN}} {{nowrap|[[Jalel Kadri]]}}}}
+| {{nowrap|{{sort|Al-Dakheel, Abdulrahman|{{flagicon|KSA}} {{nowrap|[[Abdulrahman Al-Dakheel]]}}}}}}
+| {{nowrap|Hattrick}}
+| Yelo
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Hilal}}
+| {{sort|Inzaghi, Simone|{{flagicon|ITA}} {{nowrap|[[Simone Inzaghi]]}}}}
+| {{sort|Al-Dawsari, Salem|{{flagicon|KSA}} {{nowrap|[[Salem Al-Dawsari]]}}}}
+| {{nowrap|[[Puma (brand)|Puma]]}}
+| NHC Innovation
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Flynas]]
+* '''Back:''' [[Riyad Bank]]
+* '''Sleeves:''' Tree Digital Insurance Agency
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Ittihad}}
+| {{sort|Wissing, Jens|{{flagicon|GER}} {{nowrap|[[Jens Wissing]]}}}}
+| {{sort|Pereira, Danilo|{{flagicon|POR}} {{nowrap|[[Danilo Pereira]]}}}}
+| {{nowrap|[[Nike, Inc|Nike]]}}
+| ''None''
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Flow Progressive Logistics
+* '''Back:''' ''None''
+* '''Sleeves:''' [[TCL Technology|TCL]]
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Khaleej}}
+| {{sort|Gomes, José|{{flagicon|POR}} {{nowrap|[[José Gomes (football manager)|José Gomes]]}}}}
+| {{nowrap|{{sort|Al-Khabrani, Mohammed|{{flagicon|KSA}} {{nowrap|[[Mohammed Al-Khabrani]]}}}}}}
+| {{nowrap|Laser}}
+| Yelo Rent a Car
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Fisher Electronics]], Tameeni Insurance, Almana Hospital
+* '''Back:''' Shemagh Al Bassam, Florina Shoes, [[Candy (company)|Candy]]
+* '''Sleeves:''' Locate Food Delivery App, Saudi Qaid Transport Company
+* '''Shorts:''' Sayyar
+}}
+}}
+|-
+| {{nowrap|Al-Kholood}}
+| {{nowrap|{{sort|Buckingham, Des|{{flagicon|ENG}} {{nowrap|[[Des Buckingham]]}}}}}}
+| {{sort|Pinas, Shaquille|{{flagicon|SUR}} {{nowrap|[[Shaquille Pinas]]}}}}
+| [[Kappa (brand)|Kappa]]
+| Yelo Rent a Car
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Tameeni Insurance
+* '''Back:''' Mezaj Maghribhi, Florina Shoes, Elba Cookers
+* '''Sleeves:''' Saudi Qaid Transport Company
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Nassr}}
+| {{nowrap|{{sort|Ange Postecoglou|{{flagicon|AUS}} {{nowrap|[[Ange Postecoglou]]}}}}}}
+| {{sort|Ronaldo, Cristiano|{{flagicon|PRT}} {{nowrap|[[Cristiano Ronaldo]]}}}}
+| rowspan="2" | {{nowrap|[[Adidas]]}}
+| [[Humain]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Gathern
+* '''Back:''' ''None''
+* '''Sleeves:''' [[Public Investment Fund|AROYA Cruises]]
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Qadsiah}}
+| {{sort|Rodgers, Brendan|{{flagicon|NIR}} {{nowrap|[[Brendan Rodgers]]}}}}
+| {{sort|Nacho|{{flagicon|ESP}} {{nowrap|[[Nacho (footballer, born 1990)|Nacho]]}}}}
+| [[Aramco|Aloula Aviation]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' BesteBit
+* '''Back:''' [[Alinma Bank|iz]], [[Zoho Corporation]], [[Sixt]]
+* '''Sleeves:''' Dar wa Emaar
+* '''Shorts:''' Batook Nova
+}}
+}}
+|-
+| {{nowrap|Al-Riyadh}}
+| {{sort|Dulac, Maurício|{{flagicon|BRA}} {{nowrap|[[Maurício Dulac]]}}}}
+| {{sort|Al-Khaibri, Abdullah|{{flagicon|CAN}} {{nowrap|[[Milan Borjan]]}}}}
+| {{nowrap|Black Panther}}
+| Science Technology
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Tameeni Insurance
+* '''Back:''' Stars Smile
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Shabab}}
+| {{sort|Letsch, Thomas|{{flagicon|GER}} {{nowrap|[[Thomas Letsch]]}}}}
+| {{sort|Carrasco, Yannick|{{flagicon|BEL}} {{nowrap|[[Yannick Carrasco]]}}}}
+| {{nowrap|Offside}}
+| [[Jetour]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' Theeb Rent A Car, Tameeni Insurance
+* '''Back:''' Mezaj Maghribi
+* '''Sleeves:''' Direct for Travel & Tourism
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Al-Taawoun}}
+| {{sort|Lazetić, Žarko|{{flagicon|SRB}} {{nowrap|[[Vuk Rašović]]}}}}
+| {{sort|El Mahdioui, Aschraf|{{flagicon|MAR}} {{nowrap|[[Aschraf El Mahdioui]]}}}}
+| {{nowrap|[[Macron (sportswear)|Macron]]}}
+| Aldyar Alarabiya
+|{{collapsible list|{{smalldiv|
+* '''Front:''' [[Gree Electric]], Dr Tooth Clinics
+* '''Back:''' Al Dahayan Aluminum Panel Factory, Al Saif Trading Agencies
+* '''Sleeves:''' Direct KSA, Duvet Mattresses
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Diriyah}}
+| {{sort|Lage, Bruno|{{flagicon|POR}} {{nowrap|[[Bruno Lage]]}}}}
+| {{sort|Abdullah, Waleed|{{flagicon|KSA}} {{nowrap|[[Waleed Abdullah]]}}}}
+| {{nowrap|[[Macron (sportswear)|Macron]]}}
+| {{nowrap|Yelo, Rassin}}
+|{{collapsible list|{{smalldiv|
+* '''Front:''' ''None''
+* '''Back:''' ''None''
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+| {{nowrap|Neom}}
+| {{nowrap|{{sort|Galtier, Christophe|{{flagicon|FRA}} {{nowrap|[[Christophe Galtier]]}}}}}}
+| {{nowrap|{{sort|Lacazette, Alexandre|{{flagicon|FRA}} {{nowrap|[[Alexandre Lacazette]]}}}}}}
+| {{nowrap|[[Adidas]]}}
+| [[Neom|Oxagon]]
+|{{collapsible list|{{smalldiv|
+* '''Front:''' SHG
+* '''Back:''' ''None''
+* '''Sleeves:''' ''None''
+* '''Shorts:''' ''None''
+}}
+}}
+|-
+|}
+
+=== Managerial changes ===
+{| class="wikitable sortable"
+|-
+! Team !! Outgoing Manager !! Manner of Departure !! Date of Vacancy !! Position in the table !! Incoming Manager !! Date of Appointment
+|-
+| [[Al-Fayha Club|Al-Fayha]] || {{fbaicon|POR}} [[Pedro Emanuel]] || End of contract || 21 May 2026<ref>{{Cite web|url=https://www.yallakora.com/ksa-league/2992/news/552060/%d8%b1%d8%b3%d9%85%d9%8a%d8%a7-%d8%a8%d9%8a%d8%af%d8%b1%d9%88-%d8%a5%d9%8a%d9%85%d8%a7%d9%86%d9%88%d9%8a%d9%84-%d9%8a%d8%ba%d8%a7%d8%af%d8%b1-%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-%d8%a7%d9%84%d9%81%d9%8a%d8%ad%d8%a7%d8%a1-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a|title=بيدرو إيمانويل يغادر تدريب الفيحاء|date=22 May 2026}}</ref> || rowspan="10" | ''Pre-season'' || {{fbaicon|BRA}} [[Fábio Carille]] || 1 July 2026 
+|-
+| [[Al Shabab Club|Al Shabab]] || {{fbaicon|ALG}} [[Noureddine Zekri]] || End of caretaker spell || 22 May  2026 || {{fbaicon|GER}} [[Thomas Letsch]] || 10 July 2026 
+|-
+| [[Al-Ettifaq Club|Al-Ettifaq]] || {{fbaicon|KSA}} [[Saad Al-Shehri]] || rowspan="4" | End of contract || 25 May 2026 || {{fbaicon|AUS}} [[Arthur Papas]] || 3 July 2026<ref>{{cite web |title=Arthur Papas appointed Al-Ettifaq head coach in Saudi Pro League |url=https://neoskosmos.com/en/2026/07/04/sport/football/arthur-papas-appointed-al-ettifaq-head-coach-in-saudi-pro-league/ |website=Neos Kosmos |date=4 July 2026 |access-date=8 July 2026}}</ref>
+|-
+| [[Al Fateh SC|Al Fateh]] || {{fbaicon|POR}} [[José Gomes (football manager)|José Gomes]] || 28 May 2026 || {{fbaicon|KSA}} [[Khaled Al-Atwi]] || 21 July 2026 
+|-
+| [[Al-Khaleej FC|Al-Khaleej]] || {{fbaicon|URU}} [[Gus Poyet]] || 28 May 2026 || {{fbaicon|POR}} [[José Gomes (football manager)|José Gomes]] || 28 May 2026<ref>{{Cite web|url=https://www.spl.com.sa/en/news/1070467/www.spl.com.sa/en/news/1070467/al-khaleej-appoint-gomes-as-new-boss|title=Al Khaleej appoint Gomes as new boss|date=24 April 2026|website=Saudi Professional League Association}}</ref>
+|-
+| [[Al-Nassr FC|Al-Nassr]] || {{fbaicon|POR}} [[Jorge Jesus]] || 28 May 2026<ref>{{Cite web|url=https://www.alarabiya.net/sport/2026/05/28/%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%AC%D9%8A%D8%B3%D9%88%D8%B3-%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A8%D8%B7%D9%84%D8%A7-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89-|title=بعد النصر.. جيسوس يغادر السعودية "بطلاً" للمرة الأولى|date=28 May 2026|website=العربية}}</ref> || {{fbaicon|AUS}} [[Ange Postecoglou]] || 3 July 2026<ref>{{Cite web|url=https://english.aawsat.com/node/5291775|title=Postecoglou Appointed New Coach of Saudi Arabia’s Al-Nassr on Two-Year Deal|website=english.aawsat.com}}</ref>
+|-
+| [[Al-Ittihad Club (Jeddah)|Al-Ittihad]] || {{fbaicon|POR}} [[Sérgio Conceição]] || Sacked || 1 June 2026<ref>{{Cite web|url=https://onefootball.com/en/news/sergio-conceicao-is-set-to-leave-al-ittihad-42954546|title=Sérgio Conceição is set to leave Al-Ittihad|date=12 May 2026|website=OneFootball}}</ref> || {{fbaicon|GER}} [[Jens Wissing]] || 10 July 2026<ref>{{cite web |title=Jens Wissing named Al-Ittihad coach |url=https://www.ittihadclub.sa/en/news/jens-wissing-named-al-ittihad-coach|website=ittihadclub.sa}}</ref>
+|-
+| [[Diriyah Club|Diriyah]] || {{fbaicon|SAU}} [[Khaled Al-Atwi]] || End of caretaker spell || 30 June 2026 || {{fbaicon|POR}} [[Bruno Lage]] || 6 July 2026<ref>{{Cite web|url=https://www.spl.com.sa/en/news/1076405/bruno-lage-brings-title-winning-pedigree-to-ambitious-al-diriyah|title=Bruno Lage brings title-winning pedigree to ambitious Al Diriyah|date=6 July 2026|website=Saudi Professional League Association}}</ref>
+|-
+| [[Al Taawoun FC|Al-Taawoun]] || {{fbaicon|BRA}} [[Péricles Chamusca]] || End of contract || 30 June 2026 || {{fbaicon|SRB}} [[Žarko Lazetić]] || 1 July 2026<ref>{{Cite web|url=https://en.nogomania.com/read/Zarko-Lazetic-agrees-Saudi-Arabia-move-after-title-winning-spell-with-Maccabi|title=Žarko Lazetić agrees Saudi Arabia move after title-winning spell with Maccabi|date=6 July 2026|website=Nogomania}}</ref>
+|-
+| [[Al-Ahli Saudi FC|Al-Ahli]] || {{flagicon|GER}} [[Matthias Jaissle]] || Signed by [[Newcastle United F.C.|Newcastle United]] || 5 August 2026 || {{flagicon|BIH}} [[Marino Pušić]] || 6 August 2026<ref>{{cite web |url=https://www.flashscore.co.za/news/saudi-club-al-ahli-appoint-marino-pusic-as-new-coach-replacing-jaissle/YoANY66o/ |title=Saudi club Al Ahli appoint Marino Pusic as new coach, replacing Jaissle |publisher=Flashscore |date=6 August 2026 }}</ref>
+|-
+| Al-Taawoun|| {{fbaicon|SRB}} [[Žarko Lazetić]] || rowspan="4" |Sacked || 12 September 2026<ref>{{Cite web |title=التعاون ينهي علاقته التعاقدية مع المدرب زاركو لازيتيتش |url=https://altaawounfc.com/news/2334-Al-Taawoun-End-Contractual-Relationship-with-Coach-Zarko-Lazetic |access-date=2026-10-27 |website=نادي التعاون السعودي |language=ar}}</ref>|| rowspan="1" | 17th ||{{fbaicon|SRB}} [[Vuk Rašović]] || 21 September 2026<ref>{{Cite web |title=فوك رازوفيتش يقود التعاون حتى نهاية الموسم |url=https://altaawounfc.com/news/2347-Vuk-Rasovic-to-Lead-Al-Taawoun-Until-End-of-Season |access-date=2026-10-27 |website=نادي التعاون السعودي |language=ar}}</ref>
+|-
+| Al-Fateh|| {{fbaicon|SAU}} [[Khaled Al-Atwi]] || 8 October 2026<ref>{{Cite web |date=2026-10-08 |title=الفتح وخالد العطوي ينهيان العلاقة التعاقدية بالتراضي |url=https://www.fatehclub.com/en/news/825 |access-date=2026-10-27 |website=www.fatehclub.com |language=en}}</ref>|| rowspan="1" | 15th ||{{fbaicon|MAR}} [[Jamal Sellami]] || 8 October 2026<ref>{{Cite web |date=2026-10-08 |title=نادي الفتح يتعاقد مع المدرب المغربي جمال السلامي لقيادة الفريق الأول |url=https://www.fatehclub.com/en/news/826 |access-date=2026-10-27 |website=www.fatehclub.com |language=en}}</ref>
+|-
+| Abha|| {{fbaicon|CRO}} [[Damir Burić (footballer)|Damir Burić]] || 28 October 2026 || rowspan="1" | 18th || {{fbaicon|CRO}} Teo Pirija || 28 October 2026
+|-
+| Al-Faisaly|| {{fbaicon|ITA}} [[Giovanni Solinas]] || 22 November 2026 || rowspan="1" | 15th || {{fbaicon|TUN}} Mohamed Dahmane (Caretaker) || 22 November 2026
+|-
+| Abha|| {{fbaicon|CRO}} Teo Pirija (caretaker) || 13 December 2026 || End of contract || 18th || {{fbaicon|ALG}} [[Noureddine Zekri]] || 13 December 2026
+|-
+|}
+
+==Foreign players==
+The number of foreign players a club could register is ten, with eight players of any age and two players required to be aged 21 or younger. For league matches, clubs could only designate eight players as available for every match throughout the season but could designate ten as available for the [[King's Cup (Saudi Arabia)|King's Cup]] and [[Saudi Super Cup|Super Cup]].<ref>{{cite web |title=الاتحاد السعودي يعلن تنظيمات تعديل عدد اللاعبين لأندية دوري روشن السعودي |url=https://www.saff.com.sa/news.php?id=2729}}</ref>
+
+*Player names in '''bold''' indicate the player was registered during the mid-season transfer window.
+*Player names in ''italics'' were out of the squad or left the club within the season, after the pre-season transfer window, or in the mid-season transfer window, and at least had one appearance.
+*Players from other countries who were born in Saudi Arabia are counted as homegrown/local players.
+
+{| class="wikitable sortable" 
+|-
+! width="120" | Club
+! width="250" | Player 1
+! width="250" | Player 2
+! width="250" | Player 3
+! width="250" | Player 4
+! width="250" | Player 5
+! width="250" | Player 6
+! width="250" | Player 7
+! width="250" | Player 8
+! width="250" | U21 player (s)
+! width="250" | U19 player (s)
+! width="250" | Unregistered player (s)
+! width="250" | Former player (s)
+|-
+| [[Abha Club|Abha]]
+| {{flagicon|BEL}} [[Michy Batshuayi]]
+| {{flagicon|CMR}} [[Georges-Kévin Nkoudou]]
+| {{flagicon|CUW}} [[Juriën Gaari]]
+| {{flagicon|FRA}} [[Alimami Gory]]
+| {{flagicon|FRA}} [[Loreintz Rosier]]
+| {{flagicon|FRA}} [[Nabil Fekir]]
+| {{flagicon|GUF|football}} [[Donovan Léon]]
+| {{flagicon|SEN}} [[Abdou Diallo]]
+| {{flagicon|ARG}} [[Mateo Borrell]]
+| {{flagicon|FRA}} [[Kamil Boumedmed]]
+|
+|
+|-
+| [[Al-Ahli Saudi FC|Al-Ahli]]
+| {{flagicon|ARM}} [[Eduard Spertsyan]]
+| {{flagicon|BRA}} [[Galeno]]
+| {{flagicon|BRA}} [[Roger Ibañez]]
+| {{flagicon|ENG}} [[Ivan Toney]]
+| {{flagicon|POR}} [[Francisco Trincão]]
+| {{flagicon|SEN}} [[Édouard Mendy]]
+| {{flagicon|TUR}} [[Merih Demiral]]
+| {{flagicon|UKR}} [[Artem Bondarenko]]
+| {{flagicon|BRA}} [[Matheus Gonçalves]]<br>{{flagicon|FRA}} [[Valentin Atangana]]<br>{{flagicon|GAM}} [[Abubacarr Sedi Kinteh]]
+| {{flagicon|FRA}} [[Ibrahima Diaby]]
+|
+| 
+|-
+| [[Al-Ettifaq Club|Al-Ettifaq]]
+| {{flagicon|BRA}} [[Pedro Henrique (footballer, born 1995)|Pedro Henrique]]
+| {{flagicon|FRA}} [[Moussa Dembélé (French footballer)|Moussa Dembélé]]
+| {{flagicon|KOS}} [[Bersant Celina]]
+| {{flagicon|SCO}} [[Jack Hendry (footballer, born 1995)|Jack Hendry]]
+| {{flagicon|SVK}} [[Marek Rodák]]
+| {{flagicon|SVK}} [[Ondrej Duda]]
+| {{flagicon|ESP}} [[Álvaro Medrán]]
+| {{flagicon|SWE}} [[Jordan Larsson]]
+| {{flagicon|CIV}} [[Abdoulaye Kanté (footballer, born 2005)|Abdoulaye Kanté]]
+| {{flagicon|FRA}} [[Rayane Messi]]
+| {{flagicon|SRB}} [[Matija Gluščević]] 
+|
+|-
+| [[Al Faisaly FC|Al-Faisaly]]
+| {{flagicon|BRA}} [[Andrei Girotto]]
+| {{flagicon|BRA}} [[Flávio Medeiros]]
+| {{flagicon|CMR}} [[Christian Bassogog]]
+| {{flagicon|DRC}} [[Théo Bongonda]]
+| {{flagicon|GNB}} [[Alexandre Mendy (footballer, born 1994)|Alexandre Mendy]]
+| {{flagicon|SEN}} [[Abdoulaye Seck (footballer, born 1992)|Abdoulaye Seck]]
+| {{flagicon|ESP}} [[Fernando Pacheco]]
+| {{flagicon|ESP}} [[Jaime Seoane]]
+| {{flagicon|GAB}} [[André-Jordy Ella]]
+| 
+| 
+|
+|-
+| [[Al Fateh SC|Al-Fateh]]
+| {{flagicon|COM}} [[Zaydou Youssouf]]
+| {{flagicon|CRO}} [[Adrian Šemper]]
+| {{flagicon|CIV}} [[Wilfried Kanga]]
+| {{flagicon|MAR}} [[Marwane Saâdane]]
+| {{flagicon|MAR}} [[Mourad Batna]]
+| {{flagicon|ROU}} [[Mihai Lixandru]]
+| {{flagicon|SVK}} [[Lukáš Haraslín]]
+| {{flagicon|TGO}} [[Kennedy Boateng (footballer, born 1996)|Kennedy Boateng]]
+| {{flagicon|BRA}} [[Sorriso (footballer, born 2005)|Sorriso]]<br>{{flagicon|CPV}} [[Jefferson Ramos]]<br>{{flagicon|FRA}} [[Ali Alamine]]<br>{{flagicon|MAR}} [[Hossam Essadak]]
+|
+|
+| 
+|-
+| [[Al-Fayha Club|Al-Fayha]]
+| {{flagicon|BRA}} [[Hugo Moura]]
+| {{flagicon|BRA}} [[Lázaro (footballer, born 2002)|Lázaro]]
+| {{flagicon|GAM}} [[Omar Colley]]
+| {{flagicon|GNB}} [[Alfa Semedo]]
+| {{flagicon|PAN}} [[Orlando Mosquera]]
+| {{flagicon|POR}} [[Paulo Oliveira]]
+| {{flagicon|ESP}} [[Jason (Spanish footballer)|Jason]]
+| {{flagicon|ZAM}} [[Fashion Sakala]]
+| {{flagicon|BRA}} [[Yago Souza]]
+|
+| 
+| {{flagicon|CGO}} ''[[Silvère Ganvoula]]''
+|-
+| [[Al-Hazem FC|Al-Hazem]]
+| {{flagicon|ALG}} [[Amir Sayoud]]
+| {{flagicon|ALG}} [[Sofiane Bendebka]]
+| {{flagicon|DRC}} [[Afimico Pululu]]
+| {{flagicon|CZE}} [[Jindřich Staněk]]
+| {{flagicon|GUI}} [[Mory Konaté]]
+| {{flagicon|NED}} [[Elton Acolatse]]
+| {{flagicon|RWA}} [[Bonheur Mugisha]]
+| {{flagicon|TUN}} [[Mohamed Amine Ben Hamida]]
+| {{flagicon|GUI}} [[Aboubacar Bah]]<br>{{flagicon|MLI}} [[Aboubacar Diakité]]
+| 
+| 
+|
+|-
+| [[Al Hilal SFC|Al-Hilal]]
+| {{flagicon|BRA}} [[Gabriel Martinelli]]
+| {{flagicon|ENG}} [[Ollie Watkins]]
+| {{flagicon|FRA}} [[Theo Hernández]]
+| {{flagicon|MAR}} [[Yassine Bounou]]
+| {{flagicon|NED}} [[Crysencio Summerville]]
+| {{flagicon|POR}} [[Rúben Neves]]
+| {{flagicon|SEN}} [[Kalidou Koulibaly]]
+| {{flagicon|SRB}} [[Sergej Milinković-Savić]]
+| {{flagicon|FRA}} [[Saïmon Bouabré]]<br>{{flagicon|TUR}} [[Yusuf Akçiçek]]
+| {{flagicon|CIV}} [[Mohamed Kader Meïté]]
+|
+| {{flagicon|BRA}} ''[[Malcom (footballer)|Malcom]]''<br>{{flagicon|FRA}} ''[[Karim Benzema]]''
+|-
+| [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+| {{flagicon|ALG}} [[Houssem Aouar]]
+| {{flagicon|COL}} [[Richard Ríos]]
+| {{flagicon|MAR}} [[Youssef En-Nesyri]]
+| {{flagicon|NED}} [[Georginio Wijnaldum]]
+| {{flagicon|NED}} [[Steven Bergwijn]]
+| {{flagicon|POR}} [[Danilo Pereira]]
+| {{flagicon|SEN}} [[Dion Lopy]]
+| {{flagicon|SRB}} [[Predrag Rajković]]
+| {{flagicon|NGA}} [[George Ilenikhena]]<br>{{flagicon|POR}} [[Roger Fernandes]]<br>{{flagicon|SRB}} [[Jan-Carlo Simić]]
+| {{flagicon|FRA}} [[Kassoum Koné]]
+| {{flagicon|MLI}} [[Mahamadou Doumbia]]
+| {{flagicon|CMR}} ''[[Stephane Keller]]''
+|-
+| [[Al-Khaleej FC|Al-Khaleej]]
+| {{flagicon|EQG}} [[Omar Mascarell]]
+| {{flagicon|GAM}} [[Musa Barrow]]
+| {{flagicon|LUX}} [[Anthony Moris]]
+| {{flagicon|MLI}} [[Kiki Kouyaté]]
+| {{flagicon|NCL}} [[Angelo Fulgini]]
+| {{flagicon|NOR}} [[Joshua King (footballer, born 1992)|Joshua King]]
+| {{flagicon|POR}} [[Miguel Crespo]]
+| {{flagicon|POR}} [[Pedro Rebocho]]
+| {{flagicon|ARG}} [[Mateo Benegas]]
+| {{flagicon|CPV}} [[Witcha (footballer)|Witcha]]<br>{{flagicon|GAM}} [[Abdoulie Mboge]]
+|
+| 
+|-
+| [[Al-Kholood Club|Al-Kholood]]
+| {{flagicon|CMR}} [[Antoin Essomba]]
+| {{flagicon|ENG}} [[John Buckley (footballer, born 1999)|John Buckley]]
+| {{flagicon|FRA}} [[Julien Domingues]]
+| {{flagicon|GUI}} [[Seydouba Cissé]]
+| {{flagicon|GNB}} [[Coba da Costa]]
+| {{flagicon|LTU}} [[Edgaras Utkus]]
+| {{flagicon|ESP}} [[Iker Kortajarena]]
+| {{flagicon|SUR}} [[Shaquille Pinas]]
+| {{flagicon|BRA}} [[Guga (footballer, born 2006|Guga]]<br>{{flagicon|ENG}} [[Adam Berry (footballer, born 2006)|Adam Berry]]
+| {{flagicon|GUI}} [[Mansour Camara]]
+| {{flagicon|ARG}} [[Ramiro Enrique]]
+|
+|-
+| [[Al-Nassr FC|Al-Nassr]]
+| {{flagicon|BRA}} [[Ângelo Gabriel]]
+| {{flagicon|BRA}} [[Bento (footballer)|Bento]]
+| {{flagicon|FRA}} [[Kingsley Coman]]
+| {{flagicon|FRA}} [[Mohamed Simakan]]
+| {{flagicon|POR}} [[Cristiano Ronaldo]]
+| {{flagicon|POR}} [[João Félix]]
+| {{flagicon|POR}} [[Samú Costa]]
+| {{flagicon|SEN}} [[Sadio Mané]]
+| 
+| {{flagicon|TUN}} [[Yassine Salam]]
+| {{flagicon|IRQ}} [[Hayder Abdulkareem]]<br>{{flagicon|ESP}} [[Iñigo Martínez]]
+|
+|-
+| [[Al Qadsiah FC|Al-Qadsiah]]
+| {{flagicon|BEL}} [[Koen Casteels]]
+| {{flagicon|GER}} [[Julian Weigl]]
+| {{flagicon|GHA}} [[Christopher Bonsu Baah]]
+| {{flagicon|ITA}} [[Mateo Retegui]]
+| {{flagicon|MEX}} [[Julián Quiñones]]
+| {{flagicon|NED}} [[Tijjani Reijnders]]
+| {{flagicon|ESP}} [[Nacho (footballer, born 1990)|Nacho]]
+| {{flagicon|URU}} [[Gastón Álvarez]]
+| {{flagicon|CIV}} [[Ali Badra Diabaté]]<br>{{flagicon|NGA}} [[Suleman Sani]]
+| {{flagicon|FRA}} [[Mahamadou Sangaré]]
+| {{flagicon|URU}} [[Nahitan Nández]]
+| {{flagicon|POR}} ''[[Otávio (footballer, born 1995)|Otávio]]''<br>{{flagicon|SUI}} ''[[Cameron Puertas]]''
+|-
+| [[Al-Riyadh SC|Al-Riyadh]]
+| {{flagicon|ALG}} [[Victor Lekhal]]
+| {{flagicon|CAN}} [[Milan Borjan]]
+| {{flagicon|EGY}} [[Trézéguet (Egyptian footballer)|Trézéguet]]
+| {{flagicon|FRA}} [[Teddy Okou]]
+| {{flagicon|GHA}} [[Bernard Mensah (footballer, born October 1994)|Bernard Mensah]]
+| {{flagicon|CIV}} [[Kader Keïta (footballer, born 2000)|Kader Keïta]]
+| {{flagicon|POR}} [[Leandro Antunes]]
+| {{flagicon|URU}} [[Rodrigo Abascal]]
+| {{flagicon|ARG}} [[Luca Ramirez]]
+| 
+|
+|
+|-
+| [[Al Shabab Club|Al-Shabab]]
+| {{flagicon|BEL}} [[Yannick Carrasco]]
+| {{flagicon|COL}} [[Roger Martínez]]
+| {{flagicon|CRO}} [[Tin Jedvaj]]
+| {{flagicon|ENG}} [[Josh Brownhill]]
+| {{flagicon|FRA}} [[Yacine Adli]]
+| {{flagicon|GHA}} [[Thomas Partey]]
+| {{flagicon|POR}} [[Daniel Podence]]
+| {{flagicon|SEN}} [[Mory Diaw]]
+| {{flagicon|BRA}} [[Ricardo Mathias]]<br>{{flagicon|SEN}} [[Mamadou Thierno Barry]]<br>{{flagicon|SRB}} [[Lazar Stojanović (footballer)|Lazar Stojanović]]
+|
+|
+| {{flagicon|BRA}} ''[[Carlos (footballer, born 1995)|Carlos]]''
+|-
+| [[Al Taawoun FC|Al-Taawoun]]
+| {{flagicon|ALB}} [[Nedim Bajrami]]
+| {{flagicon|ALG}} [[Zineddine Belaïd]]
+| {{flagicon|BRA}} [[Mailson (footballer, born 1996)|Mailson]]
+| {{flagicon|BUL}} [[Marin Petkov (footballer)|Marin Petkov]]
+| {{flagicon|CIV}} [[Parfait Guiagon]]
+| {{flagicon|LBR}} [[Oscar Dorley]]
+| {{flagicon|MAR}} [[Abderrazak Hamdallah]]
+| {{flagicon|NED}} [[Aschraf El Mahdioui]]
+| {{flagicon|ECU}} [[Jair Collahuazo]]<br>{{flagicon|MAR}} [[Younes El Bahraoui]]<br>{{flagicon|SEN}} [[Mustapha Samb]]
+|
+|
+| 
+|-
+| [[Diriyah Club|Diriyah]]
+| {{flagicon|ALB}} [[Berat Djimsiti]]
+| {{flagicon|ALG}} [[Adil Boulbina]]
+| {{flagicon|BIH}} [[Nikola Vasilj]]
+| {{flagicon|DRC}} [[Chancel Mbemba]]
+| {{flagicon|FRA}} [[Enzo Millot]]
+| {{flagicon|SEN}} [[Idrissa Gueye]]
+| {{flagicon|ESP}} [[Óscar Rodríguez (footballer, born 1998)|Óscar Rodríguez]]
+| {{flagicon|URU}} [[Darwin Núñez]]
+| {{flagicon|POR}} [[Mathys De Carvalho]]<br>{{flagicon|SEN}} [[Clayton Diandy]]
+| {{flagicon|CRO}} [[Lovro Chelfi]]
+| {{flagicon|FRA}} [[Gaëtan Laborde]]
+| {{flagicon|CMR}} ''[[Georges-Kévin Nkoudou]]''<br>{{flagicon|GAM}} ''[[Omar Colley]]''
+|-
+| [[Neom SC|Neom]]
+| {{flagicon|ALG}} [[Saïd Benrahma]]
+| {{flagicon|ARG}} [[Valentín Vada]]
+| {{flagicon|FRA}} [[Alexandre Lacazette]]
+| {{flagicon|FRA}} [[Malang Sarr]]
+| {{flagicon|GRE}} [[Georgios Masouras]]
+| {{flagicon|JOR}} [[Mohannad Abu Taha]]
+| {{flagicon|POL}} [[Marcin Bułka]]
+| {{flagicon|POR}} [[Luís Maximiano]]
+| {{flagicon|FRA}} [[Nathan Zézé]]<br>{{flagicon|CIV}} [[Amadou Koné (footballer, born May 2005)|Amadou Koné]]
+|
+|
+|
+|}
+
+== Standings ==
+{{2026–27 Saudi Pro League table|show_limit=الان}}
+
+=== Positions by round ===
+
+The following table lists the positions of teams after each week of matches. In order to preserve the chronological evolution, any postponed matches are not included in the round at which they were originally scheduled but added to the full round they were played immediately afterward.
+
+{{#invoke:sports rbr table|table|sortable=y|legendpos=br
+|team1 = [[Abha Club|Abha]]
+| pos1 =13 /17 /17 /18 /18 /18 /18 /18
+|team2 = [[Al-Ahli Saudi FC|Al-Ahli]]
+| pos2 =7 /3 /4 /7 /5 /9 /6 /6
+|team3 = [[Diriyah Club|Al-Diriyah]]
+| pos3 =14 /10 /9 /6 /9 /7 /8 /9
+|team4 = [[Al-Ettifaq FC|Al-Ettifaq]]
+| pos4 =3 /4 /6 /9 /8 /8 /9 /7
+|team5 = [[Al-Faisaly FC|Al-Faisaly]]
+| pos5 =16 /14 /14 /16 /17 /17 /16 /14
+|team6 = [[Al-Fateh SC|Al-Fateh]]
+| pos6 =18 /16 /16 /15 /15 /16 /15 /16
+|team7 = [[Al-Fayha Club|Al-Fayha]]
+| pos7 =12 /15 /15 /11 /11 /11 /12 /13
+|team8 = [[Al-Hazem FC|Al-Hazem]]
+| pos8 =5 /9 /11 /10 /10 /10 /10 /10
+|team9 = [[Al Hilal SFC|Al-Hilal]]
+| pos9 =2 /2 /3 /1 /1 /1 /1 /1
+|team10= [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+| pos10=8 /7 /2 /5 /4 /4 /2 /4
+|team11= [[Al-Khaleej FC|Al-Khaleej]]
+| pos11=11 /11 /10 /14 /16 /13 /13 /15
+|team12= [[Al-Kholood Club|Al-Kholood]]
+| pos12=9 /6 /8 /4 /6 /6 /7 /8 
+|team13= [[Al-Nassr FC|Al-Nassr]]
+| pos13=1 /1 /1 /2 /2 /2 /3 /3 
+|team14= [[Al Qadsiah FC|Al-Qadsiah]]
+| pos14=4 /8 /5 /3 /3 /3 /4 /2 
+|team15= [[Al-Riyadh SC|Al-Riyadh]]
+| pos15=15 /18 /18 /12 /12 /12 /11 /11 
+|team16= [[Al-Shabab Club|Al-Shabab]]
+| pos16=17 /13 /13 /13 /14 /15 /14 /12 
+|team17= [[Al-Taawoun FC|Al-Taawoun]] 
+| pos17=10 /12 /12 /15 /13 /14 /17 /17 
+|team18= [[Neom SC|Neom]]
+| pos18=6 /5 /7 /8 /7 /5 /5 /5
+<!-- -->
+|color_1=1st|text_1=Leader and [[2026–27 AFC Champions League Elite|AFC Champions League Elite league stage]]
+|color_2=green1|text_2=[[2026–27 AFC Champions League Elite|AFC Champions League Elite league stage]]
+|color_3=green1
+|color_4=#CCCCFF|text_4=[[2026–27 AGCFF Gulf Club Champions League#Group stage|AGCFF Gulf Club Champions League group stage]]
+|color_16-=red1|text_16-=Relegation to [[2026–27 Saudi First Division League|FD League]]
+|source={{URL|https://www.spl.com.sa/en|spl.com.sa}}
+|color_REL=red1
+|update=complete
+}}
+
+== Fixtures and results ==
+{{#invoke:sports results|main
+|matches_style=FBR|solid_cell=grey
+|source={{URL|https://www.spl.com.sa/en|spl.com.sa}}
+|update= 21 December 2026
+|a_note=yes
+|team1=ABH |team2=AHL |team3=DIR |team4=ETT |team5=FAI |team6=FAT |team7=FAY |team8=HAZ |team9=HIL |team10=ITT |team11=KHJ |team12=KHO |team13=NSR |team14=QAD |team15=RIY |team16=SHB |team17=TWN |team18=NEO
+
+|name_ABH=[[Abha Club|Abha]]
+|match_ABH_AHL=
+|match_ABH_DIR=
+|match_ABH_ETT=0–1
+|match_ABH_FAI=0–1
+|match_ABH_FAT=
+|match_ABH_FAY=
+|match_ABH_HAZ=1–2
+|match_ABH_HIL=
+|match_ABH_ITT=1–1
+|match_ABH_KHJ=1–1
+|match_ABH_KHO=1–1
+|match_ABH_NSR=
+|match_ABH_QAD=
+|match_ABH_RIY=0–0
+|match_ABH_SHB=0–1
+|match_ABH_TWN=
+|match_ABH_NEO=
+
+|name_AHL=[[Al-Ahli Saudi FC|Al-Ahli]]
+|match_AHL_ABH=4–0
+|match_AHL_DIR=
+|match_AHL_ETT=3–1
+|match_AHL_FAI=2–1
+|match_AHL_FAT=
+|match_AHL_FAY=
+|match_AHL_HAZ=3–1
+|match_AHL_HIL=
+|match_AHL_ITT=1–1
+|match_AHL_KHJ=4–1
+|match_AHL_KHO=
+|match_AHL_NSR=3–1
+|match_AHL_QAD=
+|match_AHL_RIY=5–0
+|match_AHL_SHB=
+|match_AHL_TWN=3–1
+|match_AHL_NEO=
+
+|name_DIR=[[Al-Diriyah Club|Al-Diriyah]]
+|match_DIR_ABH=
+|match_DIR_AHL=0–1
+|match_DIR_ETT=
+|match_DIR_FAI=
+|match_DIR_FAT=
+|match_DIR_FAY=1–1
+|match_DIR_HAZ=
+|match_DIR_HIL=
+|match_DIR_ITT=
+|match_DIR_KHJ=
+|match_DIR_KHO=1–1
+|match_DIR_NSR=
+|match_DIR_QAD=0–2
+|match_DIR_RIY=1–0
+|match_DIR_SHB=
+|match_DIR_TWN=1–1
+|match_DIR_NEO=1–2
+
+|name_ETT=[[Al-Ettifaq Club|Al-Ettifaq]]
+|match_ETT_ABH=
+|match_ETT_AHL=
+|match_ETT_DIR=0–3
+|match_ETT_FAI=0–0
+|match_ETT_FAT=
+|match_ETT_FAY=
+|match_ETT_HAZ=2–1
+|match_ETT_HIL=1–3
+|match_ETT_ITT=1–4
+|match_ETT_KHJ=1–1
+|match_ETT_KHO=
+|match_ETT_NSR=2–3
+|match_ETT_QAD=
+|match_ETT_RIY=4–2 
+|match_ETT_SHB=
+|match_ETT_TWN=
+|match_ETT_NEO=0–1
+
+|name_FAI=[[Al-Faisaly FC|Al-Faisaly]]
+|match_FAI_ABH=
+|match_FAI_AHL=
+|match_FAI_DIR=2–2
+|match_FAI_ETT=
+|match_FAI_FAT=1–1
+|match_FAI_FAY=
+|match_FAI_HAZ=0–0
+|match_FAI_HIL=
+|match_FAI_ITT=1–3
+|match_FAI_KHJ=3–1
+|match_FAI_KHO=3–2
+|match_FAI_NSR=1–3
+|match_FAI_QAD=
+|match_FAI_RIY=
+|match_FAI_SHB=
+|match_FAI_TWN=
+|match_FAI_NEO=0–2
+
+|name_FAT=[[Al Fateh SC|Al-Fateh]]
+|match_FAT_ABH=
+|match_FAT_AHL=0–4
+|match_FAT_DIR=1–2
+|match_FAT_ETT=0–1
+|match_FAT_FAI=
+|match_FAT_FAY=
+|match_FAT_HAZ=
+|match_FAT_HIL=
+|match_FAT_ITT=0–0
+|match_FAT_KHJ=2–3
+|match_FAT_KHO=1–2
+|match_FAT_NSR=
+|match_FAT_QAD=
+|match_FAT_RIY=1–0
+|match_FAT_SHB=1–3
+|match_FAT_TWN=
+|match_FAT_NEO=
+
+|name_FAY=[[Al-Fayha Club|Al-Fayha]]
+|match_FAY_ABH=3–2
+|match_FAY_AHL=2–3
+|match_FAY_DIR=
+|match_FAY_ETT=
+|match_FAY_FAI=4–1
+|match_FAY_FAT=3–1
+|match_FAY_HAZ=
+|match_FAY_HIL=0–3
+|match_FAY_ITT=
+|match_FAY_KHJ=
+|match_FAY_KHO=2–2
+|match_FAY_NSR=2–4
+|match_FAY_QAD=
+|match_FAY_RIY=1–1
+|match_FAY_SHB=
+|match_FAY_TWN=
+|match_FAY_NEO=
+
+|name_HAZ=[[Al-Hazem FC|Al-Hazem]]
+|match_HAZ_ABH=
+|match_HAZ_AHL=
+|match_HAZ_DIR=0–1
+|match_HAZ_ETT=
+|match_HAZ_FAT=2–3
+|match_HAZ_FAY=2–2
+|match_HAZ_FAI=
+|match_HAZ_HIL=
+|match_HAZ_ITT=
+|match_HAZ_KHJ=
+|match_HAZ_KHO=
+|match_HAZ_NSR=0–1
+|match_HAZ_QAD=1–6
+|match_HAZ_RIY=
+|match_HAZ_SHB=1–1
+|match_HAZ_TWN=1-0
+|match_HAZ_NEO=1–1
+
+|name_HIL=[[Al-Hilal SFC|Al-Hilal]]
+|match_HIL_ABH=1–0
+|match_HIL_AHL=3–0
+|match_HIL_DIR=3–0
+|match_HIL_ETT=
+|match_HIL_FAT=2–0
+|match_HIL_FAY=
+|match_HIL_FAI=4–2
+|match_HIL_HAZ=1–0
+|match_HIL_ITT=3–2
+|match_HIL_KHJ=
+|match_HIL_KHO=
+|match_HIL_NSR=
+|match_HIL_QAD=
+|match_HIL_RIY=
+|match_HIL_SHB=
+|match_HIL_TWN=
+|match_HIL_NEO=0–2
+
+|name_ITT=[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
+|match_ITT_ABH=
+|match_ITT_AHL=
+|match_ITT_DIR=2–0
+|match_ITT_ETT=
+|match_ITT_FAT=
+|match_ITT_FAY=2–1
+|match_ITT_FAI=
+|match_ITT_HAZ=3–2
+|match_ITT_HIL=
+|match_ITT_KHO=1–1
+|match_ITT_KHJ=
+|match_ITT_NSR=2–1
+|match_ITT_QAD=
+|match_ITT_RIY=
+|match_ITT_SHB=4–4
+|match_ITT_TWN=
+|match_ITT_NEO=1–0
+
+|name_KHJ=[[Al-Khaleej FC|Al-Khaleej]]
+|match_KHJ_ABH=
+|match_KHJ_AHL=
+|match_KHJ_DIR=1–5
+|match_KHJ_ETT=
+|match_KHJ_FAT=
+|match_KHJ_FAY=2–0
+|match_KHJ_FAI=
+|match_KHJ_HAZ=4–2
+|match_KHJ_HIL=1–5
+|match_KHJ_ITT=2–2
+|match_KHJ_KHO=
+|match_KHJ_NSR=1–1
+|match_KHJ_QAD=
+|match_KHJ_RIY=0–0
+|match_KHJ_SHB=0–0
+|match_KHJ_TWN=
+|match_KHJ_NEO=
+
+|name_KHO=[[Al-Kholood Club|Al-Kholood]]
+|match_KHO_ABH=
+|match_KHO_AHL=3–1
+|match_KHO_DIR=
+|match_KHO_ETT=0–3
+|match_KHO_FAT=
+|match_KHO_FAY=
+|match_KHO_FAI=
+|match_KHO_HAZ=
+|match_KHO_HIL=2–2
+|match_KHO_ITT=
+|match_KHO_KHJ=2–1
+|match_KHO_NSR=
+|match_KHO_QAD=0–5
+|match_KHO_RIY=
+|match_KHO_SHB=2–1
+|match_KHO_TWN=3–2
+|match_KHO_NEO=
+
+|name_NSR=[[Al-Nassr FC|Al-Nassr]]
+|match_NSR_ABH=2–1
+|match_NSR_AHL=
+|match_NSR_DIR=3–0
+|match_NSR_ETT=
+|match_NSR_FAT=3–0
+|match_NSR_FAY=
+|match_NSR_FAI=
+|match_NSR_HAZ=
+|match_NSR_HIL=
+|match_NSR_ITT=
+|match_NSR_KHJ=
+|match_NSR_KHO=5–3
+|match_NSR_QAD=1–0
+|match_NSR_RIY=
+|match_NSR_SHB=2–1
+|match_NSR_TWN=2–1
+|match_NSR_NEO=1–0
+
+|name_QAD=[[Al Qadsiah FC|Al-Qadsiah]]
+|MATCH QAD_ABH=2–1
+|match_QAD_AHL=3–2
+|match_QAD_DIR=
+|match_QAD_ETT=3–3
+|match_QAD_FAT=2–1
+|match_QAD_FAY=2–0
+|match_QAD_FAI=3–1
+|match_QAD_HAZ=
+|match_QAD_HIL=2–3
+|match_QAD_ITT=0–1
+|match_QAD_KHJ=
+|match_QAD_KHO=
+|match_QAD_NSR=
+|match_QAD_RIY=
+|match_QAD_SHB=
+|match_QAD_TWN=
+|match_QAD_NEO=
+
+|name_RIY=[[Al-Riyadh SC|Al-Riyadh]]
+|match_RIY_ABH=
+|match_RIY_AHL=
+|match_RIY_DIR=
+|match_RIY_ETT=
+|match_RIY_FAT=
+|match_RIY_FAY=
+|match_RIY_FAI=
+|match_RIY_HAZ=2–6
+|match_RIY_HIL=0–4
+|match_RIY_ITT=0–2
+|match_RIY_KHJ=
+|match_RIY_KHO=
+|match_RIY_NSR=0–4
+|match_RIY_QAD=0–6
+|match_RIY_SHB=
+|match_RIY_TWN=2–0
+|match_RIY_NEO=1–0
+
+|name_SHB=[[Al Shabab Club|Al-Shabab]]
+|match_SHB_ABH=
+|match_SHB_AHL=6–1
+|match_SHB_DIR=
+|match_SHB_ETT=1–0
+|match_SHB_FAT=
+|match_SHB_FAY=0–0
+|match_SHB_FAI=2–2
+|match_SHB_HAZ=
+|match_SHB_HIL=0–2
+|match_SHB_ITT=
+|match_SHB_KHJ=
+|match_SHB_KHO=
+|match_SHB_NSR=
+|match_SHB_QAD=1–3
+|match_SHB_RIY=3–3
+|match_SHB_TWN=3–0
+|match_SHB_NEO=4–2
+
+|name_TWN={{nobr|[[Al Taawoun FC|Al-Taawoun]]}}
+|match_TWN_ABH=2–1
+|match_TWN_AHL=
+|match_TWN_DIR=
+|match_TWN_ETT=1–1
+|match_TWN_FAT=0–0
+|match_TWN_FAY=0–0
+|match_TWN_FAI=2–0
+|match_TWN_HAZ=
+|match_TWN_HIL=0–6
+|match_TWN_ITT=
+|match_TWN_KHJ=0–0
+|match_TWN_KHO=
+|match_TWN_NSR=
+|match_TWN_QAD=0–1
+|match_TWN_RIY=
+|match_TWN_SHB=
+|match_TWN_NEO=
+
+|name_NEO=[[Neom SC|Neom]]
+|match_NEO_ABH=2–0
+|match_NEO_AHL=
+|match_NEO_DIR=
+|match_NEO_ETT=
+|match_NEO_FAT=4–2
+|match_NEO_FAY=2–1
+|match_NEO_FAI=
+|match_NEO_HAZ=
+|match_NEO_HIL=
+|match_NEO_ITT=
+|match_NEO_KHJ=3–0
+|match_NEO_KHO=1–3
+|match_NEO_NSR=
+|match_NEO_QAD=0–2
+|match_NEO_RIY=
+|match_NEO_SHB=
+|match_NEO_TWN=0–0
+}}
+
+== Season statistics ==
+{{updated|21 December 2026}}
+=== Top scorers ===
+{| class="wikitable sortable" style="text-align:center;white-space:nowrap"
+|-
+! Rank
+! Player
+! Club
+! Goals<ref name="auto">{{Cite web |title=Player Stats |url=https://www.spl.com.sa/en/stats |website=Saudi Professional League Association}}</ref>
+|-
+|1
+| align="left" |{{flagicon|ENG}} [[Ivan Toney]]
+| align="left" |Al-Ahli
+|20
+|-
+|rowspan="2"|2
+| align="left" |{{flagicon|MAR}} [[Youssef En-Nesyri]]
+| align="left" |Al-Ittihad
+|rowspan="2"|13
+|-
+| align="left" |{{flagicon|POR}} [[Cristiano Ronaldo]]
+| align="left" |Al-Nassr
+|-
+|4
+|align="left"|{{flagicon|ENG}} [[Ollie Watkins]]
+|align="left"|Al-Hilal
+|11
+|-
+|5
+|align="left"|{{flagicon|FRA}} [[Julien Domingues]]
+|align="left"|Al-Kholood
+|10
+|-
+|rowspan="5"|6
+|align="left"|{{flagicon|BEL}} [[Yannick Carrasco]]
+|align="left"|Al-Shabab
+|rowspan="5"|9
+|-
+|align="left"|{{flagicon|BRA}} [[Gabriel Martinelli]]
+|align="left"|Al-Hilal
+|-
+|align="left"|{{flagicon|GBS}} [[Alexandre Mendy (footballer, born 1994)|Alexandre Mendy]]
+|align="left"|Al-Faisaly
+|-
+| align="left" |{{flagicon|MEX}} [[Julián Quiñones]]
+| align="left" |Al-Qadsiah
+|-
+|align="left"|{{flagicon|ITA}} [[Mateo Retegui]]
+|align="left"|Al-Qadsiah
+|}
+
+==== Hat-tricks ====
+{{See also|List of Saudi Pro League hat-tricks}}
+{| class="wikitable sortable"
+|-
+! Player !! For !! Against !! style="text-align:center"| Result !! Date 
+|-
+|{{flagicon|FRA}} [[Moussa Dembélé (French footballer)|Moussa Dembélé]] || Al-Ettifaq || Al-Riyadh || style="text-align:center;"|4–2 (H) || {{dts|format=dmy|2026|8|14}} 
+|-
+|{{flagicon|ENG}} [[Ivan Toney]] || Al-Ahli || Abha || style="text-align:center;"|4–0 (H) || {{dts|format=dmy|2026|8|22}}
+|-
+|{{flagicon|NED}} [[Steven Bergwijn]] || Al-Ittihad || Al-Hazem || style="text-align:center;"|3–2 (H) || {{dts|format=dmy|2026|8|24}}  
+|-
+|{{flagicon|BRA}} [[Gabriel Martinelli]] || Al-Hilal || Al-Taawoun || style="text-align:center;"|6–0 (A) || {{dts|format=dmy|2026|9|12}}  
+|-
+|{{flagicon|GBS}} [[Alexandre Mendy (footballer, born 1994)|Alexandre Mendy]] || Al-Faisaly || Al-Kholood || style="text-align:center;"|3–2 (H) || {{dts|format=dmy|2026|10|15}}  
+|-
+|{{flagicon|POR}} [[Cristiano Ronaldo]] || Al-Nassr || Al-Kholood || style="text-align:center;"|5–3 (H) || {{dts|format=dmy|2026|10|29}}
+|-
+|{{flagicon|NED}} [[Tijjani Reijnders]] || Al-Qadsiah || Al-Riyadh || style="text-align:center;"|6–0 (A) || {{dts|format=dmy|2026|10|29}}
+|-
+|{{flagicon|BEL}} [[Yannick Carrasco]] || Al-Shabab || Al-Ahli || style="text-align:center;"|6–1 (H) || {{dts|format=dmy|2026|10|30}}
+|-
+|{{flagicon|COD}} [[Afimico Pululu]] || Al-Hazem || Al-Riyadh || style="text-align:center;"|2–6 (A) || {{dts|format=dmy|2026|12|5}}
+|-
+|{{flagicon|MEX}} [[Julián Quiñones]] || Al-Qadsiah || Al-Hazem || style="text-align:center;"|6–1 (A) || {{dts|format=dmy|2026|12|15}}
+|-
+|{{flagicon|URU}} [[Darwin Núñez]] || Diriyah || Al-Khaleej || style="text-align:center;"|5–1 (A) || {{dts|format=dmy|2026|12|18}}
+|}
+
+=== Clean sheets ===
+{| class="wikitable sortable" style="text-align:center;white-space:nowrap"
+|-
+! Rank
+! Player
+! Club
+! Clean<br />sheets<ref name="auto"/>
+|-
+|1
+|align="left"|{{flagicon|MAR}} [[Yassine Bounou]]
+|align="left"|Al-Hilal
+|9
+|-
+|rowspan="2"|2
+|align="left"|{{flagicon|BEL}} [[Koen Casteels]]
+|align="left"|Al-Qadsiah
+|rowspan="2"|6
+|-
+|align="left"|{{flagicon|BRA}} [[Bento (footballer)|Bento]]
+|align="left"|Al-Nassr
+|-
+|rowspan="2"|4
+|align="left"|{{flagicon|SRB}} [[Predrag Rajković]]
+|align="left"|Al-Ittihad
+|rowspan="2"|5
+|-
+|align="left"|{{flagicon|BRA}} [[Mailson (footballer, born 1996)|Mailson]]
+|align="left"|Al-Taawoun
+|-
+|rowspan="2"|6
+|align="left"|{{flagicon|SEN}} [[Mory Diaw]]
+|align="left"|Al-Shabab
+|rowspan="2"|4
+|-
+|align="left"|{{flagicon|CAN}} [[Milan Borjan]]
+|align="left"|Al-Riyadh
+|-
+|rowspan="6"|8
+|align="left"|{{flagicon|POL}} [[Marcin Bułka]]
+|align="left"|Neom
+|rowspan="6"|3
+|-
+|align="left"|{{flagicon|KSA}} Turki Ba Al-Jawsh
+|align="left"|Al-Ettifaq
+|-
+|align="left"|{{flagicon|CRO}} [[Adrian Šemper]]
+|align="left"|Al-Fateh
+|-
+|align="left"|{{flagicon|ESP}} [[Fernando Pacheco]]
+|align="left"|Al-Faisaly
+|-
+|align="left"|{{flagicon|LUX}} [[Anthony Moris]]
+|align="left"|Al-Khaleej
+|-
+|align="left"|{{flagicon|BIH}} [[Nikola Vasilj]]
+|align="left"|Diriyah
+|}
+
+== Awards ==
+=== Monthly awards ===
+{| class="wikitable"style="text-align:left;white-space:nowrap"
+|-
+!rowspan="2"|Month
+!colspan="2"|Manager of the Month
+!colspan="2"|Player of the Month
+!colspan="2"|Goalkeeper of the Month
+!colspan="2"|Young Player of the Month
+!rowspan="2"|Reference
+|-
+!Manager
+!Club
+!Player
+!Club
+!Player 
+!Club
+!Player 
+!Club
+|-
+|August
+|{{flagicon|AUS}} [[Ange Postecoglou]]
+|Al-Nassr
+|{{flagicon|POR}} [[Rúben Neves]]
+|Al-Hilal
+|{{flagicon|MAR}} [[Yassine Bounou]]
+|Al-Hilal
+|{{flagicon|KSA}} [[Hamed Al-Shanqiti]]
+|Al-Kholood
+|align="center"|<ref>{{cite news |title=Postecoglou lands first RSL award, Bono and Neves celebrated |url=https://www.spl.com.sa/en/news/postecoglou-lands-first-big-rsl-award-bono-and-neves-celebrated |date=3 September 2026 |access-date=3 September 2026 |publisher=Saudi Pro League}}</ref>
+|-
+|September
+|{{flagicon|GER}} [[Jens Wissing]]
+|Al-Ittihad
+|{{flagicon|ENG}} [[Ivan Toney]]
+|Al-Ahli
+|{{flagicon|POL}} [[Marcin Bułka]]
+|Neom
+|{{flagicon|KSA}} [[Essam Bahri]]
+|Al-Riyadh
+|align="center"|<ref>{{cite news |title=Ivan Toney scoops September award, Wissing and Bulka honoured |url=https://www.spl.com.sa/en/news/ivan-toney-scoops-september-award-wissing-and-bulka-honoured |date=21 September 2026 |access-date=21 September 2026 |publisher=Saudi Pro League}}</ref>
+|-
+|October
+|{{flagicon|ITA}} [[Simone Inzaghi]]
+|Al-Hilal
+|{{flagicon|NED}} [[Tijjani Reijnders]]
+|Al-Qadsiah
+|{{flagicon|BEL}} [[Koen Casteels]]
+|Al-Qadsiah
+|{{flagicon|KSA}} [[Ali Al-Hussain]]
+|Al-Fayha
+|align="center"|<ref>{{cite news |title=Reijnders leads Al Qadsiah double, Inzaghi also honoured in October awards |url=https://www.spl.com.sa/en/news/reijnders-leads-al-qadsiah-double-inzaghi-also-honoured-in-october-awards |date=2 November 2026 |access-date=2 November 2026 |publisher=Saudi Pro League}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+{{2026–27 in Saudi Arabian football}}
+{{Saudi League|group=seasons}}
+{{2026–27 in Asian football (AFC)}}
+
+[[Category:Saudi Pro League seasons]]
+[[Category:2026–27 in Saudi Arabian men's football]]
+[[Category:2026–27 in Asian men's top-tier association football leagues]]
+[[Category:Current association football seasons|Saudi Arabia]]
