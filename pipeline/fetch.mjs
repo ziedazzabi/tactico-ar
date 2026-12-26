@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import {SEASON,ESPN,WIKI_LEAGUES,wikiTitle,WIKI_PAGES} from './sources.mjs';
+for(const d of['raw/espn','raw/wiki'])fs.mkdirSync(d,{recursive:true});
 const UA={'user-agent':'tactico-ar/1.0 (https://github.com/ziedazzabi/tactico-ar)'};
 const log=[];const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function get(u){for(let i=0;i<3;i++){try{const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(30000)});if(r.ok)return await r.json();if(r.status===404||r.status===400)throw Object.assign(new Error('HTTP '+r.status),{stop:1});throw new Error('HTTP '+r.status)}catch(e){if(e.stop||i===2)throw e;await sleep(1500*(i+1))}}}
