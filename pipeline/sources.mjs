@@ -1,18 +1,15 @@
-// مصادر البيانات: ESPN (نتائج ومواعيد) وويكيبيديا (الدوريات العربية ومراحل البطولات)
+// مصادر البيانات: ويكيبيديا الإنجليزية (النتائج، CC BY-SA) وopenfootball (المواعيد، ملكية عامة) وmartj42 (نتائج المنتخبات)
 export const SEASON=2026; // موسم 2026–27
-export const ESPN={
- leagues:['eng.1','esp.1','ita.1','ger.1','fra.1','por.1','ned.1','tur.1','ksa.1'],
- cont:['uefa.champions','uefa.europa','uefa.europa.conf','afc.champions','afc.cup','caf.champions','caf.confed'],
- pool:['bel.1','gre.1','sco.1','aut.1','den.1','nor.1','jpn.1','chn.1','aus.1','rsa.1'],
- nat:['afc.asian.cup','caf.nations','caf.nations_qual'],
-};
-const s=(a,b)=>`${a}–${String(b).slice(2)}`;
-export const WIKI_LEAGUES={
- uae:'UAE Pro League',egy:'Egyptian Premier League',qat:'Qatar Stars League',mar:'Botola Pro',tun:'Tunisian Ligue Professionnelle 1',alg:'Algerian Ligue Professionnelle 1',ksa:'Saudi Pro League'};
-export const wikiTitle=(k,y)=>`${s(y,y+1)} ${WIKI_LEAGUES[k]}`;
-export const WIKI_PAGES={
- acle:`${s(2026,2027)} AFC Champions League Elite`,acle_ls:`${s(2026,2027)} AFC Champions League Elite league stage`,acle_ko:`${s(2026,2027)} AFC Champions League Elite knockout stage`,
- cafcl:`${s(2026,2027)} CAF Champions League`,cafcl_gs:`${s(2026,2027)} CAF Champions League group stage`,cafcl_ko:`${s(2026,2027)} CAF Champions League knockout stage`,
- ucl:`${s(2026,2027)} UEFA Champions League`,ucl_lp:`${s(2026,2027)} UEFA Champions League league phase`,ucl_ko:`${s(2026,2027)} UEFA Champions League knockout phase`,
- uel:`${s(2026,2027)} UEFA Europa League`,uel_lp:`${s(2026,2027)} UEFA Europa League league phase`,
- asiancup:'2027 AFC Asian Cup',asiancup_ko:'2027 AFC Asian Cup knockout stage',afcon:'2027 Africa Cup of Nations',afcon_q:'2027 Africa Cup of Nations qualification'};
+const s=y=>`${y}–${String(y+1).slice(2)}`;
+export const LEAGUES={eng:'Premier League',esp:'La Liga',ita:'Serie A',ger:'Bundesliga',fra:'Ligue 1',por:'Primeira Liga',ned:'Eredivisie',tur:'Süper Lig',
+ ksa:'Saudi Pro League',uae:'UAE Pro League',qat:'Qatar Stars League',egy:'Egyptian Premier League',mar:'Botola Pro',tun:'Tunisian Ligue Professionnelle 1',alg:'Algerian Ligue Professionnelle 1'};
+export const leagueTitle=(k,y)=>`${s(y)} ${LEAGUES[k]}`;
+// صفحات البطولات القارية حسب الموسم
+const CONT={ucl_lp:'UEFA Champions League league phase',ucl_ko:'UEFA Champions League knockout phase',uel_lp:'UEFA Europa League league phase',uel_ko:'UEFA Europa League knockout phase',uecl_lp:'UEFA Conference League league phase',uecl_ko:'UEFA Conference League knockout phase',
+ acle_ls:'AFC Champions League Elite league stage',acle_ko:'AFC Champions League Elite knockout stage',acl2_gs:'AFC Champions League Two group stage',acl2_ko:'AFC Champions League Two knockout stage',
+ cafcl_gs:'CAF Champions League group stage',cafcl_ko:'CAF Champions League knockout stage',cafcc_gs:'CAF Confederation Cup group stage',cafcc_ko:'CAF Confederation Cup knockout stage',
+ ucl:'UEFA Champions League',uel:'UEFA Europa League',acle:'AFC Champions League Elite',acl2:'AFC Champions League Two',cafcl:'CAF Champions League',cafcc:'CAF Confederation Cup'};
+export function pages(){const o={};for(const k in LEAGUES)for(const y of[SEASON,SEASON-1])o[`${k}.${y}`]=leagueTitle(k,y);
+ for(const k in CONT)for(const y of[SEASON,SEASON-1,SEASON-2])o[`${k}.${y}`]=`${s(y)} ${CONT[k]}`;
+ o.asiancup='2027 AFC Asian Cup';o.asiancup_ko='2027 AFC Asian Cup knockout stage';o.afcon='2027 Africa Cup of Nations';o.afcon_q='2027 Africa Cup of Nations qualification';return o}
+export const OPENFOOTBALL={eng:'en.1',esp:'es.1',ita:'it.1',ger:'de.1',fra:'fr.1',por:'pt.1',ned:'nl.1'};
