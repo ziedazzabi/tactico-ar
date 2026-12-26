@@ -4,6 +4,7 @@
 
 - `site/` الموقع كما يراه الزائر. `engine.js` محرك التوقع، و`data/` الأرقام المحسوبة.
 - `pipeline/fetch.mjs` يجلب النتائج، و`build.mjs` يحسب، و`test.mjs` يمنع نشر أرقام مكسورة.
+- الموقع: https://ziedazzabi.github.io/tactico-ar/
 - التحديث آلي أربع مرات يوميًا من `.github/workflows/update.yml`.
 - لوحة الإدارة تكتب في `site/data/admin.json` برمز GitHub يملكه صاحب المستودع وحده.
 
