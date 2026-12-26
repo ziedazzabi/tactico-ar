@@ -39,7 +39,7 @@ const NAV=[['home','المسابقات'],['matches','المباريات'],['meth
 function frame(cur){const h=$('#top'),f=$('#foot');h.hidden=f.hidden=false;
  h.innerHTML=`<div class="wrap"><a class="brand" href="#home"><img src="img/avatar.svg" alt="" width="44" height="44"><span>توقعات تكتيكو</span></a><nav aria-label="الأقسام">${[...NAV,...(mode==='admin'?[['admin','الإدارة']]:[])].map(([k,n])=>`<a href="#${k}"${cur===k?' aria-current="page"':''}>${n}</a>`).join('')}</nav>${mode==='admin'?'<div class="who"><span>أدمن</span><button class="btn alt sm" id="out">خروج</button></div>':''}</div>${AD.note?`<div class="note"><div class="wrap">${E(AD.note)}</div></div>`:''}`;
  if($('#out'))$('#out').onclick=()=>{token=null;SS.s('tk.t',null);mode='guest';location.hash='home';route()};
- f.innerHTML=`<div class="wrap"><span>توقعات إحصائية للنقاش الرياضي، وليست نصيحة للمراهنة.</span><span>البيانات: <a href="https://en.wikipedia.org">ويكيبيديا</a> (CC BY-SA)، <a href="https://github.com/openfootball">openfootball</a>، <a href="https://github.com/martj42/international_results">martj42</a></span><span>آخر تحديث: ${when(IX.updated)}</span><a href="https://www.instagram.com/tactico.arb/" dir="ltr">@tactico.arb</a></div>`}
+ f.innerHTML=`<div class="wrap"><span>توقعات إحصائية للنقاش الرياضي، وليست نصيحة للمراهنة.</span><span>البيانات: <a href="https://en.wikipedia.org">ويكيبيديا</a> (CC BY-SA)، <a href="https://github.com/openfootball">openfootball</a>، <a href="https://github.com/martj42/international_results">martj42</a></span><span>آخر تحديث: ${when(IX.updated)}</span><a href="https://www.instagram.com/tactico.arb/" dir="ltr">@tactico.arb</a>${window.TKS?.link||''}</div>`}
 const draw=(cur,html)=>{frame(cur);$('#main').innerHTML=html;bindReels()};
 // ——— دخول الأدمن: من العنوان #admin فقط، والموقع مفتوح للجميع ———
 const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))),ub=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
@@ -181,7 +181,7 @@ const lost=()=>draw('',`<section class="sec"><div class="wrap"><h1>هذه الص
 const fail=()=>{draw('',`<section class="sec"><div class="wrap"><h1>تعذّر تحميل البيانات</h1><p style="margin:12px 0">تحقق من الاتصال ثم أعد المحاولة.</p><button class="btn" id="rl">إعادة المحاولة</button></div></section>`);$('#rl').onclick=()=>location.reload()};
 let last='';async function route(){const h=decodeURIComponent(location.hash.slice(1));if(h==='login')return login();if(h!==last){scrollTo(0,0);if(!h.startsWith('c-')&&!h.startsWith('t-')&&(last.startsWith('c-')||last.startsWith('t-'))){F.comp='';F.team=''}}last=h;local1=false;
  if(h.startsWith('c-'))await compPage(h.slice(2));else if(h.startsWith('t-')){F.comp='';await teamPage(h.slice(2))}else if(h==='matches')matches();else if(h==='method')method();else if(h==='admin')admin();else home();
- const t=$('#main h1');document.title=(t&&h&&h!=='home'?t.textContent+' | ':'')+'توقعات تكتيكو بالعربي'}
+ const t=$('#main h1');document.title=(t&&h&&h!=='home'?t.textContent+' | ':'')+'توقعات تكتيكو بالعربي';window.TKS?.page(h)}
 (async()=>{try{IX=await get('data/index.json');[AD,MT]=await Promise.all([get('data/admin.json'),get('data/matches.json')])}catch{$('#main').innerHTML='<p class="boot">تعذّر تحميل البيانات. تحقق من الاتصال ثم حدّث الصفحة.</p>';return}
  for(const t in IX.teams)bySlug[IX.teams[t].s]=t;const s=SS.g('tk.t');if(s){token=s;mode='admin'}addEventListener('hashchange',route);route()})();
 }
