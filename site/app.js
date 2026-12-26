@@ -1,6 +1,6 @@
 {
 'use strict';
-const REPO='ziedazzabi/tactico-ar',CAT={world:'الدوريات العالمية',arab:'الدوريات العربية',europe:'البطولات الأوروبية',asia:'البطولات الآسيوية',africa:'البطولات الأفريقية',nat:'المنتخبات'};
+let REPO='';const CAT={world:'الدوريات العالمية',arab:'الدوريات العربية',europe:'البطولات الأوروبية',asia:'البطولات الآسيوية',africa:'البطولات الأفريقية',nat:'المنتخبات'};
 const $=s=>document.querySelector(s),E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LS={g(k){try{return localStorage.getItem(k)}catch{return null}},s(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{}}};
 const SS={g(k){try{return sessionStorage.getItem(k)}catch{return null}},s(k,v){try{v==null?sessionStorage.removeItem(k):sessionStorage.setItem(k,v)}catch{}}};
@@ -44,7 +44,9 @@ const draw=(cur,html)=>{frame(cur);$('#main').innerHTML=html;bindReels()};
 // ——— دخول الأدمن: من العنوان #admin فقط، والموقع مفتوح للجميع ———
 const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))),ub=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const keyOf=async(pw,salt)=>crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:600000,hash:'SHA-256'},await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
-const gh=async(path,o={})=>{const r=await fetch('https://api.github.com/repos/'+REPO+path,{...o,headers:{accept:'application/vnd.github+json',authorization:'Bearer '+(o.token||token),'x-github-api-version':'2022-11-28'}});if(!r.ok)throw Object.assign(new Error('GitHub '+r.status),{s:r.status});return r.json()};
+const api=async(url,o={})=>{const r=await fetch('https://api.github.com'+url,{...o,headers:{accept:'application/vnd.github+json',authorization:'Bearer '+(o.token||token),'x-github-api-version':'2022-11-28'}});if(!r.ok)throw Object.assign(new Error('GitHub '+r.status),{s:r.status});return r.json()};
+// صاحب المستودع يُعرف من الرمز نفسه، فلا يُكتب اسمه في ملفات الموقع
+const gh=async(path,o={})=>{if(!REPO)REPO=(await api('/user',{token:o.token})).login+'/tactico-ar';return api('/repos/'+REPO+path,o)};
 const pwField=(id,l,ac)=>`<div class="field"><label for="${id}">${l}</label><div class="pw"><input type="password" id="${id}" autocomplete="${ac}" dir="ltr" required><button type="button" data-eye="${id}">إظهار</button></div></div>`;
 const eyes=()=>document.querySelectorAll('[data-eye]').forEach(b=>b.onclick=()=>{const i=$('#'+b.dataset.eye),s=i.type==='password';i.type=s?'text':'password';b.textContent=s?'إخفاء':'إظهار'});
 function login(setup){$('#top').hidden=$('#foot').hidden=true;const v=LS.g('tk.vault');if(!v)setup=true;
@@ -53,7 +55,7 @@ function login(setup){$('#top').hidden=$('#foot').hidden=true;const v=LS.g('tk.v
  $('#f').onsubmit=async e=>{e.preventDefault();const er=$('#er'),go=$('#go');er.textContent='';const pw=$('#pw').value;let t;
   if(setup){t=$('#tok').value.trim();if(pw.length<10){er.textContent='كلمة المرور أقصر من 10 أحرف.';return}if(pw!==$('#pw2').value){er.textContent='كلمتا المرور غير متطابقتين.';return}}
   go.disabled=true;go.textContent='جارٍ التحقق…';try{if(!setup){const o=JSON.parse(v);try{t=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:ub(o.i)},await keyOf(pw,ub(o.s)),ub(o.c)))}catch{throw new Error('كلمة المرور غير صحيحة.')}}
-   let r;try{r=await gh('',{token:t})}catch(x){throw new Error(x.s===401?'الرمز غير صالح أو انتهت مدته. أنشئ رمزًا جديدًا.':'تعذّر الاتصال بـGitHub. إدارة الموقع تعمل من عنوانه المنشور فقط.')}if(!r.permissions?.push)throw new Error('هذا الرمز لا يملك صلاحية الكتابة على المستودع.');
+   let r;REPO='';try{r=await gh('',{token:t})}catch(x){throw new Error(x.s===401?'الرمز غير صالح أو انتهت مدته. أنشئ رمزًا جديدًا.':x.s===404?'هذا الرمز لا يصل إلى مستودع الموقع. أنشئه من حساب المالك واختر المستودع tactico-ar.':'تعذّر الاتصال بـGitHub. إدارة الموقع تعمل من عنوانه المنشور فقط.')}if(!r.permissions?.push)throw new Error('هذا الرمز لا يملك صلاحية الكتابة على المستودع.');
    if(setup){const s=crypto.getRandomValues(new Uint8Array(16)),i=crypto.getRandomValues(new Uint8Array(12));LS.s('tk.vault',JSON.stringify({s:b64(s),i:b64(i),c:b64(await crypto.subtle.encrypt({name:'AES-GCM',iv:i},await keyOf(pw,s),new TextEncoder().encode(t)))}))}
    token=t;SS.s('tk.t',t);mode='admin';location.hash='admin'}catch(x){er.textContent=x.message;go.disabled=false;go.textContent=setup?'تفعيل الحساب':'دخول'}}}
 // ——— الفلاتر: نوع المسابقة، المسابقة، الفريق ———

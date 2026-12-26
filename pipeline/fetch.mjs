@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import {SEASON,pages,OPENFOOTBALL,LEAGUES} from './sources.mjs';
 import {load,matrix,boxes,table,clean,bracket} from './wiki.mjs';
 fs.mkdirSync('raw/wiki',{recursive:true});fs.mkdirSync('raw/fix',{recursive:true});
-const UA={'user-agent':'tactico-ar/1.0 (https://github.com/ziedazzabi/tactico-ar)'},log=[],sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const UA={'user-agent':'tactico-ar/1.0 (https://tacticoarb.pages.dev)'},log=[],sleep=ms=>new Promise(r=>setTimeout(r,ms));
 export async function get(u,text){for(let i=0;i<4;i++){try{const r=await fetch(u,{headers:UA,signal:AbortSignal.timeout(40000)});if(r.ok)return text?await r.text():await r.json();throw new Error('HTTP '+r.status)}catch(e){if(i===3)throw e;await sleep(2500*(i+1))}}}
 const run=async(n,f)=>{try{await f()}catch(e){log.push(`خطأ ${n}: ${e.message}`)}};
 await run('wiki',async()=>{const old=k=>{const y=+(k.split('.')[1]||9999);return y<SEASON&&fs.existsSync(`raw/wiki/${k}.txt`)};
