@@ -1,4 +1,4 @@
-<!--2026-12-24T00:44:28Z-->
+<!--2026-12-26T20:19:15Z-->
 {{one source|date=September 2026}}
 {{Use dmy dates|date=June 2026}}
 {{Infobox football league season
@@ -346,7 +346,7 @@ All clubs can register foreigners as many as they want but can only include five
 | {{flagicon|TUN}} [[Firas Ben Larbi]]
 | {{flagicon|TUN}} [[Seifeddine Jaziri]]
 |
-| {{flagicon|LBN}} ''[[Mohamad Baker El Housseini]]''
+| {{flagicon|LBN}} ''[[Mohamad Baker El Housseini|Mohamad El Housseini]]''
 |-
 | Kalba
 | {{flagicon|FRA}} [[Ibrahim Cissé (footballer, born 1996)|Ibrahim Cissé]]

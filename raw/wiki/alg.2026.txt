@@ -1,4 +1,4 @@
-<!--2026-12-26T19:09:46Z-->
+<!--2026-12-26T19:58:17Z-->
 {{Infobox football league season
 | name             = [[Algerian Ligue Professionnelle 1]]
 | image            = 
@@ -942,7 +942,7 @@ The league fixtures were announced on 3 August 2026.<ref>{{cite web |url=https:/
 
 ==Positions by round==
 {{#invoke:sports rbr table|table|legendpos=br
-|updated=25 December 2026
+|updated=26 December 2026
 |source=[https://www.lfp.dz/en/ranking lfp.dz]
 
 |team1= ASO |team2= CRB  |team3= CRT  |team4= CSC  |team5= ESBA |team6= ESS |team7=JSEB  |team8= JSK  
@@ -950,35 +950,35 @@ The league fixtures were announced on 3 August 2026.<ref>{{cite web |url=https:/
 |name_ASO=[[ASO Chlef]]
 | pos_ASO=5/14/16/16/15/14/14/14/15/13/14/15/16/////////////////
 |name_CRB=[[CR Belouizdad]]
-| pos_CRB=6/4/3/2/1/////////////////////////
+| pos_CRB=6/4/3/2/1/1/1/1/1/1////////////////////
 |name_CRT=[[CR Témouchent]]
-| pos_CRT=7/13/8/12/13/13////////////////////////
+| pos_CRT=7/13/8/12/13/13/9/9/10/10////////////////////
 |name_CSC=[[CS Constantine]]
-| pos_CSC=8/1/7/3/7///12/14/11////////////////////
+| pos_CSC=8/1/7/3/7/8/11/12/14/11////////////////////
 |name_ESBA=[[ES Ben Aknoun]]
-| pos_ESBA=3/5/5/7/10/////12////////////////////
+| pos_ESBA=3/5/5/7/10/12/10/11/11/12////////////////////
 |name_ESS=[[ES Sétif]]
-| pos_ESS=13/15/9/9/11/////////////////////////
+| pos_ESS=13/15/9/9/11/10/12/8/9/9////////////////////
 |name_JSEB=[[JS El Biar]]
-| pos_JSEB=15/16/10/10/12/////////////////////////
+| pos_JSEB=15/16/10/10/12/7/8/10/8/8/8///////////////////
 |name_JSK=[[JS Kabylie]]
-| pos_JSK=4/6/6/5/6/////////////////////////
+| pos_JSK=4/6/6/5/6/6/3/3/3/2/3///////////////////
 |name_JSS=[[JS Saoura]]
 | pos_JSS=9/11/15/14/14/15/15/15/13/15/13///////////////////
 |name_MBR=[[MB Rouissat]]
-| pos_MBR=14/7/13/8/5/////////////////////////
+| pos_MBR=14/7/13/8/5/5/6/6/5/5/4///////////////////
 |name_MCA=[[MC Alger]]
-| pos_MCA=1/2/1/1/2/////////////////////////
+| pos_MCA=1/2/1/1/2/4/2/2/4/4/6///////////////////
 |name_MCO=[[MC Oran]]
-| pos_MCO=16/8/4/6/4/////////////////////////
+| pos_MCO=16/8/4/6/4/3/5/5/6/6/7///////////////////
 |name_OA=[[Olympique Akbou]]
-| pos_OA=2/9/12/11/8/////////////////////////
+| pos_OA=2/9/12/11/8/9/7/7/7/7/5///////////////////
 |name_USB=[[US Biskra]]
 | pos_USB=10/10/14/15/16/16/16/16/16/16/16/16/15/////////////////
 |name_USMA=[[USM Alger]]
-| pos_USMA=11/3/2/4/3/////////////////////////
+| pos_USMA=11/3/2/4/3/2/4/4/2/3////////////////////
 |name_USMK= [[USM Khenchela]]
-| pos_USMK=12/12/11/13/9///13/12/14/15/14//////////////////
+| pos_USMK=12/12/11/13/9/11/13/13/12/14/15/14//////////////////
 <!-- -->
 |color_1=1st|text_1=[[2027–28 CAF Champions League|Leader]]
 |color_2=green1|text_2=[[2027–28 CAF Champions League]]

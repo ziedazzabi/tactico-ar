@@ -1,4 +1,4 @@
-<!--2026-12-26T17:36:28Z-->
+<!--2026-12-26T22:29:32Z-->
 {{Short description|Football season in England}}
 {{other uses}}
 {{Use British English|date=May 2026}}
@@ -18,7 +18,7 @@
 | matches = 161
 | goals = 455
 | best_player = 
-| top_goalscorer = [[Erling Haaland]]<br/>(15 goals)
+| top_goalscorer = [[Erling Haaland]]<br/>(16 goals)
 | top_goalscorer_section = Top scorers
 | best_goalkeeper = 
 | biggest_home_win = [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]] 5–0 [[Crystal Palace F.C.|Crystal Palace]]<br/>(18 October 2026)
@@ -733,7 +733,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_HUL_FUL=
 |match_HUL_IPS=2–2
 |match_HUL_LEE=
-|match_HUL_LIV=
+|match_HUL_LIV=1–1
 |match_HUL_MCI=
 |match_HUL_MUN=2–0
 |match_HUL_NEW=
@@ -855,7 +855,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_NEW_IPS=
 |match_NEW_LEE=
 |match_NEW_LIV=2–2
-|match_NEW_MCI=
+|match_NEW_MCI=1–2
 |match_NEW_MUN=2–1
 |match_NEW_NFO=
 |match_NEW_SUN=[[Tyne–Wear derby|0–1]]
@@ -925,7 +925,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 </onlyinclude>
 
 ==Season statistics==
-{{updated|21 December 2026}}
+{{updated|26 December 2026}}
 ===Top scorers===
 {| class="wikitable" style="text-align:center"
 |-
@@ -937,7 +937,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | 1
 | align="left" | {{#invoke:flag|icon|NOR}} [[Erling Haaland]]
 | align="left" | Manchester City
-| 15
+| 16
 |-
 | rowspan="2" | 2
 | align="left" | {{#invoke:flag|icon|ENG}} [[Dominic Calvert-Lewin]]
@@ -1021,17 +1021,20 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | 1
 | align="left" | {{#invoke:flag|icon|NED}} [[Bart Verbruggen]]
 | align="left" | Brighton & Hove Albion
-| 10
+| 11
 |-
-| rowspan="2" | 2
+| rowspan="3" | 2
+| align="left" |{{#invoke:flag|icon|CZE}} [[Antonín Kinský (footballer, born 2003)|Antonín Kinský]]
+| align="left" | Tottenham Hotspur
+| rowspan="3" | 7
+|-
 | align="left" | {{#invoke:flag|icon|ESP}} [[David Raya]]
 | align="left" | Arsenal
-| rowspan="2" | 7
 |-
 | align="left" | {{#invoke:flag|icon|ENG}} [[James Trafford]]
 | align="left" | Leeds United
 |-
-| rowspan="5" | 4
+| rowspan="5" | 5
 | align="left" | {{#invoke:flag|icon|BRA}} [[Alisson Becker|Alisson]]
 | align="left" | Liverpool
 | rowspan="5" | 6
@@ -1039,22 +1042,19 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | align="left" | {{#invoke:flag|icon|IRL}} [[Caoimhín Kelleher]]
 | align="left" | Brentford
 |-
-| align="left" |{{#invoke:flag|icon|CZE}} [[Antonín Kinský (footballer, born 2003)|Antonín Kinský]]
-| align="left" |Tottenham Hotspur
+| align="left" | {{#invoke:flag|icon|NED}} [[Robin Roefs]]
+| align="left" | Sunderland
+|-
+| align="left" |{{#invoke:flag|icon|JPN}} [[Zion Suzuki]]
+| align="left" | Aston Villa
 |-
 | align="left" | {{#invoke:flag|icon|GRE}} [[Konstantinos Tzolakis]]
 | align="left" | Hull City
 |-
-| align="left" |{{#invoke:flag|icon|JPN}} [[Zion Suzuki]]
-| align="left" |Aston Villa
-|-
-| rowspan="2" | 9
+| 10
 | align="left" | {{#invoke:flag|icon|SRB}} [[Đorđe Petrović (footballer)|Đorđe Petrović]]
 | align="left" | Bournemouth
-| rowspan="2" | 5
-|-
-| align="left" | {{#invoke:flag|icon|NED}} [[Robin Roefs]]
-| align="left" | Sunderland
+| 5
 |}
 
 ===Discipline===
@@ -1066,7 +1066,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 **{{#invoke:flag|icon|BRA}} [[João Gomes (footballer, born 2001)|João Gomes]] (Aston Villa)
 
 ====Club====
-* Most yellow cards: '''49'''<ref name="Yellow cards">{{#invoke:cite|web|title=Premier League Top Club Stats – Yellow Cards|url=https://www.premierleague.com/en/stats/top/clubs/yellow-cards/2026-27|publisher=Premier League|access-date=12 September 2026}}</ref>
+* Most yellow cards: '''52'''<ref name="Yellow cards">{{#invoke:cite|web|title=Premier League Top Club Stats – Yellow Cards|url=https://www.premierleague.com/en/stats/top/clubs/yellow-cards/2026-27|publisher=Premier League|access-date=12 September 2026}}</ref>
 **Hull City
 
 * Fewest yellow cards: '''18'''<ref name="Yellow cards"/>
