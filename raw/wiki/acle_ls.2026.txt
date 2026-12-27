@@ -1,4 +1,4 @@
-<!--2026-12-24T15:48:52Z-->
+<!--2026-12-27T18:02:12Z-->
 {{Short description|Football tournament group stage}}
 
 The '''[[2026–27 AFC Champions League Elite]] league stage''' began on 14 September 2026 and will end on 16 February 2027.<ref name="calendar">{{cite web|url=https://assets.the-afc.com/downloads/calendars/AFC-Competitions-Calendar-(Jul-2026-Jun-2027)-upd-29Jul.pdf|title=AFC Competitions Calendar (Jul 2026 - Jun 2027)|website=the-AFC.com|publisher=Asian Football Confederation|access-date=30 July 2026}}</ref><ref name="cal-rev">{{cite web|title=ACL Elite LS - Match Schedule (updated)|url=https://assets.the-afc.com/2026-27_ACL_Elite/Downloads/Match_Schedule/AFC-Champions-League-Elite-202627---League-Stage-Match-Schedule---Sep6upd.pdf|date=12 October 2026|access-date=4 November 2026|website=the-AFC.com|publisher=Asian Football Confederation}}</ref>
@@ -201,7 +201,7 @@ The schedule of the league stage is as follows:
 |[[Al-Qadsiah FC|Al-Qadsiah]]|KSA|1–1|[[Al Sadd SC|Al Sadd]]|QAT
 |[[Shabab Al Ahli Club|Shabab Al Ahli]]|UAE|2–0|[[Esteghlal F.C.|Esteghlal]]|IRN
 |[[Al-Shamal SC|Al-Shamal]]|QAT|3–1|[[Al Hilal SFC|Al-Hilal]]|KSA
-|[[Al-Nassr FC|Al-Nassr]]|KSA|27 Dec|[[Al Wasl FC|Al Wasl]]|UAE
+|[[Al-Nassr FC|Al-Nassr]]|KSA|1–2|[[Al Wasl FC|Al Wasl]]|UAE
 }}
 {{column}}
 {{#invoke:Sports series|main|nowrap=y|legs=0|h_a=y|generate_links=y|caption=[[#Matchday 4|Matchday 4]]
@@ -650,10 +650,13 @@ The schedule of the league stage is as follows:
 |date       = {{Start date|2026|12|27|df=y}}
 |time       = {{UTZ|19:00|3}}
 |team1      = [[Al-Nassr FC|Al-Nassr]] {{fbaicon|KSA}}
-|score      = 
+|score      = 1–2
 |team2      = {{fbaicon|UAE}} [[Al Wasl FC|Al Wasl]]
 |goals1     =
+*[[Mohammed Marran|Marran]] {{goal|90+3}}
 |goals2     =
+*[[Serginho (footballer, born 2001)|Serginho]] {{goal|18}}
+*[[Mehdi Taremi|Taremi]] {{goal|66}}
 |stadium    = [[King Saud University Stadium]], [[Riyadh]]
 |referee    = Ammar Mahfoodh ([[Bahrain Football Association|Bahrain]])
 |attendance = 
@@ -1215,7 +1218,7 @@ The schedule of the league stage is as follows:
 ----
 {{#invoke:Football box|main
 |date       = {{Start date|2027|2|15|df=y}}
-|time       = {{UTZ|19:00|3}}
+|time       = {{UTZ|21:15|3}}
 |team1      = [[Al Sadd SC|Al Sadd]] {{fbaicon|QAT}}
 |score      = 
 |team2      = {{fbaicon|KSA}} [[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
@@ -1243,7 +1246,7 @@ The schedule of the league stage is as follows:
 ----
 {{#invoke:Football box|main
 |date       = {{Start date|2027|2|15|df=y}}
-|time       = {{UTZ|20:00|4}}
+|time       = {{UTZ|22:15|4}}
 |team1      = [[Shabab Al Ahli Club|Shabab Al Ahli]] {{fbaicon|UAE}}
 |score      = 
 |team2      = {{fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
@@ -1257,7 +1260,7 @@ The schedule of the league stage is as follows:
 ----
 {{#invoke:Football box|main
 |date       = {{Start date|2027|2|15|df=y}}
-|time       = {{UTZ|19:00|3}}
+|time       = {{UTZ|21:15|3}}
 |team1      = [[Al-Gharafa SC|Al-Gharafa]] {{fbaicon|QAT}}
 |score      = 
 |team2      = {{fbaicon|IRN}} [[Tractor S.C.|Tractor]]
@@ -1285,7 +1288,7 @@ The schedule of the league stage is as follows:
 ----
 {{#invoke:Football box|main
 |date       = {{Start date|2027|2|15|df=y}}
-|time       = {{UTZ|19:00|3}}
+|time       = {{UTZ|21:15|3}}
 |team1      = [[Al-Shamal SC|Al-Shamal]] {{fbaicon|QAT}}
 |score      = 
 |team2      = {{fbaicon|IRQ}} [[Al-Quwa Al-Jawiya]]
@@ -2337,7 +2340,7 @@ The schedule of the league stage is as follows:
 =====Matchday 8=====
 {{#invoke:Football box|main
 |date       = {{Start date|2027|2|16|df=y}}
-|time       = {{UTZ|15:00|9}}
+|time       = {{UTZ|19:00|9}}
 |team1      = [[Kashima Antlers]] {{fbaicon|JPN}}
 |score      = 
 |team2      = {{fbaicon|THA}} [[Ratchaburi F.C.|Ratchaburi]]
@@ -2365,7 +2368,7 @@ The schedule of the league stage is as follows:
 ----
 {{#invoke:Football box|main
 |date       = {{Start date|2027|2|16|df=y}}
-|time       = {{UTZ|19:15|7}}
+|time       = {{UTZ|17:00|7}}
 |team1      = [[Buriram United F.C.|Buriram United]] {{fbaicon|THA}}
 |score      = 
 |team2      = {{fbaicon|JPN}} [[Vissel Kobe]]
@@ -2379,7 +2382,7 @@ The schedule of the league stage is as follows:
 ----
 {{#invoke:Football box|main
 |date       = {{Start date|2027|2|16|df=y}}
-|time       = {{UTZ|20:15|8}}
+|time       = {{UTZ|18:00|8}}
 |team1      = [[Johor Darul Ta'zim F.C.|Johor Darul Ta'zim]] {{fbaicon|MAS}}
 |score      = 
 |team2      = {{fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]
@@ -2393,7 +2396,7 @@ The schedule of the league stage is as follows:
 ----
 {{#invoke:Football box|main
 |date       = {{Start date|2027|2|16|df=y}}
-|time       = {{UTZ|19:15|7}}
+|time       = {{UTZ|17:00|7}}
 |team1      = [[Port F.C.|Port]] {{fbaicon|THA}}
 |score      = 
 |team2      = {{fbaicon|JPN}} [[Kyoto Sanga FC|Kyoto Sanga]]
@@ -2421,7 +2424,7 @@ The schedule of the league stage is as follows:
 ----
 {{#invoke:Football box|main
 |date       = {{Start date|2027|2|16|df=y}}
-|time       = {{UTZ|16:00|9}}
+|time       = {{UTZ|19:00|9}}
 |team1      = [[Gamba Osaka]] {{fbaicon|JPN}}
 |score      = 
 |team2      = {{fbaicon|KOR}} [[Daejeon Hana Citizen]]

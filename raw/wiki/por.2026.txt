@@ -1,4 +1,4 @@
-<!--2026-12-25T01:19:02Z-->
+<!--2026-12-27T19:08:05Z-->
 {{Short description|93rd season of top-tier Portuguese football}}
 {{Use dmy dates|date=March 2024}}
 {{Infobox football league season
@@ -639,7 +639,7 @@ Notes:
 <!--Points deductions-->
 
 <!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
-|update=22 December 2026
+|update=27 December 2026
 |win_AVF=6 |draw_AVF=3 |loss_AVF=6 |gf_AVF=20|ga_AVF=22 <!--Académico de Viseu--> 
 |win_ALV=5 |draw_ALV=3 |loss_ALV=7 |gf_ALV=21|ga_ALV=21 <!--Alverca-->
 |win_ARO=6 |draw_ARO=5 |loss_ARO=4 |gf_ARO=17|ga_ARO=13 <!--Arouca-->
@@ -647,7 +647,7 @@ Notes:
 |win_BRA=7 |draw_BRA=3 |loss_BRA=5 |gf_BRA=22|ga_BRA=20 <!--Braga-->
 |win_CPI=2 |draw_CPI=5 |loss_CPI=8 |gf_CPI=10|ga_CPI=25 <!--Casa Pia-->
 |win_EST=1 |draw_EST=3 |loss_EST=10|gf_EST=9|ga_EST=26 <!--Estoril Praia-->
-|win_AMA=3 |draw_AMA=6 |loss_AMA=6 |gf_AMA=22|ga_AMA=27 <!--Estrela da Amadora-->
+|win_AMA=3 |draw_AMA=6 |loss_AMA=7 |gf_AMA=22|ga_AMA=31 <!--Estrela da Amadora-->
 |win_FAM=4 |draw_FAM=5 |loss_FAM=6 |gf_FAM=23|ga_FAM=25 <!--Famalicão-->
 |win_GIL=7 |draw_GIL=3 |loss_GIL=5 |gf_GIL=15|ga_GIL=14<!--Gil Vicente-->
 |win_MAR=2 |draw_MAR=3 |loss_MAR=9 |gf_MAR=14|ga_MAR=29 <!--Marítimo-->
@@ -655,7 +655,7 @@ Notes:
 |win_NAC=5 |draw_NAC=2 |loss_NAC=8 |gf_NAC=15|ga_NAC=25 <!--Nacional-->
 |win_POR=14 |draw_POR=1 |loss_POR=0 |gf_POR=38|ga_POR=12<!--Porto-->
 |win_RAV=3 |draw_RAV=3 |loss_RAV=9 |gf_RAV=15|ga_RAV=32 <!--Rio Ave-->
-|win_STC=7 |draw_STC=5 |loss_STC=3 |gf_STC=21|ga_STC=13<!--Santa Clara-->
+|win_STC=8 |draw_STC=5 |loss_STC=3 |gf_STC=25|ga_STC=13<!--Santa Clara-->
 |win_SCP=10|draw_SCP=3 |loss_SCP=2 |gf_SCP=34|ga_SCP=16 <!--Sporting CP-->
 |win_VSC=3 |draw_VSC=6 |loss_VSC=6 |gf_VSC=15|ga_VSC=15 <!--Vitória de Guimarães-->
 
@@ -720,7 +720,7 @@ Notes:
 |pos_SCP=12/6/3/3/3/3/3/3/3/3/3/3/3/3/3/3/3/////////////////
 
 |team4=STC
-|pos_STC=9/7/5/6/4/4/4/4/4/4/4/4/4/4/4///////////////////
+|pos_STC=9/7/5/6/4/4/4/4/4/4/4/4/4/4/4/4//////////////////
 
 |team5=GIL
 |pos_GIL=3/8/7/7/7/9/9/8/7/7/7/6/5/7/5///////////////////
@@ -796,7 +796,7 @@ Notes:
 === Fixture and results ===
 {{#invoke:sports results|main
 | source=[https://ligaportugal.pt/ Liga Portugal]
-| update = 22 December 2026
+| update = 27 December 2026
 | a_note = yes
 | matches_style = FBR |solid_cell=grey
 
@@ -969,6 +969,7 @@ Notes:
 <!-- Santa Clara -->
 |match_STC_SCB= 0–0
 |match_STC_SLB= 1–2
+|match_STC_CFE= 4–0
 |match_STC_GVF= 1–2
 |match_STC_CDN= 2–2
 |match_STC_FCF= 1–0

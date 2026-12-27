@@ -1,4 +1,4 @@
-<!--2026-12-09T21:26:04Z-->
+<!--2026-12-27T17:56:27Z-->
 {{Short description|Association football tournament}}
 {{Primary sources|date=September 2025}}
 {{Infobox international football competition
@@ -7,13 +7,13 @@
 |dates        = Qualifying:<br>{{nowrap|11 August 2026}}<br>Competition proper:<br>{{nowrap|14 September 2026 – 1 May 2027}}
 |num_teams    = Competition proper: 32<br>Total: 36
 |associations = 14
-|matches      = 95
-|goals        = 311
+|matches      = 96
+|goals        = 314
 |attendance   = {{#expr: <!--League phase Matchday 1 (West)--> 17250 + 1293 + 4069 + 15145 + 7892 + 7013 + 17433 + 20140 +<!--League phase Matchday 1 (East)--> 5761 + 7998 + 8800 + 2974 + 32325 + 27999 + 4694 + 1779<!--League phase Matchday 2 (West)-->+ 2650 + 750 + 6585 + 4762 + 2783 + 7108 + 11223 + 26515<!--League phase Matchday 2 (East)-->+ 3219 + 4582 + 2594 + 12013 + 24380 + 5168 + 7136 + 7993<!--League phase Matchday 3 (West)-->+ 17250 + 7998 + 8177 + 4372 + 7812 + 2725 + 6283 + 0<!--League phase Matchday 3 (East)-->+ 10399 + 19174 + 6278 + 4205 + 27638 + 3613 + 5676 + 10215<!--League phase Matchday 4 (West)-->+ 28153 + 1244 + 1059 + 7913 + 34090 + 430 + 7121 + 17855<!--League phase Matchday 4 (East)-->+ 1614 + 3370 + 7370 + 10166 + 1492 + 6129 + 2853 + 18090<!--League phase Matchday 5 (West)-->+ 18867 + 9144 + 1315 + 4811 + 15252 + 2375 + 1059 + 16428<!--League phase Matchday 5 (East)-->+ 809 + 3948 + 4471 + 12031 + 2552 + 5689 + 4691 + 5698<!--League phase Matchday 6 (West)-->+ 500 + 2840 + 4159 + 7126 + 24935 + 3129 + 25124 + 14530<!--League phase Matchday 6 (East)-->+ 6332 + 9076 + 2320 + 20957 + 20881 + 16092 + 4888 + 1790<!--League phase Matchday 7 (West)-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0<!--League phase Matchday 7 (East)-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0<!--League phase Matchday 8 (West)-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0<!--League phase Matchday 8 (East)-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0<!--Round of 16 Leg 1 (West)-->+ 0 + 0 + 0 + 0<!--Round of 16 Leg 2 (West)-->+ 0 + 0 + 0 + 0<!--Round of 16 Leg 1 (East)-->+ 0 + 0 + 0 + 0<!--Round of 16 Leg 2 (East)-->+ 0 + 0 + 0 + 0<!--Quarter-finals-->+ 0 + 0 + 0 + 0<!--Semi-finals-->+ 0 + 0<!--Final-->+ 0}}
 |top_scorer   = [[Prince Ampem]]<br/> {{nowrap|(8 goals)}}
 |prev_season  = [[2025–26 AFC Champions League Elite|2025–26]]
 |next_season  = [[2027–28 AFC Champions League Elite|2027–28]]
-|updated      = 9 December 2026
+|updated      = 27 December 2026
 }}
 
 The '''2026–27 AFC Champions League Elite (ACL Elite)''' is the 45th edition of Asia's premier club [[association football|football]] tournament, organized by the [[Asian Football Confederation]] (AFC), and the third under the [[AFC Champions League Elite]] title. 
@@ -619,7 +619,7 @@ The four winners of the play-off round (two from West Region and two from East R
 |
 ! 7
 |-
-! rowspan="3" |3
+! rowspan="4" |3
 | align="left" |{{flagicon|MAR}} [[Houssine Rahimi]]
 | align="left" |{{Fbaicon|UAE}} [[Al Ain FC|Al Ain]]
 |2
@@ -635,7 +635,7 @@ The four winners of the play-off round (two from West Region and two from East R
 |
 |
 |
-! rowspan="3" |5
+! rowspan="4" |5
 |-
 | align="left" |{{flagicon|COL}} [[Brayan Perea]]
 | align="left" |{{Fbaicon|VIE}} [[Cong An Hanoi FC|Công An Hà Nội]]
@@ -669,7 +669,23 @@ The four winners of the play-off round (two from West Region and two from East R
 |
 |
 |-
-! rowspan="10" |6
+| align="left" |{{flagicon|IRN}} [[Mehdi Taremi]]
+| align="left" |{{Fbaicon|UAE}} [[Al Wasl FC|Al Wasl]]
+|
+|
+|1
+|1
+|2
+|1
+|
+|
+|
+|
+|
+|
+|
+|-
+! rowspan="9" |7
 | align="left" |{{flagicon|SER}} [[Aleksandar Čavrić]]
 | align="left" |{{Fbaicon|JPN}} [[Kashima Antlers]]
 |3
@@ -685,7 +701,7 @@ The four winners of the play-off round (two from West Region and two from East R
 |
 |
 |
-! rowspan="10" |4 
+! rowspan="9" |4 
 |-
 | align="left" |{{flagicon|AUS}} [[Patrick Wood]]
 | align="left" |{{Fbaicon|AUS}} [[Newcastle Jets FC|Newcastle Jets]]
@@ -723,22 +739,6 @@ The four winners of the play-off round (two from West Region and two from East R
 |
 |1
 |1
-|
-|
-|
-|
-|
-|
-|-
-| align="left" |{{flagicon|IRN}} [[Mehdi Taremi]]
-| align="left" |{{Fbaicon|UAE}} [[Al Wasl FC|Al Wasl]]
-|
-|
-|
-|1
-|2
-|1
-|
 |
 |
 |
@@ -814,7 +814,7 @@ The four winners of the play-off round (two from West Region and two from East R
 | align="left" |{{Fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
 |
 |
-|
+|style="background:silver;" |
 |2
 |1
 |1
@@ -831,11 +831,8 @@ The four winners of the play-off round (two from West Region and two from East R
 * Goals scored in the qualifying play-offs and matches voided by AFC are not counted when determining top scorer (Regulations Article 64.4)
 
 <!--hidden a huge number of players with 2 or 3 goals
-|
-|
-|
 |-
-! rowspan="14" |14
+! rowspan="14" |16
 | align="left" |{{flagicon|JPN}} [[Takashi Usami]]
 | align="left" |{{Fbaicon|JPN}} [[Gamba Osaka]]
 |2
@@ -1147,7 +1144,7 @@ The four winners of the play-off round (two from West Region and two from East R
 | align="left" |{{Fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
 |
 |1
-|
+|style="background:silver;" |
 |style="background:silver;" |
 |1
 |
@@ -1179,7 +1176,7 @@ The four winners of the play-off round (two from West Region and two from East R
 | align="left" |{{Fbaicon|KSA}} [[Al-Nassr FC|Al-Nassr]]
 |
 |1
-|
+|style="background:silver;" |
 |1
 |
 |

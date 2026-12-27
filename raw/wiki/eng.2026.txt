@@ -1,4 +1,4 @@
-<!--2026-12-27T07:14:03Z-->
+<!--2026-12-27T19:05:50Z-->
 {{Short description|Football season in England}}
 {{other uses}}
 {{Use British English|date=May 2026}}
@@ -519,7 +519,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |note_res_ELLS=The winners of the [[2026–27 FA Cup]] and the 5th-placed team both qualify for the Europa League. If the FA Cup winners finish in the top five, the 6th-placed team will qualify. If England are one of the two associations with the highest UEFA coefficient points, 5th place will qualify for the [[UEFA Champions League|Champions League]] and the other qualifying spots will move down one position.
 
 <!--Update match results here; these automatically generate the standings table. Don't forget to update the date (update parameter).-->
-|update=26 December 2026
+|update=27 December 2026
 
 |match_ARS_AVL=
 |match_ARS_BOU=4–1
@@ -646,7 +646,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_COV_BOU=
 |match_COV_BRE=
 |match_COV_BHA=0–5
-|match_COV_CHE=
+|match_COV_CHE=1–3
 |match_COV_CRY=3–2
 |match_COV_EVE=
 |match_COV_FUL=0–1
@@ -837,7 +837,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_MUN_LIV=[[Liverpool F.C.–Manchester United F.C. rivalry|a]]
 |match_MUN_MCI=[[Manchester derby|0–1]]
 |match_MUN_NEW=
-|match_MUN_NFO=
+|match_MUN_NFO=2–0
 |match_MUN_SUN=
 |match_MUN_TOT=1–1
 
@@ -947,14 +947,17 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | align="left" | {{#invoke:flag|icon|SEN}} [[Nicolas Jackson]]
 | align="left" rowspan="2" | Aston Villa
 |-
-| rowspan="2" | 4
+| rowspan="3" | 4
 | align="left" | {{#invoke:flag|icon|BRA}} [[Alysson (footballer, born 2006)|Alysson]] 
-| rowspan="2" | 8
+| rowspan="3" | 8
 |-
 | align="left" | {{#invoke:flag|icon|ENG}} [[Harvey Barnes]]
 | align="left" | Newcastle United
 |-
-| rowspan="4" | 6
+| align="left" | {{#invoke:flag|icon|BRA}} [[João Pedro (footballer, born 2001)|João Pedro]]
+| align="left" | Chelsea
+|-
+| rowspan="4" | 7
 | align="left" | {{#invoke:flag|icon|FRA}} [[Thierno Barry (footballer, born 2002)|Thierno Barry]]
 | align="left" | Everton
 | rowspan="4" | 7
@@ -966,7 +969,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | align="left" | Liverpool
 |-
 | align="left" | {{#invoke:flag|icon|SCO}} [[Oli McBurnie]]
-| align="left" | Hull City
+| align="left" | Hull City<!--
 |-
 | rowspan="5" | 10
 | align="left" | {{#invoke:flag|icon|BRA}} [[Evanilson (footballer, born 1999)|Evanilson]]
@@ -983,7 +986,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | align="left" | Chelsea
 |-
 | align="left" | {{#invoke:flag|icon|ENG}} [[Marcus Tavernier]]
-| align="left" | Bournemouth
+| align="left" | Bournemouth-->
 |}
 
 ====Hat-tricks====
@@ -1009,6 +1012,12 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | Coventry City
 | 6–0 (A)<ref>{{#invoke:cite|web|title=Jackson scores hat-trick as Villa hit SIX at Coventry|url=https://www.premierleague.com/en/match/2645337|publisher=Premier League|date=13 December 2026|access-date=13 December 2026}}</ref>
 | 13 December 2026
+|-
+| {{#invoke:flag|icon|BRA}} [[João Pedro (footballer, born 2001)|João Pedro]]
+| Chelsea
+| Coventry City
+| 3–1 (A)<ref>{{#invoke:cite|web|title=Coventry City vs Chelsea Match Preview & Report|url=https://www.premierleague.com/en/match/2645356|publisher=Premier League|date=27 December 2026|access-date=27 December 2026}}</ref>
+| 27 December 2026
 |}
 
 ===Clean sheets===
@@ -1069,7 +1078,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 * Most yellow cards: '''52'''<ref name="Yellow cards">{{#invoke:cite|web|title=Premier League Top Club Stats – Yellow Cards|url=https://www.premierleague.com/en/stats/top/clubs/yellow-cards/2026-27|publisher=Premier League|access-date=12 September 2026}}</ref>
 **Hull City
 
-* Fewest yellow cards: '''18'''<ref name="Yellow cards"/>
+* Fewest yellow cards: '''20'''<ref name="Yellow cards"/>
 **Coventry City
 
 * Most red cards: '''4'''<ref name="Red cards">{{#invoke:cite|web|title=Premier League Top Club Stats – Red Cards|url=https://www.premierleague.com/en/stats/top/clubs/total-red-cards/2026-27|publisher=Premier League|access-date=13 September 2026}}</ref>

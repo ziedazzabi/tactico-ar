@@ -1,4 +1,4 @@
-<!--2026-12-26T20:19:15Z-->
+<!--2026-12-27T17:37:29Z-->
 {{one source|date=September 2026}}
 {{Use dmy dates|date=June 2026}}
 {{Infobox football league season
@@ -23,7 +23,7 @@
 | goals_footnote            = 
 | average_goals             = 
 | best_player               = 
-| top_goalscorer            = ''9 players'' (3 goals)
+| top_goalscorer            = [[Vinicius Mello]]<br>(7 goals)
 | best_goalkeeper           = 
 | biggest_home_win          = [[Al Wasl F.C.|Al Wasl]] 5–1 [[United FC (Dubai)|United]] (15 August 2026)
 | biggest_away_win          = [[Khor Fakkan Club|Khor Fakkan]] 1–5 [[Shabab Al Ahli Club|Shabab Al Ahli]] (15 August 2026)
@@ -37,7 +37,7 @@
 | total_attendance          = 
 | average_attendance        = 
 | prev_season               = [[2025–26 UAE Pro League|2025–26]]
-| next_season               = [[2027–28 UAE Pro League|2027–28]]
+| next_season               = [[2027–28 UAE Pro League|''2027–28'']]
 | updated                   = 
 | extra_information         = 
 }}
