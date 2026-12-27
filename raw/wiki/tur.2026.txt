@@ -1,41 +1,46 @@
-<!--2026-12-26T00:02:18Z-->
+<!--2026-12-27T05:02:23Z-->
 {{Short description|69th season of top tier Turkish football league}}
 {{Infobox football league season
-| name = [[Süper Lig]]
-| season = 2026–27
-| dates = {{nowrap|14 August 2026 – 23 May 2027}}
-| image = 2026–27 Süper Lig season logo.png
-| caption = 
-| champions = 
-| relegated = 
-| continental_cup1 = [[2027–28 UEFA Champions League|Champions League]]
+| name                       = [[Süper Lig]]
+| season                     = 2026–27
+
+| dates                      = {{nowrap|14 August 2026 – 23 May 2027}}
+| image                      = 2026–27 Süper Lig season logo.png
+| caption                    = 
+| champions                  = 
+| relegated                  = 
+
+| continental_cup1           = [[2027–28 UEFA Champions League|Champions League]]
 | continental_cup1_qualifiers = 
-| continental_cup2 = [[2027–28 UEFA Europa League|Europa League]]
+
+| continental_cup2           = [[2027–28 UEFA Europa League|Europa League]]
 | continental_cup2_qualifiers = 
-| continental_cup3 = [[2027–28 UEFA Conference League|Conference League]]
+
+| continental_cup3           = [[2027–28 UEFA Conference League|Conference League]]
 | continental_cup3_qualifiers = 
-| top_goalscorer = [[Gift Orban]]<br>[[Dušan Vlahović]]<br>(12 goals each)
-| biggest_home_win = [[Fenerbahçe S.K. (football)|Fenerbahçe]] 8–0 [[Eyüpspor]]<br>{{small|(20 September 2026)}}
-| biggest_away_win = [[Erzurumspor F.K.|Erzurumspor]] 0–4 [[Galatasaray S.K.|Galatasaray]]<br>{{small|(21 August 2026)}}
-| highest_scoring = [[Fenerbahçe S.K. (football)|Fenerbahçe]] 8–0 [[Eyüpspor]]<br>{{small|(20 September 2026)}}<br>[[Beşiktaş J.K.|Beşiktaş]] 6–2 [[Çorum F.K.|Çorum]]<br>{{small|(31 August 2026)}}<br>[[Beşiktaş J.K.|Beşiktaş]] 6-2 [[Samsunspor]]<br>{{small|(6 December 2026)}}
-| matches = 81
-| goals = 235
-| longest_winning_run = [[Beşiktaş J.K.|Beşiktaş]]<br>[[Galatasaray S.K.|Galatasaray]]<br>[[Kocaelispor]]<br>(3 matches)
-| longest_unbeaten_run = [[Galatasaray S.K.|Galatasaray]]<br>[[Kasımpaşa S.K.|Kasımpaşa]]<br>(3 matches)
-| longest_winless_run = [[Konyaspor]]<br>(4 matches)
-| longest_losing_run = [[Konyaspor]]<br>(4 matches)
-| highest_attendance = 
-| lowest_attendance = 
-| total_attendance = 
-| average_attendance = 
-| prev_season = [[2025–26 Süper Lig|2025–26]]
-| next_season = ''2027–28''
-| updated = 4 December 2026
+| top_goalscorer             = [[Gift Orban]] (16 goals)
+
+| biggest_home_win           = [[Fenerbahçe S.K. (football)|Fenerbahçe]] 8–0 [[Eyüpspor]]<br>{{small|(20 September 2026)}}
+| biggest_away_win           = [[Erzurumspor F.K.|Erzurumspor]] 0–4 [[Galatasaray S.K.|Galatasaray]]<br>{{small|(21 August 2026)}}<br>[[Çorum F.K.|Çorum]] 0–4 [[Amed S.K.|Amed]]<br>{{small|(11 December 2026)}}<br>[[Eyüpspor]] 0–4 [[Galatasaray S.K.|Galatasaray]]<br>{{small|(12 December 2026)}}
+| highest_scoring            = [[Fenerbahçe S.K. (football)|Fenerbahçe]] 8–0 [[Eyüpspor]]<br>{{small|(20 September 2026)}}<br>[[Beşiktaş J.K.|Beşiktaş]] 6–2 [[Çorum F.K.|Çorum]]<br>{{small|(31 August 2026)}}<br>[[Beşiktaş J.K.|Beşiktaş]] 6–2 [[Samsunspor]]<br>{{small|(6 December 2026)}}
+| matches                    = 144
+| goals                      = 429
+| longest_winning_run        = [[Trabzonspor]] (9 matches)
+
+| longest_unbeaten_run       = [[Galatasaray S.K. (football)|Galatasaray]] (10 matches)
+| longest_winless_run        = [[Eyüpspor]] (13 matches)
+
+| longest_losing_run         = [[Eyüpspor]]<br>[[Gaziantep F.K.|Gaziantep]]<br>(10 matches each)
+| highest_attendance         = 
+| lowest_attendance          = 
+| total_attendance           = 
+| average_attendance         = 
+
+| prev_season                = [[2025–26 Süper Lig|2025–26]]
+| next_season                = ''2027–28''
+| updated                    = 21 December 2026
 }}
-
-The '''2026–27 Süper Lig''', officially '''Trendyol Süper Lig Adnan Süvari season''', is the 69th season of the [[Süper Lig]], the highest tier [[Association football|football]] league of [[Turkey]]. It began on 14 August 2026. The season is set to end on 23 May 2027.<ref>{{cite web|access-date=24 March 2026 |date=6 March 2026 |language=tr |publisher=[[Turkish Football Federation]] |title=Profesyonel Liglerde 2026-2027 Sezonu Başlangıç Tarihleri Belli Oldu |url=https://www.tff.org/default.aspx?pageID=204&ftxtID=49875}}<!-- auto-translated from Turkish by Module:CS1 translator --></ref>
-
-This season is named after the former player and coach [[Adnan Süvari]], best known for his career in Göztepe, who died in 1991.
+The '''2026–27 Süper Lig''', officially '''Trendyol Süper Lig Adnan Süvari season''', is the 69th season of the [[Süper Lig]], the highest tier [[Association football|football]] league of [[Turkey]]. It began on 14 August 2026. The season is set to end on 23 May 2027.<ref>{{cite web|access-date=24 March 2026 |date=6 March 2026 |language=tr |publisher=[[Turkish Football Federation]] |title=Profesyonel Liglerde 2026-2027 Sezonu Başlangıç Tarihleri Belli Oldu |url=https://www.tff.org/default.aspx?pageID=204&ftxtID=49875}}</ref> This season is named after the former player and coach [[Adnan Süvari]], best known for his career in Göztepe, who died in 1991.<ref>{{cite web|access-date=27 December 2026 |date=3 August 2026 |language=tr |publisher=[[Turkish Football Federation]] |title=2026-2027 Trendyol Süper Lig Sezonu'na Adnan Süvari İsmi Verildi |url=https://tff.org}}</ref>
 
 == Teams ==
 Eighteen teams will compete in the league – the top fifteen teams from the [[2025–26 Süper Lig|previous season]] and the three teams promoted from the [[2025–26 TFF 1. Lig|1. Lig]].

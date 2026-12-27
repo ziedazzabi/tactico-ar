@@ -1,6 +1,5 @@
-<!--2026-12-23T15:40:29Z-->
+<!--2026-12-27T07:02:49Z-->
 {{Short description|125th season of top-tier Italian football}}
-{{pp-vandalism|small=yes}}
 {{Use dmy dates|date=March 2026}}
 {{Infobox football league season
 | name = [[Serie A]]
@@ -384,7 +383,7 @@ Twenty teams are competing, including the top seventeen teams from the previous 
 |-
 |[[US Lecce|Lecce]]
 |{{flagicon|ITA}} {{ill|Saverio Sticchi Damiani|it}}
-|''Vacant''
+|{{flagicon|ITA}} [[Antonio Calabro]]
 |{{flagicon|ITA}} [[Wladimiro Falcone]]
 |[[Adidas]]
 |DEGHI
@@ -642,8 +641,8 @@ Twenty teams are competing, including the top seventeen teams from the previous 
 |Mutual consent
 |20 December 2026<ref>{{cite news |date=20 December 2026 |title=Risoluzione consensuale con mister Di Francesco |url=https://uslecce.it/risoluzione-consensuale-con-mister-di-francesco/ |access-date=20 December 2026 |publisher=US Lecce |language=it}}</ref>
 |16th
-|
-|
+|{{flagicon|ITA}} [[Antonio Calabro]]
+|26 December 2026<ref>{{cite news |date=26 December 2026 |title=Antonio Calabro è il nuovo tecnico della prima squadra|url=https://uslecce.it/antonio-calabro-e-il-nuovo-tecnico-della-prima-squadra/ |access-date=27 December 2026 |publisher=US Lecce |language=it}}</ref>
 |}
 
 == League table ==
