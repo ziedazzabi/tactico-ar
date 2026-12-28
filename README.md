@@ -8,7 +8,7 @@
 - التحديث آلي أربع مرات يوميًا من `.github/workflows/update.yml`.
 - لوحة الإدارة تكتب في `site/data/admin.json` برمز GitHub يملكه صاحب المستودع وحده.
 
-المصادر: ويكيبيديا الإنجليزية والعربية (CC BY-SA 4.0)، openfootball (ملكية عامة)، martj42/international_results (CC0).
+المصادر: PitchAPI (نتائج 12 دوريًا ومواعيدها، عبر `functions/api/season.js`، وتُدمج في `pipeline/api.mjs`)، ويكيبيديا الإنجليزية والعربية (CC BY-SA 4.0)، openfootball (ملكية عامة)، martj42/international_results (CC0).
 الخطوط: Cairo وBarlow Condensed (SIL OFL، انظر `site/fonts/LICENSE.txt`).
 
 
