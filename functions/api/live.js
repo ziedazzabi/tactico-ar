@@ -9,10 +9,12 @@ export const statusOf=(s,k,now)=>s==='finished'?'ft':s==='started'?'live':s==='n
 const iso=t=>new Date(t).toISOString().slice(0,10);
 const json=(o,age,code=200)=>new Response(JSON.stringify(o),{status:code,headers:{'content-type':'application/json; charset=utf-8','cache-control':`public, max-age=${age}`,'x-content-type-options':'nosniff'}});
 
+// المتصفح لا يحفظ الرد، والحفظ كله عندنا في Cloudflare
+const H={'content-type':'application/json; charset=utf-8','cache-control':'no-store','x-content-type-options':'nosniff'},pub=o=>new Response(JSON.stringify(o),{headers:H});
 export async function onRequestGet({request,env,waitUntil}){
- if(!env.FOOTBALL_KEY)return json({on:false},300);
+ if(!env.FOOTBALL_KEY)return pub({on:false});
  const C=caches.default,K=n=>new Request(new URL('/__live/'+n,request.url)),later=p=>waitUntil(p.catch(()=>{}));
- const hit=await C.match(K('out'));if(hit)return new Response(hit.body,{headers:{'content-type':'application/json; charset=utf-8','cache-control':'public, max-age=15','x-content-type-options':'nosniff'}});
+ const hit=await C.match(K('out'));if(hit)return new Response(hit.body,{headers:H});
  let left=Infinity;
  const up=async(path,ttl)=>{const k=K(encodeURIComponent(path)),h=ttl&&await C.match(k);if(h)return h.json();
   const r=await fetch(API+path,{headers:{'X-API-KEY':env.FOOTBALL_KEY,accept:'application/json'},signal:AbortSignal.timeout(8000)});
@@ -30,8 +32,8 @@ export async function onRequestGet({request,env,waitUntil}){
    if(m.s==='live'&&v.clock){m.m=v.clock.display||(v.clock.minute!=null?v.clock.minute+"'":'');m.p=v.clock.period||''}if(v.stale)m.o=1}catch{m.o=1}}));
   // إذا اقتربت الحصة اليومية من النهاية نبطئ التحديث بدل أن ينقطع
   const ttl=left<800?600:left<3000?180:open.length?55:120,o={on:true,at:new Date(now).toISOString(),ttl,cov:Object.values(lg),ms:ms.sort((a,b)=>a.t<b.t?-1:a.t>b.t?1:0)};
-  later(C.put(K('out'),json(o,ttl)));later(C.put(K('last'),json(o,3*3600)));return json(o,15);
+  later(C.put(K('out'),json(o,ttl)));later(C.put(K('last'),json(o,3*3600)));return pub(o);
  }catch(e){
   const old=await C.match(K('last')),o=old?{...await old.json(),old:true}:{on:true,err:true,ms:[],cov:[]};
-  console.log('live:',e.message);later(C.put(K('out'),json(o,60)));return json(o,15)}
+  console.log('live:',e.message);later(C.put(K('out'),json(o,60)));return pub(o)}
 }
