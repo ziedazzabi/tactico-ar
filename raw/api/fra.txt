@@ -1,4 +1,4 @@
-# 2026/2027 2026-12-28T16:44:53.906Z
+# 2026/2027 2026-12-28T16:48:54.284Z
 2026-08-21T18:45:00Z|Marseille|Strasbourg|finished|4|0
 2026-08-22T15:15:00Z|Lens|Auxerre|finished|5|2
 2026-08-22T18:45:00Z|Le Mans|Brest|finished|2|2
