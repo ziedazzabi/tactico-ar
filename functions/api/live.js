@@ -9,6 +9,9 @@ export const statusOf=(s,k,now)=>s==='finished'?'ft':s==='started'?'live':s==='n
 // الأحداث المهمة فقط: [الدقيقة، g هدف أو r بطاقة حمراء، 0 صاحب الأرض أو 1 الضيف، النتيجة بعدها، الاسم، ملاحظة]
 export const events=(l,home)=>(Array.isArray(l)?l:[]).map(e=>{const t=String(e.type||e.event_type||'').toLowerCase().replace(/[^a-z]/g,''),g=/^(goal|owngoal|penaltygoal)/.test(t),r=/redcard|secondyellow/.test(t);if(!g&&!r)return null;const mn=(e.minute||0)+(e.added||e.minute_added||0);
  return[mn,g?'g':'r',e.team_id===home?0:1,e.score_home??null,e.score_away??null,e.player?.name||'',e.is_own_goal||/own/i.test(e.detail||'')?'og':e.is_penalty||/penalty/i.test(e.detail||'')?'pen':'',e.minute||0,e.added||e.minute_added||0]}).filter(Boolean).sort((a,b)=>a[7]-b[7]||a[8]-b[8]);
+// نحسب النتيجة بعد كل هدف بأنفسنا، فرصيد المصدر داخل الحدث قد يسبق الهدف. والهدف العكسي قد يُنسب إلى فريق اللاعب، فنجرّب الجهتين حتى تطابق النتيجة الفعلية
+export const tally=(ev,x,y)=>{const g=ev.filter(e=>e[1]==='g'),og=g.filter(e=>e[6]==='og').slice(0,6),n=1<<og.length;let hit=-1;for(let k=0;k<n&&hit<0;k++){const c=[0,0];for(const e of g){const i=og.indexOf(e);c[i>=0&&k>>i&1?1-e[2]:e[2]]++}if(c[0]===x&&c[1]===y)hit=k}
+ if(hit>0)og.forEach((e,i)=>{if(hit>>i&1)e[2]=1-e[2]});const c=[0,0];for(const e of g){c[e[2]]++;e[3]=hit<0?null:c[0];e[4]=hit<0?null:c[1]}return hit>=0};
 const iso=t=>new Date(t).toISOString().slice(0,10);
 const json=(o,age,code=200)=>new Response(JSON.stringify(o),{status:code,headers:{'content-type':'application/json; charset=utf-8','cache-control':`public, max-age=${age}`,'x-content-type-options':'nosniff'}});
 
