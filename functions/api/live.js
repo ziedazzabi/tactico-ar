@@ -12,13 +12,12 @@ const json=(o,age,code=200)=>new Response(JSON.stringify(o),{status:code,headers
 export async function onRequestGet({request,env,waitUntil}){
  if(!env.FOOTBALL_KEY)return json({on:false},300);
  const C=caches.default,K=n=>new Request(new URL('/__live/'+n,request.url)),later=p=>waitUntil(p.catch(()=>{}));
- const hit=!request.url.includes('names=')&&await C.match(K('out'));if(hit)return new Response(hit.body,{headers:{'content-type':'application/json; charset=utf-8','cache-control':'public, max-age=15','x-content-type-options':'nosniff'}});
+ const hit=await C.match(K('out'));if(hit)return new Response(hit.body,{headers:{'content-type':'application/json; charset=utf-8','cache-control':'public, max-age=15','x-content-type-options':'nosniff'}});
  let left=Infinity;
  const up=async(path,ttl)=>{const k=K(encodeURIComponent(path)),h=ttl&&await C.match(k);if(h)return h.json();
   const r=await fetch(API+path,{headers:{'X-API-KEY':env.FOOTBALL_KEY,accept:'application/json'},signal:AbortSignal.timeout(8000)});
   const q=r.headers.get('X-Quota-Remaining');if(q!==null&&q!==''&&isFinite(q))left=Math.min(left,+q);
   if(!r.ok)throw new Error('upstream '+r.status);const j=(await r.json()).data;if(ttl)later(C.put(k,json(j,ttl)));return j};
- /*TMP*/if(new URL(request.url).searchParams.get('names')){const L=(await up('/leagues',86400)).leagues,g=mapLeagues(L),o={cc:L.filter(l=>g[l.id]).map(l=>[g[l.id],l.name,l.country_code])};await Promise.all(Object.entries(g).map(async([i,c])=>{const x=await up(`/leagues/${i}/matches?status=all`,86400).catch(e=>({matches:[],e:e.message}));o[c]=[...new Set((x.matches||[]).flatMap(m=>[m.home_team?.name,m.away_team?.name]))].sort()}));return json(o,60)}/*END*/
  try{
   const now=Date.now(),lg=mapLeagues((await up('/leagues',86400)).leagues||[]);
   const days=await Promise.all([[-1,600],[0,50],[1,1800]].map(([d,ttl])=>up(`/date/${iso(now+d*864e5)}?status=all`,ttl)));
