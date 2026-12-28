@@ -1,4 +1,4 @@
-<!--2026-12-23T04:12:01Z-->
+<!--2026-12-28T15:50:24Z-->
 {{Short description|Moroccan football league season}}
 {{Infobox football league season
 | name = [[Botola Pro]]
@@ -169,7 +169,7 @@ The following teams will change division after [[2025–26 Botola Pro]]:<ref>{{c
 | align="center" | [[US Amal Tiznit]]
 | align="center" | USAT
 | [[Tiznit]]
-| [[Berrechid Municipal Stadium]]{{efn|Their home stadium does not meet requiments.}}
+| [[Berrechid Municipal Stadium]]{{efn|Their home stadium does not meet requirements.}}
 | align="center" | 10,000
 |-
 | align="center" | [[UTS Rabat]]
@@ -187,7 +187,7 @@ The following teams will change division after [[2025–26 Botola Pro]]:<ref>{{c
 | align="center" | [[WS Temara]]
 | align="center" | WST
 | [[Temara]]
-| [[Rabat Olympic Stadium]]{{efn|Their home stadium does not meet requiments.}}
+| [[Rabat Olympic Stadium]]{{efn|Their home stadium does not meet requirements.}}
 | align="center" | 21,000
 |}
 
