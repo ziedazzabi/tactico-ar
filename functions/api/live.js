@@ -6,6 +6,9 @@ const WANT=[['eng','Premier League',/^(ENG|GB)/],['esp','LaLiga',/^(ESP|ES)$/],[
 const flat=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
 export const mapLeagues=list=>{const o={};for(const [id,n,cc] of WANT){const l=list.find(x=>flat(x.name)===flat(n)&&cc.test(String(x.country_code||'').toUpperCase()));if(l)o[l.id]=id}return o};
 export const statusOf=(s,k,now)=>s==='finished'?'ft':s==='started'?'live':s==='not_started'||!s?(now>k+4*36e5?'x':'ns'):'x';
+// الأحداث المهمة فقط: [الدقيقة، g هدف أو r بطاقة حمراء، 0 صاحب الأرض أو 1 الضيف، النتيجة بعدها، الاسم، ملاحظة]
+export const events=(l,home)=>(Array.isArray(l)?l:[]).map(e=>{const t=String(e.type||e.event_type||'').toLowerCase().replace(/[^a-z]/g,''),g=/^(goal|owngoal|penaltygoal)/.test(t),r=/redcard|secondyellow/.test(t);if(!g&&!r)return null;const mn=(e.minute||0)+(e.added||e.minute_added||0);
+ return[mn,g?'g':'r',e.team_id===home?0:1,e.score_home??null,e.score_away??null,e.player?.name||'',e.is_own_goal||/own/i.test(e.detail||'')?'og':e.is_penalty||/penalty/i.test(e.detail||'')?'pen':'',e.minute||0,e.added||e.minute_added||0]}).filter(Boolean).sort((a,b)=>a[7]-b[7]||a[8]-b[8]);
 const iso=t=>new Date(t).toISOString().slice(0,10);
 const json=(o,age,code=200)=>new Response(JSON.stringify(o),{status:code,headers:{'content-type':'application/json; charset=utf-8','cache-control':`public, max-age=${age}`,'x-content-type-options':'nosniff'}});
 
@@ -29,7 +32,7 @@ export async function onRequestGet({request,env,waitUntil}){
   // المباراة الجارية: القائمة اليومية قد لا تحمل النتيجة لحظة بلحظة، فنسأل عن كل مباراة وقتها مفتوح
   const open=ms.filter(m=>{const k=Date.parse(m.t);return m.s!=='ft'&&m.s!=='x'&&now>=k-2*MIN&&now<k+4*36e5}).slice(0,40);
   await Promise.all(open.map(async m=>{try{const v=await up(`/matches/${encodeURIComponent(m.id)}/live`,0),k=Date.parse(m.t);m.s=statusOf(v.status,k,now);if(v.score_home!=null){m.x=v.score_home;m.y=v.score_away}
-   if(m.s==='live'&&v.clock){m.m=v.clock.display||(v.clock.minute!=null?v.clock.minute+"'":'');m.p=v.clock.period||''}if(v.stale)m.o=1}catch{m.o=1}}));
+   if(m.s==='live'&&v.clock){m.m=v.clock.display||(v.clock.minute!=null?v.clock.minute+"'":'');m.p=v.clock.period||'';m.n=(v.clock.minute||0)+(v.clock.added||0);const rc=events(v.events,v.home_team?.id).filter(e=>e[1]==='r');if(rc.length)m.rc=[rc.filter(e=>!e[2]).length,rc.filter(e=>e[2]).length]}if(v.stale)m.o=1}catch{m.o=1}}));
   // إذا اقتربت الحصة اليومية من النهاية نبطئ التحديث بدل أن ينقطع
   const ttl=left<800?600:left<3000?180:open.length?55:120,o={on:true,at:new Date(now).toISOString(),ttl,cov:Object.values(lg),ms:ms.sort((a,b)=>a.t<b.t?-1:a.t>b.t?1:0)};
   later(C.put(K('out'),json(o,ttl)));later(C.put(K('last'),json(o,3*3600)));return pub(o);

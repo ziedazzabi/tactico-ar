@@ -1,5 +1,5 @@
 // النتائج المباشرة: تقرأ /api/live كل دقيقة ما دامت الصفحة ظاهرة. إن لم تكن الخدمة مفعّلة لا يظهر شيء.
-window.mkLive=({ix,comps,CI,F,T,team,E})=>{let D=null,off=false,tm=null,busy=false,cur='';
+window.mkLive=({ix,comps,CI,F,T,team,E,strip})=>{let D=null,off=false,tm=null,busy=false,cur='';
 const AL={'rennes':'Stade Rennais FC','amedspor':'Amed S.F.K.','amed sk':'Amed S.F.K.','inter':'Inter Milan','milan':'AC Milan','internazionale':'Inter Milan','bayern munchen':'FC Bayern Munich','spurs':'Tottenham Hotspur F.C.','sporting':'Sporting CP','sporting lisbon':'Sporting CP','vitoria de guimaraes':'Vitória S.C.','vitoria guimaraes':'Vitória S.C.','hertha':'','koln':'1. FC Köln','cologne':'1. FC Köln','mainz':'1. FSV Mainz 05','lyon':'Olympique Lyonnais','marseille':'Olympique de Marseille','psg':'Paris Saint-Germain FC','brest':'Stade Brestois 29','athletic club':'Athletic Bilbao','deportivo la coruna':'Deportivo de A Coruña','wolves':'Wolverhampton Wanderers F.C.',
  'dubai united':'United FC (Dubai)','united':'United FC (Dubai)','ittihad kalba':'Kalba FC','al ittihad kalba':'Kalba FC','kalba':'Kalba FC','shabab al ahli dubai':'Shabab Al Ahli Club','shabab al ahli':'Shabab Al Ahli Club','bani yas':'Baniyas Club','khorfakkan':'Khor Fakkan Club','khor fakkan':'Khor Fakkan Club','al sharjah':'Sharjah FC',
  'neom':'Neom SC','al qadisiyah':'Al Qadsiah FC','al quadisiya':'Al Qadsiah FC','al qadsiah':'Al Qadsiah FC','al draih':'Diriyah Club','al diriyah':'Diriyah Club','al diraiyah':'Diriyah Club','al feiha':'Al-Fayha Club',
@@ -20,7 +20,10 @@ const side=(c,n)=>{const t=find(c,n);return t?team(t):`<span class="tm"><span di
 const clock=m=>m.p==='HT'||/half.?time/i.test(m.p||'')||m.m==='HT'?'استراحة':m.p==='PEN'||m.p==='PSO'?'ركلات الترجيح':m.m?`<bdi class="num" dir="ltr">${E(m.m)}</bdi>`:'جارية';
 const row=m=>{const sc=m.x!=null&&m.y!=null&&m.s!=='ns',mid=sc?`<b class="num sc"><span>${+m.x}</span><i>–</i><span>${+m.y}</span></b>`:`<b class="num sc tmv" dir="ltr">${m.s==='x'?'–':new Date(m.t).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})}</b>`;
  const st=m.s==='live'?`<span class="on"><i class="dot"></i>${clock(m)}</span>`:m.s==='ft'?'انتهت':m.s==='x'?'تأجلت أو لا نتيجة بعد':'بتوقيتك';
- return`<div class="lm${m.s==='live'?' lv':''}">${side(m.c,m.h)}<span class="mid">${mid}<small>${st}</small></span>${side(m.c,m.a)}</div>`};
+ return`<div class="lm${m.s==='live'?' lv':''}">${side(m.c,m.h)}<span class="mid">${mid}<small>${st}</small></span>${side(m.c,m.a)}${strip?strip(m,find(m.c,m.h),find(m.c,m.a)):''}</div>`};
+const hm=t=>new Date(t).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
+// المباراة الجارية أو المنتهية اليوم، بأسماء فرقنا
+const at=(c,h,a)=>(D?.ms||[]).find(m=>m.c===c&&find(c,m.h)===h&&find(c,m.a)===a);
 const pick=where=>{const td=dkey(Date.now()),vis=new Set(comps().map(c=>c.id));return(D?.ms||[]).filter(m=>vis.has(m.c)&&(m.s==='live'||dkey(m.t)===td)&&(where==='home'||where==='all'?(F.cat==='all'||CI(m.c).cat===F.cat)&&(!F.comp||m.c===F.comp):m.c===where)&&(!F.team||find(m.c,m.h)===F.team||find(m.c,m.a)===F.team))};
 const groups=l=>{const g={};for(const m of l)(g[m.c]??=[]).push(m);const o={live:0,ns:1,ft:2,x:3};return ix().comps.filter(c=>g[c.id]).map(c=>[c,g[c.id].sort((a,b)=>o[a.s]-o[b.s]||(a.t<b.t?-1:1))]).sort((a,b)=>o[a[1][0].s]-o[b[1][0].s])};
 const upd=()=>{const t=new Date(D.at).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});return D.old?`تعذّر التحديث الآن. آخر نتائج وصلت الساعة <bdi class="num">${t}</bdi>.`:`تتجدد كل دقيقة تقريبًا، وقد تتأخر قليلًا عن الملعب. آخر تحديث <bdi class="num">${t}</bdi>.`};
@@ -32,6 +35,6 @@ function paint(){const el=document.getElementById('lv');if(!el)return;if(off||!D
  else if(all.length)h=`<h2>${live.length?'تُلعب الآن واليوم':'مباريات اليوم'}</h2><div class="lms">${groups(all)[0][1].map(row).join('')}</div><p class="small dim">${upd()}</p>`;
  h=h?`<section class="sec live"><div class="wrap">${h}</div></section>`:'';if(el._h!==h){const f=el.contains(document.activeElement)?document.activeElement.getAttribute('href'):null;el.innerHTML=h;el._h=h;if(f)[...el.querySelectorAll('a')].find(a=>a.getAttribute('href')===f)?.focus({preventScroll:true})}}
 const next=()=>{const l=D?.ms||[],n=Date.now();if(l.some(m=>m.s==='live')||l.some(m=>m.s==='ns'&&Math.abs(Date.parse(m.t)-n)<10*6e4))return Math.max(60,D.ttl||60)*1e3;return 5*6e4};
-async function poll(){clearTimeout(tm);if(off||busy||document.hidden)return;busy=true;let bad=false;try{const r=await fetch('/api/live',{cache:'no-store'});if(r.status===404||!/json/.test(r.headers.get('content-type')||''))off=true;else if(r.ok){const j=await r.json();if(!j.on)off=true;else if(!j.err)D=j}else bad=true}catch{bad=true}busy=false;if(bad&&D)D.old=true;paint();if(!off)tm=setTimeout(poll,D?next():2*6e4)}
+async function poll(){clearTimeout(tm);if(off||busy||document.hidden)return;busy=true;let bad=false;try{const r=await fetch('/api/live',{cache:'no-store'});if(r.status===404||!/json/.test(r.headers.get('content-type')||''))off=true;else if(r.ok){const j=await r.json();if(!j.on)off=true;else if(!j.err)D=j}else bad=true}catch{bad=true}busy=false;if(bad&&D)D.old=true;paint();document.dispatchEvent(new Event('lv'));if(!off)tm=setTimeout(poll,D?next():2*6e4)}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)poll()});
-return{slot:w=>`<div id="lv" data-lv="${w}"></div>`,paint,start:poll,find}};
+return{slot:w=>`<div id="lv" data-lv="${w}"></div>`,paint,start:poll,find,dkey,hm,at}};

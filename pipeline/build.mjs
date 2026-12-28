@@ -1,6 +1,6 @@
 // يحوّل البيانات الخام إلى ملفات الموقع: قوى الفرق، التوقعات، السجل، وقياس الدقة
 import fs from 'node:fs';import {createRequire} from 'node:module';
-import {SEASON,LEAGUES} from './sources.mjs';import {LEAGUE_CFG,CUP_CFG,NAT,NATEN} from './config.mjs';import {load,stamp,matrix,table,boxes,clean,bracket} from './wiki.mjs';import {canon,arName} from './names.mjs';import {merge} from './api.mjs';
+import {SEASON,LEAGUES} from './sources.mjs';import {LEAGUE_CFG,CUP_CFG,NAT,NATEN} from './config.mjs';import {load,stamp,matrix,table,boxes,clean,bracket} from './wiki.mjs';import {canon,arName} from './names.mjs';import {merge} from './api.mjs';import {extras} from './extras.mjs';
 const FM=createRequire(import.meta.url)('../site/engine.js');
 const ORDER=[...Object.keys(LEAGUE_CFG).filter(k=>LEAGUE_CFG[k].cat==='world'),'uae','ksa','qat','egy','tun','mar','alg',...Object.keys(CUP_CFG),'asiancup','afcon'];
 const D='site/data',today=new Date().toISOString().slice(0,10),warn=[];fs.mkdirSync(D,{recursive:true});
@@ -40,13 +40,11 @@ for(const k in LEAGUES){const cur=parseLeague(k,SEASON),prev=parseLeague(k,SEASO
  L[k]={...cur,prev,p,prior:FM.priorsFrom(cur.T,pf,p)};for(const m of cur.ms)poolMs[poolOf[k]].push({...m,w:1});for(const m of prev?.ms||[])poolMs[poolOf[k]].push({...m,w:.45})}
 // قياس الدقة: كل مباراة تُتوقع بنموذج لم يرَ نتيجتها (5 طيات)
 function cv(l,seed){const r=FM.rng(seed),f=l.ms.map(()=>Math.floor(r()*5)),o=[];for(let q=0;q<5;q++){const tr=l.ms.filter((m,i)=>f[i]!==q),te=l.ms.filter((m,i)=>f[i]===q);if(!te.length)continue;const F=FM.fit(l.T,tr,l.prior,l.p);const b=[0,0,0];for(const m of tr)b[m.hg>m.ag?0:m.hg===m.ag?1:2]++;for(const m of te){const [a,c]=FM.lam(F.x,F.n,F.ix[m.h],F.ix[m.a]),w=FM.wdl(a,c),R=m.hg>m.ag?0:m.hg===m.ag?1:2,P=[w.w,w.d,w.l],B=b.map(x=>(x+1)/(tr.length+3));o.push({hit:P.indexOf(Math.max(...P))===R,br:P.reduce((s,x,i)=>s+(x-(i===R))**2,0),b0:B.reduce((s,x,i)=>s+(x-(i===R))**2,0),pf:Math.max(...P),bh:B.indexOf(Math.max(...B))===R})}}return o}
-const idx={updated:new Date().toISOString(),season:'2026–27',comps:[]},log=rd(`${D}/log.json`,[]),acc={};
+const idx={updated:new Date().toISOString(),season:'2026–27',comps:[]},acc={};
 const oldIx=rd(`${D}/index.json`,null);
 function finish(id,file,o,entry){const old=rd(`${D}/${id}.json`,null);
  // حماية من تخريب الصفحة أو نقصها: لا نستبدل بيانات أكمل ببيانات أقل
  if(old&&old.played>o.played+2&&oldIx){warn.push(`${id}: المباريات نقصت من ${old.played} إلى ${o.played}، أُبقي السابق`);return}
- // سجل المتابعة: ما الذي توقعناه قبل كل مباراة جديدة؟
- if(old?.pred){const seen=new Set((old.ms||[]).map(m=>m[0]+'|'+m[1]));for(const m of o.ms){const q=m[0]+'|'+m[1];if(m[2]==null||seen.has(q))continue;if(old.agg?.length&&m[4]&&m[4]<(old.updated||'').slice(0,10))continue; /* كان مجموع أهدافها داخلًا في الحساب، فليست توقعًا سابقًا */const p=old.pred[q];if(p&&!log.some(x=>x.c===id&&x.m===q))log.push({c:id,m:q,s:[m[2],m[3]],p,d:today,v:old.updated?.slice(0,10)})}}
  const hist=old?.hist||[];const v={};for(const t in o.fc)v[t]=o.type==='league'?[r3(o.fc[t].pos[0]),r3(o.fc[t].pts)]:[r3(o.fc[t].pr.win??o.fc[t].pr.q),r3(o.fc[t].pts)];if(!hist.length||hist.at(-1).d!==today)hist.push({d:today,v});else hist[hist.length-1]={d:today,v};if(hist.length>80)hist.splice(1,1);
  wr(`${D}/${id}.json`,{...o,id,updated:idx.updated,hist});idx.comps.push(entry);for(const t of o.teams)if(teams[t])teams[t].in.push(id)}
 for(const k in L){const l=L[k],cfg=LEAGUE_CFG[k],f=FM.fit(l.T,l.ms,l.prior,l.p,l.agg),opt={gd:!!cfg.gd,single:!!cfg.single,split:cfg.split||null,base:l.base};
@@ -96,7 +94,7 @@ const natT=(c,host)=>{reg('n:'+c,c,1);const q=NP.has(NATEN[c])?NP.rate(NATEN[c])
  if(good.length===12){const groups={},ms=[];good.sort((a,b)=>Math.max(...b.map(t=>NP.rate(t).a+NP.rate(t).d))-Math.max(...a.map(t=>NP.rate(t).a+NP.rate(t).d))).forEach((g,i)=>{const k=String(i+1);groups[k]=g.map(t=>'n:'+code[t]);for(const h of g)for(const a of g)if(h!==a){let m=q.find(x=>x[1]===h&&x[2]===a);if(!m){const d=q.filter(x=>x[1]===a&&x[2]===h);if(d.length===2){const y=d[1];m=[y[0],h,a,y[4],y[3]]}}ms.push({h:'n:'+code[h],a:'n:'+code[a],hg:m?+m[3]:null,ag:m?+m[4]:null,d:m?m[0]:'',g:k})}});
   const T=good.flat().map(t=>natT(code[t],['KEN','TAN','UGA'].includes(code[t])));cupOut('afcon',{n:'تصفيات كأس أمم أفريقيا 2027',cat:'nat',st:[['first','صدارة المجموعة'],['q','التأهل']]},{type:'quali',size:4,stages:['first','q'],teams:T,mu:NP.mu,home:NP.home,matches:ms,groups,ko:{}},maxd)}else warn.push('تصفيات أفريقيا: مجموعات غير مكتملة')}
 const A=Object.values(acc).reduce((s,x)=>({n:s.n+x.n,hit:s.hit+x.hit,bh:s.bh+x.bh,br:s.br+x.br*x.n,b0:s.b0+x.b0*x.n}),{n:0,hit:0,bh:0,br:0,b0:0});idx.acc={n:A.n,hit:A.hit,bh:A.bh,br:r3(A.br/A.n),b0:r3(A.b0/A.n),by:acc};
-if(log.length>4000)log.splice(0,log.length-4000);wr(`${D}/log.json`,log);if(!fs.existsSync(`${D}/admin.json`))wr(`${D}/admin.json`,admin);
+if(!fs.existsSync(`${D}/admin.json`))wr(`${D}/admin.json`,admin);
 // مسابقة تعذّرت قراءتها هذه المرة: نبقي آخر نسخة سليمة
 if(oldIx)for(const c of oldIx.comps)if(!idx.comps.some(x=>x.id===c.id)){warn.push(`${c.id}: أُبقيت النسخة السابقة`);idx.comps.push(c);for(const t of rd(`${D}/${c.id}.json`).teams){teams[t]??={...oldIx.teams[t],in:[]};teams[t].in.push(c.id)}}
 idx.comps.sort((a,b)=>ORDER.indexOf(a.id)-ORDER.indexOf(b.id));
@@ -105,5 +103,5 @@ idx.comps.sort((a,b)=>ORDER.indexOf(a.id)-ORDER.indexOf(b.id));
 {const used=new Set();for(const t in teams){let s=t.replace(/^n:/,'nt-').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ø/g,'o').replace(/ı/g,'i').replace(/đ/g,'d').replace(/\b(f\.?c\.?|s\.?c\.?|a\.?f\.?c\.?|c\.?f\.?)(?=\s|$)/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'team';let q=s,i=2;while(used.has(q))q=s+'-'+i++;used.add(q);teams[t].s=q}}
 // المباريات القادمة والأخيرة عبر كل المسابقات
 {const M=[],lim=new Date(Date.now()+60*864e5).toISOString().slice(0,10);for(const c of idx.comps){const j=rd(`${D}/${c.id}.json`);for(const [h,a,d] of j.next)if(d&&d>=today&&d<=lim&&j.pred[h+'|'+a])M.push([c.id,h,a,d,...j.pred[h+'|'+a]])}M.sort((a,b)=>a[3]<b[3]?-1:a[3]>b[3]?1:0);wr(`${D}/matches.json`,M);console.log('مباريات قادمة مؤرخة',M.length)}
-idx.teams=Object.fromEntries(Object.entries(teams).filter(([,t])=>t.in.length));wr(`${D}/index.json`,idx);fs.writeFileSync('raw/build.txt',warn.join('\n'));console.log('تنبيهات:\n'+warn.join('\n'));console.log(JSON.stringify(idx.acc,null,0));
+idx.teams=Object.fromEntries(Object.entries(teams).filter(([,t])=>t.in.length));wr(`${D}/index.json`,idx);extras(idx);fs.writeFileSync('raw/build.txt',warn.join('\n'));console.log('تنبيهات:\n'+warn.join('\n'));console.log(JSON.stringify(idx.acc,null,0));
 for(const c of idx.comps)console.log(c.id,c.played+'/'+c.total,c.lead.map(([t,p])=>teams[t].n+' '+(p*100).toFixed(1)).join(' | '));

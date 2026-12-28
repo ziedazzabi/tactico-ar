@@ -49,16 +49,19 @@ function league(f,ms,o){const n=f.n,N=2*n+2,S=o.S||10000,r=rng(o.seed||7),r2=rng
  const fixd=o.fix||{};for(const k in fixd){const [h,a]=k.split('|');if(f.ix[h]===undefined||f.ix[a]===undefined||res0[(f.ix[h]*n+f.ix[a])*2]>=0)continue;put({h,a,hg:fixd[k][0],ag:fixd[k][1]},1)}
  let rem=[];for(let h=0;h<n;h++)for(let a=0;a<n;a++)if(h!==a&&res0[(h*n+a)*2]<0&&!(o.single&&(a<h||res0[(a*n+h)*2]>=0)))rem.push([h,a]);
  const [aa,dd]=shifts(f,o.adj),pos=Array.from({length:n},()=>new Float64Array(n)),sum=new Float64Array(n),all=Array.from({length:n},()=>new Int16Array(S)),cut=new Float64Array(n),z=new Float64Array(N),hv=o.single?.5:1;let R=rem;
+ // متابعة فريق: مركزه حسب رصيده النهائي، وحسب نتيجة كل مباراة من مباريات الجولة القادمة
+ const tk=o.track&&f.ix[o.track.t]!==undefined?{i:f.ix[o.track.t],by:{},ms:(o.track.ms||[]).map(k=>{const [h,a]=k.split('|');return{k,q:(f.ix[h]*n+f.ix[a])*2,c:[0,1,2].map(()=>new Float64Array(n+1))}})}:null;
  for(let s=0;s<S;s++){if(hasDef&&s%25===0)R=hide(rem,def,r2);for(let i=0;i<N;i++)z[i]=gauss(r);const e=back(f.L,z,N),x=new Float64Array(N);for(let i=0;i<N;i++)x[i]=f.x[i]+e[i];for(let i=0;i<n;i++){x[i]+=aa[i];x[n+i]+=dd[i]}
   const pts=pts0.slice(),gf=gf0.slice(),ga=ga0.slice(),res=res0.slice();
   const play=(h,a,q)=>{const lh=Math.exp(x[2*n]+x[2*n+1]*q+x[h]-x[n+a]),la=Math.exp(x[2*n]+x[2*n+1]*(1-q)*(q<1?1:0)+x[a]-x[n+h]),i=dr(lh,r),j=dr(la,r);gf[h]+=i;ga[h]+=j;gf[a]+=j;ga[a]+=i;if(i>j)pts[h]+=3;else if(i<j)pts[a]+=3;else{pts[h]++;pts[a]++}return[i,j]};
   for(const [h,a] of R){const q=play(h,a,hv),k=(h*n+a)*2;res[k]=q[0];res[k+1]=q[1]}
   let O=rank(n,pts,gf,ga,res,r2,o.gd);
   if(o.split){const top=O.slice(0,o.split.top),bot=O.slice(o.split.top);if(s===0||1)for(const i of top)cut0[i]=(cut0[i]||0)+1;for(const g of[top,bot])for(let i=0;i<g.length;i++)for(let j=i+1;j<g.length;j++)play(g[i],g[j],.5);O=[...rank(n,pts,gf,ga,res,r2,true,top),...rank(n,pts,gf,ga,res,r2,true,bot)]}
-  for(let q=0;q<n;q++)pos[O[q]][q]++;for(let i=0;i<n;i++){sum[i]+=pts[i];all[i][s]=pts[i]}for(let q=0;q<n;q++)cut[q]+=pts[O[q]]}
+  for(let q=0;q<n;q++)pos[O[q]][q]++;for(let i=0;i<n;i++){sum[i]+=pts[i];all[i][s]=pts[i]}for(let q=0;q<n;q++)cut[q]+=pts[O[q]];
+  if(tk){const w=O.indexOf(tk.i);(tk.by[pts[tk.i]]??=new Float64Array(n))[w]++;for(const m of tk.ms){const i=res[m.q],j=res[m.q+1];if(i<0)continue;const c=m.c[i>j?0:i===j?1:2];c[w]++;c[n]++}}}
  const out={};f.teams.forEach((t,i)=>{const p=Array.from(pos[i],v=>v/S),v=all[i].sort();let c=0,mr=0,lo=0,hi=0,med=0;p.forEach((q,k)=>{const b=c;c+=q;mr+=q*(k+1);if(b<.1&&c>=.1)lo=k+1;if(b<.5&&c>=.5)med=k+1;if(b<.9&&c>=.9)hi=k+1});
   out[t]={pos:p,pts:sum[i]/S,lo:v[Math.floor(S*.1)],hi:v[Math.floor(S*.9)],now:pts0[i],p:pl[i],gf:gf0[i],ga:ga0[i],mr,rlo:lo,rhi:hi||n,med,...(o.split?{top:(cut0[i]||0)/S}:{})}});if(o.split)for(const k in cut0)delete cut0[k];
- return{teams:out,cut:Array.from(cut,c=>c/S),left:rem.length-Math.round(def.reduce((a,b)=>a+b,0)/2)}}
+ return{teams:out,cut:Array.from(cut,c=>c/S),left:rem.length-Math.round(def.reduce((a,b)=>a+b,0)/2),...(tk?{track:{by:Object.fromEntries(Object.entries(tk.by).map(([k,v])=>[k,Array.from(v)])),ms:tk.ms.map(m=>({k:m.k,c:m.c.map(v=>Array.from(v))}))}}:{})}}
 const cut0={};
 /* البطولات. spec: {type, teams:[{id,a,d,sa,sd,reg,host}], mu, home, matches:[{h,a,hg,ag,g,neu}], groups:{A:[ids]}, ko:{R16:[{x,y,legs:[{h,a,hg,ag}],w}]}, hosts, thirds} */
 function cup(sp,o){o=o||{};const S=o.S||10000,r=rng(o.seed||11),T=sp.teams,n=T.length,ix={};T.forEach((t,i)=>ix[t.id]=i);const st=sp.stages,cnt=T.map(()=>Object.fromEntries(st.map(k=>[k,0]))),posn=T.map(()=>new Float64Array(sp.size||n)),sum=new Float64Array(n);
