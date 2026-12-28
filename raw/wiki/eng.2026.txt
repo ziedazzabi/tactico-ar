@@ -1,4 +1,4 @@
-<!--2026-12-27T19:05:50Z-->
+<!--2026-12-27T20:55:59Z-->
 {{Short description|Football season in England}}
 {{other uses}}
 {{Use British English|date=May 2026}}
@@ -661,7 +661,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_COV_SUN=3–1
 |match_COV_TOT=
 
-|match_CRY_ARS=
+|match_CRY_ARS=1–1
 |match_CRY_AVL=
 |match_CRY_BOU=
 |match_CRY_BRE=
@@ -957,30 +957,30 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | align="left" | {{#invoke:flag|icon|BRA}} [[João Pedro (footballer, born 2001)|João Pedro]]
 | align="left" | Chelsea
 |-
-| rowspan="4" | 7
+| rowspan="5" | 7
 | align="left" | {{#invoke:flag|icon|FRA}} [[Thierno Barry (footballer, born 2002)|Thierno Barry]]
 | align="left" | Everton
-| rowspan="4" | 7
+| rowspan="5" | 7
 |-
 | align="left" | {{#invoke:flag|icon|POR}} [[Bruno Fernandes]]
 | align="left" | Manchester United
+|-
+| align="left" | {{#invoke:flag|icon|GER}} [[Kai Havertz]]
+| align="left" | Arsenal
 |-
 | align="left" | {{#invoke:flag|icon|SWE}} [[Alexander Isak]]
 | align="left" | Liverpool
 |-
 | align="left" | {{#invoke:flag|icon|SCO}} [[Oli McBurnie]]
-| align="left" | Hull City<!--
+| align="left" | Hull City
 |-
-| rowspan="5" | 10
+<!--| rowspan="4" | 12
 | align="left" | {{#invoke:flag|icon|BRA}} [[Evanilson (footballer, born 1999)|Evanilson]]
 | align="left" | Bournemouth
-| rowspan="5" | 6
+| rowspan="4" | 6
 |-
 | align="left" | {{#invoke:flag|icon|GER}} [[Pascal Groß]]
 | align="left" | Brighton & Hove Albion
-|-
-| align="left" | {{#invoke:flag|icon|GER}} [[Kai Havertz]]
-| align="left" | Arsenal
 |- 
 | align="left" | {{#invoke:flag|icon|ENG}} [[Morgan Rogers]]
 | align="left" | Chelsea

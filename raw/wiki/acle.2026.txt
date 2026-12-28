@@ -1,4 +1,4 @@
-<!--2026-12-27T17:56:27Z-->
+<!--2026-12-28T01:19:37Z-->
 {{Short description|Association football tournament}}
 {{Primary sources|date=September 2025}}
 {{Infobox international football competition
@@ -9,7 +9,7 @@
 |associations = 14
 |matches      = 96
 |goals        = 314
-|attendance   = {{#expr: <!--League phase Matchday 1 (West)--> 17250 + 1293 + 4069 + 15145 + 7892 + 7013 + 17433 + 20140 +<!--League phase Matchday 1 (East)--> 5761 + 7998 + 8800 + 2974 + 32325 + 27999 + 4694 + 1779<!--League phase Matchday 2 (West)-->+ 2650 + 750 + 6585 + 4762 + 2783 + 7108 + 11223 + 26515<!--League phase Matchday 2 (East)-->+ 3219 + 4582 + 2594 + 12013 + 24380 + 5168 + 7136 + 7993<!--League phase Matchday 3 (West)-->+ 17250 + 7998 + 8177 + 4372 + 7812 + 2725 + 6283 + 0<!--League phase Matchday 3 (East)-->+ 10399 + 19174 + 6278 + 4205 + 27638 + 3613 + 5676 + 10215<!--League phase Matchday 4 (West)-->+ 28153 + 1244 + 1059 + 7913 + 34090 + 430 + 7121 + 17855<!--League phase Matchday 4 (East)-->+ 1614 + 3370 + 7370 + 10166 + 1492 + 6129 + 2853 + 18090<!--League phase Matchday 5 (West)-->+ 18867 + 9144 + 1315 + 4811 + 15252 + 2375 + 1059 + 16428<!--League phase Matchday 5 (East)-->+ 809 + 3948 + 4471 + 12031 + 2552 + 5689 + 4691 + 5698<!--League phase Matchday 6 (West)-->+ 500 + 2840 + 4159 + 7126 + 24935 + 3129 + 25124 + 14530<!--League phase Matchday 6 (East)-->+ 6332 + 9076 + 2320 + 20957 + 20881 + 16092 + 4888 + 1790<!--League phase Matchday 7 (West)-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0<!--League phase Matchday 7 (East)-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0<!--League phase Matchday 8 (West)-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0<!--League phase Matchday 8 (East)-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0<!--Round of 16 Leg 1 (West)-->+ 0 + 0 + 0 + 0<!--Round of 16 Leg 2 (West)-->+ 0 + 0 + 0 + 0<!--Round of 16 Leg 1 (East)-->+ 0 + 0 + 0 + 0<!--Round of 16 Leg 2 (East)-->+ 0 + 0 + 0 + 0<!--Quarter-finals-->+ 0 + 0 + 0 + 0<!--Semi-finals-->+ 0 + 0<!--Final-->+ 0}}
+|attendance   = {{#expr: <!--League phase Matchday 1 (West)--> 17250 + 1293 + 4069 + 15145 + 7892 + 7013 + 17433 + 20140 +<!--League phase Matchday 1 (East)--> 5761 + 7998 + 8800 + 2974 + 32325 + 27999 + 4694 + 1779<!--League phase Matchday 2 (West)-->+ 2650 + 750 + 6585 + 4762 + 2783 + 7108 + 11223 + 26515<!--League phase Matchday 2 (East)-->+ 3219 + 4582 + 2594 + 12013 + 24380 + 5168 + 7136 + 7993<!--League phase Matchday 3 (West)-->+ 17250 + 7998 + 8177 + 4372 + 7812 + 2725 + 6283 + 13266<!--League phase Matchday 3 (East)-->+ 10399 + 19174 + 6278 + 4205 + 27638 + 3613 + 5676 + 10215<!--League phase Matchday 4 (West)-->+ 28153 + 1244 + 1059 + 7913 + 34090 + 430 + 7121 + 17855<!--League phase Matchday 4 (East)-->+ 1614 + 3370 + 7370 + 10166 + 1492 + 6129 + 2853 + 18090<!--League phase Matchday 5 (West)-->+ 18867 + 9144 + 1315 + 4811 + 15252 + 2375 + 1059 + 16428<!--League phase Matchday 5 (East)-->+ 809 + 3948 + 4471 + 12031 + 2552 + 5689 + 4691 + 5698<!--League phase Matchday 6 (West)-->+ 500 + 2840 + 4159 + 7126 + 24935 + 3129 + 25124 + 14530<!--League phase Matchday 6 (East)-->+ 6332 + 9076 + 2320 + 20957 + 20881 + 16092 + 4888 + 1790<!--League phase Matchday 7 (West)-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0<!--League phase Matchday 7 (East)-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0<!--League phase Matchday 8 (West)-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0<!--League phase Matchday 8 (East)-->+ 0 + 0 + 0 + 0 + 0 + 0 + 0 + 0<!--Round of 16 Leg 1 (West)-->+ 0 + 0 + 0 + 0<!--Round of 16 Leg 2 (West)-->+ 0 + 0 + 0 + 0<!--Round of 16 Leg 1 (East)-->+ 0 + 0 + 0 + 0<!--Round of 16 Leg 2 (East)-->+ 0 + 0 + 0 + 0<!--Quarter-finals-->+ 0 + 0 + 0 + 0<!--Semi-finals-->+ 0 + 0<!--Final-->+ 0}}
 |top_scorer   = [[Prince Ampem]]<br/> {{nowrap|(8 goals)}}
 |prev_season  = [[2025–26 AFC Champions League Elite|2025–26]]
 |next_season  = [[2027–28 AFC Champions League Elite|2027–28]]
@@ -1588,6 +1588,7 @@ The four winners of the play-off round (two from West Region and two from East R
 {{2026–27 in Asian football (AFC)}}
 
 {{DEFAULTSORT:AFC Champions League Elite}}
+[[Category:2026–27 AFC Champions League Elite| ]]
 [[Category:AFC Champions League Elite seasons|2026-27]]
 [[Category:2026–27 in Asian men's continental football|1]]
 [[Category:Current association football seasons|AFC Champions League 1]]
