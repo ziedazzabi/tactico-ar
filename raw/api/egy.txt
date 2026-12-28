@@ -1,4 +1,4 @@
-# 2026/2027 2026-12-28T16:48:56.767Z
+# 2026/2027 2026-12-28T17:57:50.450Z
 2026-08-21T14:00:00Z|Wadi Degla FC|ZED FC|finished|0|0
 2026-08-21T17:00:00Z|Abo Qir Semad|National Bank|finished|1|0
 2026-08-21T17:00:00Z|Zamalek SC|Al Ittihad Alexandria|finished|0|0
@@ -114,31 +114,31 @@
 2026-12-22T18:00:00Z|National Bank|Olympic El Qanah FC|finished|2|2
 2026-12-22T18:00:00Z|Ghazl Al Mahalla|Al Mokawloon Al Arab|finished|1|1
 2026-12-23T15:00:00Z|Al Masry SC|El Gouna FC|finished|5|2
-2026-12-23T18:00:00Z|Zamalek SC|Tala'ea El Gaish|finished|1|0
 2026-12-23T18:00:00Z|Smouha SC|Pyramids FC|finished|0|0
+2026-12-23T18:00:00Z|Zamalek SC|Tala'ea El Gaish|finished|1|0
 2026-12-24T15:00:00Z|Al Ittihad Alexandria|ZED FC|finished|2|0
 2026-12-24T18:00:00Z|Suez Petrojet|Modern Sport FC|finished|0|1
 2026-12-24T18:00:00Z|Ceramica Cleopatra|Al Ahly SC|finished|2|2
 2026-12-27T15:00:00Z|Al Sharkeyah-ENPPI|National Bank|finished|1|0
 2026-12-27T18:00:00Z|Pyramids FC|Zamalek SC|finished|1|0
-2026-12-28T15:00:00Z|El Gouna FC|Ghazl Al Mahalla|not_started||
-2026-12-28T15:00:00Z|Al Mokawloon Al Arab|Abo Qir Semad|not_started||
+2026-12-28T15:00:00Z|El Gouna FC|Ghazl Al Mahalla|finished|0|1
+2026-12-28T15:00:00Z|Al Mokawloon Al Arab|Abo Qir Semad|finished|1|0
 2026-12-28T18:00:00Z|Olympic El Qanah FC|Suez Petrojet|not_started||
 2026-12-28T18:00:00Z|Al Ahly SC|Al Ittihad Alexandria|not_started||
 2026-12-29T15:00:00Z|Wadi Degla FC|Asyut Petroleum|not_started||
 2026-12-29T15:00:00Z|Tala'ea El Gaish|Ceramica Cleopatra|not_started||
-2026-12-29T18:00:00Z|Modern Sport FC|Al Masry SC|not_started||
 2026-12-29T18:00:00Z|ZED FC|Smouha SC|not_started||
+2026-12-29T18:00:00Z|Modern Sport FC|Al Masry SC|not_started||
 2027-01-04T15:00:00Z|Pyramids FC|Al Mokawloon Al Arab|not_started||
 2027-01-04T18:00:00Z|Smouha SC|Modern Sport FC|not_started||
 2027-01-04T18:00:00Z|Zamalek SC|Wadi Degla FC|not_started||
 2027-01-05T15:00:00Z|El Gouna FC|Al Ahly SC|not_started||
-2027-01-05T18:00:00Z|Suez Petrojet|Al Sharkeyah-ENPPI|not_started||
 2027-01-05T18:00:00Z|Ghazl Al Mahalla|ZED FC|not_started||
-2027-01-06T15:00:00Z|Abo Qir Semad|Olympic El Qanah FC|not_started||
+2027-01-05T18:00:00Z|Suez Petrojet|Al Sharkeyah-ENPPI|not_started||
 2027-01-06T15:00:00Z|Asyut Petroleum|Tala'ea El Gaish|not_started||
-2027-01-06T18:00:00Z|Al Masry SC|Ceramica Cleopatra|not_started||
+2027-01-06T15:00:00Z|Abo Qir Semad|Olympic El Qanah FC|not_started||
 2027-01-06T18:00:00Z|National Bank|Al Ittihad Alexandria|not_started||
+2027-01-06T18:00:00Z|Al Masry SC|Ceramica Cleopatra|not_started||
 2027-01-26T15:00:00Z|Modern Sport FC|Abo Qir Semad|not_started||
 2027-01-26T15:00:00Z|Ceramica Cleopatra|Asyut Petroleum|not_started||
 2027-01-26T18:00:00Z|Wadi Degla FC|Ghazl Al Mahalla|not_started||
@@ -151,10 +151,10 @@
 2027-01-28T18:00:00Z|Al Ahly SC|Suez Petrojet|not_started||
 2027-01-30T15:00:00Z|Smouha SC|Wadi Degla FC|not_started||
 2027-01-30T18:00:00Z|Abo Qir Semad|Ceramica Cleopatra|not_started||
-2027-01-31T15:00:00Z|El Gouna FC|Al Sharkeyah-ENPPI|not_started||
 2027-01-31T15:00:00Z|Zamalek SC|Modern Sport FC|not_started||
-2027-01-31T18:00:00Z|Pyramids FC|Al Ittihad Alexandria|not_started||
+2027-01-31T15:00:00Z|El Gouna FC|Al Sharkeyah-ENPPI|not_started||
 2027-01-31T18:00:00Z|Al Masry SC|ZED FC|not_started||
+2027-01-31T18:00:00Z|Pyramids FC|Al Ittihad Alexandria|not_started||
 2027-02-01T15:00:00Z|Asyut Petroleum|Olympic El Qanah FC|not_started||
 2027-02-01T15:00:00Z|Suez Petrojet|Al Mokawloon Al Arab|not_started||
 2027-02-01T18:00:00Z|National Bank|Al Ahly SC|not_started||

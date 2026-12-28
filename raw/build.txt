@@ -7,4 +7,4 @@ ksa: Al-Ettifaq Club 0-1 Neom SC لم تُلعب بعد حسب الخدمة، ح
 uae: فرق مع الجدول 60
 uae: المصفوفة 78 أكثر من الجدول 74
 egy: Al Ittihad Alexandria Club 0-2 Modern Sport FC لم تُلعب بعد حسب الخدمة، حُذفت
-egy: المصفوفة 122 أكثر من الجدول 120
+egy: المصفوفة 124 أكثر من الجدول 120
