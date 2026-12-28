@@ -11,3 +11,6 @@
 المصادر: ويكيبيديا الإنجليزية والعربية (CC BY-SA 4.0)، openfootball (ملكية عامة)، martj42/international_results (CC0).
 الخطوط: Cairo وBarlow Condensed (SIL OFL، انظر `site/fonts/LICENSE.txt`).
 
+
+## النتائج المباشرة
+`functions/api/live.js` دالة Cloudflare تقرأ PitchAPI بمفتاح محفوظ سرًّا باسم `FOOTBALL_KEY`، و`site/live.js` يعرضها. بلا مفتاح لا يظهر القسم. لا تضع المفتاح في المستودع.
