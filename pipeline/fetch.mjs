@@ -24,3 +24,7 @@ for(const k in OPENFOOTBALL)await run('fix '+k,async()=>{const t=await get(`http
 await run('intl',async()=>{const t=await get('https://raw.githubusercontent.com/martj42/international_results/master/results.csv',1);const L=t.split('\n');fs.writeFileSync('raw/intl.csv',L[0]+'\n'+L.filter(l=>/^\d/.test(l)&&l>='2022-07').join('\n'));log.push('intl '+L.length)});
 fs.writeFileSync('raw/log.txt',new Date().toISOString()+'\n'+log.join('\n'));console.log(log.join('\n'));
 if(log.filter(l=>l.startsWith('خطأ')).length>4)process.exit(1);
+// نتائج الموسم ومواعيده من خدمة النتائج المباشرة عبر موقعنا (المفتاح محفوظ في Cloudflare ولا يصل إلى هنا)
+fs.mkdirSync('raw/api',{recursive:true});
+for(const c of ['eng','esp','ita','ger','fra','por','ned','tur','uae','ksa','qat','egy']){let e='';for(let i=0;i<3;i++){try{const r=await fetch('https://tacticoarb.pages.dev/api/season?c='+c,{signal:AbortSignal.timeout(30000)});const j=await r.json();if(!r.ok||!j.ok||!Array.isArray(j.ms)||j.ms.length<50)throw new Error('HTTP '+r.status+' '+(j.ms?.length??''));
+  fs.writeFileSync(`raw/api/${c}.txt`,`# ${j.season} ${j.at}\n`+j.ms.map(m=>[m[0],m[1],m[2],m[3],m[4]??'',m[5]??''].join('|')).join('\n')+'\n');e='';break}catch(x){e=x.message;await new Promise(r=>setTimeout(r,4000))}}console.log('نتائج',c,e||'تم')}
