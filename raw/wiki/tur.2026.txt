@@ -1,46 +1,41 @@
-<!--2026-12-27T05:02:23Z-->
+<!--2026-12-28T06:32:07Z-->
 {{Short description|69th season of top tier Turkish football league}}
 {{Infobox football league season
-| name                       = [[Süper Lig]]
-| season                     = 2026–27
-
-| dates                      = {{nowrap|14 August 2026 – 23 May 2027}}
-| image                      = 2026–27 Süper Lig season logo.png
-| caption                    = 
-| champions                  = 
-| relegated                  = 
-
-| continental_cup1           = [[2027–28 UEFA Champions League|Champions League]]
+| name = [[Süper Lig]]
+| season = 2026–27
+| dates = {{nowrap|14 August 2026 – 23 May 2027}}
+| image = 2026–27 Süper Lig season logo.png
+| caption = 
+| champions = 
+| relegated = 
+| continental_cup1 = [[2027–28 UEFA Champions League|Champions League]]
 | continental_cup1_qualifiers = 
-
-| continental_cup2           = [[2027–28 UEFA Europa League|Europa League]]
+| continental_cup2 = [[2027–28 UEFA Europa League|Europa League]]
 | continental_cup2_qualifiers = 
-
-| continental_cup3           = [[2027–28 UEFA Conference League|Conference League]]
+| continental_cup3 = [[2027–28 UEFA Conference League|Conference League]]
 | continental_cup3_qualifiers = 
-| top_goalscorer             = [[Gift Orban]] (16 goals)
-
-| biggest_home_win           = [[Fenerbahçe S.K. (football)|Fenerbahçe]] 8–0 [[Eyüpspor]]<br>{{small|(20 September 2026)}}
-| biggest_away_win           = [[Erzurumspor F.K.|Erzurumspor]] 0–4 [[Galatasaray S.K.|Galatasaray]]<br>{{small|(21 August 2026)}}<br>[[Çorum F.K.|Çorum]] 0–4 [[Amed S.K.|Amed]]<br>{{small|(11 December 2026)}}<br>[[Eyüpspor]] 0–4 [[Galatasaray S.K.|Galatasaray]]<br>{{small|(12 December 2026)}}
-| highest_scoring            = [[Fenerbahçe S.K. (football)|Fenerbahçe]] 8–0 [[Eyüpspor]]<br>{{small|(20 September 2026)}}<br>[[Beşiktaş J.K.|Beşiktaş]] 6–2 [[Çorum F.K.|Çorum]]<br>{{small|(31 August 2026)}}<br>[[Beşiktaş J.K.|Beşiktaş]] 6–2 [[Samsunspor]]<br>{{small|(6 December 2026)}}
-| matches                    = 144
-| goals                      = 429
-| longest_winning_run        = [[Trabzonspor]] (9 matches)
-
-| longest_unbeaten_run       = [[Galatasaray S.K. (football)|Galatasaray]] (10 matches)
-| longest_winless_run        = [[Eyüpspor]] (13 matches)
-
-| longest_losing_run         = [[Eyüpspor]]<br>[[Gaziantep F.K.|Gaziantep]]<br>(10 matches each)
-| highest_attendance         = 
-| lowest_attendance          = 
-| total_attendance           = 
-| average_attendance         = 
-
-| prev_season                = [[2025–26 Süper Lig|2025–26]]
-| next_season                = ''2027–28''
-| updated                    = 21 December 2026
+| top_goalscorer = [[Gift Orban]]<br>[[Dušan Vlahović]]<br>(12 goals each)
+| biggest_home_win = [[Fenerbahçe S.K. (football)|Fenerbahçe]] 8–0 [[Eyüpspor]]<br>{{small|(20 September 2026)}}
+| biggest_away_win = [[Erzurumspor F.K.|Erzurumspor]] 0–4 [[Galatasaray S.K.|Galatasaray]]<br>{{small|(21 August 2026)}}
+| highest_scoring = [[Fenerbahçe S.K. (football)|Fenerbahçe]] 8–0 [[Eyüpspor]]<br>{{small|(20 September 2026)}}<br>[[Beşiktaş J.K.|Beşiktaş]] 6–2 [[Çorum F.K.|Çorum]]<br>{{small|(31 August 2026)}}<br>[[Beşiktaş J.K.|Beşiktaş]] 6-2 [[Samsunspor]]<br>{{small|(6 December 2026)}}
+| matches = 81
+| goals = 235
+| longest_winning_run = [[Beşiktaş J.K.|Beşiktaş]]<br>[[Galatasaray S.K.|Galatasaray]]<br>[[Kocaelispor]]<br>(3 matches)
+| longest_unbeaten_run = [[Galatasaray S.K.|Galatasaray]]<br>[[Kasımpaşa S.K.|Kasımpaşa]]<br>(3 matches)
+| longest_winless_run = [[Konyaspor]]<br>(4 matches)
+| longest_losing_run = [[Konyaspor]]<br>(4 matches)
+| highest_attendance = 
+| lowest_attendance = 
+| total_attendance = 
+| average_attendance = 
+| prev_season = [[2025–26 Süper Lig|2025–26]]
+| next_season = ''2027–28''
+| updated = 4 December 2026
 }}
-The '''2026–27 Süper Lig''', officially '''Trendyol Süper Lig Adnan Süvari season''', is the 69th season of the [[Süper Lig]], the highest tier [[Association football|football]] league of [[Turkey]]. It began on 14 August 2026. The season is set to end on 23 May 2027.<ref>{{cite web|access-date=24 March 2026 |date=6 March 2026 |language=tr |publisher=[[Turkish Football Federation]] |title=Profesyonel Liglerde 2026-2027 Sezonu Başlangıç Tarihleri Belli Oldu |url=https://www.tff.org/default.aspx?pageID=204&ftxtID=49875}}</ref> This season is named after the former player and coach [[Adnan Süvari]], best known for his career in Göztepe, who died in 1991.<ref>{{cite web|access-date=27 December 2026 |date=3 August 2026 |language=tr |publisher=[[Turkish Football Federation]] |title=2026-2027 Trendyol Süper Lig Sezonu'na Adnan Süvari İsmi Verildi |url=https://tff.org}}</ref>
+
+The '''2026–27 Süper Lig''', officially '''Trendyol Süper Lig Adnan Süvari season''', is the 69th season of the [[Süper Lig]], the highest tier [[Association football|football]] league of [[Turkey]]. It began on 14 August 2026. The season is set to end on 23 May 2027.<ref>{{cite web|access-date=24 March 2026 |date=6 March 2026 |language=tr |publisher=[[Turkish Football Federation]] |title=Profesyonel Liglerde 2026-2027 Sezonu Başlangıç Tarihleri Belli Oldu |url=https://www.tff.org/default.aspx?pageID=204&ftxtID=49875}}<!-- auto-translated from Turkish by Module:CS1 translator --></ref>
+
+This season is named after the former player and coach [[Adnan Süvari]], best known for his career in Göztepe, who died in 1991.
 
 == Teams ==
 Eighteen teams will compete in the league – the top fifteen teams from the [[2025–26 Süper Lig|previous season]] and the three teams promoted from the [[2025–26 TFF 1. Lig|1. Lig]].
@@ -875,15 +870,14 @@ All clubs can register foreign players up to 14 players, including U23 players (
 == League table ==
 <onlyinclude>{{#invoke:Sports table|main|style=WDL
 |section=table
-|source=[http://www.tff.org/default.aspx?pageID=198 TFF]
-
+|source=[http://www.tff.org/default.aspx?pageID=198 Süper Lig]
 |result1=CLLS |result2=CL3Q |result3=EL2Q |result4=ECL2Q |result16=REL |result17=REL |result18=REL
 
 <!--Update team positions here-->
-|team_order = GAL, BEŞ, TRA, AME, KOC, FEN, KAS, BAŞ, RİZ, GÖZ, GEN, KON, ÇOR, ERZ, ALA, SAM, GAZ, EYÜ
+|team_order = GAL, BEŞ, TRA, AME, FEN, KAS, KOC, BAŞ, RİZ, GÖZ, GEN, KON, ÇOR, ERZ, ALA, SAM, GAZ, EYÜ
 
 <!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter).-->
-|update=21 December 2026
+|update=20 December 2026
 
 |win_ALA=3|draw_ALA=5 |loss_ALA=8 |gf_ALA=14 |ga_ALA=26 <!-- Alanyaspor -->
 |win_AME=10|draw_AME=3 |loss_AME=3 |gf_AME=38 |ga_AME=19 <!-- Amedspor -->
@@ -898,52 +892,47 @@ All clubs can register foreign players up to 14 players, including U23 players (
 |win_GEN=5|draw_GEN=3 |loss_GEN=8 |gf_GEN=17|ga_GEN=27 <!-- Gençlerbirliği -->
 |win_GÖZ=6|draw_GÖZ=4 |loss_GÖZ=6 |gf_GÖZ=27|ga_GÖZ=25<!-- Göztepe -->
 |win_KAS=7|draw_KAS=7 |loss_KAS=2 |gf_KAS=23|ga_KAS=16 <!-- Kasımpaşa -->
-|win_KOC=9|draw_KOC=3 |loss_KOC=4 |gf_KOC=21|ga_KOC=14 <!-- Kocaelispor -->
+|win_KOC=8|draw_KOC=3 |loss_KOC=4 |gf_KOC=20|ga_KOC=14 <!-- Kocaelispor -->
 |win_KON=5|draw_KON=2 |loss_KON=9 |gf_KON=14|ga_KON=22 <!-- Konyaspor -->
 |win_RİZ=7|draw_RİZ=2 |loss_RİZ=7 |gf_RİZ=22|ga_RİZ=24<!-- Rizespor -->
 |win_SAM=4|draw_SAM=2 |loss_SAM=10|gf_SAM=20 |ga_SAM=37 <!-- Samsunspor -->
-|win_TRA=11|draw_TRA=1 |loss_TRA=4 |gf_TRA=32 |ga_TRA=12 <!-- Trabzonspor -->
+|win_TRA=11|draw_TRA=1 |loss_TRA=3 |gf_TRA=32 |ga_TRA=11 <!-- Trabzonspor -->
 
 <!--Team definitions (wikilinks in table)-->
 | name_ALA = [[Alanyaspor]]
 | name_AME = [[Amedspor]]
-
 | name_BAŞ = [[İstanbul Başakşehir F.K.|Başakşehir]]
 | name_BEŞ = [[Beşiktaş J.K.|Beşiktaş]]
 | name_ÇOR = [[Çorum F.K.|Çorum]]
 | name_ERZ = [[Erzurumspor F.K.|Erzurumspor]]
 | name_EYÜ = [[Eyüpspor]]
-
 | name_FEN = [[Fenerbahçe S.K. (football)|Fenerbahçe]]
 | name_GAL = [[Galatasaray S.K. (football)|Galatasaray]]
 | name_GAZ = [[Gaziantep F.K.|Gaziantep]]
 | name_GEN = [[Gençlerbirliği]]
-
-| name_GÖZ= [[Göztepe S.K.|Göztepe]]
+| name_GÖZ=  [[Göztepe S.K.|Göztepe]]
 | name_KAS = [[Kasımpaşa S.K.|Kasımpaşa]]
 | name_KOC = [[Kocaelispor]]
 | name_KON = [[Konyaspor]]
-
-| name_RİZ= [[Çaykur Rizespor|Rizespor]]
+| name_RİZ=  [[Çaykur Rizespor|Rizespor]]
 | name_SAM = [[Samsunspor]]
 | name_TRA = [[Trabzonspor]]
 
 <!--Table settings and rules-->
 |show_limit=5
-
 |class_rules=1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Head-to-head goals scored; 5) Goal difference; 6) Goals scored; 7) Play-off.<br />(Note: Head-to-head record is used only after all the matches between the teams in question have been played)<ref>{{#invoke:cite|web|url=https://www.tff.org/Resources/TFF/Documents/TALIMATLAR/Futbol-Musabaka-Talimati.pdf|title=Türkıye Futbol Federasyonu Futbol Müsabaka Talımati: Madde 9 – Puan Usulü Ve Averaj | trans-title=Turkish Football Federation Football Competition Instruction : Article 9 – Score Procedure and Average | publisher=tff.org|language=tr|access-date=30 January 2020}}</ref>
 
 <!--Qualification and relegation column definitions-->
 |res_col_header=QR
-
-|col_CLLS=green1 |text_CLLS=Qualification for the [[2027–28 UEFA Champions League#League and knockout phases|Champions League league phase]]
+|col_CLLS=green1   |text_CLLS=Qualification for the [[2027–28 UEFA Champions League#League and knockout phases|Champions League league phase]]
 |col_CL3Q=green2 |text_CL3Q= Qualification for the [[2027–28 UEFA Champions League#Third qualifying round|Champions League third qualifying round]]
 <!--|col_ELPO=blue1 |text_ELPO= Qualification for the [[2027–28 UEFA Europa League#Play-off round|Europa League play-off round]]-->
-
 |col_EL2Q=blue2 |text_EL2Q= Qualification for the [[2027–28 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
 |col_ECL2Q=yellow1 |text_ECL2Q={{nowrap|Qualification for the [[2027–28 UEFA Conference League#Second qualifying round|Conference League second qualifying round]]}}
 |col_REL=red1 |text_REL={{nowrap|Relegation to [[2027–28 TFF 1. Lig|TFF 1. Lig]]}}
-}}</onlyinclude>
+}}
+
+</onlyinclude>
 
 ==Results==
 {{#invoke:sports results|main

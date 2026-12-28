@@ -1,4 +1,4 @@
-<!--2026-12-27T20:55:59Z-->
+<!--2026-12-28T05:25:49Z-->
 {{Short description|Football season in England}}
 {{other uses}}
 {{Use British English|date=May 2026}}
@@ -43,7 +43,7 @@ The 2026–27 season consists of 33 weekend and five midweek rounds of matches.<
 
 [[Arsenal F.C.|Arsenal]] are the defending champions.<ref>{{Cite web |date=19 May 2026 |title=Arsenal win first Premier League title in 22 years after Man City draw |url=https://www.espn.co.uk/football/story/_/id/48813813/arsenal-win-premier-league-title-2026-manchester-city-bournemouth |access-date=21 August 2026 |website=ESPN}}</ref>
 
-==Summary==
+==Summary ==
 ===Developments===
 This season saw the usual opening fixtures and final matchweek postponed by one week due to the [[2026 FIFA World Cup]] taking place during the off-season. The fixtures were published at 10:00 BST on 19 June 2026.<ref name=":0" /><ref>{{Cite web |date=18 June 2026 |title=When will the 2026/27 Premier League fixtures be released? |url=https://www.premierleague.com/en/news/4625358/when-are-the-202627-premier-league-fixtures-released |access-date=19 June 2026 |publisher=Premier League}}</ref>
 
@@ -459,7 +459,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |20 December 2026
 |}
 
-==League table==
+==Premier League table==
 <onlyinclude>{{#invoke:Sports table|main|style=WDL
 |source=[https://www.premierleague.com/en/tables/premier-league/2026-27/all-matchweeks Premier League]
 

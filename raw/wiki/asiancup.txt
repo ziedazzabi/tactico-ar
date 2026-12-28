@@ -1,4 +1,4 @@
-<!--2026-12-24T12:04:32Z-->
+<!--2026-12-28T11:03:04Z-->
 {{Short description|Association football competition}}
 {{Use dmy dates|date=April 2023}}
 {{Infobox international football competition
@@ -63,7 +63,7 @@ The tournament will be played across eight stadiums in the cities of [[Riyadh]],
 |-
 ! rowspan="2" | [[Jeddah]]
 | [[King Abdullah Sports City Stadium]]
-| '''60,000'''
+| '''62,345'''
 | [[File:Jawhara Stadium.jpg|200px]]
 |-
 | [[Prince Abdullah Al-Faisal Sports City Stadium|Prince Abdullah Al Faisal Sports City Stadium]]
