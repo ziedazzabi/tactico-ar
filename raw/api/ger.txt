@@ -1,4 +1,4 @@
-# 2026/2027 2026-12-29T05:45:38.368Z
+# 2026/2027 2026-12-29T07:57:51.634Z
 2026-08-28T18:30:00Z|Bayern München|VfB Stuttgart|finished|5|1
 2026-08-29T13:30:00Z|Union Berlin|Eintracht Frankfurt|finished|3|3
 2026-08-29T13:30:00Z|Mainz 05|Paderborn|finished|0|0
