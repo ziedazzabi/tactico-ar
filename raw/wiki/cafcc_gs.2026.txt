@@ -1,4 +1,4 @@
-<!--2026-12-24T12:46:17Z-->
+<!--2026-12-28T21:46:11Z-->
 {{Short description|International football competition in Africa}}
 {{Use dmy dates|date=October 2026}}
 {{Infobox international football competition
@@ -280,7 +280,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[Kégué Stadium]], [[Lomé]]
 |attendance =
-|referee    =
+|referee    = [[Shamirah Nabadda]] ([[Federation of Uganda Football Associations|Uganda]])
 |report     = https://www.cafonline.com/caf-confederation-cup/match-centre/?competition=772&season=2026&match=2699325
 }}
 ----
@@ -295,7 +295,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[11 November Stadium]], [[Luanda]]
 |attendance =
-|referee    =
+|referee    = Lucky Kasalirwe ([[Federation of Uganda Football Associations|Uganda]])
 |report     = https://www.cafonline.com/caf-confederation-cup/match-centre/?competition=772&season=2026&match=2699327
 }}
 {{Football box
@@ -458,7 +458,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[Tripoli Stadium]], [[Tripoli, Libya|Tripoli]]
 |attendance =
-|referee    =
+|referee    = Patrice Mebiame ([[Gabonese Football Federation|Gabon]])
 |report     = https://www.cafonline.com/caf-confederation-cup/match-centre/?competition=772&season=2026&match=2699337
 }}
 {{Football box
@@ -472,7 +472,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[Amaan Stadium]], [[Zanzibar City]] ([[Zanzibar]])
 |attendance =
-|referee    =
+|referee    = [[Jean-Jacques Ndala]] ([[Congolese Association Football Federation|DR&nbsp;Congo]])
 |report     = https://www.cafonline.com/caf-confederation-cup/match-centre/?competition=772&season=2026&match=2699338
 }}
 ----
@@ -501,7 +501,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[Tripoli Stadium]], [[Tripoli, Libya|Tripoli]]
 |attendance =
-|referee    =
+|referee    = Alhadi Allaou Mahamat ([[Chadian Football Federation|Chad]])
 |report     = https://www.cafonline.com/caf-confederation-cup/match-centre/?competition=772&season=2026&match=2699340
 }}
 ----
@@ -678,7 +678,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[National Heroes Stadium]], [[Lusaka]]
 |attendance =
-|referee    =
+|referee    = Abdelaziz Bouh ([[Football Federation of the Islamic Republic of Mauritania|Mauritania]])
 |report     = https://www.cafonline.com/caf-confederation-cup/match-centre/?competition=772&season=2026&match=2699365
 }}
 {{Football box
@@ -874,7 +874,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[Matola Stadium]], [[Maputo]]
 |attendance =
-|referee    =
+|referee    = Mohamed Ali Moussa ([[Nigerien Football Federation|Niger]])
 |report     = https://www.cafonline.com/caf-confederation-cup/match-centre/?competition=772&season=2026&match=2699358
 }}
 {{Football box
@@ -888,7 +888,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[26 March Stadium]], [[Bamako]]
 |attendance =
-|referee    =
+|referee    = Mahmoud Nagy ([[Egyptian Football Association|Egypt]])
 |report     = https://www.cafonline.com/caf-confederation-cup/match-centre/?competition=772&season=2026&match=2699357
 }}
 ----

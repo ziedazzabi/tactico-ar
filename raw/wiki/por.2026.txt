@@ -1,4 +1,4 @@
-<!--2026-12-27T19:08:05Z-->
+<!--2026-12-28T22:47:01Z-->
 {{Short description|93rd season of top-tier Portuguese football}}
 {{Use dmy dates|date=March 2024}}
 {{Infobox football league season
@@ -629,7 +629,7 @@ Notes:
 |source=[https://ligaportugal.pt/ Liga Portugal]
 
 <!--Update team positions here-->
-|team_order=POR, BEN, SCP, STC, GIL, BRA, ARO, AVF, ALV, FAM, NAC, MOR, VSC, AMA, RAV, CPI, MAR, EST
+|team_order=POR, BEN, SCP, STC, BRA, GIL, ARO, AVF, ALV, FAM, NAC, MOR, VSC, AMA, RAV, CPI, MAR, EST
 
 <!--Update team qualifications here (defined below)-->
 |result1=CLLS |result2=CLLS |result3=CL3Q |result4=EL2Q |result5=ECL2Q |result16=RO |result17=LP2 |result18=LP2
@@ -639,18 +639,18 @@ Notes:
 <!--Points deductions-->
 
 <!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
-|update=27 December 2026
+|update=28 December 2026
 |win_AVF=6 |draw_AVF=3 |loss_AVF=6 |gf_AVF=20|ga_AVF=22 <!--Académico de Viseu--> 
 |win_ALV=5 |draw_ALV=3 |loss_ALV=7 |gf_ALV=21|ga_ALV=21 <!--Alverca-->
-|win_ARO=6 |draw_ARO=5 |loss_ARO=4 |gf_ARO=17|ga_ARO=13 <!--Arouca-->
+|win_ARO=6 |draw_ARO=6 |loss_ARO=4 |gf_ARO=18|ga_ARO=14 <!--Arouca-->
 |win_BEN=13|draw_BEN=1 |loss_BEN=1 |gf_BEN=46|ga_BEN=14 <!--Benfica-->
-|win_BRA=7 |draw_BRA=3 |loss_BRA=5 |gf_BRA=22|ga_BRA=20 <!--Braga-->
+|win_BRA=8 |draw_BRA=3 |loss_BRA=5 |gf_BRA=24|ga_BRA=20 <!--Braga-->
 |win_CPI=2 |draw_CPI=5 |loss_CPI=8 |gf_CPI=10|ga_CPI=25 <!--Casa Pia-->
 |win_EST=1 |draw_EST=3 |loss_EST=10|gf_EST=9|ga_EST=26 <!--Estoril Praia-->
 |win_AMA=3 |draw_AMA=6 |loss_AMA=7 |gf_AMA=22|ga_AMA=31 <!--Estrela da Amadora-->
 |win_FAM=4 |draw_FAM=5 |loss_FAM=6 |gf_FAM=23|ga_FAM=25 <!--Famalicão-->
-|win_GIL=7 |draw_GIL=3 |loss_GIL=5 |gf_GIL=15|ga_GIL=14<!--Gil Vicente-->
-|win_MAR=2 |draw_MAR=3 |loss_MAR=9 |gf_MAR=14|ga_MAR=29 <!--Marítimo-->
+|win_GIL=7 |draw_GIL=4 |loss_GIL=5 |gf_GIL=16|ga_GIL=15<!--Gil Vicente-->
+|win_MAR=2 |draw_MAR=3 |loss_MAR=10|gf_MAR=14|ga_MAR=31 <!--Marítimo-->
 |win_MOR=4 |draw_MOR=4 |loss_MOR=7 |gf_MOR=18|ga_MOR=27 <!--Moreirense-->
 |win_NAC=5 |draw_NAC=2 |loss_NAC=8 |gf_NAC=15|ga_NAC=25 <!--Nacional-->
 |win_POR=14 |draw_POR=1 |loss_POR=0 |gf_POR=38|ga_POR=12<!--Porto-->
@@ -711,10 +711,10 @@ Notes:
 |pos18_rnd16_color=red1 <!-- temp -->
 <!--Update team positions here-->
 |team1=POR
-|pos_POR=1/2/1/1/1/1/1/1/1/1/1/1/1/1/1///////////////////
+|pos_POR=1/2/1/1/1/1/1/1/1/1/1/1/1/1/1/1//////////////////
 
 |team2=BEN
-|pos_BEN=11/4/2/2/2/2/2/2/2/2/2/2/2/2/2///////////////////
+|pos_BEN=11/4/2/2/2/2/2/2/2/2/2/2/2/2/2/2//////////////////
 
 |team3=SCP
 |pos_SCP=12/6/3/3/3/3/3/3/3/3/3/3/3/3/3/3/3/////////////////
@@ -722,11 +722,12 @@ Notes:
 |team4=STC
 |pos_STC=9/7/5/6/4/4/4/4/4/4/4/4/4/4/4/4//////////////////
 
-|team5=GIL
-|pos_GIL=3/8/7/7/7/9/9/8/7/7/7/6/5/7/5///////////////////
+|team5=BRA
+|pos_BRA=10/10/13/10/8/7/6/9/9/8/8/8/7/6/6/5//////////////////
 
-|team6=BRA
-|pos_BRA=10/10/13/10/8/7/6/9/9/8/8/8/7/6/6///////////////////
+
+|team6=GIL
+|pos_GIL=3/8/7/7/7/9/9/8/7/7/7/6/5/7/5/6//////////////////
 
 |team7=ARO
 |pos_ARO=2/1/6/4/5/5/5/5/5/5/5/5/6/5/7///////////////////
@@ -796,7 +797,7 @@ Notes:
 === Fixture and results ===
 {{#invoke:sports results|main
 | source=[https://ligaportugal.pt/ Liga Portugal]
-| update = 27 December 2026
+| update = 28 December 2026
 | a_note = yes
 | matches_style = FBR |solid_cell=grey
 
@@ -910,6 +911,7 @@ Notes:
 
 <!-- Gil Vicente -->
 |match_GVF_AVF= 0–1
+|match_GVF_FCA= 1–1
 |match_GVF_CAC= 2–0
 |match_GVF_EPF= 4–1
 |match_GVF_CSM= 1–1
@@ -920,6 +922,7 @@ Notes:
 
 <!-- Marítimo -->
 |match_CSM_AVF= 2–2
+|match_CSM_SCB= 0–2
 |match_CSM_SLB= 0–3
 |match_CSM_CFE= 2–1
 |match_CSM_CAC= 1–0

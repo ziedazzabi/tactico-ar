@@ -1,4 +1,4 @@
-<!--2026-12-24T12:38:33Z-->
+<!--2026-12-28T22:58:23Z-->
 {{Short description|International football competition}}
 {{Infobox international football competition
 |name         = CAF Champions League group stage
@@ -284,7 +284,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[Nouakchott Olympic Stadium]], [[Nouakchott]]
 |attendance =
-|referee    =
+|referee    = [[Amin Omar]] ([[Egyptian Football Association|Egypt]])
 |report     = https://www.cafonline.com/caf-champions-league/match-centre/?competition=741&season=2026&match=2699373
 }}
 ----
@@ -455,7 +455,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[Uhuru Stadium]], [[Dar es Salaam]]
 |attendance =
-|referee    =
+|referee    = [[Issa Sy]] ([[Senegalese Football Federation|Senegal]])
 |report     = https://www.cafonline.com/caf-champions-league/match-centre/?competition=741&season=2026&match=2699386
 }}
 {{Football box
@@ -641,7 +641,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[Orlando Stadium]], [[Johannesburg]]
 |attendance =
-|referee    =
+|referee    = [[Mutaz Ibrahim]] ([[Libyan Football Federation|Libya]])
 |report     = https://www.cafonline.com/caf-champions-league/match-centre/?competition=741&season=2026&match=2699397
 }}
 {{Football box
@@ -831,7 +831,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[28 September Stadium]], [[Conakry]]
 |attendance =
-|referee    =
+|referee    = Clément Kpan ([[Ivorian Football Federation|Ivory&nbsp;Coast]])
 |report     = https://www.cafonline.com/caf-champions-league/match-centre/?competition=741&season=2026&match=2699409
 }}
 {{Football box
@@ -845,7 +845,7 @@ The schedule of each matchday is as follows.
 |goals2     =
 |stadium    = [[Amahoro Stadium]], [[Kigali]] ([[Rwanda]])
 |attendance =
-|referee    =
+|referee    = Abdou Mefire ([[Cameroonian Football Federation|Cameroon]])
 |report     = https://www.cafonline.com/caf-champions-league/match-centre/?competition=741&season=2026&match=2699410
 }}
 ----

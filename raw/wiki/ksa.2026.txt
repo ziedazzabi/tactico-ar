@@ -1,4 +1,4 @@
-<!--2026-12-25T02:21:57Z-->
+<!--2026-12-28T23:51:28Z-->
 {{Use dmy dates|date=June 2026}}
 {{Infobox football league season
 | name = [[Saudi Pro League]]<br>دوري روشن السعودي
@@ -849,7 +849,7 @@ The following table lists the positions of teams after each week of matches. In 
 |match_AHL_FAY=
 |match_AHL_HAZ=3–1
 |match_AHL_HIL=
-|match_AHL_ITT=1–1
+|match_AHL_ITT=
 |match_AHL_KHJ=4–1
 |match_AHL_KHO=
 |match_AHL_NSR=3–1
@@ -982,7 +982,7 @@ The following table lists the positions of teams after each week of matches. In 
 |match_HIL_FAY=
 |match_HIL_FAI=4–2
 |match_HIL_HAZ=1–0
-|match_HIL_ITT=3–2
+|match_HIL_ITT=[[Saudi El Clasico|3–2]] 
 |match_HIL_KHJ=
 |match_HIL_KHO=
 |match_HIL_NSR=
@@ -994,7 +994,7 @@ The following table lists the positions of teams after each week of matches. In 
 
 |name_ITT=[[Al-Ittihad Club (Jeddah)|Al-Ittihad]]
 |match_ITT_ABH=
-|match_ITT_AHL=
+|match_ITT_AHL=[[Jeddah Derby|1–1]]
 |match_ITT_DIR=2–0
 |match_ITT_ETT=
 |match_ITT_FAT=

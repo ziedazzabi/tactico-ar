@@ -1,4 +1,4 @@
-<!--2026-12-28T16:24:10Z-->
+<!--2026-12-28T21:18:09Z-->
 {{Short description|Football season in England}}
 {{other uses}}
 {{Use British English|date=May 2026}}
@@ -15,8 +15,8 @@
 | continental_cup2_qualifiers = 
 | continental_cup3 = [[2027–28 UEFA Conference League|Conference League]]
 | continental_cup3_qualifiers = 
-| matches = 161
-| goals = 455
+| matches = 170
+| goals = 475
 | best_player = 
 | top_goalscorer = [[Erling Haaland]]<br/>(16 goals)
 | top_goalscorer_section = Top scorers
@@ -26,15 +26,15 @@
 | highest_scoring = [[Manchester City F.C.|Manchester City]] 5–3<br/>[[Sunderland A.F.C.|Sunderland]]<br/>(20 September 2026) [[Manchester United F.C.|Manchester United]] 4–4<br/>Aston Villa<br/>(8 November 2026)
 | longest_winning_run = 7 games<br/>Manchester City
 | longest_unbeaten_run = 13 games<br/>Aston Villa
-| longest_winless_run = 11 games<br/>Manchester United
+| longest_winless_run = 11 games<br/>[[Ipswich Town F.C.|Ipswich Town]]<br/>Manchester United
 | longest_losing_run = 7 games<br/>Crystal Palace
 | highest_attendance = 74,161<br/>Manchester United 0–1 Manchester City<br/>(13 September 2026)
 | lowest_attendance = 11,135<br/>[[AFC Bournemouth|Bournemouth]] 1–1 [[Everton F.C.|Everton]]<br/>(29 August 2026)
-| total_attendance = {{formatnum:{{#expr: <!--Matchweek 1--> + 60098 + 24470 + 51820 + 29669 + 30739 + 17180 + 31746 + 60645 + 52630 + 27461 <!--Matchweek 2--> + 25149 + 60415 + 11135 + 31239 + 61025 + 39494 + 35974 + 46781 + 74148 + 36804 <!--Matchweek 3--> + 30019 + 52643 + 17131 + 31661 + 27014 + 60765 + 30686 + 24425 + 52302 + 60240 <!--Matchweek 4--> + 36714 + 11183 + 39352 + 25122 + 60160 + 60477 + 46861 + 31492 + 74161 + 36693 <!--Matchweek 5--> + 17193 + 60920 + 31944 + 52008 + 52647 + 30666 + 11316 + 36462 + 60312 + 27563 <!--Matchweek 6--> + 60315 + 36636 + 39676 + 29445 + 47196 + 74129 + 25120 + 24458 + 60338 + 30811 <!--Matchweek 7--> + 52271 + 17232 + 27531 + 60817 + 52626 + 12004 + 31440 + 36983 + 30893 + 60913 <!--Matchweek 8--> + 29198 + 36743 + 60207 + 31449 + 39402 + 25018 + 24259 + 60404 + 74142 + 46182 <!--Matchweek 9--> + 39503 + 12041 + 17108 + 31455 + 24459 + 60503 + 60549 + 34649 + 60406 + 52279 <!--Matchweek 10--> + 52395 + 36924 + 60285 + 27367 + 30762 + 31629 + 25176 + 29396 + 46388 + 74149 <!--Matchweek 11--> + 60038 + 36701 + 12067 + 39573 + 31209 + 61533 + 52661 + 24461 + 60343 + 17168 <!--Matchweek 12--> + 30851 + 36896 + 74026 + 29158 + 52681 + 31759 + 25035 + 27331 + 46223 + 60243 <!--Matchweek 13--> + 29200 + 39270 + 24450 + 60417 + 55224 + 35646 + 12079 + 17109 + 52627 + 60616 <!--Matchweek 14--> + 39619 + 36212 + 12081 + 36724 + 74111 + 30571 + 17190 + 51226 + 52667 + 61581 <!--Matchweek 15--> + 27278 + 29312 + 60414 + 60356 + 60170 + 30943 + 44858 + 31572 + 25165 + 24466 <!--Matchweek 16--> + 17187 + 12124 + 36151 + 60018 + 60409 + 31660 + 30800 + 43559 + 60259 + 39699}}}}
-| average_attendance = {{formatnum:{{#expr:((6438992/160) round 0)}}}}
+| total_attendance = {{formatnum:{{#expr: <!--Matchweek 1--> + 60098 + 24470 + 51820 + 29669 + 30739 + 17180 + 31746 + 60645 + 52630 + 27461 <!--Matchweek 2--> + 25149 + 60415 + 11135 + 31239 + 61025 + 39494 + 35974 + 46781 + 74148 + 36804 <!--Matchweek 3--> + 30019 + 52643 + 17131 + 31661 + 27014 + 60765 + 30686 + 24425 + 52302 + 60240 <!--Matchweek 4--> + 36714 + 11183 + 39352 + 25122 + 60160 + 60477 + 46861 + 31492 + 74161 + 36693 <!--Matchweek 5--> + 17193 + 60920 + 31944 + 52008 + 52647 + 30666 + 11316 + 36462 + 60312 + 27563 <!--Matchweek 6--> + 60315 + 36636 + 39676 + 29445 + 47196 + 74129 + 25120 + 24458 + 60338 + 30811 <!--Matchweek 7--> + 52271 + 17232 + 27531 + 60817 + 52626 + 12004 + 31440 + 36983 + 30893 + 60913 <!--Matchweek 8--> + 29198 + 36743 + 60207 + 31449 + 39402 + 25018 + 24259 + 60404 + 74142 + 46182 <!--Matchweek 9--> + 39503 + 12041 + 17108 + 31455 + 24459 + 60503 + 60549 + 34649 + 60406 + 52279 <!--Matchweek 10--> + 52395 + 36924 + 60285 + 27367 + 30762 + 31629 + 25176 + 29396 + 46388 + 74149 <!--Matchweek 11--> + 60038 + 36701 + 12067 + 39573 + 31209 + 61533 + 52661 + 24461 + 60343 + 17168 <!--Matchweek 12--> + 30851 + 36896 + 74026 + 29158 + 52681 + 31759 + 25035 + 27331 + 46223 + 60243 <!--Matchweek 13--> + 29200 + 39270 + 24450 + 60417 + 55224 + 35646 + 12079 + 17109 + 52627 + 60616 <!--Matchweek 14--> + 39619 + 36212 + 12081 + 36724 + 74111 + 30571 + 17190 + 51226 + 52667 + 61581 <!--Matchweek 15--> + 27278 + 29312 + 60414 + 60356 + 60170 + 30943 + 44858 + 31572 + 25165 + 24466 <!--Matchweek 16--> + 17187 + 12124 + 36151 + 60018 + 60409 + 31660 + 30800 + 43559 + 60259 + 39699 <!--Matchweek 17--> + 36701 + 0 + 27338 + 28362 + 61112 + 24470 + 52473 + 31729 + 74118 + 25173}}}}
+| average_attendance = {{formatnum:{{#expr:((6800468/169) round 0)}}}}
 | prev_season = [[2025–26 Premier League|2025–26]]
 | next_season = ''2027–28''
-| updated = 21 December 2026
+| updated = 27 December 2026
 }}
 
 The '''2026–27 Premier League''' is the 35th season of the [[Premier League]] and the 128th season of {{nowrap|top-flight}} [[English football]] overall. The season began on 21 August 2026 and is scheduled to conclude on 30 May 2027. The full list of fixtures was released at 10:00 BST on 19 June 2026. 
@@ -925,7 +925,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 </onlyinclude>
 
 ==Season statistics==
-{{updated|26 December 2026}}
+{{updated|27 December 2026}}
 ===Top scorers===
 {| class="wikitable" style="text-align:center"
 |-
