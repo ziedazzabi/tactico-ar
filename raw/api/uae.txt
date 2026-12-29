@@ -1,4 +1,4 @@
-# 2026/2027 2026-12-29T11:23:20.801Z
+# 2026/2027 2026-12-29T21:52:33.125Z
 2026-08-14T14:10:00Z|Al Nasr|Kalba|finished|2|2
 2026-08-14T16:45:00Z|Al Wahda|Ajman|finished|2|3
 2026-08-15T14:10:00Z|Al Dhafra|Sharjah|finished|1|3
@@ -15,15 +15,15 @@
 2026-08-23T16:35:00Z|Sharjah|Al Jazira|finished|0|2
 2026-08-28T13:55:00Z|Dubai United|Kalba|finished|4|1
 2026-08-28T16:30:00Z|Al Wasl|Shabab Al Ahli|finished|0|1
-2026-08-29T13:55:00Z|Al Jazira|Ajman|finished|3|0
 2026-08-29T13:55:00Z|Khorfakkan|Al Dhafra|finished|2|0
+2026-08-29T13:55:00Z|Al Jazira|Ajman|finished|3|0
 2026-08-29T16:30:00Z|Al Ain|Al Nasr|finished|2|1
 2026-08-30T13:55:00Z|Hatta|Sharjah|finished|0|3
 2026-08-30T16:30:00Z|Al Wahda|Bani Yas|finished|2|1
 2026-09-04T13:45:00Z|Kalba|Al Ain|finished|0|2
 2026-09-04T16:15:00Z|Al Wasl|Khorfakkan|finished|5|2
-2026-09-05T13:45:00Z|Sharjah|Dubai United|finished|4|3
 2026-09-05T13:45:00Z|Bani Yas|Hatta|finished|0|1
+2026-09-05T13:45:00Z|Sharjah|Dubai United|finished|4|3
 2026-09-05T16:15:00Z|Shabab Al Ahli|Al Jazira|finished|1|3
 2026-09-06T13:45:00Z|Al Nasr|Ajman|finished|1|2
 2026-09-06T16:15:00Z|Al Dhafra|Al Wahda|finished|0|1
@@ -68,18 +68,18 @@
 2026-12-12T15:30:00Z|Al Wasl|Sharjah|finished|1|1
 2026-12-13T12:45:00Z|Khorfakkan|Ajman|finished|4|5
 2026-12-13T12:45:00Z|Kalba|Al Wahda|finished|2|0
-2026-12-13T15:30:00Z|Dubai United|Al Jazira|finished|0|1
 2026-12-13T15:30:00Z|Al Dhafra|Al Nasr|finished|1|0
-2026-12-23T12:50:00Z|Hatta|Dubai United|finished|1|0
+2026-12-13T15:30:00Z|Dubai United|Al Jazira|finished|0|1
 2026-12-23T12:50:00Z|Kalba|Bani Yas|finished|1|1
+2026-12-23T12:50:00Z|Hatta|Dubai United|finished|1|0
 2026-12-23T15:35:00Z|Ajman|Al Wasl|finished|2|2
 2026-12-24T12:50:00Z|Al Nasr|Khorfakkan|finished|3|1
 2026-12-24T15:35:00Z|Sharjah|Al Ain|finished|1|2
 2026-12-25T12:50:00Z|Al Jazira|Al Dhafra|finished|2|0
 2026-12-25T15:35:00Z|Shabab Al Ahli|Al Wahda|finished|1|2
-2026-12-29T12:55:00Z|Dubai United|Khorfakkan|not_started||
-2026-12-29T12:55:00Z|Sharjah|Al Nasr|not_started||
-2026-12-29T15:45:00Z|Al Ain|Ajman|not_started||
+2026-12-29T12:55:00Z|Dubai United|Khorfakkan|finished|0|1
+2026-12-29T12:55:00Z|Sharjah|Al Nasr|finished|4|0
+2026-12-29T15:45:00Z|Al Ain|Ajman|finished|3|0
 2026-12-30T12:55:00Z|Shabab Al Ahli|Kalba|not_started||
 2026-12-30T12:55:00Z|Al Wahda|Hatta|not_started||
 2026-12-30T15:45:00Z|Al Jazira|Bani Yas|not_started||

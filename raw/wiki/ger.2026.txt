@@ -1,4 +1,4 @@
-<!--2026-12-21T15:42:45Z-->
+<!--2026-12-29T19:00:45Z-->
 {{Use dmy dates|date=March 2025}}
 {{Infobox football league season
 |name                       = [[Bundesliga]]
@@ -619,7 +619,7 @@ The relegation play-offs will take place on 27 May and 31 May 2027.<ref name="ca
 |[[SV Elversberg]]
 |{{flagicon|GER}} [[Felix Nmecha]]
 |[[Borussia Dortmund]]
-|rowspan="3"|<ref>{{cite news|title=Bundesliga Player of the Month|url=https://www.bundesliga.com/en/bundesliga/news/vote-player-of-the-month-2026-27-ea-sports-winners-39299|access-date=1 October 2026|publisher=Bundesliga}}</ref><ref>{{cite news|title=Bundesliga Rookie Award|url=https://www.bundesliga.com/en/bundesliga/awards/rookie-of-the-month|access-date=5 October 2026|publisher=Bundesliga}}</ref><ref>{{cite news|title=Bundesliga Goal of the Month|url=https://www.bundesliga.com/en/bundesliga/news/2026-27-goal-of-the-month-season-vote-39354|access-date=5 October 2026|publisher=Bundesliga}}</ref>
+|rowspan="4"|<ref>{{cite news|title=Bundesliga Player of the Month|url=https://www.bundesliga.com/en/bundesliga/news/vote-player-of-the-month-2026-27-ea-sports-winners-39299|access-date=1 October 2026|publisher=Bundesliga}}</ref><ref>{{cite news|title=Bundesliga Rookie Award|url=https://www.bundesliga.com/en/bundesliga/awards/rookie-of-the-month|access-date=5 October 2026|publisher=Bundesliga}}</ref><ref>{{cite news|title=Bundesliga Goal of the Month|url=https://www.bundesliga.com/en/bundesliga/news/2026-27-goal-of-the-month-season-vote-39354|access-date=5 October 2026|publisher=Bundesliga}}</ref>
 |-
 !October
 |rowspan="2"|{{flagicon|GER}} [[Niclas Füllkrug]]
@@ -632,6 +632,14 @@ The relegation play-offs will take place on 27 May and 31 May 2027.<ref name="ca
 !November
 |{{flagicon|POR}} [[Afonso Moreira]]
 |[[Bayer 04 Leverkusen|Bayer Leverkusen]]
+|-
+!December
+|
+|
+|
+|
+|{{flagicon|KOR}} [[Hwang Hee-chan]]
+|[[FC Schalke 04|Schalke 04]]
 |}
 
 ==References==

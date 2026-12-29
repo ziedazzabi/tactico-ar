@@ -1,4 +1,4 @@
-# 2026/2027 2026-12-29T11:23:19.769Z
+# 2026/2027 2026-12-29T21:52:32.035Z
 2026-08-07T19:15:00Z|Estoril|Famalicão|finished|1|1
 2026-08-08T14:30:00Z|Marítimo|Casa Pia AC|finished|1|0
 2026-08-08T17:00:00Z|Vitória de Guimarães|Arouca|finished|0|1
@@ -137,15 +137,15 @@
 2026-12-28T18:00:00Z|Marítimo|Braga|finished|0|2
 2026-12-28T18:45:00Z|Gil Vicente|Arouca|finished|1|1
 2026-12-28T20:45:00Z|FC Porto|Nacional|finished|3|1
-2026-12-29T18:45:00Z|Casa Pia AC|Famalicão|not_started||
+2026-12-29T18:45:00Z|Casa Pia AC|Famalicão|finished|2|2
 2026-12-29T20:45:00Z|Benfica|Sporting CP|not_started||
 2026-12-30T20:15:00Z|Estoril|Alverca|not_started||
 2027-01-02T20:30:00Z|Sporting CP|Santa Clara|not_started||
 2027-01-03T15:30:00Z|Moreirense|Académico Viseu|not_started||
 2027-01-03T20:30:00Z|Vitória de Guimarães|Rio Ave|not_started||
 2027-01-04T20:15:00Z|Estoril|Marítimo|not_started||
-2027-01-10T15:30:00Z|Alverca|Marítimo|not_started||
 2027-01-10T15:30:00Z|Nacional|Gil Vicente|not_started||
+2027-01-10T15:30:00Z|Alverca|Marítimo|not_started||
 2027-01-10T18:00:00Z|Académico Viseu|Casa Pia AC|not_started||
 2027-01-10T18:00:00Z|Arouca|Benfica|not_started||
 2027-01-10T18:00:00Z|Rio Ave|Moreirense|not_started||

@@ -1,4 +1,4 @@
-<!--2026-12-29T10:35:26Z-->
+<!--2026-12-29T20:43:41Z-->
 {{Short description|93rd season of top-tier Portuguese football}}
 {{Use dmy dates|date=March 2024}}
 {{Infobox football league season
@@ -639,16 +639,16 @@ Notes:
 <!--Points deductions-->
 
 <!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
-|update=28 December 2026
+|update=29 December 2026
 |win_AVF=6 |draw_AVF=3 |loss_AVF=6 |gf_AVF=20|ga_AVF=22 <!--Académico de Viseu--> 
 |win_ALV=5 |draw_ALV=3 |loss_ALV=7 |gf_ALV=21|ga_ALV=21 <!--Alverca-->
 |win_ARO=6 |draw_ARO=6 |loss_ARO=4 |gf_ARO=18|ga_ARO=14 <!--Arouca-->
 |win_BEN=13|draw_BEN=1 |loss_BEN=1 |gf_BEN=46|ga_BEN=14 <!--Benfica-->
 |win_BRA=8 |draw_BRA=3 |loss_BRA=5 |gf_BRA=24|ga_BRA=20 <!--Braga-->
-|win_CPI=2 |draw_CPI=5 |loss_CPI=8 |gf_CPI=10|ga_CPI=25 <!--Casa Pia-->
+|win_CPI=2 |draw_CPI=6 |loss_CPI=8 |gf_CPI=12|ga_CPI=27 <!--Casa Pia-->
 |win_EST=1 |draw_EST=3 |loss_EST=10|gf_EST=9|ga_EST=26 <!--Estoril Praia-->
 |win_AMA=3 |draw_AMA=6 |loss_AMA=7 |gf_AMA=22|ga_AMA=31 <!--Estrela da Amadora-->
-|win_FAM=4 |draw_FAM=5 |loss_FAM=6 |gf_FAM=23|ga_FAM=25 <!--Famalicão-->
+|win_FAM=4 |draw_FAM=6 |loss_FAM=6 |gf_FAM=25|ga_FAM=27 <!--Famalicão-->
 |win_GIL=7 |draw_GIL=4 |loss_GIL=5 |gf_GIL=16|ga_GIL=15<!--Gil Vicente-->
 |win_MAR=2 |draw_MAR=3 |loss_MAR=10|gf_MAR=14|ga_MAR=31 <!--Marítimo-->
 |win_MOR=4 |draw_MOR=4 |loss_MOR=7 |gf_MOR=18|ga_MOR=27 <!--Moreirense-->
@@ -797,7 +797,7 @@ Notes:
 === Fixture and results ===
 {{#invoke:sports results|main
 | source=[https://ligaportugal.pt/ Liga Portugal]
-| update = 28 December 2026
+| update = 29 December 2026
 | a_note = yes
 | matches_style = FBR |solid_cell=grey
 
@@ -877,6 +877,7 @@ Notes:
 |match_CAC_SCB= 1–1
 |match_CAC_MFC= 0–1
 |match_CAC_CDN= 0–1
+|match_CAC_FCF= 2–2
 |match_CAC_FCP= 1–4
 |match_CAC_SCP= 0–2
 |match_CAC_STC= 0–1
