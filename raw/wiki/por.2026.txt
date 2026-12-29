@@ -1,4 +1,4 @@
-<!--2026-12-28T22:47:01Z-->
+<!--2026-12-29T10:35:26Z-->
 {{Short description|93rd season of top-tier Portuguese football}}
 {{Use dmy dates|date=March 2024}}
 {{Infobox football league season
@@ -652,8 +652,8 @@ Notes:
 |win_GIL=7 |draw_GIL=4 |loss_GIL=5 |gf_GIL=16|ga_GIL=15<!--Gil Vicente-->
 |win_MAR=2 |draw_MAR=3 |loss_MAR=10|gf_MAR=14|ga_MAR=31 <!--Marítimo-->
 |win_MOR=4 |draw_MOR=4 |loss_MOR=7 |gf_MOR=18|ga_MOR=27 <!--Moreirense-->
-|win_NAC=5 |draw_NAC=2 |loss_NAC=8 |gf_NAC=15|ga_NAC=25 <!--Nacional-->
-|win_POR=14 |draw_POR=1 |loss_POR=0 |gf_POR=38|ga_POR=12<!--Porto-->
+|win_NAC=5 |draw_NAC=2 |loss_NAC=9 |gf_NAC=16|ga_NAC=28 <!--Nacional-->
+|win_POR=15 |draw_POR=1 |loss_POR=0 |gf_POR=41|ga_POR=13<!--Porto-->
 |win_RAV=3 |draw_RAV=3 |loss_RAV=9 |gf_RAV=15|ga_RAV=32 <!--Rio Ave-->
 |win_STC=8 |draw_STC=5 |loss_STC=3 |gf_STC=25|ga_STC=13<!--Santa Clara-->
 |win_SCP=10|draw_SCP=3 |loss_SCP=2 |gf_SCP=34|ga_SCP=16 <!--Sporting CP-->
@@ -957,6 +957,7 @@ Notes:
 |match_FCP_EPF= 4–0
 |match_FCP_CFE= 3–2
 |match_FCP_MFC= 2–1
+|match_FCP_CDN= 3–1
 |match_FCP_SCP= [[FC Porto–Sporting CP rivalry|2–0]]
 
 <!-- Rio Ave -->
