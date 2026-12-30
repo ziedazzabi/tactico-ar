@@ -1,4 +1,4 @@
-# 2026/2027 2026-12-29T21:52:33.524Z
+# 2026/2027 2026-12-30T10:58:57.259Z
 2026-08-13T16:15:00Z|Abha|Al Hazem|finished|1|2
 2026-08-13T18:00:00Z|Al Diriyah|Al Ahli|finished|0|1
 2026-08-13T18:00:00Z|Al Shabab|Al Qadsiah|finished|1|3
@@ -242,264 +242,264 @@
 2027-01-30T13:15:00Z|Neom SC|Al Riyadh|not_started||
 2027-01-30T14:15:00Z|Abha|Al-Fayha|not_started||
 2027-01-30T16:30:00Z|Al Diriyah|Al-Ettifaq|not_started||
-2027-02-11T20:00:00Z|Neom SC|Al-Faisaly|not_started||
-2027-02-11T20:00:00Z|Al Nassr FC|Al Riyadh|not_started||
-2027-02-11T20:00:00Z|Al Ittihad|Al Qadsiah|not_started||
 2027-02-11T20:00:00Z|Al Diriyah|Al Hazem|not_started||
-2027-02-11T20:00:00Z|Al Shabab|Al Khaleej|not_started||
 2027-02-11T20:00:00Z|Abha|Al Ahli|not_started||
-2027-02-11T20:00:00Z|Al Hilal|Al-Fayha|not_started||
-2027-02-11T20:00:00Z|Al-Ettifaq|Al Fateh FC|not_started||
 2027-02-11T20:00:00Z|Al-Taawoun|Al Kholood|not_started||
-2027-02-18T20:00:00Z|Al Ahli|Al Hilal|not_started||
-2027-02-18T20:00:00Z|Al Kholood|Al Diriyah|not_started||
-2027-02-18T20:00:00Z|Al Nassr FC|Al-Ettifaq|not_started||
-2027-02-18T20:00:00Z|Al Fateh FC|Al-Faisaly|not_started||
-2027-02-18T20:00:00Z|Al Hazem|Al Ittihad|not_started||
-2027-02-18T20:00:00Z|Al Qadsiah|Neom SC|not_started||
-2027-02-18T20:00:00Z|Al Riyadh|Al Shabab|not_started||
+2027-02-11T20:00:00Z|Al Nassr FC|Al Riyadh|not_started||
+2027-02-11T20:00:00Z|Al-Ettifaq|Al Fateh FC|not_started||
+2027-02-11T20:00:00Z|Al Ittihad|Al Qadsiah|not_started||
+2027-02-11T20:00:00Z|Al Shabab|Al Khaleej|not_started||
+2027-02-11T20:00:00Z|Neom SC|Al-Faisaly|not_started||
+2027-02-11T20:00:00Z|Al Hilal|Al-Fayha|not_started||
 2027-02-18T20:00:00Z|Al-Fayha|Al-Taawoun|not_started||
+2027-02-18T20:00:00Z|Al Riyadh|Al Shabab|not_started||
+2027-02-18T20:00:00Z|Al Qadsiah|Neom SC|not_started||
+2027-02-18T20:00:00Z|Al Kholood|Al Diriyah|not_started||
 2027-02-18T20:00:00Z|Al Khaleej|Abha|not_started||
-2027-02-25T20:00:00Z|Al Hilal|Al Khaleej|not_started||
-2027-02-25T20:00:00Z|Al Shabab|Al Hazem|not_started||
-2027-02-25T20:00:00Z|Al Diriyah|Al-Ettifaq|not_started||
-2027-02-25T20:00:00Z|Al Ahli|Al Kholood|not_started||
-2027-02-25T20:00:00Z|Abha|Al-Fayha|not_started||
-2027-02-25T20:00:00Z|Neom SC|Al Riyadh|not_started||
-2027-02-25T20:00:00Z|Al-Taawoun|Al Nassr FC|not_started||
+2027-02-18T20:00:00Z|Al Nassr FC|Al-Ettifaq|not_started||
+2027-02-18T20:00:00Z|Al Hazem|Al Ittihad|not_started||
+2027-02-18T20:00:00Z|Al Fateh FC|Al-Faisaly|not_started||
+2027-02-18T20:00:00Z|Al Ahli|Al Hilal|not_started||
 2027-02-25T20:00:00Z|Al-Faisaly|Al Qadsiah|not_started||
+2027-02-25T20:00:00Z|Abha|Al-Fayha|not_started||
+2027-02-25T20:00:00Z|Al Ahli|Al Kholood|not_started||
+2027-02-25T20:00:00Z|Al Diriyah|Al-Ettifaq|not_started||
+2027-02-25T20:00:00Z|Al Hilal|Al Khaleej|not_started||
 2027-02-25T20:00:00Z|Al Ittihad|Al Fateh FC|not_started||
-2027-03-11T00:00:00Z|Al-Ettifaq|Abha|not_started||
+2027-02-25T20:00:00Z|Al Shabab|Al Hazem|not_started||
+2027-02-25T20:00:00Z|Al-Taawoun|Al Nassr FC|not_started||
+2027-02-25T20:00:00Z|Neom SC|Al Riyadh|not_started||
+2027-03-11T00:00:00Z|Al Hilal|Al Shabab|not_started||
+2027-03-11T00:00:00Z|Al Fateh FC|Al-Taawoun|not_started||
 2027-03-11T00:00:00Z|Al Khaleej|Neom SC|not_started||
 2027-03-11T00:00:00Z|Al Kholood|Al-Fayha|not_started||
 2027-03-11T00:00:00Z|Al Nassr FC|Al Ittihad|not_started||
-2027-03-11T00:00:00Z|Al Hazem|Al-Faisaly|not_started||
-2027-03-11T00:00:00Z|Al Fateh FC|Al-Taawoun|not_started||
-2027-03-11T00:00:00Z|Al Hilal|Al Shabab|not_started||
 2027-03-11T00:00:00Z|Al Qadsiah|Al Diriyah|not_started||
 2027-03-11T00:00:00Z|Al Riyadh|Al Ahli|not_started||
-2027-03-11T19:00:00Z|Al Nassr FC|Al Ittihad|not_started||
-2027-03-11T19:00:00Z|Al Riyadh|Al Ahli|not_started||
-2027-03-11T19:00:00Z|Al-Ettifaq|Abha|not_started||
-2027-03-11T19:00:00Z|Al Fateh FC|Al-Taawoun|not_started||
-2027-03-11T19:00:00Z|Al Hazem|Al-Faisaly|not_started||
-2027-03-11T19:00:00Z|Al Hilal|Al Shabab|not_started||
-2027-03-11T19:00:00Z|Al Khaleej|Neom SC|not_started||
-2027-03-11T19:00:00Z|Al Kholood|Al-Fayha|not_started||
+2027-03-11T00:00:00Z|Al-Ettifaq|Abha|not_started||
+2027-03-11T00:00:00Z|Al Hazem|Al-Faisaly|not_started||
 2027-03-11T19:00:00Z|Al Qadsiah|Al Diriyah|not_started||
-2027-03-18T00:00:00Z|Al-Taawoun|Al Hazem|not_started||
-2027-03-18T00:00:00Z|Neom SC|Al Hilal|not_started||
-2027-03-18T00:00:00Z|Al Riyadh|Al Khaleej|not_started||
-2027-03-18T00:00:00Z|Abha|Al Nassr FC|not_started||
-2027-03-18T00:00:00Z|Al Ahli|Al Qadsiah|not_started||
+2027-03-11T19:00:00Z|Al-Ettifaq|Abha|not_started||
+2027-03-11T19:00:00Z|Al Riyadh|Al Ahli|not_started||
+2027-03-11T19:00:00Z|Al Nassr FC|Al Ittihad|not_started||
+2027-03-11T19:00:00Z|Al Kholood|Al-Fayha|not_started||
+2027-03-11T19:00:00Z|Al Khaleej|Neom SC|not_started||
+2027-03-11T19:00:00Z|Al Hilal|Al Shabab|not_started||
+2027-03-11T19:00:00Z|Al Hazem|Al-Faisaly|not_started||
+2027-03-11T19:00:00Z|Al Fateh FC|Al-Taawoun|not_started||
 2027-03-18T00:00:00Z|Al Diriyah|Al Fateh FC|not_started||
-2027-03-18T00:00:00Z|Al Shabab|Al Kholood|not_started||
-2027-03-18T00:00:00Z|Al-Faisaly|Al-Ettifaq|not_started||
+2027-03-18T00:00:00Z|Al Ahli|Al Qadsiah|not_started||
+2027-03-18T00:00:00Z|Abha|Al Nassr FC|not_started||
+2027-03-18T00:00:00Z|Al Riyadh|Al Khaleej|not_started||
+2027-03-18T00:00:00Z|Neom SC|Al Hilal|not_started||
+2027-03-18T00:00:00Z|Al-Taawoun|Al Hazem|not_started||
 2027-03-18T00:00:00Z|Al-Fayha|Al Ittihad|not_started||
+2027-03-18T00:00:00Z|Al-Faisaly|Al-Ettifaq|not_started||
+2027-03-18T00:00:00Z|Al Shabab|Al Kholood|not_started||
 2027-03-18T19:00:00Z|Al-Faisaly|Al-Ettifaq|not_started||
 2027-03-18T19:00:00Z|Al-Fayha|Al Ittihad|not_started||
-2027-03-18T19:00:00Z|Neom SC|Al Hilal|not_started||
-2027-03-18T19:00:00Z|Al-Taawoun|Al Hazem|not_started||
-2027-03-18T19:00:00Z|Al Diriyah|Al Fateh FC|not_started||
-2027-03-18T19:00:00Z|Abha|Al Nassr FC|not_started||
-2027-03-18T19:00:00Z|Al Ahli|Al Qadsiah|not_started||
-2027-03-18T19:00:00Z|Al Riyadh|Al Khaleej|not_started||
 2027-03-18T19:00:00Z|Al Shabab|Al Kholood|not_started||
-2027-04-02T00:00:00Z|Al Hilal|Al-Taawoun|not_started||
+2027-03-18T19:00:00Z|Neom SC|Al Hilal|not_started||
+2027-03-18T19:00:00Z|Abha|Al Nassr FC|not_started||
+2027-03-18T19:00:00Z|Al Riyadh|Al Khaleej|not_started||
+2027-03-18T19:00:00Z|Al Diriyah|Al Fateh FC|not_started||
+2027-03-18T19:00:00Z|Al-Taawoun|Al Hazem|not_started||
+2027-03-18T19:00:00Z|Al Ahli|Al Qadsiah|not_started||
 2027-04-02T00:00:00Z|Al Ittihad|Al-Faisaly|not_started||
-2027-04-02T00:00:00Z|Al Kholood|Al Riyadh|not_started||
 2027-04-02T00:00:00Z|Al Nassr FC|Al Khaleej|not_started||
-2027-04-02T00:00:00Z|Al-Ettifaq|Al Qadsiah|not_started||
 2027-04-02T00:00:00Z|Al Fateh FC|Neom SC|not_started||
 2027-04-02T00:00:00Z|Al Hazem|Al Ahli|not_started||
 2027-04-02T00:00:00Z|Abha|Al Diriyah|not_started||
+2027-04-02T00:00:00Z|Al-Ettifaq|Al Qadsiah|not_started||
 2027-04-02T00:00:00Z|Al-Fayha|Al Shabab|not_started||
+2027-04-02T00:00:00Z|Al Hilal|Al-Taawoun|not_started||
+2027-04-02T00:00:00Z|Al Kholood|Al Riyadh|not_started||
 2027-04-02T17:00:00Z|Al Hilal|Al-Taawoun|not_started||
-2027-04-02T17:00:00Z|Al Hazem|Al Ahli|not_started||
+2027-04-02T17:00:00Z|Al Nassr FC|Al Khaleej|not_started||
 2027-04-02T17:00:00Z|Al Fateh FC|Neom SC|not_started||
+2027-04-02T17:00:00Z|Al Hazem|Al Ahli|not_started||
+2027-04-02T17:00:00Z|Al-Ettifaq|Al Qadsiah|not_started||
 2027-04-02T17:00:00Z|Abha|Al Diriyah|not_started||
 2027-04-02T17:00:00Z|Al-Fayha|Al Shabab|not_started||
-2027-04-02T17:00:00Z|Al-Ettifaq|Al Qadsiah|not_started||
-2027-04-02T17:00:00Z|Al Nassr FC|Al Khaleej|not_started||
 2027-04-02T17:00:00Z|Al Kholood|Al Riyadh|not_started||
 2027-04-02T17:00:00Z|Al Ittihad|Al-Faisaly|not_started||
 2027-04-08T00:00:00Z|Al-Taawoun|Al Shabab|not_started||
-2027-04-08T00:00:00Z|Al-Faisaly|Abha|not_started||
-2027-04-08T00:00:00Z|Neom SC|Al Hazem|not_started||
-2027-04-08T00:00:00Z|Al Ittihad|Al Hilal|not_started||
 2027-04-08T00:00:00Z|Al Qadsiah|Al Kholood|not_started||
-2027-04-08T00:00:00Z|Al Diriyah|Al Nassr FC|not_started||
-2027-04-08T00:00:00Z|Al Riyadh|Al-Fayha|not_started||
-2027-04-08T00:00:00Z|Al Khaleej|Al-Ettifaq|not_started||
 2027-04-08T00:00:00Z|Al Ahli|Al Fateh FC|not_started||
-2027-04-08T17:00:00Z|Al-Taawoun|Al Shabab|not_started||
+2027-04-08T00:00:00Z|Al Diriyah|Al Nassr FC|not_started||
+2027-04-08T00:00:00Z|Al Ittihad|Al Hilal|not_started||
+2027-04-08T00:00:00Z|Al Khaleej|Al-Ettifaq|not_started||
+2027-04-08T00:00:00Z|Al Riyadh|Al-Fayha|not_started||
+2027-04-08T00:00:00Z|Neom SC|Al Hazem|not_started||
+2027-04-08T00:00:00Z|Al-Faisaly|Abha|not_started||
 2027-04-08T17:00:00Z|Neom SC|Al Hazem|not_started||
+2027-04-08T17:00:00Z|Al Ahli|Al Fateh FC|not_started||
+2027-04-08T17:00:00Z|Al Diriyah|Al Nassr FC|not_started||
+2027-04-08T17:00:00Z|Al Ittihad|Al Hilal|not_started||
 2027-04-08T17:00:00Z|Al Khaleej|Al-Ettifaq|not_started||
 2027-04-08T17:00:00Z|Al Qadsiah|Al Kholood|not_started||
 2027-04-08T17:00:00Z|Al Riyadh|Al-Fayha|not_started||
 2027-04-08T17:00:00Z|Al-Faisaly|Abha|not_started||
-2027-04-08T17:00:00Z|Al Ittihad|Al Hilal|not_started||
-2027-04-08T17:00:00Z|Al Diriyah|Al Nassr FC|not_started||
-2027-04-08T17:00:00Z|Al Ahli|Al Fateh FC|not_started||
+2027-04-08T17:00:00Z|Al-Taawoun|Al Shabab|not_started||
+2027-04-15T00:00:00Z|Al Nassr FC|Al Ahli|not_started||
+2027-04-15T00:00:00Z|Abha|Al Qadsiah|not_started||
+2027-04-15T00:00:00Z|Al Hilal|Al Riyadh|not_started||
+2027-04-15T00:00:00Z|Al Fateh FC|Al Hazem|not_started||
+2027-04-15T00:00:00Z|Al-Taawoun|Al Diriyah|not_started||
 2027-04-15T00:00:00Z|Al-Fayha|Al Khaleej|not_started||
 2027-04-15T00:00:00Z|Al-Ettifaq|Neom SC|not_started||
-2027-04-15T00:00:00Z|Al Hilal|Al Riyadh|not_started||
-2027-04-15T00:00:00Z|Abha|Al Qadsiah|not_started||
-2027-04-15T00:00:00Z|Al Fateh FC|Al Hazem|not_started||
 2027-04-15T00:00:00Z|Al Kholood|Al-Faisaly|not_started||
-2027-04-15T00:00:00Z|Al Nassr FC|Al Ahli|not_started||
 2027-04-15T00:00:00Z|Al Shabab|Al Ittihad|not_started||
-2027-04-15T00:00:00Z|Al-Taawoun|Al Diriyah|not_started||
-2027-04-15T17:00:00Z|Al-Ettifaq|Neom SC|not_started||
-2027-04-15T17:00:00Z|Al Kholood|Al-Faisaly|not_started||
-2027-04-15T17:00:00Z|Al Shabab|Al Ittihad|not_started||
-2027-04-15T17:00:00Z|Al Fateh FC|Al Hazem|not_started||
-2027-04-15T17:00:00Z|Al Hilal|Al Riyadh|not_started||
 2027-04-15T17:00:00Z|Al Nassr FC|Al Ahli|not_started||
 2027-04-15T17:00:00Z|Abha|Al Qadsiah|not_started||
-2027-04-15T17:00:00Z|Al-Taawoun|Al Diriyah|not_started||
+2027-04-15T17:00:00Z|Al Fateh FC|Al Hazem|not_started||
+2027-04-15T17:00:00Z|Al Hilal|Al Riyadh|not_started||
+2027-04-15T17:00:00Z|Al Kholood|Al-Faisaly|not_started||
+2027-04-15T17:00:00Z|Al Shabab|Al Ittihad|not_started||
+2027-04-15T17:00:00Z|Al-Ettifaq|Neom SC|not_started||
 2027-04-15T17:00:00Z|Al-Fayha|Al Khaleej|not_started||
-2027-04-18T00:00:00Z|Al Ittihad|Al-Ettifaq|not_started||
-2027-04-18T00:00:00Z|Al Ahli|Al-Fayha|not_started||
-2027-04-18T00:00:00Z|Al Hazem|Al Hilal|not_started||
-2027-04-18T00:00:00Z|Al Khaleej|Al Fateh FC|not_started||
-2027-04-18T00:00:00Z|Al Kholood|Abha|not_started||
-2027-04-18T00:00:00Z|Al Qadsiah|Al-Taawoun|not_started||
+2027-04-15T17:00:00Z|Al-Taawoun|Al Diriyah|not_started||
 2027-04-18T00:00:00Z|Al Riyadh|Al Diriyah|not_started||
 2027-04-18T00:00:00Z|Al-Faisaly|Al Shabab|not_started||
 2027-04-18T00:00:00Z|Neom SC|Al Nassr FC|not_started||
+2027-04-18T00:00:00Z|Al Ahli|Al-Fayha|not_started||
+2027-04-18T00:00:00Z|Al Hazem|Al Hilal|not_started||
+2027-04-18T00:00:00Z|Al Ittihad|Al-Ettifaq|not_started||
+2027-04-18T00:00:00Z|Al Khaleej|Al Fateh FC|not_started||
+2027-04-18T00:00:00Z|Al Kholood|Abha|not_started||
+2027-04-18T00:00:00Z|Al Qadsiah|Al-Taawoun|not_started||
 2027-04-18T17:00:00Z|Al Hazem|Al Hilal|not_started||
-2027-04-18T17:00:00Z|Al Ittihad|Al-Ettifaq|not_started||
 2027-04-18T17:00:00Z|Al Khaleej|Al Fateh FC|not_started||
-2027-04-18T17:00:00Z|Al Kholood|Abha|not_started||
-2027-04-18T17:00:00Z|Al Qadsiah|Al-Taawoun|not_started||
-2027-04-18T17:00:00Z|Al Riyadh|Al Diriyah|not_started||
-2027-04-18T17:00:00Z|Al-Faisaly|Al Shabab|not_started||
-2027-04-18T17:00:00Z|Neom SC|Al Nassr FC|not_started||
 2027-04-18T17:00:00Z|Al Ahli|Al-Fayha|not_started||
-2027-04-22T00:00:00Z|Abha|Neom SC|not_started||
-2027-04-22T00:00:00Z|Al-Fayha|Al Hazem|not_started||
+2027-04-18T17:00:00Z|Al Kholood|Abha|not_started||
+2027-04-18T17:00:00Z|Al Riyadh|Al Diriyah|not_started||
+2027-04-18T17:00:00Z|Neom SC|Al Nassr FC|not_started||
+2027-04-18T17:00:00Z|Al-Faisaly|Al Shabab|not_started||
+2027-04-18T17:00:00Z|Al Ittihad|Al-Ettifaq|not_started||
+2027-04-18T17:00:00Z|Al Qadsiah|Al-Taawoun|not_started||
+2027-04-22T00:00:00Z|Al Diriyah|Al Ittihad|not_started||
 2027-04-22T00:00:00Z|Al-Ettifaq|Al Kholood|not_started||
+2027-04-22T00:00:00Z|Al-Taawoun|Al Riyadh|not_started||
+2027-04-22T00:00:00Z|Al-Fayha|Al Hazem|not_started||
 2027-04-22T00:00:00Z|Al Shabab|Al Fateh FC|not_started||
 2027-04-22T00:00:00Z|Al Nassr FC|Al-Faisaly|not_started||
 2027-04-22T00:00:00Z|Al Khaleej|Al Ahli|not_started||
 2027-04-22T00:00:00Z|Al Hilal|Al Qadsiah|not_started||
-2027-04-22T00:00:00Z|Al Diriyah|Al Ittihad|not_started||
-2027-04-22T00:00:00Z|Al-Taawoun|Al Riyadh|not_started||
+2027-04-22T00:00:00Z|Abha|Neom SC|not_started||
+2027-04-22T17:00:00Z|Abha|Neom SC|not_started||
+2027-04-22T17:00:00Z|Al Shabab|Al Fateh FC|not_started||
+2027-04-22T17:00:00Z|Al-Ettifaq|Al Kholood|not_started||
+2027-04-22T17:00:00Z|Al-Taawoun|Al Riyadh|not_started||
 2027-04-22T17:00:00Z|Al-Fayha|Al Hazem|not_started||
+2027-04-22T17:00:00Z|Al Nassr FC|Al-Faisaly|not_started||
+2027-04-22T17:00:00Z|Al Khaleej|Al Ahli|not_started||
 2027-04-22T17:00:00Z|Al Hilal|Al Qadsiah|not_started||
 2027-04-22T17:00:00Z|Al Diriyah|Al Ittihad|not_started||
-2027-04-22T17:00:00Z|Abha|Neom SC|not_started||
-2027-04-22T17:00:00Z|Al Khaleej|Al Ahli|not_started||
-2027-04-22T17:00:00Z|Al Nassr FC|Al-Faisaly|not_started||
-2027-04-22T17:00:00Z|Al Shabab|Al Fateh FC|not_started||
-2027-04-22T17:00:00Z|Al-Taawoun|Al Riyadh|not_started||
-2027-04-22T17:00:00Z|Al-Ettifaq|Al Kholood|not_started||
-2027-04-29T00:00:00Z|Al-Faisaly|Al-Fayha|not_started||
 2027-04-29T00:00:00Z|Neom SC|Al Diriyah|not_started||
+2027-04-29T00:00:00Z|Al Kholood|Al Nassr FC|not_started||
+2027-04-29T00:00:00Z|Al Ahli|Al Shabab|not_started||
 2027-04-29T00:00:00Z|Al Fateh FC|Al Hilal|not_started||
 2027-04-29T00:00:00Z|Al Hazem|Al Khaleej|not_started||
 2027-04-29T00:00:00Z|Al Ittihad|Abha|not_started||
-2027-04-29T00:00:00Z|Al-Ettifaq|Al-Taawoun|not_started||
 2027-04-29T00:00:00Z|Al Qadsiah|Al Riyadh|not_started||
-2027-04-29T00:00:00Z|Al Kholood|Al Nassr FC|not_started||
-2027-04-29T00:00:00Z|Al Ahli|Al Shabab|not_started||
-2027-04-29T17:00:00Z|Neom SC|Al Diriyah|not_started||
-2027-04-29T17:00:00Z|Al Ittihad|Abha|not_started||
+2027-04-29T00:00:00Z|Al-Ettifaq|Al-Taawoun|not_started||
+2027-04-29T00:00:00Z|Al-Faisaly|Al-Fayha|not_started||
 2027-04-29T17:00:00Z|Al Fateh FC|Al Hilal|not_started||
-2027-04-29T17:00:00Z|Al Hazem|Al Khaleej|not_started||
-2027-04-29T17:00:00Z|Al Kholood|Al Nassr FC|not_started||
-2027-04-29T17:00:00Z|Al Ahli|Al Shabab|not_started||
+2027-04-29T17:00:00Z|Al Ittihad|Abha|not_started||
+2027-04-29T17:00:00Z|Neom SC|Al Diriyah|not_started||
 2027-04-29T17:00:00Z|Al-Faisaly|Al-Fayha|not_started||
 2027-04-29T17:00:00Z|Al-Ettifaq|Al-Taawoun|not_started||
 2027-04-29T17:00:00Z|Al Qadsiah|Al Riyadh|not_started||
-2027-05-06T00:00:00Z|Al-Taawoun|Al Ahli|not_started||
-2027-05-06T00:00:00Z|Al Nassr FC|Al Hazem|not_started||
-2027-05-06T00:00:00Z|Al Khaleej|Al Kholood|not_started||
+2027-04-29T17:00:00Z|Al Ahli|Al Shabab|not_started||
+2027-04-29T17:00:00Z|Al Kholood|Al Nassr FC|not_started||
+2027-04-29T17:00:00Z|Al Hazem|Al Khaleej|not_started||
 2027-05-06T00:00:00Z|Al Hilal|Al-Ettifaq|not_started||
+2027-05-06T00:00:00Z|Al Khaleej|Al Kholood|not_started||
+2027-05-06T00:00:00Z|Al Nassr FC|Al Hazem|not_started||
 2027-05-06T00:00:00Z|Al Diriyah|Al-Faisaly|not_started||
-2027-05-06T00:00:00Z|Al-Fayha|Al Qadsiah|not_started||
 2027-05-06T00:00:00Z|Al Shabab|Abha|not_started||
+2027-05-06T00:00:00Z|Al-Fayha|Al Qadsiah|not_started||
+2027-05-06T00:00:00Z|Al-Taawoun|Al Ahli|not_started||
 2027-05-06T00:00:00Z|Neom SC|Al Ittihad|not_started||
 2027-05-06T00:00:00Z|Al Riyadh|Al Fateh FC|not_started||
-2027-05-06T17:00:00Z|Al-Fayha|Al Qadsiah|not_started||
-2027-05-06T17:00:00Z|Al Diriyah|Al-Faisaly|not_started||
 2027-05-06T17:00:00Z|Al Hilal|Al-Ettifaq|not_started||
-2027-05-06T17:00:00Z|Al Khaleej|Al Kholood|not_started||
-2027-05-06T17:00:00Z|Al Nassr FC|Al Hazem|not_started||
-2027-05-06T17:00:00Z|Al Riyadh|Al Fateh FC|not_started||
-2027-05-06T17:00:00Z|Al Shabab|Abha|not_started||
-2027-05-06T17:00:00Z|Al-Taawoun|Al Ahli|not_started||
 2027-05-06T17:00:00Z|Neom SC|Al Ittihad|not_started||
-2027-05-12T00:00:00Z|Al Fateh FC|Al-Fayha|not_started||
-2027-05-12T00:00:00Z|Al Hazem|Al Riyadh|not_started||
+2027-05-06T17:00:00Z|Al-Taawoun|Al Ahli|not_started||
+2027-05-06T17:00:00Z|Al-Fayha|Al Qadsiah|not_started||
+2027-05-06T17:00:00Z|Al Shabab|Abha|not_started||
+2027-05-06T17:00:00Z|Al Riyadh|Al Fateh FC|not_started||
+2027-05-06T17:00:00Z|Al Nassr FC|Al Hazem|not_started||
+2027-05-06T17:00:00Z|Al Khaleej|Al Kholood|not_started||
+2027-05-06T17:00:00Z|Al Diriyah|Al-Faisaly|not_started||
 2027-05-12T00:00:00Z|Al-Faisaly|Al Ahli|not_started||
-2027-05-12T00:00:00Z|Al Ittihad|Al Khaleej|not_started||
-2027-05-12T00:00:00Z|Al Qadsiah|Al Nassr FC|not_started||
-2027-05-12T00:00:00Z|Al Kholood|Neom SC|not_started||
+2027-05-12T00:00:00Z|Al Fateh FC|Al-Fayha|not_started||
 2027-05-12T00:00:00Z|Al Diriyah|Al Hilal|not_started||
 2027-05-12T00:00:00Z|Abha|Al-Taawoun|not_started||
+2027-05-12T00:00:00Z|Al Hazem|Al Riyadh|not_started||
+2027-05-12T00:00:00Z|Al Ittihad|Al Khaleej|not_started||
+2027-05-12T00:00:00Z|Al Kholood|Neom SC|not_started||
+2027-05-12T00:00:00Z|Al Qadsiah|Al Nassr FC|not_started||
 2027-05-12T00:00:00Z|Al-Ettifaq|Al Shabab|not_started||
+2027-05-12T17:00:00Z|Al Hazem|Al Riyadh|not_started||
+2027-05-12T17:00:00Z|Al-Faisaly|Al Ahli|not_started||
+2027-05-12T17:00:00Z|Abha|Al-Taawoun|not_started||
+2027-05-12T17:00:00Z|Al Diriyah|Al Hilal|not_started||
 2027-05-12T17:00:00Z|Al Fateh FC|Al-Fayha|not_started||
 2027-05-12T17:00:00Z|Al Ittihad|Al Khaleej|not_started||
 2027-05-12T17:00:00Z|Al Kholood|Neom SC|not_started||
 2027-05-12T17:00:00Z|Al Qadsiah|Al Nassr FC|not_started||
 2027-05-12T17:00:00Z|Al-Ettifaq|Al Shabab|not_started||
-2027-05-12T17:00:00Z|Al-Faisaly|Al Ahli|not_started||
-2027-05-12T17:00:00Z|Abha|Al-Taawoun|not_started||
-2027-05-12T17:00:00Z|Al Diriyah|Al Hilal|not_started||
-2027-05-12T17:00:00Z|Al Hazem|Al Riyadh|not_started||
+2027-05-20T00:00:00Z|Al-Fayha|Al Diriyah|not_started||
 2027-05-20T00:00:00Z|Al Ahli|Al Ittihad|not_started||
 2027-05-20T00:00:00Z|Al Riyadh|Abha|not_started||
-2027-05-20T00:00:00Z|Al-Fayha|Al Diriyah|not_started||
-2027-05-20T00:00:00Z|Al Shabab|Al Nassr FC|not_started||
-2027-05-20T00:00:00Z|Al Khaleej|Al-Faisaly|not_started||
+2027-05-20T00:00:00Z|Al Fateh FC|Al Qadsiah|not_started||
 2027-05-20T00:00:00Z|Al Hazem|Al-Ettifaq|not_started||
 2027-05-20T00:00:00Z|Al-Taawoun|Neom SC|not_started||
 2027-05-20T00:00:00Z|Al Hilal|Al Kholood|not_started||
-2027-05-20T00:00:00Z|Al Fateh FC|Al Qadsiah|not_started||
-2027-05-20T17:00:00Z|Al Hilal|Al Kholood|not_started||
-2027-05-20T17:00:00Z|Al Riyadh|Abha|not_started||
-2027-05-20T17:00:00Z|Al Shabab|Al Nassr FC|not_started||
-2027-05-20T17:00:00Z|Al-Fayha|Al Diriyah|not_started||
-2027-05-20T17:00:00Z|Al-Taawoun|Neom SC|not_started||
+2027-05-20T00:00:00Z|Al Khaleej|Al-Faisaly|not_started||
+2027-05-20T00:00:00Z|Al Shabab|Al Nassr FC|not_started||
 2027-05-20T17:00:00Z|Al Ahli|Al Ittihad|not_started||
 2027-05-20T17:00:00Z|Al Fateh FC|Al Qadsiah|not_started||
 2027-05-20T17:00:00Z|Al Hazem|Al-Ettifaq|not_started||
+2027-05-20T17:00:00Z|Al Hilal|Al Kholood|not_started||
 2027-05-20T17:00:00Z|Al Khaleej|Al-Faisaly|not_started||
-2027-05-24T00:00:00Z|Al Ittihad|Al Riyadh|not_started||
-2027-05-24T00:00:00Z|Al-Faisaly|Al-Taawoun|not_started||
-2027-05-24T00:00:00Z|Al Nassr FC|Al-Fayha|not_started||
+2027-05-20T17:00:00Z|Al Riyadh|Abha|not_started||
+2027-05-20T17:00:00Z|Al Shabab|Al Nassr FC|not_started||
+2027-05-20T17:00:00Z|Al-Taawoun|Neom SC|not_started||
+2027-05-20T17:00:00Z|Al-Fayha|Al Diriyah|not_started||
 2027-05-24T00:00:00Z|Al Kholood|Al Fateh FC|not_started||
+2027-05-24T00:00:00Z|Al Ittihad|Al Riyadh|not_started||
 2027-05-24T00:00:00Z|Al Diriyah|Al Khaleej|not_started||
 2027-05-24T00:00:00Z|Abha|Al Hilal|not_started||
-2027-05-24T00:00:00Z|Al Qadsiah|Al Hazem|not_started||
-2027-05-24T00:00:00Z|Neom SC|Al Shabab|not_started||
 2027-05-24T00:00:00Z|Al-Ettifaq|Al Ahli|not_started||
-2027-05-24T17:00:00Z|Neom SC|Al Shabab|not_started||
-2027-05-24T17:00:00Z|Al-Faisaly|Al-Taawoun|not_started||
-2027-05-24T17:00:00Z|Al-Ettifaq|Al Ahli|not_started||
+2027-05-24T00:00:00Z|Neom SC|Al Shabab|not_started||
+2027-05-24T00:00:00Z|Al Qadsiah|Al Hazem|not_started||
+2027-05-24T00:00:00Z|Al-Faisaly|Al-Taawoun|not_started||
+2027-05-24T00:00:00Z|Al Nassr FC|Al-Fayha|not_started||
 2027-05-24T17:00:00Z|Al Qadsiah|Al Hazem|not_started||
-2027-05-24T17:00:00Z|Al Nassr FC|Al-Fayha|not_started||
 2027-05-24T17:00:00Z|Al Ittihad|Al Riyadh|not_started||
 2027-05-24T17:00:00Z|Al Diriyah|Al Khaleej|not_started||
 2027-05-24T17:00:00Z|Abha|Al Hilal|not_started||
 2027-05-24T17:00:00Z|Al Kholood|Al Fateh FC|not_started||
+2027-05-24T17:00:00Z|Al-Ettifaq|Al Ahli|not_started||
+2027-05-24T17:00:00Z|Al-Faisaly|Al-Taawoun|not_started||
+2027-05-24T17:00:00Z|Neom SC|Al Shabab|not_started||
+2027-05-24T17:00:00Z|Al Nassr FC|Al-Fayha|not_started||
+2027-05-28T00:00:00Z|Al Hilal|Al Nassr FC|not_started||
 2027-05-28T00:00:00Z|Al Khaleej|Al Qadsiah|not_started||
-2027-05-28T00:00:00Z|Al Ahli|Neom SC|not_started||
 2027-05-28T00:00:00Z|Al Shabab|Al Diriyah|not_started||
 2027-05-28T00:00:00Z|Al Hazem|Al Kholood|not_started||
 2027-05-28T00:00:00Z|Al Fateh FC|Abha|not_started||
+2027-05-28T00:00:00Z|Al Ahli|Neom SC|not_started||
 2027-05-28T00:00:00Z|Al-Taawoun|Al Ittihad|not_started||
-2027-05-28T00:00:00Z|Al Hilal|Al Nassr FC|not_started||
-2027-05-28T00:00:00Z|Al-Fayha|Al-Ettifaq|not_started||
 2027-05-28T00:00:00Z|Al Riyadh|Al-Faisaly|not_started||
-2027-05-28T17:00:00Z|Al Hilal|Al Nassr FC|not_started||
+2027-05-28T00:00:00Z|Al-Fayha|Al-Ettifaq|not_started||
 2027-05-28T17:00:00Z|Al Fateh FC|Abha|not_started||
+2027-05-28T17:00:00Z|Al Hazem|Al Kholood|not_started||
+2027-05-28T17:00:00Z|Al Hilal|Al Nassr FC|not_started||
+2027-05-28T17:00:00Z|Al Khaleej|Al Qadsiah|not_started||
+2027-05-28T17:00:00Z|Al Riyadh|Al-Faisaly|not_started||
 2027-05-28T17:00:00Z|Al-Fayha|Al-Ettifaq|not_started||
 2027-05-28T17:00:00Z|Al Shabab|Al Diriyah|not_started||
 2027-05-28T17:00:00Z|Al-Taawoun|Al Ittihad|not_started||
 2027-05-28T17:00:00Z|Al Ahli|Neom SC|not_started||
-2027-05-28T17:00:00Z|Al Riyadh|Al-Faisaly|not_started||
-2027-05-28T17:00:00Z|Al Khaleej|Al Qadsiah|not_started||
-2027-05-28T17:00:00Z|Al Hazem|Al Kholood|not_started||

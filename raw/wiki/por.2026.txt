@@ -1,4 +1,4 @@
-<!--2026-12-29T20:43:41Z-->
+<!--2026-12-29T23:12:36Z-->
 {{Short description|93rd season of top-tier Portuguese football}}
 {{Use dmy dates|date=March 2024}}
 {{Infobox football league season
@@ -643,7 +643,7 @@ Notes:
 |win_AVF=6 |draw_AVF=3 |loss_AVF=6 |gf_AVF=20|ga_AVF=22 <!--Académico de Viseu--> 
 |win_ALV=5 |draw_ALV=3 |loss_ALV=7 |gf_ALV=21|ga_ALV=21 <!--Alverca-->
 |win_ARO=6 |draw_ARO=6 |loss_ARO=4 |gf_ARO=18|ga_ARO=14 <!--Arouca-->
-|win_BEN=13|draw_BEN=1 |loss_BEN=1 |gf_BEN=46|ga_BEN=14 <!--Benfica-->
+|win_BEN=14|draw_BEN=1 |loss_BEN=1 |gf_BEN=49|ga_BEN=15 <!--Benfica-->
 |win_BRA=8 |draw_BRA=3 |loss_BRA=5 |gf_BRA=24|ga_BRA=20 <!--Braga-->
 |win_CPI=2 |draw_CPI=6 |loss_CPI=8 |gf_CPI=12|ga_CPI=27 <!--Casa Pia-->
 |win_EST=1 |draw_EST=3 |loss_EST=10|gf_EST=9|ga_EST=26 <!--Estoril Praia-->
@@ -656,7 +656,7 @@ Notes:
 |win_POR=15 |draw_POR=1 |loss_POR=0 |gf_POR=41|ga_POR=13<!--Porto-->
 |win_RAV=3 |draw_RAV=3 |loss_RAV=9 |gf_RAV=15|ga_RAV=32 <!--Rio Ave-->
 |win_STC=8 |draw_STC=5 |loss_STC=3 |gf_STC=25|ga_STC=13<!--Santa Clara-->
-|win_SCP=10|draw_SCP=3 |loss_SCP=2 |gf_SCP=34|ga_SCP=16 <!--Sporting CP-->
+|win_SCP=10|draw_SCP=3 |loss_SCP=3 |gf_SCP=35|ga_SCP=19 <!--Sporting CP-->
 |win_VSC=3 |draw_VSC=6 |loss_VSC=6 |gf_VSC=15|ga_VSC=15 <!--Vitória de Guimarães-->
 
 <!--Status-->
@@ -860,7 +860,7 @@ Notes:
 |match_SLB_FCF= 4–0
 |match_SLB_GVF= 3–1
 |match_SLB_FCP= [[O Clássico|a]]
-|match_SLB_SCP= [[Derby de Lisboa|a]]
+|match_SLB_SCP= [[Derby de Lisboa|3–1]]
 |match_SLB_VSC= 2–0
 
 <!-- Braga -->
