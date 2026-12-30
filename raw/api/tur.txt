@@ -1,4 +1,4 @@
-# 2026/2027 2026-12-30T10:58:56.555Z
+# 2026/2027 2026-12-30T21:29:51.007Z
 2026-08-14T18:30:00Z|Galatasaray|Çorum FK|finished|2|2
 2026-08-15T16:00:00Z|Konyaspor|Rizespor|finished|0|1
 2026-08-15T16:00:00Z|Kasımpaşa|Trabzonspor|finished|1|1

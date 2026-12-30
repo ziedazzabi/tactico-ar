@@ -1,4 +1,4 @@
-<!--2026-12-28T01:23:47Z-->
+<!--2026-12-30T11:58:33Z-->
 {{Short description|Football tournament group stage}}
 
 The '''[[2026–27 AFC Champions League Elite]] league stage''' began on 14 September 2026 and will end on 16 February 2027.<ref name="calendar">{{cite web|url=https://assets.the-afc.com/downloads/calendars/AFC-Competitions-Calendar-(Jul-2026-Jun-2027)-upd-29Jul.pdf|title=AFC Competitions Calendar (Jul 2026 - Jun 2027)|website=the-AFC.com|publisher=Asian Football Confederation|access-date=30 July 2026}}</ref><ref name="cal-rev">{{cite web|title=ACL Elite LS - Match Schedule (updated)|url=https://assets.the-afc.com/2026-27_ACL_Elite/Downloads/Match_Schedule/AFC-Champions-League-Elite-202627---League-Stage-Match-Schedule---Sep6upd.pdf|date=12 October 2026|access-date=4 November 2026|website=the-AFC.com|publisher=Asian Football Confederation}}</ref>
@@ -1063,7 +1063,7 @@ The schedule of the league stage is as follows:
 |goals2     =
 *[[Amro Surag|Surag]] {{goal|50|o.g.}}
 *[[João Félix|Félix]] {{goal|89}}
-*[[Rakan Al-Ghamdi|R. Al-Ghamdi]] {{goal|90+6}}
+*R. Al-Ghamdi {{goal|90+6}}
 |stadium    = [[Thani bin Jassim Stadium]], [[Al Gharrafa]]
 |referee    = Choi Hyun-jai ([[Korea Football Association|South Korea]])
 |attendance = 25,124

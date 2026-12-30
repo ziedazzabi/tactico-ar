@@ -1,9 +1,10 @@
+eng: Fulham F.C. 1-2 Arsenal F.C. لم تُلعب بعد حسب الخدمة، حُذفت
+eng: Manchester United F.C. 2-0 Sunderland A.F.C. لم تُلعب بعد حسب الخدمة، حُذفت
 por: C.S. Marítimo 2-1 C.F. Estrela da Amadora لم تُلعب بعد حسب الخدمة، حُذفت
 tur: İstanbul Başakşehir F.K. 1-1 Eyüpspor لم تُلعب بعد حسب الخدمة، حُذفت
-tur: المصفوفة 144 أكثر من الجدول 143
 ksa: Al-Riyadh SC 2-0 Al Taawoun FC في ويكيبيديا، و2-1 في الخدمة
 ksa: Al-Ettifaq Club 0-1 Neom SC لم تُلعب بعد حسب الخدمة، حُذفت
 uae: فرق مع الجدول 60
-uae: المصفوفة 81 أكثر من الجدول 74
+uae: المصفوفة 84 أكثر من الجدول 74
 egy: Al Ittihad Alexandria Club 0-2 Modern Sport FC لم تُلعب بعد حسب الخدمة، حُذفت
 egy: المصفوفة 130 أكثر من الجدول 120

@@ -1,4 +1,4 @@
-<!--2026-12-30T03:16:56Z-->
+<!--2026-12-30T21:25:01Z-->
 {{Short description|Football season in England}}
 {{other uses}}
 {{Use British English|date=May 2026}}
@@ -519,7 +519,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |note_res_ELLS=The winners of the [[2026–27 FA Cup]] and the 5th-placed team both qualify for the Europa League. If the FA Cup winners finish in the top five, the 6th-placed team will qualify. If England are one of the two associations with the highest UEFA coefficient points, 5th place will qualify for the [[UEFA Champions League|Champions League]] and the other qualifying spots will move down one position.
 
 <!--Update match results here; these automatically generate the standings table. Don't forget to update the date (update parameter).-->
-|update=29 December 2026
+|update=30 December 2026
 
 |match_ARS_AVL=
 |match_ARS_BOU=4–1
@@ -701,7 +701,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_EVE_SUN=0–2
 |match_EVE_TOT=
 
-|match_FUL_ARS=
+|match_FUL_ARS=1–2
 |match_FUL_AVL=
 |match_FUL_BOU=1–2
 |match_FUL_BRE=[[West London derby|0–2]]
@@ -838,7 +838,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_MUN_MCI=[[Manchester derby|0–1]]
 |match_MUN_NEW=
 |match_MUN_NFO=2–0
-|match_MUN_SUN=
+|match_MUN_SUN=2–0
 |match_MUN_TOT=1–1
 
 |match_NEW_ARS=2–2

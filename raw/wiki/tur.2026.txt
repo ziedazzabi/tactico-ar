@@ -1,4 +1,4 @@
-<!--2026-12-28T06:32:07Z-->
+<!--2026-12-30T14:58:14Z-->
 {{Short description|69th season of top tier Turkish football league}}
 {{Infobox football league season
 | name = [[Süper Lig]]
@@ -874,10 +874,10 @@ All clubs can register foreign players up to 14 players, including U23 players (
 |result1=CLLS |result2=CL3Q |result3=EL2Q |result4=ECL2Q |result16=REL |result17=REL |result18=REL
 
 <!--Update team positions here-->
-|team_order = GAL, BEŞ, TRA, AME, FEN, KAS, KOC, BAŞ, RİZ, GÖZ, GEN, KON, ÇOR, ERZ, ALA, SAM, GAZ, EYÜ
+|team_order = GAL, BEŞ, TRA, AME, KOC, FEN, KAS, BAŞ, RİZ, GÖZ, GEN, KON, ÇOR, ERZ, ALA, SAM, GAZ, EYÜ
 
 <!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter).-->
-|update=20 December 2026
+|update=21 December 2026
 
 |win_ALA=3|draw_ALA=5 |loss_ALA=8 |gf_ALA=14 |ga_ALA=26 <!-- Alanyaspor -->
 |win_AME=10|draw_AME=3 |loss_AME=3 |gf_AME=38 |ga_AME=19 <!-- Amedspor -->
@@ -892,11 +892,11 @@ All clubs can register foreign players up to 14 players, including U23 players (
 |win_GEN=5|draw_GEN=3 |loss_GEN=8 |gf_GEN=17|ga_GEN=27 <!-- Gençlerbirliği -->
 |win_GÖZ=6|draw_GÖZ=4 |loss_GÖZ=6 |gf_GÖZ=27|ga_GÖZ=25<!-- Göztepe -->
 |win_KAS=7|draw_KAS=7 |loss_KAS=2 |gf_KAS=23|ga_KAS=16 <!-- Kasımpaşa -->
-|win_KOC=8|draw_KOC=3 |loss_KOC=4 |gf_KOC=20|ga_KOC=14 <!-- Kocaelispor -->
+|win_KOC=9|draw_KOC=3 |loss_KOC=4 |gf_KOC=21|ga_KOC=14 <!-- Kocaelispor -->
 |win_KON=5|draw_KON=2 |loss_KON=9 |gf_KON=14|ga_KON=22 <!-- Konyaspor -->
 |win_RİZ=7|draw_RİZ=2 |loss_RİZ=7 |gf_RİZ=22|ga_RİZ=24<!-- Rizespor -->
 |win_SAM=4|draw_SAM=2 |loss_SAM=10|gf_SAM=20 |ga_SAM=37 <!-- Samsunspor -->
-|win_TRA=11|draw_TRA=1 |loss_TRA=3 |gf_TRA=32 |ga_TRA=11 <!-- Trabzonspor -->
+|win_TRA=11|draw_TRA=1 |loss_TRA=4 |gf_TRA=32 |ga_TRA=12 <!-- Trabzonspor -->
 
 <!--Team definitions (wikilinks in table)-->
 | name_ALA = [[Alanyaspor]]

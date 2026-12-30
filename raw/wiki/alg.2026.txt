@@ -1,4 +1,4 @@
-<!--2026-12-29T21:07:34Z-->
+<!--2026-12-30T21:05:56Z-->
 {{Infobox football league season
 | name             = [[Algerian Ligue Professionnelle 1]]
 | image            = 
@@ -15,15 +15,15 @@
 | biggest_home_win = [[JS El Biar]] 4–0 [[JS Saoura]]<br>{{small|(18 September 2026)}}<br>[[ES Sétif]] 5–1 [[CS Constantine]]<br>{{small|(19 September 2026)}}<br>[[CS Constantine]] 4–0 [[US Biskra]]<br>{{small|(7 October 2026)}}
 | biggest_away_win = [[CS Constantine]] 2–4 [[JS El Biar]]<br>{{small|(17 October 2026)}}
 | highest_scoring  = [[ASO Chlef]] 3–3 [[CR Belouizdad]]<br>{{small|(5 September 2026)}}<br>[[ES Sétif]] 5–1 [[CS Constantine]]<br>{{small|(19 September 2026)}}<br>[[CS Constantine]] 2–4 [[JS El Biar]]<br>{{small|(17 October 2026)}}<br>[[MC Alger]] 3–3 [[JS Saoura]]<br>{{small|(29 December 2026)}}
-| matches          = 102
-| goals            = 197
+| matches          = 103
+| goals            = 199
 | longest_winning_run = [[CR Belouizdad]]<br>[[Olympique Akbou]]<br>(4 matches)
 | longest_unbeaten_run = [[Olympique Akbou]]<br>(9 matches)
 | longest_winless_run = [[US Biskra]]<br>(12 matches)
 | longest_losing_run = [[CS Constantine]]<br>(5 matches)
 | prev_season      = [[2025–26 Algerian Ligue Professionnelle 1|2025–26]]
 | next_season      = 
-| updated          = 29 December 2026
+| updated          = 30 December 2026
 }}
 The '''2026–27 Algerian Ligue Professionnelle 1''' is the 65th season of the [[Algerian Ligue Professionnelle 1]] since its establishment in 1962. A total of 16 teams contest the league. It began on 3 September 2026 and will conclude on 29 May 2027.<ref>{{cite web |url=https://www.competition.dz/actualites/ligue-1/deuil-national-de-trois-jours-le-coup-denvoi-de-la-ligue-1-mobilis-reporte.html |title=Deuil national de trois jours: le coup d’envoi de la Ligue 1 Mobilis reporté |website=competition.dz |date=27 August 2026 |access-date=27 August 2026}}</ref><ref>{{cite web |url=https://lagazettedufennec.com/ligue-1-mobilis-lalgerie-en-deuil-la-1re-journee-du-championnat-reportee/ |title=Ligue 1 Mobilis : l’Algérie en deuil, la 1re journée du championnat reportée |website=lagazettedufennec.com |date=27 August 2026 |access-date=27 August 2026}}</ref><ref>{{cite web |url=https://news.radioalgerie.dz/fr/node/93040 |title=Ligue 1 Mobilis : la FAF annonce le report de la première journée en raison du deuil national |website=radioalgerie.dz |date=27 August 2026 |access-date=27 August 2026}}</ref> 
 The league fixtures were announced on 3 August 2026.<ref>{{cite web |url=https://www.competition.dz/chrono/ligue-1-mobilis-le-calendrier-de-la-saison-2026-2027-devoile.html |title=Ligue 1 Mobilis : le calendrier de la saison 2026-2027 dévoilé |website=competition.dz |date=3 August 2026 |access-date=3 August 2026}}</ref>
@@ -551,16 +551,16 @@ The league fixtures were announced on 3 August 2026.<ref>{{cite web |url=https:/
 |source=[https://www.lfp.dz/en/ranking lfp.dz]
 
 <!--Update team positions here-->
-|team_order= JSK, OA, USMA, CRB, MCA, MBR, MCO, JSEB, CSC, JSS, CRT, ESS, ESBA, USMK, USB, ASO
+|team_order= JSK, CRB, OA, USMA, MCA, MBR, MCO, CSC, JSEB, JSS, CRT, ESS, ESBA, USMK, USB, ASO
 
 <!--Head-to-head-->
 
 <!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
-|update=29 December 2026
+|update=30 December 2026
 |win_ASO =1 |draw_ASO =6 |loss_ASO =6 |gf_ASO =11|ga_ASO =18|status_ASO=  <!-- ASO Chlef -->
-|win_CRB =7 |draw_CRB =3 |loss_CRB =1 |gf_CRB =16|ga_CRB =10|status_CRB=  <!-- CR Belouizdad -->
+|win_CRB =7 |draw_CRB =4 |loss_CRB =1 |gf_CRB =17|ga_CRB =11|status_CRB=  <!-- CR Belouizdad -->
 |win_CRT =3 |draw_CRT =5 |loss_CRT =5 |gf_CRT =10|ga_CRT =16|status_CRT=  <!-- CR Témouchent -->
-|win_CSC =5 |draw_CSC =1 |loss_CSC =6 |gf_CSC =15|ga_CSC =18|status_CSC=  <!-- CS Constantine -->
+|win_CSC =5 |draw_CSC =2 |loss_CSC =6 |gf_CSC =16|ga_CSC =19|status_CSC=  <!-- CS Constantine -->
 |win_ESBA=2 |draw_ESBA=6 |loss_ESBA=5 |gf_ESBA=9 |ga_ESBA=14|status_ESBA= <!-- ES Ben Aknoun -->
 |win_ESS =2 |draw_ESS =7 |loss_ESS =4 |gf_ESS =14|ga_ESS =13|status_ESS=  <!-- ES Sétif -->
 |win_JSEB=4 |draw_JSEB=4 |loss_JSEB=5 |gf_JSEB=15|ga_JSEB=13|status_JSEB= <!-- JS El Biar -->
@@ -614,7 +614,7 @@ The league fixtures were announced on 3 August 2026.<ref>{{cite web |url=https:/
 ==Results==
 {{#invoke:sports results|main
 |source=[https://www.lfp.dz/en/calendar lfp.dz]
-|update=29 December 2026
+|update=30 December 2026
 
 |matches_style=FBR|solid_cell=grey
 |team1= ASO |team2= CRB  |team3= CRT  |team4= CSC  |team5= ESBA |team6= ESS |team7=JSEB  |team8= JSK  
@@ -640,7 +640,7 @@ The league fixtures were announced on 3 August 2026.<ref>{{cite web |url=https:/
 |name_CRB=[[CR Belouizdad]]
 |match_CRB_ASO= 
 |match_CRB_CRT= 
-|match_CRB_CSC= 
+|match_CRB_CSC= 1–1
 |match_CRB_ESBA= 
 |match_CRB_ESS= 1–0
 |match_CRB_JSEB= 
@@ -897,18 +897,18 @@ The league fixtures were announced on 3 August 2026.<ref>{{cite web |url=https:/
 ==Clubs season-progress==
 {{#invoke:sports rbr table|table|legendpos=b
 |source=[https://www.lfp.dz/en/calendar lfp.dz]
-|update=29 December 2026
+|update=30 December 2026
 
 |team1= ASO |team2= CRB  |team3= CRT  |team4= CSC  |team5= ESBA |team6= ESS |team7=JSEB  |team8= JSK  
 |team9= JSS |team10= MBR |team11=MCA  |team12=MCO  |team13= OA  |team14=USB |team15=USMA |team16=USMK 
 |name_ASO=[[ASO Chlef]]
 | pos_ASO=D/L/L/L/D/D/D/L/D/W/L/L/D/////////////////
 |name_CRB=[[CR Belouizdad]]
-| pos_CRB=D/W/W/W/W/W/D/W/W/L///D/////////////////
+| pos_CRB=D/W/W/W/W/W/D/W/W/L/D//D/////////////////
 |name_CRT=[[CR Témouchent]]
 | pos_CRT=D/L/W/L/L/D/W/D/D/D/L/W/L/////////////////
 |name_CSC=[[CS Constantine]]
-| pos_CSC=D/W/L/W/L/L/L/L/L/W//W/W/////////////////
+| pos_CSC=D/W/L/W/L/L/L/L/L/W/D/W/W/////////////////
 |name_ESBA=[[ES Ben Aknoun]]
 | pos_ESBA=W/D/D/D/L/L/D/D/L/L/W/L/D/////////////////
 |name_ESS=[[ES Sétif]]
@@ -942,7 +942,7 @@ The league fixtures were announced on 3 August 2026.<ref>{{cite web |url=https:/
 
 ==Positions by round==
 {{#invoke:sports rbr table|table|legendpos=br
-|updated=29 December 2026
+|updated=30 December 2026
 |source=[https://www.lfp.dz/en/ranking lfp.dz]
 
 |team1= ASO |team2= CRB  |team3= CRT  |team4= CSC  |team5= ESBA |team6= ESS |team7=JSEB  |team8= JSK  
@@ -950,33 +950,33 @@ The league fixtures were announced on 3 August 2026.<ref>{{cite web |url=https:/
 |name_ASO=[[ASO Chlef]]
 | pos_ASO=5/14/16/16/15/14/14/14/15/13/14/15/16/////////////////
 |name_CRB=[[CR Belouizdad]]
-| pos_CRB=6/4/3/2/1/1/1/1/1/1////////////////////
+| pos_CRB=6/4/3/2/1/1/1/1/1/1/1///////////////////
 |name_CRT=[[CR Témouchent]]
-| pos_CRT=7/13/8/12/13/13/9/9/10/10///11/////////////////
+| pos_CRT=7/13/8/12/13/13/9/9/10/10/11/9/11/////////////////
 |name_CSC=[[CS Constantine]]
-| pos_CSC=8/1/7/3/7/8/11/12/14/11////////////////////
+| pos_CSC=8/1/7/3/7/8/11/12/14/11/12/10/8/////////////////
 |name_ESBA=[[ES Ben Aknoun]]
-| pos_ESBA=3/5/5/7/10/12/10/11/11/12//12/13/////////////////
+| pos_ESBA=3/5/5/7/10/12/10/11/11/12/10/12/13/////////////////
 |name_ESS=[[ES Sétif]]
-| pos_ESS=13/15/9/9/11/10/12/8/9/9///12/////////////////
+| pos_ESS=13/15/9/9/11/10/12/8/9/9/9/11/12/////////////////
 |name_JSEB=[[JS El Biar]]
-| pos_JSEB=15/16/10/10/12/7/8/10/8/8/8///////////////////
+| pos_JSEB=15/16/10/10/12/7/8/10/8/8/8/8/9/////////////////
 |name_JSK=[[JS Kabylie]]
 | pos_JSK=4/6/6/5/6/6/3/3/3/2/3///////////////////
 |name_JSS=[[JS Saoura]]
 | pos_JSS=9/11/15/14/14/15/15/15/13/15/13/13/10/////////////////
 |name_MBR=[[MB Rouissat]]
-| pos_MBR=14/7/13/8/5/5/6/6/5/5/4//6/////////////////
+| pos_MBR=14/7/13/8/5/5/6/6/5/5/4///////////////////
 |name_MCA=[[MC Alger]]
-| pos_MCA=1/2/1/1/2/4/2/2/4/4/6//5/////////////////
+| pos_MCA=1/2/1/1/2/4/2/2/4/4/6///////////////////
 |name_MCO=[[MC Oran]]
 | pos_MCO=16/8/4/6/4/3/5/5/6/6/7///////////////////
 |name_OA=[[Olympique Akbou]]
-| pos_OA=2/9/12/11/8/9/7/7/7/7/5///////////////////
+| pos_OA=2/9/12/11/8/9/7/7/7/7/5/4/3/////////////////
 |name_USB=[[US Biskra]]
 | pos_USB=10/10/14/15/16/16/16/16/16/16/16/16/15/////////////////
 |name_USMA=[[USM Alger]]
-| pos_USMA=11/3/2/4/3/2/4/4/2/3////////////////////
+| pos_USMA=11/3/2/4/3/2/4/4/2/3/2/3/4/////////////////
 |name_USMK= [[USM Khenchela]]
 | pos_USMK=12/12/11/13/9/11/13/13/12/14/15/14/14/////////////////
 <!-- -->
@@ -1025,7 +1025,7 @@ The league fixtures were announced on 3 August 2026.<ref>{{cite web |url=https:/
 |[[JS Kabylie]]
 |}
 
-<small>Updated to games played on 29 December 2026.<br> Source: [https://www.lfp.dz/en/statistics lfp.dz]</small>
+<small>Updated to games played on 30 December 2026.<br> Source: [https://www.lfp.dz/en/statistics lfp.dz]</small>
 
 ===Hat-tricks===
 <!--NO LIVE UPDATES, PLEASE WAIT UNTIL SOURCES UPDATED-->
