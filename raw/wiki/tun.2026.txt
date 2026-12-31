@@ -1,4 +1,4 @@
-<!--2026-12-27T22:47:59Z-->
+<!--2026-12-31T13:03:17Z-->
 {{Infobox football league season
 |name                        = [[Tunisian Ligue Professionnelle 1]]
 |season                      = 2026–27
@@ -537,37 +537,37 @@ The '''2026–27 [[Tunisian Ligue Professionnelle 1]]''' (''Tunisian Professiona
 {{#invoke:sports rbr table|table|legendpos=br
 
 |name_ASM = [[AS Marsa]]
-| pos_ASM = 12/12/14/11/ / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_ASM = 12/12/14/ / / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_CA  = [[Club Africain]]
-| pos_CA  =  3/ 2/ / / / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_CA  =  3/ 2/ 5/ 1/ / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_CAB = [[CA Bizertin]]
-| pos_CAB =  4/ 3/ / / / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_CAB =  5/ 3/ 4/ / / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_CSHL= [[CS Hammam-Lif]]
-| pos_CSHL= 13/16/16/16/ / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_CSHL= 15/16/16/16/ / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_CSS = [[CS Sfaxien]]
-| pos_CSS =  7/ 5/ / / / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_CSS =  7/ 5/ 7/ 4/ / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_ESHS= [[ES Hammam Sousse]]
 | pos_ESHS=  9/13/15/15/ / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_ESM = [[ES Métlaoui]]
-| pos_ESM = 14/14/ /12/ / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_ESM = 13/14/11/ / / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_ESS = [[Étoile Sportive du Sahel|Étoile du Sahel]]
-| pos_ESS = 11/ 7/ /10/ / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_ESS = 11/10/ 8/ / / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_EST = [[Espérance Sportive de Tunis|Espérance de Tunis]]
-| pos_EST =  2/10/ / / / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_EST =  2/ 8/ 6/ 2/ / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_ESZ = [[ES Zarzis]]
-| pos_ESZ =  5/ 9/ /13/ / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_ESZ =  4/ 9/12/ / / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_JSO = [[JS El Omrane]]
-| pos_JSO = 16/ 8/ / / / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_JSO = 16/ 7/ 9/ / / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_OB  = [[Olympique Béja]]
-| pos_OB  = 15/15/13/14/ / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_OB  = 14/15/13/ / / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_PSS = [[PS Sakiet Eddaïer]]
-| pos_PSS =  1/ 4/ / / / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_PSS =  1/ 4/ 1/ 6/ / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_ST  = [[Stade Tunisien]]
-| pos_ST  =  8/11/ / / / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_ST  =  8/11/10/ / / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_USBG= [[US Ben Guerdane]]
-| pos_USBG=  6/ 1/ / / / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_USBG=  6/ 1/ 2/ 3/ / / / / / / / / / / / / / / / / / / / / / / / / /
 |name_USM = [[US Monastir (football)|US Monastir]]
-| pos_USM = 10/ 6/ / / / / / / / / / / / / / / / / / / / / / / / / / / /
+| pos_USM = 10/ 6/ 3/ 5/ / / / / / / / / / / / / / / / / / / / / / / / / /
 <!-- -->
 |team1=ASM |team2=CA |team3=CAB |team4=CSHL |team5=CSS |team6=ESHS |team7=ESM |team8=ESS |team9=EST |team10=ESZ |team11=JSO |team12=OB |team13=PSS |team14=ST |team15=USBG |team16=USM
 <!-- -->
