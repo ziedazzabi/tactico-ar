@@ -1,4 +1,4 @@
-<!--2026-12-18T08:48:05Z-->
+<!--2026-12-31T00:02:33Z-->
 {{Short description|89th season of the Ligue 1}}
 {{Use dmy dates|date=April 2026}}
 {{Infobox football league season
@@ -17,18 +17,18 @@
 | matches = 126
 | goals = 368
 | top_goalscorer = [[Esteban Lepaul]]<br>(12 goals)
-| biggest_home_win = [[Olympique de Marseille|Marseille]] 4–0 [[RC Strasbourg Alsace|Strasbourg]]<br>(21 August 2026)<br>[[Olympique Lyonnais|Lyon]] 4–0 [[Stade Rennais FC|Rennes]]<br>(19 September 2026)<br>[[Stade Brestois 29|Brest]] 5–1 [[Angers SCO|Angers]]<br>(10 October 2026)<br>Strasbourg 5–1 [[AJ Auxerre|Auxerre]]<br>(1 November 2026)
+| biggest_home_win = [[Olympique de Marseille|Marseille]] 4–0 [[RC Strasbourg Alsace|Strasbourg]]<br>(21 August 2026)<br>[[Olympique Lyonnais|Lyon]] 4–0 [[Stade Rennais FC|Rennes]]<br>(19 September 2026)<br>[[Stade Brestois 29|Brest]] 5–1 [[Angers SCO|Angers]]<br>(10 October 2026)<br>Strasbourg 5–1 [[AJ Auxerre|Auxerre]]<br>(1 November 2026)<br>[[Paris FC]] 4–0 Angers<br>(22 November 2026)
 | biggest_away_win = [[ES Troyes AC|Troyes]] 2–6 Strasbourg<br>(6 September 2026)<br>[[Le Havre AC|Le Havre]] 1–5 [[Paris Saint-Germain FC|Paris Saint-Germain]]<br>(30 October 2026)
 | highest_scoring = Troyes 2–6 Strasbourg<br>(6 September 2026)
-| longest_winning_run = Paris Saint-Germain<br>(9 matches)
-| longest_unbeaten_run = Paris Saint-Germain<br>(9 matches)
+| longest_winning_run = Paris Saint-Germain<br>(11 matches)
+| longest_unbeaten_run = Paris Saint-Germain<br>(11 matches)
 | longest_winless_run = Le Havre<br>(12 matches)
 | longest_losing_run = Le Havre<br>(8 matches)
 | highest_attendance = 65,089<br>Marseille 4–0 Strasbourg<br>(21 August 2026)<ref name="attendance">{{cite web|title=Ligue 1 2026/2027 – Attendance|url=https://www.worldfootball.net/competition/co71/france-ligue-1/se122403/2026-2027/attendance/|access-date=20 September 2026|website=WorldFootball.net}}</ref>
 | lowest_attendance = 5,294<br>Monaco 2–2 [[Toulouse FC|Toulouse]]<br>(10 October 2026)<ref name="attendance"/>
 | calculated_attendance =  {{#expr: <!--Matchweek 1--> + 65089 + 38115 + 19809 + 0 + 25837 + 11655 + 12330 + 18956 + 28255 <!--Matchweek 2--> + 47793 + 29000 + 15044 + 13701 + 12711 + 39841 + 16373 + 25727 + 7080 <!--Matchweek 3--> + 19453 + 36278 + 46945 + 37356 + 15984 + 19266 + 12260 + 11594 + 55955 <!--Matchweek 4--> + 28384 + 30770 + 15656 + 15850 + 13549 + 17992 + 43058 + 22622 + 14944 <!--Matchweek 5--> + 8035 + 17236 + 9876 + 18741 + 42919 + 19171 + 15086 + 19405 + 61499 <!--Matchweek 6--> + 38153 + 41268 + 13510 + 14072 + 5294 + 47926 + 19812 + 27005 + 19022 <!--Matchweek 7--> + 19230 + 31331 + 40779 + 14928 + 10553 + 16867 + 15626 + 19237 + 43633 <!--Matchweek 8--> + 13036 + 37819 + 11041 + 12655 + 15966 + 51767 + 27860 + 23499 + 47926 <!--Matchweek 9--> + 23714 + 18573 + 45632 + 9994 + 30668 + 40579 + 19087 + 39094 + 14075 <!--Matchweek 10--> + 19030 + 15488 + 47807 + 26368 + 11389 + 13588 + 14808 + 21462 + 38170 <!--Matchweek 11--> + 9686 + 34503 + 37385 + 45070 + 4868 + 30591 + 16255 + 16358 + 53065 <!--Matchweek 12--> + 14130 + 10848 + 15980 + 21729 + 16585 + 40938 + 17224 + 21630 + 42325 <!--Matchweek 13--> + 31922 + 41921 + 37817 + 29572 + 17418 + 3378 + 13124 + 25540 + 53917 <!--Matchweek 14--> + 14144 + 47718 + 12525 + 13201 + 14687 + 21050 + 15367 + 27167 + 49554 }}  
 | prev_season = [[2025–26 Ligue 1|2025–26]]
-| next_season = 2027–28
+| next_season = ''2027–28''
 | updated = 13 December 2026
 }}
 
@@ -753,7 +753,7 @@ A total of eighteen teams are participating in the 2026–27 edition of the Ligu
 
 ===Discipline===
 ====Player====
-* Most yellow cards: '''5'''<ref>{{cite web|url=https://ligue1.com/en/data-zone/ligue1mcdonalds/season-stats/players/yellowCards|title=Ligue 1 player yellow cards 2026–2027|website=Ligue 1|date=31 August 2026}}</ref>
+* Most yellow cards: '''6'''<ref>{{cite web|url=https://ligue1.com/en/data-zone/ligue1mcdonalds/season-stats/players/yellowCards|title=Ligue 1 player yellow cards 2026–2027|website=Ligue 1|date=31 August 2026}}</ref>
 **{{flagicon|CIV}} [[Junior Diaz (footballer, born 2003)|Junior Diaz]] (Troyes)
 
 * Most red cards: '''1'''<ref>{{cite web|url=https://ligue1.com/en/data-zone/ligue1mcdonalds/season-stats/players/redCards|title=Ligue 1 player red cards 2026–2027|website=Ligue 1|date=31 August 2026}}</ref>

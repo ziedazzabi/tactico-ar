@@ -1,4 +1,4 @@
-<!--2026-12-30T21:25:01Z-->
+<!--2026-12-31T07:55:17Z-->
 {{Short description|Football season in England}}
 {{other uses}}
 {{Use British English|date=May 2026}}
@@ -15,8 +15,8 @@
 | continental_cup2_qualifiers = 
 | continental_cup3 = [[2027–28 UEFA Conference League|Conference League]]
 | continental_cup3_qualifiers = 
-| matches = 173
-| goals = 482
+| matches = 180
+| goals = 508
 | best_player = 
 | top_goalscorer = [[Erling Haaland]]<br/>(16 goals)
 | top_goalscorer_section = Top scorers
@@ -25,21 +25,21 @@
 | biggest_away_win = [[Coventry City F.C.|Coventry City]] 0–6<br/>[[Aston Villa F.C.|Aston Villa]]<br/>(13 December 2026)
 | highest_scoring = [[Manchester City F.C.|Manchester City]] 5–3<br/>[[Sunderland A.F.C.|Sunderland]]<br/>(20 September 2026) [[Manchester United F.C.|Manchester United]] 4–4<br/>Aston Villa<br/>(8 November 2026)
 | longest_winning_run = 7 games<br/>Manchester City
-| longest_unbeaten_run = 13 games<br/>Aston Villa
-| longest_winless_run = 11 games<br/>[[Ipswich Town F.C.|Ipswich Town]]<br/>Manchester United
+| longest_unbeaten_run = 13 games<br/>[[Arsenal F.C.|Arsenal]]<br/>Aston Villa
+| longest_winless_run = 12 games<br/>[[Ipswich Town F.C.|Ipswich Town]]
 | longest_losing_run = 7 games<br/>Crystal Palace
 | highest_attendance = 74,161<br/>Manchester United 0–1 Manchester City<br/>(13 September 2026)
 | lowest_attendance = 11,135<br/>[[AFC Bournemouth|Bournemouth]] 1–1 [[Everton F.C.|Everton]]<br/>(29 August 2026)
-| total_attendance = {{formatnum:{{#expr: <!--Matchweek 1--> + 60098 + 24470 + 51820 + 29669 + 30739 + 17180 + 31746 + 60645 + 52630 + 27461 <!--Matchweek 2--> + 25149 + 60415 + 11135 + 31239 + 61025 + 39494 + 35974 + 46781 + 74148 + 36804 <!--Matchweek 3--> + 30019 + 52643 + 17131 + 31661 + 27014 + 60765 + 30686 + 24425 + 52302 + 60240 <!--Matchweek 4--> + 36714 + 11183 + 39352 + 25122 + 60160 + 60477 + 46861 + 31492 + 74161 + 36693 <!--Matchweek 5--> + 17193 + 60920 + 31944 + 52008 + 52647 + 30666 + 11316 + 36462 + 60312 + 27563 <!--Matchweek 6--> + 60315 + 36636 + 39676 + 29445 + 47196 + 74129 + 25120 + 24458 + 60338 + 30811 <!--Matchweek 7--> + 52271 + 17232 + 27531 + 60817 + 52626 + 12004 + 31440 + 36983 + 30893 + 60913 <!--Matchweek 8--> + 29198 + 36743 + 60207 + 31449 + 39402 + 25018 + 24259 + 60404 + 74142 + 46182 <!--Matchweek 9--> + 39503 + 12041 + 17108 + 31455 + 24459 + 60503 + 60549 + 34649 + 60406 + 52279 <!--Matchweek 10--> + 52395 + 36924 + 60285 + 27367 + 30762 + 31629 + 25176 + 29396 + 46388 + 74149 <!--Matchweek 11--> + 60038 + 36701 + 12067 + 39573 + 31209 + 61533 + 52661 + 24461 + 60343 + 17168 <!--Matchweek 12--> + 30851 + 36896 + 74026 + 29158 + 52681 + 31759 + 25035 + 27331 + 46223 + 60243 <!--Matchweek 13--> + 29200 + 39270 + 24450 + 60417 + 55224 + 35646 + 12079 + 17109 + 52627 + 60616 <!--Matchweek 14--> + 39619 + 36212 + 12081 + 36724 + 74111 + 30571 + 17190 + 51226 + 52667 + 61581 <!--Matchweek 15--> + 27278 + 29312 + 60414 + 60356 + 60170 + 30943 + 44858 + 31572 + 25165 + 24466 <!--Matchweek 16--> + 17187 + 12124 + 36151 + 60018 + 60409 + 31660 + 30800 + 43559 + 60259 + 39699 <!--Matchweek 17--> + 36701 + 0 + 27338 + 28362 + 61112 + 24470 + 52473 + 31729 + 74118 + 25173 <!--Matchweek 18--> + 24468 + 61489 + 0}}}}
-| average_attendance = {{formatnum:{{#expr:((6886425/171) round 0)}}}}
+| total_attendance = {{formatnum:{{#expr: <!--Matchweek 1--> + 60098 + 24470 + 51820 + 29669 + 30739 + 17180 + 31746 + 60645 + 52630 + 27461 <!--Matchweek 2--> + 25149 + 60415 + 11135 + 31239 + 61025 + 39494 + 35974 + 46781 + 74148 + 36804 <!--Matchweek 3--> + 30019 + 52643 + 17131 + 31661 + 27014 + 60765 + 30686 + 24425 + 52302 + 60240 <!--Matchweek 4--> + 36714 + 11183 + 39352 + 25122 + 60160 + 60477 + 46861 + 31492 + 74161 + 36693 <!--Matchweek 5--> + 17193 + 60920 + 31944 + 52008 + 52647 + 30666 + 11316 + 36462 + 60312 + 27563 <!--Matchweek 6--> + 60315 + 36636 + 39676 + 29445 + 47196 + 74129 + 25120 + 24458 + 60338 + 30811 <!--Matchweek 7--> + 52271 + 17232 + 27531 + 60817 + 52626 + 12004 + 31440 + 36983 + 30893 + 60913 <!--Matchweek 8--> + 29198 + 36743 + 60207 + 31449 + 39402 + 25018 + 24259 + 60404 + 74142 + 46182 <!--Matchweek 9--> + 39503 + 12041 + 17108 + 31455 + 24459 + 60503 + 60549 + 34649 + 60406 + 52279 <!--Matchweek 10--> + 52395 + 36924 + 60285 + 27367 + 30762 + 31629 + 25176 + 29396 + 46388 + 74149 <!--Matchweek 11--> + 60038 + 36701 + 12067 + 39573 + 31209 + 61533 + 52661 + 24461 + 60343 + 17168 <!--Matchweek 12--> + 30851 + 36896 + 74026 + 29158 + 52681 + 31759 + 25035 + 27331 + 46223 + 60243 <!--Matchweek 13--> + 29200 + 39270 + 24450 + 60417 + 55224 + 35646 + 12079 + 17109 + 52627 + 60616 <!--Matchweek 14--> + 39619 + 36212 + 12081 + 36724 + 74111 + 30571 + 17190 + 51226 + 52667 + 61581 <!--Matchweek 15--> + 27278 + 29312 + 60414 + 60356 + 60170 + 30943 + 44858 + 31572 + 25165 + 24466 <!--Matchweek 16--> + 17187 + 12124 + 36151 + 60018 + 60409 + 31660 + 30800 + 43559 + 60259 + 39699 <!--Matchweek 17--> + 36701 + 0 + 27338 + 28362 + 61112 + 24470 + 52473 + 31729 + 74118 + 25173 <!--Matchweek 18--> + 24468 + 61489 + 52420 + 31428 + 0 + 27568 + 74091 + 52616 + 36888 + 29697}}}}
+| average_attendance = {{formatnum:{{#expr:((7191133/178) round 0)}}}}
 | prev_season = [[2025–26 Premier League|2025–26]]
 | next_season = ''2027–28''
-| updated = 29 December 2026
+| updated = 30 December 2026
 }}
 
 The '''2026–27 Premier League''' is the 35th season of the [[Premier League]] and the 128th season of {{nowrap|top-flight}} [[English football]] overall. The season began on 21 August 2026 and is scheduled to conclude on 30 May 2027. The full list of fixtures was released at 10:00 BST on 19 June 2026. 
 
-The 2026–27 season consists of 33 weekend and five midweek rounds of matches.<ref name=":0">{{Cite web |date=21 November 2025 |title=Dates for 2026/27 Premier League season confirmed |url=https://www.premierleague.com/en/news/4468487/dates-for-202627-premier-league-season-confirmed |access-date=23 February 2026 |publisher=Premier League |language=en}}</ref> The summer transfer window opened on 15 June 2026 and closed at 23:00 BST on 1 September 2026. The winter transfer window will open on 1 January 2027 and close at 23:00 GMT on 1 February 2027.<ref>{{Cite web |date=22 May 2026 |title=When does summer 2026 Premier League transfer window open and close? |url=https://www.premierleague.com/en/news/4664145/when-does-summer-2026-premier-league-transfer-window-open-and-close/ |access-date=29 August 2026|publisher=Premier League }}</ref>
+The 2026–27 season consists of 33 weekend and five midweek rounds of matches.<ref name=":0">{{Cite web |date=21 November 2025 |title=Dates for 2026/27 Premier League season confirmed |url=https://www.premierleague.com/en/news/4468487/dates-for-202627-premier-league-season-confirmed |access-date=23 February 2026 |publisher=Premier League |language=en}}</ref> The summer transfer window opened on 15 June and closed at 23:00 BST on 1 September 2026. The winter transfer window will open on 1 January and close at 23:00 GMT on 1 February 2027.<ref>{{Cite web |date=22 May 2026 |title=When does summer 2026 Premier League transfer window open and close? |url=https://www.premierleague.com/en/news/4664145/when-does-summer-2026-premier-league-transfer-window-open-and-close/ |access-date=29 August 2026|publisher=Premier League }}</ref>
 
 [[Arsenal F.C.|Arsenal]] are the defending champions.<ref>{{Cite web |date=19 May 2026 |title=Arsenal win first Premier League title in 22 years after Man City draw |url=https://www.espn.co.uk/football/story/_/id/48813813/arsenal-win-premier-league-title-2026-manchester-city-bournemouth |access-date=21 August 2026 |website=ESPN}}</ref>
 
@@ -553,7 +553,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_AVL_HUL=
 |match_AVL_IPS=
 |match_AVL_LEE=2–0
-|match_AVL_LIV=
+|match_AVL_LIV=2–5
 |match_AVL_MCI=2–1
 |match_AVL_MUN=
 |match_AVL_NEW=
@@ -644,7 +644,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_COV_ARS=
 |match_COV_AVL=0–6
 |match_COV_BOU=
-|match_COV_BRE=
+|match_COV_BRE=1–3
 |match_COV_BHA=0–5
 |match_COV_CHE=1–3
 |match_COV_CRY=3–2
@@ -663,7 +663,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 
 |match_CRY_ARS=1–1
 |match_CRY_AVL=
-|match_CRY_BOU=
+|match_CRY_BOU=0–2
 |match_CRY_BRE=
 |match_CRY_BHA=[[Brighton & Hove Albion F.C.–Crystal Palace F.C. rivalry|a]]
 |match_CRY_CHE=
@@ -746,7 +746,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_IPS_BOU=1–2
 |match_IPS_BRE=0–0
 |match_IPS_BHA=
-|match_IPS_CHE=
+|match_IPS_CHE=0–4
 |match_IPS_COV=
 |match_IPS_CRY=
 |match_IPS_EVE=
@@ -857,7 +857,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_NEW_LIV=2–2
 |match_NEW_MCI=1–2
 |match_NEW_MUN=2–1
-|match_NEW_NFO=
+|match_NEW_NFO=2–2
 |match_NEW_SUN=[[Tyne–Wear derby|0–1]]
 |match_NEW_TOT=
 
@@ -925,7 +925,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 </onlyinclude>
 
 ==Season statistics==
-{{updated|29 December 2026}}
+{{updated|30 December 2026}}
 ===Top scorers===
 {| class="wikitable" style="text-align:center"
 |-
@@ -944,28 +944,31 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | align="left" | Leeds United
 | 11
 |-
-| 3
-| align="left" | {{#invoke:flag|icon|SEN}} [[Nicolas Jackson]]
-| align="left" rowspan="2" | Aston Villa
-| 10
-|-
-| rowspan="3" | 4
-| align="left" | {{#invoke:flag|icon|BRA}} [[Alysson (footballer, born 2006)|Alysson]] 
-| rowspan="3" | 8
-|-
+| rowspan="2" | 3
 | align="left" | {{#invoke:flag|icon|ENG}} [[Harvey Barnes]]
 | align="left" | Newcastle United
+| rowspan="2" | 10
 |-
+| align="left" | {{#invoke:flag|icon|SEN}} [[Nicolas Jackson]]
+| align="left" | Aston Villa
+|-
+| 5
 | align="left" | {{#invoke:flag|icon|BRA}} [[João Pedro (footballer, born 2001)|João Pedro]]
 | align="left" | Chelsea
+| 9
 |-
-| rowspan="5" | 7
-| align="left" | {{#invoke:flag|icon|FRA}} [[Thierno Barry (footballer, born 2002)|Thierno Barry]]
-| align="left" | Everton
-| rowspan="5" | 7
+| rowspan="2" | 6
+| align="left" | {{#invoke:flag|icon|BRA}} [[Alysson (footballer, born 2006)|Alysson]] 
+| align="left" | Aston Villa
+| rowspan="2" | 8
 |-
 | align="left" | {{#invoke:flag|icon|POR}} [[Bruno Fernandes]]
 | align="left" | Manchester United
+|-
+| rowspan="4" | 8
+| align="left" | {{#invoke:flag|icon|FRA}} [[Thierno Barry (footballer, born 2002)|Thierno Barry]]
+| align="left" | Everton
+| rowspan="4" | 7
 |-
 | align="left" | {{#invoke:flag|icon|GER}} [[Kai Havertz]]
 | align="left" | Arsenal
@@ -997,13 +1000,12 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |-
 | {{#invoke:flag|icon|SEN}} [[Nicolas Jackson]]
 | Aston Villa
-| Coventry City
+| rowspan="2" | Coventry City
 | 6–0 (A)<ref>{{#invoke:cite|web|title=Jackson scores hat-trick as Villa hit SIX at Coventry|url=https://www.premierleague.com/en/match/2645337|publisher=Premier League|date=13 December 2026|access-date=13 December 2026}}</ref>
 | 13 December 2026
 |-
 | {{#invoke:flag|icon|BRA}} [[João Pedro (footballer, born 2001)|João Pedro]]
 | Chelsea
-| Coventry City
 | 3–1 (A)<ref>{{#invoke:cite|web|title=Coventry City vs Chelsea Match Preview & Report|url=https://www.premierleague.com/en/match/2645356|publisher=Premier League|date=27 December 2026|access-date=27 December 2026}}</ref>
 | 27 December 2026
 |}
@@ -1033,13 +1035,16 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | align="left" | {{#invoke:flag|icon|ESP}} [[David Raya]]
 | align="left" | Arsenal
 |-
-| rowspan="5" | 5
+| rowspan="6" | 5
 | align="left" | {{#invoke:flag|icon|BRA}} [[Alisson Becker|Alisson]]
 | align="left" | Liverpool
-| rowspan="5" | 6
+| rowspan="6" | 6
 |-
 | align="left" | {{#invoke:flag|icon|IRL}} [[Caoimhín Kelleher]]
 | align="left" | Brentford
+|-
+| align="left" | {{#invoke:flag|icon|SRB}} [[Đorđe Petrović (footballer)|Đorđe Petrović]]
+| align="left" | Bournemouth
 |-
 | align="left" | {{#invoke:flag|icon|NED}} [[Robin Roefs]]
 | align="left" | Sunderland
@@ -1049,14 +1054,6 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |-
 | align="left" | {{#invoke:flag|icon|GRE}} [[Konstantinos Tzolakis]]
 | align="left" | Hull City
-|-
-| rowspan="2" | 10
-| align="left" | {{#invoke:flag|icon|SRB}} [[Đorđe Petrović (footballer)|Đorđe Petrović]]
-| align="left" | Bournemouth
-| rowspan="2" | 5
-|-
-| align="left" | {{#invoke:flag|icon|ENG}} [[Jordan Pickford]]
-| align="left" | Everton
 |}
 
 ===Discipline===
@@ -1071,7 +1068,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 * Most yellow cards: '''55'''<ref name="Yellow cards">{{#invoke:cite|web|title=Premier League Top Club Stats – Yellow Cards|url=https://www.premierleague.com/en/stats/top/clubs/yellow-cards/2026-27|publisher=Premier League|access-date=12 September 2026}}</ref>
 **Hull City
 
-* Fewest yellow cards: '''20'''<ref name="Yellow cards"/>
+* Fewest yellow cards: '''21'''<ref name="Yellow cards"/>
 **Coventry City
 
 * Most red cards: '''4'''<ref name="Red cards">{{#invoke:cite|web|title=Premier League Top Club Stats – Red Cards|url=https://www.premierleague.com/en/stats/top/clubs/total-red-cards/2026-27|publisher=Premier League|access-date=13 September 2026}}</ref>

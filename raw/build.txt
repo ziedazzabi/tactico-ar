@@ -1,5 +1,3 @@
-eng: Fulham F.C. 1-2 Arsenal F.C. لم تُلعب بعد حسب الخدمة، حُذفت
-eng: Manchester United F.C. 2-0 Sunderland A.F.C. لم تُلعب بعد حسب الخدمة، حُذفت
 por: C.S. Marítimo 2-1 C.F. Estrela da Amadora لم تُلعب بعد حسب الخدمة، حُذفت
 tur: İstanbul Başakşehir F.K. 1-1 Eyüpspor لم تُلعب بعد حسب الخدمة، حُذفت
 ksa: Al-Riyadh SC 2-0 Al Taawoun FC في ويكيبيديا، و2-1 في الخدمة

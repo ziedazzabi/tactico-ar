@@ -1,4 +1,4 @@
-# 2026/2027 2026-12-30T21:29:50.331Z
+# 2026/2027 2026-12-31T11:20:14.661Z
 2026-08-07T18:00:00Z|Cambuur|Excelsior|finished|0|4
 2026-08-08T14:30:00Z|NEC Nijmegen|Telstar|finished|1|2
 2026-08-08T16:45:00Z|Go Ahead Eagles|Willem II|finished|4|1
@@ -37,8 +37,8 @@
 2026-09-05T18:00:00Z|Ajax|PSV Eindhoven|finished|1|3
 2026-09-05T19:00:00Z|Willem II|Excelsior|finished|0|3
 2026-09-06T10:15:00Z|FC Groningen|FC Twente|finished|2|2
-2026-09-06T12:30:00Z|Telstar|Cambuur|finished|2|2
 2026-09-06T12:30:00Z|SC Heerenveen|AZ Alkmaar|finished|2|3
+2026-09-06T12:30:00Z|Telstar|Cambuur|finished|2|2
 2026-09-06T14:45:00Z|ADO Den Haag|Fortuna Sittard|finished|2|3
 2026-09-08T12:00:00Z|FC Utrecht|Go Ahead Eagles|finished|3|3
 2026-09-08T16:45:00Z|NEC Nijmegen|Excelsior|finished|2|2
@@ -59,8 +59,8 @@
 2026-09-19T18:00:00Z|Ajax|Excelsior|finished|2|2
 2026-09-19T19:00:00Z|Willem II|Fortuna Sittard|finished|0|1
 2026-09-20T10:15:00Z|Feyenoord|FC Utrecht|finished|5|0
-2026-09-20T12:30:00Z|FC Twente|PSV Eindhoven|finished|3|2
 2026-09-20T12:30:00Z|AZ Alkmaar|Telstar|finished|1|0
+2026-09-20T12:30:00Z|FC Twente|PSV Eindhoven|finished|3|2
 2026-09-20T14:45:00Z|NEC Nijmegen|Go Ahead Eagles|finished|1|1
 2026-10-09T18:00:00Z|PSV Eindhoven|SC Heerenveen|finished|2|0
 2026-10-10T14:30:00Z|Go Ahead Eagles|Sparta Rotterdam|finished|3|3
@@ -68,8 +68,8 @@
 2026-10-10T18:00:00Z|Fortuna Sittard|FC Twente|finished|1|1
 2026-10-10T19:00:00Z|Ajax|NEC Nijmegen|finished|1|1
 2026-10-11T10:15:00Z|FC Utrecht|Willem II|finished|3|1
-2026-10-11T12:30:00Z|Telstar|ADO Den Haag|finished|2|2
 2026-10-11T12:30:00Z|PEC Zwolle|Cambuur|finished|0|1
+2026-10-11T12:30:00Z|Telstar|ADO Den Haag|finished|2|2
 2026-10-11T14:45:00Z|Excelsior|FC Groningen|finished|1|5
 2026-10-16T18:00:00Z|SC Heerenveen|Excelsior|finished|4|0
 2026-10-17T14:30:00Z|ADO Den Haag|PSV Eindhoven|finished|2|1
@@ -78,22 +78,22 @@
 2026-10-18T10:15:00Z|PEC Zwolle|Go Ahead Eagles|finished|4|1
 2026-10-18T12:30:00Z|Cambuur|AZ Alkmaar|finished|2|2
 2026-10-18T14:45:00Z|FC Groningen|Ajax|finished|2|5
-2026-10-18T18:00:00Z|NEC Nijmegen|Fortuna Sittard|finished|2|2
 2026-10-18T18:00:00Z|FC Twente|FC Utrecht|finished|1|2
+2026-10-18T18:00:00Z|NEC Nijmegen|Fortuna Sittard|finished|2|2
 2026-10-23T18:00:00Z|Go Ahead Eagles|Telstar|finished|3|2
 2026-10-24T14:30:00Z|FC Utrecht|PEC Zwolle|finished|1|1
 2026-10-24T16:45:00Z|Willem II|Cambuur|finished|1|6
 2026-10-24T19:00:00Z|ADO Den Haag|SC Heerenveen|finished|2|3
 2026-10-25T11:15:00Z|Fortuna Sittard|Excelsior|finished|1|0
-2026-10-25T13:30:00Z|PSV Eindhoven|Feyenoord|finished|1|1
 2026-10-25T13:30:00Z|NEC Nijmegen|FC Groningen|finished|2|2
+2026-10-25T13:30:00Z|PSV Eindhoven|Feyenoord|finished|1|1
 2026-10-25T15:45:00Z|Sparta Rotterdam|Ajax|finished|1|2
 2026-10-25T19:00:00Z|AZ Alkmaar|FC Twente|finished|0|2
 2026-10-31T15:30:00Z|Feyenoord|Fortuna Sittard|finished|1|1
 2026-10-31T17:45:00Z|PSV Eindhoven|Willem II|finished|7|0
 2026-10-31T17:45:00Z|SC Heerenveen|NEC Nijmegen|finished|1|0
-2026-10-31T20:00:00Z|Ajax|AZ Alkmaar|finished|1|0
 2026-10-31T20:00:00Z|Cambuur|Go Ahead Eagles|finished|4|0
+2026-10-31T20:00:00Z|Ajax|AZ Alkmaar|finished|1|0
 2026-11-01T11:15:00Z|PEC Zwolle|ADO Den Haag|finished|1|0
 2026-11-01T13:30:00Z|Excelsior|FC Twente|finished|0|9
 2026-11-01T13:30:00Z|Telstar|FC Utrecht|finished|4|2
@@ -121,8 +121,8 @@
 2026-11-28T17:45:00Z|PSV Eindhoven|Go Ahead Eagles|finished|4|0
 2026-11-28T20:00:00Z|Cambuur|Sparta Rotterdam|finished|2|2
 2026-11-29T11:15:00Z|ADO Den Haag|FC Utrecht|finished|3|4
-2026-11-29T13:30:00Z|Fortuna Sittard|SC Heerenveen|finished|1|2
 2026-11-29T13:30:00Z|Feyenoord|Ajax|finished|1|1
+2026-11-29T13:30:00Z|Fortuna Sittard|SC Heerenveen|finished|1|2
 2026-11-29T15:45:00Z|PEC Zwolle|AZ Alkmaar|finished|1|1
 2026-11-29T19:00:00Z|NEC Nijmegen|FC Twente|finished|0|1
 2026-12-04T19:00:00Z|Telstar|FC Groningen|finished|1|1
@@ -156,8 +156,8 @@
 2027-01-09T19:00:00Z|Willem II|Ajax|not_started||
 2027-01-09T20:00:00Z|AZ Alkmaar|SC Heerenveen|not_started||
 2027-01-10T11:15:00Z|NEC Nijmegen|Cambuur|not_started||
-2027-01-10T13:30:00Z|Feyenoord|PSV Eindhoven|not_started||
 2027-01-10T13:30:00Z|ADO Den Haag|Telstar|not_started||
+2027-01-10T13:30:00Z|Feyenoord|PSV Eindhoven|not_started||
 2027-01-10T15:45:00Z|FC Groningen|Go Ahead Eagles|not_started||
 2027-01-16T15:30:00Z|Telstar|NEC Nijmegen|not_started||
 2027-01-16T17:45:00Z|Excelsior|Feyenoord|not_started||
@@ -180,8 +180,8 @@
 2027-01-30T19:00:00Z|Willem II|PSV Eindhoven|not_started||
 2027-01-30T20:00:00Z|PEC Zwolle|Fortuna Sittard|not_started||
 2027-01-31T11:15:00Z|SC Heerenveen|Ajax|not_started||
-2027-01-31T13:30:00Z|AZ Alkmaar|Feyenoord|not_started||
 2027-01-31T13:30:00Z|FC Twente|Cambuur|not_started||
+2027-01-31T13:30:00Z|AZ Alkmaar|Feyenoord|not_started||
 2027-01-31T15:45:00Z|FC Groningen|NEC Nijmegen|not_started||
 2027-02-05T17:45:00Z|FC Twente|Sparta Rotterdam|not_started||
 2027-02-05T20:00:00Z|ADO Den Haag|Excelsior|not_started||
@@ -221,16 +221,16 @@
 2027-03-06T19:00:00Z|FC Groningen|Telstar|not_started||
 2027-03-06T20:00:00Z|Feyenoord|SC Heerenveen|not_started||
 2027-03-07T11:15:00Z|ADO Den Haag|Ajax|not_started||
-2027-03-07T13:30:00Z|Sparta Rotterdam|Cambuur|not_started||
 2027-03-07T13:30:00Z|PEC Zwolle|Willem II|not_started||
+2027-03-07T13:30:00Z|Sparta Rotterdam|Cambuur|not_started||
 2027-03-07T15:45:00Z|Fortuna Sittard|NEC Nijmegen|not_started||
 2027-03-12T19:00:00Z|SC Heerenveen|Fortuna Sittard|not_started||
 2027-03-13T15:30:00Z|FC Utrecht|FC Groningen|not_started||
 2027-03-13T17:45:00Z|Go Ahead Eagles|Feyenoord|not_started||
 2027-03-13T20:00:00Z|Telstar|PSV Eindhoven|not_started||
 2027-03-14T11:15:00Z|Cambuur|ADO Den Haag|not_started||
-2027-03-14T13:30:00Z|Excelsior|NEC Nijmegen|not_started||
 2027-03-14T13:30:00Z|AZ Alkmaar|Sparta Rotterdam|not_started||
+2027-03-14T13:30:00Z|Excelsior|NEC Nijmegen|not_started||
 2027-03-14T15:45:00Z|Ajax|PEC Zwolle|not_started||
 2027-03-14T19:00:00Z|Willem II|FC Twente|not_started||
 2027-03-19T19:00:00Z|FC Utrecht|Sparta Rotterdam|not_started||
@@ -239,13 +239,13 @@
 2027-03-20T19:00:00Z|FC Groningen|PSV Eindhoven|not_started||
 2027-03-20T20:00:00Z|PEC Zwolle|SC Heerenveen|not_started||
 2027-03-21T11:15:00Z|Feyenoord|Cambuur|not_started||
-2027-03-21T13:30:00Z|FC Twente|Go Ahead Eagles|not_started||
 2027-03-21T13:30:00Z|AZ Alkmaar|Excelsior|not_started||
+2027-03-21T13:30:00Z|FC Twente|Go Ahead Eagles|not_started||
 2027-03-21T15:45:00Z|NEC Nijmegen|Ajax|not_started||
 2027-04-03T14:30:00Z|Fortuna Sittard|Feyenoord|not_started||
 2027-04-03T16:45:00Z|Go Ahead Eagles|NEC Nijmegen|not_started||
-2027-04-03T18:00:00Z|Cambuur|Telstar|not_started||
 2027-04-03T18:00:00Z|PSV Eindhoven|AZ Alkmaar|not_started||
+2027-04-03T18:00:00Z|Cambuur|Telstar|not_started||
 2027-04-03T19:00:00Z|Excelsior|PEC Zwolle|not_started||
 2027-04-04T10:15:00Z|Willem II|FC Utrecht|not_started||
 2027-04-04T12:30:00Z|Sparta Rotterdam|ADO Den Haag|not_started||
@@ -256,8 +256,8 @@
 2027-04-10T16:45:00Z|PEC Zwolle|PSV Eindhoven|not_started||
 2027-04-10T19:00:00Z|Sparta Rotterdam|Go Ahead Eagles|not_started||
 2027-04-11T10:15:00Z|ADO Den Haag|Feyenoord|not_started||
-2027-04-11T12:30:00Z|NEC Nijmegen|SC Heerenveen|not_started||
 2027-04-11T12:30:00Z|FC Utrecht|Ajax|not_started||
+2027-04-11T12:30:00Z|NEC Nijmegen|SC Heerenveen|not_started||
 2027-04-11T14:45:00Z|Willem II|AZ Alkmaar|not_started||
 2027-04-11T18:00:00Z|Telstar|FC Twente|not_started||
 2027-04-23T18:00:00Z|FC Twente|NEC Nijmegen|not_started||
@@ -266,8 +266,8 @@
 2027-04-24T18:00:00Z|Feyenoord|Sparta Rotterdam|not_started||
 2027-04-24T19:00:00Z|PEC Zwolle|Telstar|not_started||
 2027-04-25T10:15:00Z|Go Ahead Eagles|FC Utrecht|not_started||
-2027-04-25T12:30:00Z|PSV Eindhoven|Ajax|not_started||
 2027-04-25T12:30:00Z|Excelsior|Willem II|not_started||
+2027-04-25T12:30:00Z|PSV Eindhoven|Ajax|not_started||
 2027-04-25T14:45:00Z|SC Heerenveen|ADO Den Haag|not_started||
 2027-04-30T18:00:00Z|Excelsior|Cambuur|not_started||
 2027-05-01T14:30:00Z|Feyenoord|Willem II|not_started||
@@ -280,28 +280,28 @@
 2027-05-02T14:45:00Z|Ajax|Fortuna Sittard|not_started||
 2027-05-08T14:30:00Z|ADO Den Haag|NEC Nijmegen|not_started||
 2027-05-08T16:45:00Z|PEC Zwolle|Sparta Rotterdam|not_started||
-2027-05-08T18:00:00Z|PSV Eindhoven|Excelsior|not_started||
 2027-05-08T18:00:00Z|Willem II|Telstar|not_started||
+2027-05-08T18:00:00Z|PSV Eindhoven|Excelsior|not_started||
 2027-05-08T19:00:00Z|Fortuna Sittard|Go Ahead Eagles|not_started||
 2027-05-09T10:15:00Z|FC Utrecht|Feyenoord|not_started||
 2027-05-09T12:30:00Z|Cambuur|SC Heerenveen|not_started||
 2027-05-09T12:30:00Z|AZ Alkmaar|Ajax|not_started||
 2027-05-09T14:45:00Z|FC Twente|FC Groningen|not_started||
-2027-05-16T12:30:00Z|Ajax|Sparta Rotterdam|not_started||
-2027-05-16T12:30:00Z|AZ Alkmaar|PEC Zwolle|not_started||
-2027-05-16T12:30:00Z|PSV Eindhoven|NEC Nijmegen|not_started||
-2027-05-16T12:30:00Z|Go Ahead Eagles|SC Heerenveen|not_started||
-2027-05-16T12:30:00Z|Fortuna Sittard|Willem II|not_started||
-2027-05-16T12:30:00Z|FC Utrecht|Telstar|not_started||
-2027-05-16T12:30:00Z|Excelsior|ADO Den Haag|not_started||
-2027-05-16T12:30:00Z|FC Twente|Feyenoord|not_started||
 2027-05-16T12:30:00Z|FC Groningen|Cambuur|not_started||
+2027-05-16T12:30:00Z|FC Twente|Feyenoord|not_started||
+2027-05-16T12:30:00Z|FC Utrecht|Telstar|not_started||
+2027-05-16T12:30:00Z|PSV Eindhoven|NEC Nijmegen|not_started||
+2027-05-16T12:30:00Z|Fortuna Sittard|Willem II|not_started||
+2027-05-16T12:30:00Z|Ajax|Sparta Rotterdam|not_started||
+2027-05-16T12:30:00Z|Excelsior|ADO Den Haag|not_started||
+2027-05-16T12:30:00Z|AZ Alkmaar|PEC Zwolle|not_started||
+2027-05-16T12:30:00Z|Go Ahead Eagles|SC Heerenveen|not_started||
 2027-05-23T12:30:00Z|Sparta Rotterdam|Fortuna Sittard|not_started||
 2027-05-23T12:30:00Z|PEC Zwolle|FC Twente|not_started||
-2027-05-23T12:30:00Z|Feyenoord|FC Groningen|not_started||
 2027-05-23T12:30:00Z|SC Heerenveen|PSV Eindhoven|not_started||
 2027-05-23T12:30:00Z|Telstar|Excelsior|not_started||
-2027-05-23T12:30:00Z|Willem II|Go Ahead Eagles|not_started||
 2027-05-23T12:30:00Z|ADO Den Haag|AZ Alkmaar|not_started||
 2027-05-23T12:30:00Z|Cambuur|Ajax|not_started||
+2027-05-23T12:30:00Z|Willem II|Go Ahead Eagles|not_started||
+2027-05-23T12:30:00Z|Feyenoord|FC Groningen|not_started||
 2027-05-23T12:30:00Z|NEC Nijmegen|FC Utrecht|not_started||

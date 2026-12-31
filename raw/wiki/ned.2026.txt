@@ -1,4 +1,4 @@
-<!--2026-12-25T22:40:13Z-->
+<!--2026-12-31T05:39:45Z-->
 {{about|the men's competition|the women's competition|2026–27 Eredivisie (women)}}{{Infobox football league season
 | image = VriendenLoterij Eredivisie Logo.png
 | image_size = 
@@ -504,7 +504,7 @@ position
 |-
 | [[NEC Nijmegen|NEC]]
 | data-sort-value="van Schaik, Wilco" | {{#invoke:flag|icon|NED}} {{ill|Wilco van Schaik|nl}}
-| data-sort-value="Schreuder, Dick" | {{#invoke:flag|icon|NED}} [[Dick Schreuder]]
+| data-sort-value="Titz, Christian" | {{#invoke:flag|icon|GER}} [[Christian Titz]]
 | data-sort-value="Chery, Tjaronn" | {{#invoke:flag|icon|SUR}} [[Tjaronn Chery]]
 | {{ill|Robey Sportswear|lt=Robey|it||nl|Robey}}
 | [[Nexperia]]

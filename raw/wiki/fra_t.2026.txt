@@ -1,4 +1,4 @@
-<!--2026-12-18T10:11:05Z-->
+<!--2026-12-30T23:52:58Z-->
 <noinclude>{{main|2026–27 Ligue 1}}'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.
 </noinclude>{{#invoke:Sports table|main|style=WDL
 |source=[https://ligue1.com/en/competitions/ligue1mcdonalds/standings Ligue 1]
@@ -157,7 +157,7 @@
 | match_LEN_LIL = [[Derby du Nord|a]]
 | match_LEN_LOR = 0–1
 | match_LEN_OL = 2–1
-| match_LEN_OM = 1-2
+| match_LEN_OM = 1–2
 | match_LEN_ASM = 
 | match_LEN_NIC = 
 | match_LEN_PFC = 2–1

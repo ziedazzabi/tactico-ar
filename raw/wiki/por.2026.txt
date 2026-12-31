@@ -1,4 +1,4 @@
-<!--2026-12-29T23:12:36Z-->
+<!--2026-12-30T22:54:01Z-->
 {{Short description|93rd season of top-tier Portuguese football}}
 {{Use dmy dates|date=March 2024}}
 {{Infobox football league season
@@ -17,7 +17,7 @@
 | continental_cup3_qualifiers = 
 | matches = 125
 | goals = 343
-| top_goalscorer = [[Vangelis Pavlidis]]<br>(16 goals)
+| top_goalscorer = [[Vangelis Pavlidis]]<br>(19 goals)
 | best_player = 
 | biggest_home_win = [[Vitória S.C.|Vitória de Guimarães]] 5–0 [[C.S. Marítimo|Marítimo]]<br>(23 October 2026)
 | biggest_away_win = [[Casa Pia A.C.|Casa Pia]] 0–7 [[S.L. Benfica|Benfica]]<br>(17 August 2026)
@@ -639,14 +639,14 @@ Notes:
 <!--Points deductions-->
 
 <!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
-|update=29 December 2026
+|update=30 December 2026
 |win_AVF=6 |draw_AVF=3 |loss_AVF=6 |gf_AVF=20|ga_AVF=22 <!--Académico de Viseu--> 
-|win_ALV=5 |draw_ALV=3 |loss_ALV=7 |gf_ALV=21|ga_ALV=21 <!--Alverca-->
+|win_ALV=5 |draw_ALV=4 |loss_ALV=7 |gf_ALV=22|ga_ALV=22 <!--Alverca-->
 |win_ARO=6 |draw_ARO=6 |loss_ARO=4 |gf_ARO=18|ga_ARO=14 <!--Arouca-->
 |win_BEN=14|draw_BEN=1 |loss_BEN=1 |gf_BEN=49|ga_BEN=15 <!--Benfica-->
 |win_BRA=8 |draw_BRA=3 |loss_BRA=5 |gf_BRA=24|ga_BRA=20 <!--Braga-->
 |win_CPI=2 |draw_CPI=6 |loss_CPI=8 |gf_CPI=12|ga_CPI=27 <!--Casa Pia-->
-|win_EST=1 |draw_EST=3 |loss_EST=10|gf_EST=9|ga_EST=26 <!--Estoril Praia-->
+|win_EST=1 |draw_EST=4 |loss_EST=10|gf_EST=10|ga_EST=27 <!--Estoril Praia-->
 |win_AMA=3 |draw_AMA=6 |loss_AMA=7 |gf_AMA=22|ga_AMA=31 <!--Estrela da Amadora-->
 |win_FAM=4 |draw_FAM=6 |loss_FAM=6 |gf_FAM=25|ga_FAM=27 <!--Famalicão-->
 |win_GIL=7 |draw_GIL=4 |loss_GIL=5 |gf_GIL=16|ga_GIL=15<!--Gil Vicente-->
@@ -703,11 +703,13 @@ Notes:
 {{#invoke:sports rbr table|table|sortable=y|legendpos=br|labelnowrap=y
 |update = 22 December 2026
 |source=[https://ligaportugal.pt/ Liga Portugal]
-|pos1_rnd16_color=green1 <!-- temp -->
 |pos1_rnd17_color=green1 <!-- temp -->
 |pos1_rnd18_color=green1 <!-- temp -->
-|pos2_rnd16_color=green1 <!-- temp -->
+|pos1_rnd19_color=green1 <!-- temp -->
+|pos1_rnd20_color=green1 <!-- temp -->
 |pos2_rnd17_color=green1 <!-- temp -->
+|pos2_rnd18_color=green1 <!-- temp -->
+|pos2_rnd19_color=green1 <!-- temp -->
 |pos18_rnd16_color=red1 <!-- temp -->
 <!--Update team positions here-->
 |team1=POR
@@ -797,7 +799,7 @@ Notes:
 === Fixture and results ===
 {{#invoke:sports results|main
 | source=[https://ligaportugal.pt/ Liga Portugal]
-| update = 29 December 2026
+| update = 30 December 2026
 | a_note = yes
 | matches_style = FBR |solid_cell=grey
 
@@ -884,6 +886,7 @@ Notes:
 
 <!-- Estoril Praia -->
 |match_EPF_FCA= 0–0
+|match_EPF_ALV= 1–1
 |match_EPF_CAC= 1–2
 |match_EPF_FCF= 1–1
 |match_EPF_MFC= 1–3
