@@ -1,4 +1,4 @@
-# 2026/2027 2027-01-01T11:30:45.959Z
+# 2026/2027 2027-01-01T21:44:44.846Z
 2026-08-22T16:30:00Z|Udinese|Como|finished|1|1
 2026-08-22T16:30:00Z|Inter|Monza|finished|4|1
 2026-08-22T18:45:00Z|Parma|Cagliari|finished|0|1

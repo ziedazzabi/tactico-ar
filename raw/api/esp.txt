@@ -1,4 +1,4 @@
-# 2026/2027 2027-01-01T11:30:45.410Z
+# 2026/2027 2027-01-01T21:44:44.399Z
 2026-08-15T17:30:00Z|Deportivo Alavés|Getafe|finished|3|0
 2026-08-15T19:30:00Z|Sevilla|Rayo Vallecano|finished|2|1
 2026-08-16T15:00:00Z|Racing Santander|Villarreal|finished|2|2
@@ -35,8 +35,8 @@
 2026-09-05T16:30:00Z|Rayo Vallecano|Racing Santander|finished|3|2
 2026-09-05T19:00:00Z|Villarreal|Deportivo A Coruña|finished|2|3
 2026-09-06T14:15:00Z|Valencia|Barcelona|finished|0|5
-2026-09-06T16:30:00Z|Málaga|Levante|finished|0|0
 2026-09-06T16:30:00Z|Deportivo Alavés|Osasuna|finished|5|2
+2026-09-06T16:30:00Z|Málaga|Levante|finished|0|0
 2026-09-06T19:00:00Z|Espanyol|Sevilla|finished|1|1
 2026-09-07T17:00:00Z|Getafe|Celta Vigo|finished|1|1
 2026-09-07T19:30:00Z|Elche|Real Sociedad|finished|2|3
@@ -53,8 +53,8 @@
 2026-09-15T17:00:00Z|Rayo Vallecano|Espanyol|finished|2|1
 2026-09-15T18:00:00Z|Deportivo Alavés|Valencia|finished|0|1
 2026-09-15T19:30:00Z|Elche|Real Madrid|finished|2|3
-2026-09-16T17:00:00Z|Atlético Madrid|Osasuna|finished|4|0
 2026-09-16T17:00:00Z|Deportivo A Coruña|Sevilla|finished|0|1
+2026-09-16T17:00:00Z|Atlético Madrid|Osasuna|finished|4|0
 2026-09-16T19:30:00Z|Barcelona|Racing Santander|finished|7|2
 2026-09-17T17:00:00Z|Real Betis|Getafe|finished|1|0
 2026-09-17T19:30:00Z|Málaga|Villarreal|finished|1|3
@@ -177,8 +177,8 @@
 2027-01-02T20:00:00Z|Espanyol|Barcelona|not_started||
 2027-01-03T13:00:00Z|Villarreal|Sevilla|not_started||
 2027-01-03T15:15:00Z|Real Madrid|Getafe|not_started||
-2027-01-03T17:30:00Z|Málaga|Elche|not_started||
 2027-01-03T17:30:00Z|Racing Santander|Athletic Club|not_started||
+2027-01-03T17:30:00Z|Málaga|Elche|not_started||
 2027-01-03T20:00:00Z|Celta Vigo|Deportivo A Coruña|not_started||
 2027-01-04T20:00:00Z|Real Betis|Deportivo Alavés|not_started||
 2027-01-08T20:00:00Z|Elche|Getafe|not_started||
@@ -186,8 +186,8 @@
 2027-01-09T15:15:00Z|Deportivo A Coruña|Rayo Vallecano|not_started||
 2027-01-09T20:00:00Z|Real Madrid|Levante|not_started||
 2027-01-10T13:00:00Z|Deportivo Alavés|Real Sociedad|not_started||
-2027-01-10T15:15:00Z|Espanyol|Real Betis|not_started||
 2027-01-10T15:15:00Z|Valencia|Málaga|not_started||
+2027-01-10T15:15:00Z|Espanyol|Real Betis|not_started||
 2027-01-10T17:30:00Z|Athletic Club|Villarreal|not_started||
 2027-01-10T20:00:00Z|Osasuna|Barcelona|not_started||
 2027-01-11T20:00:00Z|Sevilla|Celta Vigo|not_started||
@@ -201,112 +201,112 @@
 2027-01-17T17:30:00Z|Rayo Vallecano|Sevilla|not_started||
 2027-01-17T20:00:00Z|Celta Vigo|Valencia|not_started||
 2027-01-18T20:00:00Z|Racing Santander|Osasuna|not_started||
-2027-01-24T14:00:00Z|Getafe|Osasuna|not_started||
-2027-01-24T14:00:00Z|Deportivo Alavés|Barcelona|not_started||
 2027-01-24T14:00:00Z|Deportivo A Coruña|Atlético Madrid|not_started||
+2027-01-24T14:00:00Z|Deportivo Alavés|Barcelona|not_started||
+2027-01-24T14:00:00Z|Athletic Club|Levante|not_started||
 2027-01-24T14:00:00Z|Espanyol|Villarreal|not_started||
+2027-01-24T14:00:00Z|Racing Santander|Celta Vigo|not_started||
 2027-01-24T14:00:00Z|Valencia|Sevilla|not_started||
 2027-01-24T14:00:00Z|Real Sociedad|Málaga|not_started||
 2027-01-24T14:00:00Z|Real Madrid|Real Betis|not_started||
-2027-01-24T14:00:00Z|Athletic Club|Levante|not_started||
 2027-01-24T14:00:00Z|Elche|Rayo Vallecano|not_started||
-2027-01-24T14:00:00Z|Racing Santander|Celta Vigo|not_started||
-2027-01-31T14:00:00Z|Atlético Madrid|Espanyol|not_started||
-2027-01-31T14:00:00Z|Barcelona|Valencia|not_started||
-2027-01-31T14:00:00Z|Celta Vigo|Getafe|not_started||
-2027-01-31T14:00:00Z|Levante|Real Sociedad|not_started||
+2027-01-24T14:00:00Z|Getafe|Osasuna|not_started||
 2027-01-31T14:00:00Z|Málaga|Deportivo Alavés|not_started||
 2027-01-31T14:00:00Z|Osasuna|Deportivo A Coruña|not_started||
 2027-01-31T14:00:00Z|Rayo Vallecano|Real Madrid|not_started||
 2027-01-31T14:00:00Z|Real Betis|Elche|not_started||
 2027-01-31T14:00:00Z|Sevilla|Athletic Club|not_started||
 2027-01-31T14:00:00Z|Villarreal|Racing Santander|not_started||
-2027-02-07T14:00:00Z|Deportivo Alavés|Celta Vigo|not_started||
-2027-02-07T14:00:00Z|Athletic Club|Osasuna|not_started||
-2027-02-07T14:00:00Z|Valencia|Racing Santander|not_started||
-2027-02-07T14:00:00Z|Getafe|Villarreal|not_started||
-2027-02-07T14:00:00Z|Real Betis|Sevilla|not_started||
-2027-02-07T14:00:00Z|Deportivo A Coruña|Málaga|not_started||
-2027-02-07T14:00:00Z|Elche|Levante|not_started||
+2027-01-31T14:00:00Z|Levante|Real Sociedad|not_started||
+2027-01-31T14:00:00Z|Celta Vigo|Getafe|not_started||
+2027-01-31T14:00:00Z|Atlético Madrid|Espanyol|not_started||
+2027-01-31T14:00:00Z|Barcelona|Valencia|not_started||
 2027-02-07T14:00:00Z|Espanyol|Rayo Vallecano|not_started||
-2027-02-14T14:00:00Z|Racing Santander|Getafe|not_started||
-2027-02-14T14:00:00Z|Osasuna|Atlético Madrid|not_started||
-2027-02-14T14:00:00Z|Celta Vigo|Rayo Vallecano|not_started||
-2027-02-14T14:00:00Z|Elche|Deportivo A Coruña|not_started||
+2027-02-07T14:00:00Z|Elche|Levante|not_started||
+2027-02-07T14:00:00Z|Deportivo Alavés|Celta Vigo|not_started||
+2027-02-07T14:00:00Z|Deportivo A Coruña|Málaga|not_started||
+2027-02-07T14:00:00Z|Valencia|Racing Santander|not_started||
+2027-02-07T14:00:00Z|Athletic Club|Osasuna|not_started||
+2027-02-07T14:00:00Z|Real Betis|Sevilla|not_started||
+2027-02-07T14:00:00Z|Getafe|Villarreal|not_started||
 2027-02-14T14:00:00Z|Levante|Málaga|not_started||
 2027-02-14T14:00:00Z|Real Madrid|Athletic Club|not_started||
+2027-02-14T14:00:00Z|Racing Santander|Getafe|not_started||
 2027-02-14T14:00:00Z|Real Sociedad|Real Betis|not_started||
 2027-02-14T14:00:00Z|Sevilla|Espanyol|not_started||
 2027-02-14T14:00:00Z|Valencia|Deportivo Alavés|not_started||
 2027-02-14T14:00:00Z|Villarreal|Barcelona|not_started||
-2027-02-21T14:00:00Z|Villarreal|Valencia|not_started||
+2027-02-14T14:00:00Z|Celta Vigo|Rayo Vallecano|not_started||
+2027-02-14T14:00:00Z|Elche|Deportivo A Coruña|not_started||
+2027-02-14T14:00:00Z|Osasuna|Atlético Madrid|not_started||
+2027-02-21T14:00:00Z|Atlético Madrid|Elche|not_started||
 2027-02-21T14:00:00Z|Málaga|Real Betis|not_started||
 2027-02-21T14:00:00Z|Athletic Club|Celta Vigo|not_started||
-2027-02-21T14:00:00Z|Atlético Madrid|Elche|not_started||
 2027-02-21T14:00:00Z|Barcelona|Levante|not_started||
 2027-02-21T14:00:00Z|Deportivo Alavés|Racing Santander|not_started||
 2027-02-21T14:00:00Z|Deportivo A Coruña|Real Sociedad|not_started||
 2027-02-21T14:00:00Z|Espanyol|Osasuna|not_started||
 2027-02-21T14:00:00Z|Rayo Vallecano|Getafe|not_started||
 2027-02-21T14:00:00Z|Sevilla|Real Madrid|not_started||
-2027-02-28T14:00:00Z|Levante|Deportivo A Coruña|not_started||
-2027-02-28T14:00:00Z|Athletic Club|Barcelona|not_started||
+2027-02-21T14:00:00Z|Villarreal|Valencia|not_started||
+2027-02-28T14:00:00Z|Getafe|Deportivo Alavés|not_started||
 2027-02-28T14:00:00Z|Celta Vigo|Espanyol|not_started||
+2027-02-28T14:00:00Z|Athletic Club|Barcelona|not_started||
+2027-02-28T14:00:00Z|Real Madrid|Valencia|not_started||
+2027-02-28T14:00:00Z|Osasuna|Sevilla|not_started||
 2027-02-28T14:00:00Z|Real Sociedad|Elche|not_started||
 2027-02-28T14:00:00Z|Real Betis|Villarreal|not_started||
-2027-02-28T14:00:00Z|Real Madrid|Valencia|not_started||
-2027-02-28T14:00:00Z|Racing Santander|Rayo Vallecano|not_started||
-2027-02-28T14:00:00Z|Getafe|Deportivo Alavés|not_started||
-2027-02-28T14:00:00Z|Osasuna|Sevilla|not_started||
 2027-02-28T14:00:00Z|Málaga|Atlético Madrid|not_started||
-2027-03-07T14:00:00Z|Elche|Málaga|not_started||
-2027-03-07T14:00:00Z|Barcelona|Real Betis|not_started||
-2027-03-07T14:00:00Z|Atlético Madrid|Celta Vigo|not_started||
-2027-03-07T14:00:00Z|Espanyol|Racing Santander|not_started||
-2027-03-07T14:00:00Z|Villarreal|Real Madrid|not_started||
-2027-03-07T14:00:00Z|Sevilla|Real Sociedad|not_started||
-2027-03-07T14:00:00Z|Rayo Vallecano|Osasuna|not_started||
+2027-02-28T14:00:00Z|Racing Santander|Rayo Vallecano|not_started||
+2027-02-28T14:00:00Z|Levante|Deportivo A Coruña|not_started||
 2027-03-07T14:00:00Z|Valencia|Levante|not_started||
 2027-03-07T14:00:00Z|Deportivo Alavés|Athletic Club|not_started||
+2027-03-07T14:00:00Z|Elche|Málaga|not_started||
+2027-03-07T14:00:00Z|Espanyol|Racing Santander|not_started||
+2027-03-07T14:00:00Z|Atlético Madrid|Celta Vigo|not_started||
+2027-03-07T14:00:00Z|Barcelona|Real Betis|not_started||
 2027-03-07T14:00:00Z|Deportivo A Coruña|Getafe|not_started||
-2027-03-14T14:00:00Z|Real Betis|Levante|not_started||
+2027-03-07T14:00:00Z|Rayo Vallecano|Osasuna|not_started||
+2027-03-07T14:00:00Z|Sevilla|Real Sociedad|not_started||
+2027-03-07T14:00:00Z|Villarreal|Real Madrid|not_started||
+2027-03-14T14:00:00Z|Racing Santander|Atlético Madrid|not_started||
+2027-03-14T14:00:00Z|Real Madrid|Espanyol|not_started||
 2027-03-14T14:00:00Z|Elche|Villarreal|not_started||
+2027-03-14T14:00:00Z|Málaga|Rayo Vallecano|not_started||
 2027-03-14T14:00:00Z|Osasuna|Celta Vigo|not_started||
+2027-03-14T14:00:00Z|Real Betis|Levante|not_started||
 2027-03-14T14:00:00Z|Athletic Club|Valencia|not_started||
 2027-03-14T14:00:00Z|Barcelona|Deportivo A Coruña|not_started||
 2027-03-14T14:00:00Z|Deportivo Alavés|Sevilla|not_started||
 2027-03-14T14:00:00Z|Getafe|Real Sociedad|not_started||
-2027-03-14T14:00:00Z|Málaga|Rayo Vallecano|not_started||
-2027-03-14T14:00:00Z|Racing Santander|Atlético Madrid|not_started||
-2027-03-14T14:00:00Z|Real Madrid|Espanyol|not_started||
-2027-03-21T14:00:00Z|Rayo Vallecano|Barcelona|not_started||
-2027-03-21T14:00:00Z|Real Sociedad|Deportivo Alavés|not_started||
-2027-03-21T14:00:00Z|Valencia|Deportivo A Coruña|not_started||
 2027-03-21T14:00:00Z|Villarreal|Málaga|not_started||
-2027-03-21T14:00:00Z|Levante|Osasuna|not_started||
+2027-03-21T14:00:00Z|Valencia|Deportivo A Coruña|not_started||
 2027-03-21T14:00:00Z|Celta Vigo|Real Madrid|not_started||
-2027-03-21T14:00:00Z|Sevilla|Elche|not_started||
+2027-03-21T14:00:00Z|Levante|Osasuna|not_started||
 2027-03-21T14:00:00Z|Atlético Madrid|Getafe|not_started||
 2027-03-21T14:00:00Z|Espanyol|Athletic Club|not_started||
 2027-03-21T14:00:00Z|Racing Santander|Real Betis|not_started||
-2027-04-04T13:00:00Z|Real Sociedad|Valencia|not_started||
+2027-03-21T14:00:00Z|Rayo Vallecano|Barcelona|not_started||
+2027-03-21T14:00:00Z|Real Sociedad|Deportivo Alavés|not_started||
+2027-03-21T14:00:00Z|Sevilla|Elche|not_started||
 2027-04-04T13:00:00Z|Levante|Rayo Vallecano|not_started||
-2027-04-04T13:00:00Z|Elche|Deportivo Alavés|not_started||
-2027-04-04T13:00:00Z|Getafe|Espanyol|not_started||
-2027-04-04T13:00:00Z|Athletic Club|Racing Santander|not_started||
-2027-04-04T13:00:00Z|Barcelona|Sevilla|not_started||
-2027-04-04T13:00:00Z|Deportivo A Coruña|Villarreal|not_started||
-2027-04-04T13:00:00Z|Real Betis|Celta Vigo|not_started||
-2027-04-04T13:00:00Z|Real Madrid|Atlético Madrid|not_started||
 2027-04-04T13:00:00Z|Málaga|Osasuna|not_started||
-2027-04-11T13:00:00Z|Deportivo Alavés|Real Betis|not_started||
+2027-04-04T13:00:00Z|Getafe|Espanyol|not_started||
+2027-04-04T13:00:00Z|Elche|Deportivo Alavés|not_started||
+2027-04-04T13:00:00Z|Real Sociedad|Valencia|not_started||
+2027-04-04T13:00:00Z|Real Madrid|Atlético Madrid|not_started||
+2027-04-04T13:00:00Z|Real Betis|Celta Vigo|not_started||
+2027-04-04T13:00:00Z|Deportivo A Coruña|Villarreal|not_started||
+2027-04-04T13:00:00Z|Barcelona|Sevilla|not_started||
+2027-04-04T13:00:00Z|Athletic Club|Racing Santander|not_started||
+2027-04-11T13:00:00Z|Valencia|Getafe|not_started||
 2027-04-11T13:00:00Z|Atlético Madrid|Levante|not_started||
 2027-04-11T13:00:00Z|Celta Vigo|Elche|not_started||
+2027-04-11T13:00:00Z|Deportivo Alavés|Real Betis|not_started||
 2027-04-11T13:00:00Z|Espanyol|Málaga|not_started||
 2027-04-11T13:00:00Z|Osasuna|Real Madrid|not_started||
 2027-04-11T13:00:00Z|Racing Santander|Barcelona|not_started||
 2027-04-11T13:00:00Z|Sevilla|Deportivo A Coruña|not_started||
-2027-04-11T13:00:00Z|Valencia|Getafe|not_started||
 2027-04-11T13:00:00Z|Villarreal|Athletic Club|not_started||
 2027-04-11T13:00:00Z|Rayo Vallecano|Real Sociedad|not_started||
 2027-04-18T13:00:00Z|Elche|Osasuna|not_started||
@@ -314,8 +314,8 @@
 2027-04-18T13:00:00Z|Levante|Villarreal|not_started||
 2027-04-18T13:00:00Z|Málaga|Valencia|not_started||
 2027-04-18T13:00:00Z|Real Betis|Athletic Club|not_started||
-2027-04-18T13:00:00Z|Atlético Madrid|Sevilla|not_started||
 2027-04-18T13:00:00Z|Real Sociedad|Racing Santander|not_started||
+2027-04-18T13:00:00Z|Atlético Madrid|Sevilla|not_started||
 2027-04-18T13:00:00Z|Barcelona|Espanyol|not_started||
 2027-04-18T13:00:00Z|Deportivo Alavés|Rayo Vallecano|not_started||
 2027-04-18T13:00:00Z|Deportivo A Coruña|Celta Vigo|not_started||

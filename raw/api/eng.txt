@@ -1,4 +1,4 @@
-# 2026/2027 2027-01-01T11:30:44.854Z
+# 2026/2027 2027-01-01T21:44:43.945Z
 2026-08-21T19:00:00Z|Arsenal|Coventry City|finished|3|0
 2026-08-22T11:30:00Z|Hull City|Manchester United|finished|2|0
 2026-08-22T14:00:00Z|Ipswich Town|Sunderland|finished|2|1
@@ -140,8 +140,8 @@
 2026-12-06T14:00:00Z|Newcastle United|Sunderland|finished|0|1
 2026-12-06T16:30:00Z|Tottenham Hotspur|Arsenal|finished|1|1
 2026-12-12T15:00:00Z|Ipswich Town|Newcastle United|finished|0|3
-2026-12-12T15:00:00Z|Fulham|Brentford|finished|0|2
 2026-12-12T15:00:00Z|Liverpool|Leeds United|finished|0|0
+2026-12-12T15:00:00Z|Fulham|Brentford|finished|0|2
 2026-12-12T17:30:00Z|Manchester City|Chelsea|finished|3|3
 2026-12-13T14:00:00Z|Brighton & Hove Albion|Everton|finished|2|1
 2026-12-13T14:00:00Z|Sunderland|Nottingham Forest|finished|2|2
@@ -151,19 +151,19 @@
 2026-12-14T20:00:00Z|Hull City|Tottenham Hotspur|finished|2|0
 2026-12-19T12:30:00Z|Brentford|Newcastle United|finished|1|4
 2026-12-19T15:00:00Z|AFC Bournemouth|Coventry City|finished|1|1
-2026-12-19T15:00:00Z|Leeds United|Fulham|finished|3|0
 2026-12-19T15:00:00Z|Manchester City|Hull City|finished|2|1
+2026-12-19T15:00:00Z|Leeds United|Fulham|finished|3|0
 2026-12-19T17:30:00Z|Liverpool|Tottenham Hotspur|finished|2|1
-2026-12-20T14:00:00Z|Brighton & Hove Albion|Ipswich Town|finished|4|0
-2026-12-20T14:00:00Z|Nottingham Forest|Everton|finished|2|1
 2026-12-20T14:00:00Z|Sunderland|Crystal Palace|finished|2|2
+2026-12-20T14:00:00Z|Nottingham Forest|Everton|finished|2|1
+2026-12-20T14:00:00Z|Brighton & Hove Albion|Ipswich Town|finished|4|0
 2026-12-20T16:30:00Z|Arsenal|Manchester United|finished|3|2
 2026-12-21T20:00:00Z|Chelsea|Aston Villa|finished|0|2
 2026-12-26T12:30:00Z|Aston Villa|Leeds United|finished|2|0
+2026-12-26T15:00:00Z|Tottenham Hotspur|AFC Bournemouth|finished|1|0
 2026-12-26T15:00:00Z|Ipswich Town|Brentford|finished|0|0
 2026-12-26T15:00:00Z|Fulham|Brighton & Hove Albion|finished|0|4
 2026-12-26T15:00:00Z|Everton|Sunderland|finished|0|2
-2026-12-26T15:00:00Z|Tottenham Hotspur|AFC Bournemouth|finished|1|0
 2026-12-26T17:30:00Z|Hull City|Liverpool|finished|1|1
 2026-12-26T20:00:00Z|Newcastle United|Manchester City|finished|1|2
 2026-12-27T14:00:00Z|Coventry City|Chelsea|finished|1|3
@@ -173,50 +173,50 @@
 2026-12-29T19:30:00Z|Tottenham Hotspur|Brighton & Hove Albion|finished|1|1
 2026-12-29T20:15:00Z|Everton|Manchester City|finished|0|0
 2026-12-30T19:30:00Z|Fulham|Arsenal|finished|1|2
-2026-12-30T19:30:00Z|Newcastle United|Nottingham Forest|finished|2|2
-2026-12-30T19:30:00Z|Coventry City|Brentford|finished|1|3
 2026-12-30T19:30:00Z|Manchester United|Sunderland|finished|2|0
+2026-12-30T19:30:00Z|Newcastle United|Nottingham Forest|finished|2|2
 2026-12-30T19:30:00Z|Crystal Palace|AFC Bournemouth|finished|0|2
-2026-12-30T20:15:00Z|Ipswich Town|Chelsea|finished|0|4
+2026-12-30T19:30:00Z|Coventry City|Brentford|finished|1|3
 2026-12-30T20:15:00Z|Aston Villa|Liverpool|finished|2|5
+2026-12-30T20:15:00Z|Ipswich Town|Chelsea|finished|0|4
 2027-01-01T20:00:00Z|Leeds United|Everton|not_started||
 2027-01-02T12:30:00Z|Brighton & Hove Albion|Manchester United|not_started||
-2027-01-02T15:00:00Z|Liverpool|Coventry City|not_started||
 2027-01-02T15:00:00Z|Brentford|Crystal Palace|not_started||
-2027-01-02T15:00:00Z|Sunderland|Hull City|not_started||
-2027-01-02T15:00:00Z|Nottingham Forest|Fulham|not_started||
 2027-01-02T15:00:00Z|Arsenal|Ipswich Town|not_started||
+2027-01-02T15:00:00Z|Sunderland|Hull City|not_started||
+2027-01-02T15:00:00Z|Liverpool|Coventry City|not_started||
+2027-01-02T15:00:00Z|Nottingham Forest|Fulham|not_started||
 2027-01-02T17:30:00Z|AFC Bournemouth|Aston Villa|not_started||
 2027-01-03T14:00:00Z|Chelsea|Newcastle United|not_started||
 2027-01-03T16:30:00Z|Manchester City|Tottenham Hotspur|not_started||
-2027-01-05T19:30:00Z|Everton|Aston Villa|not_started||
-2027-01-05T19:30:00Z|Arsenal|Brentford|not_started||
 2027-01-05T19:30:00Z|Nottingham Forest|Hull City|not_started||
+2027-01-05T19:30:00Z|Everton|Aston Villa|not_started||
 2027-01-05T19:30:00Z|Brighton & Hove Albion|AFC Bournemouth|not_started||
+2027-01-05T19:30:00Z|Arsenal|Brentford|not_started||
 2027-01-05T20:15:00Z|Sunderland|Liverpool|not_started||
+2027-01-06T19:30:00Z|Crystal Palace|Chelsea|not_started||
 2027-01-06T19:30:00Z|Ipswich Town|Coventry City|not_started||
 2027-01-06T19:30:00Z|Fulham|Tottenham Hotspur|not_started||
-2027-01-06T19:30:00Z|Crystal Palace|Chelsea|not_started||
 2027-01-06T20:15:00Z|Leeds United|Manchester City|not_started||
 2027-01-07T20:00:00Z|Manchester United|Newcastle United|not_started||
 2027-01-16T12:30:00Z|Coventry City|Everton|not_started||
-2027-01-16T15:00:00Z|Newcastle United|Fulham|not_started||
-2027-01-16T15:00:00Z|Hull City|Arsenal|not_started||
 2027-01-16T15:00:00Z|Manchester City|Nottingham Forest|not_started||
-2027-01-16T15:00:00Z|Chelsea|Sunderland|not_started||
 2027-01-16T15:00:00Z|Liverpool|Crystal Palace|not_started||
+2027-01-16T15:00:00Z|Hull City|Arsenal|not_started||
+2027-01-16T15:00:00Z|Newcastle United|Fulham|not_started||
+2027-01-16T15:00:00Z|Chelsea|Sunderland|not_started||
 2027-01-16T17:30:00Z|Aston Villa|Manchester United|not_started||
 2027-01-17T14:00:00Z|AFC Bournemouth|Ipswich Town|not_started||
 2027-01-17T16:30:00Z|Tottenham Hotspur|Leeds United|not_started||
 2027-01-18T20:00:00Z|Brentford|Brighton & Hove Albion|not_started||
-2027-01-23T15:00:00Z|Fulham|Aston Villa|not_started||
 2027-01-23T15:00:00Z|Ipswich Town|Hull City|not_started||
+2027-01-23T15:00:00Z|Fulham|Aston Villa|not_started||
 2027-01-23T17:30:00Z|Arsenal|Newcastle United|not_started||
 2027-01-23T20:00:00Z|Brighton & Hove Albion|Manchester City|not_started||
-2027-01-24T14:00:00Z|Everton|Brentford|not_started||
-2027-01-24T14:00:00Z|Crystal Palace|Tottenham Hotspur|not_started||
 2027-01-24T14:00:00Z|Nottingham Forest|AFC Bournemouth|not_started||
 2027-01-24T14:00:00Z|Sunderland|Coventry City|not_started||
+2027-01-24T14:00:00Z|Everton|Brentford|not_started||
+2027-01-24T14:00:00Z|Crystal Palace|Tottenham Hotspur|not_started||
 2027-01-24T16:30:00Z|Manchester United|Liverpool|not_started||
 2027-01-25T20:00:00Z|Leeds United|Chelsea|not_started||
 2027-01-30T12:30:00Z|Liverpool|Everton|not_started||
@@ -279,43 +279,43 @@
 2027-03-03T20:00:00Z|Arsenal|Crystal Palace|not_started||
 2027-03-03T20:00:00Z|AFC Bournemouth|Tottenham Hotspur|not_started||
 2027-03-03T20:00:00Z|Leeds United|Hull City|not_started||
-2027-03-13T15:00:00Z|Coventry City|Manchester City|not_started||
+2027-03-13T15:00:00Z|Liverpool|Ipswich Town|not_started||
+2027-03-13T15:00:00Z|Manchester United|Everton|not_started||
+2027-03-13T15:00:00Z|Tottenham Hotspur|Nottingham Forest|not_started||
+2027-03-13T15:00:00Z|Sunderland|Brentford|not_started||
+2027-03-13T15:00:00Z|AFC Bournemouth|Newcastle United|not_started||
 2027-03-13T15:00:00Z|Aston Villa|Hull City|not_started||
 2027-03-13T15:00:00Z|Chelsea|Arsenal|not_started||
-2027-03-13T15:00:00Z|Sunderland|Brentford|not_started||
-2027-03-13T15:00:00Z|Tottenham Hotspur|Nottingham Forest|not_started||
-2027-03-13T15:00:00Z|Manchester United|Everton|not_started||
-2027-03-13T15:00:00Z|Liverpool|Ipswich Town|not_started||
-2027-03-13T15:00:00Z|Leeds United|Brighton & Hove Albion|not_started||
+2027-03-13T15:00:00Z|Coventry City|Manchester City|not_started||
 2027-03-13T15:00:00Z|Crystal Palace|Fulham|not_started||
-2027-03-13T15:00:00Z|AFC Bournemouth|Newcastle United|not_started||
-2027-03-20T15:00:00Z|Arsenal|Sunderland|not_started||
+2027-03-13T15:00:00Z|Leeds United|Brighton & Hove Albion|not_started||
 2027-03-20T15:00:00Z|Newcastle United|Leeds United|not_started||
 2027-03-20T15:00:00Z|Nottingham Forest|Aston Villa|not_started||
-2027-03-20T15:00:00Z|Brentford|AFC Bournemouth|not_started||
 2027-03-20T15:00:00Z|Hull City|Chelsea|not_started||
 2027-03-20T15:00:00Z|Brighton & Hove Albion|Coventry City|not_started||
-2027-03-20T15:00:00Z|Fulham|Liverpool|not_started||
+2027-03-20T15:00:00Z|Brentford|AFC Bournemouth|not_started||
+2027-03-20T15:00:00Z|Arsenal|Sunderland|not_started||
 2027-03-20T15:00:00Z|Everton|Tottenham Hotspur|not_started||
 2027-03-20T15:00:00Z|Ipswich Town|Crystal Palace|not_started||
 2027-03-20T15:00:00Z|Manchester City|Manchester United|not_started||
-2027-04-10T14:00:00Z|Coventry City|Arsenal|not_started||
-2027-04-10T14:00:00Z|Chelsea|Fulham|not_started||
+2027-03-20T15:00:00Z|Fulham|Liverpool|not_started||
+2027-04-10T14:00:00Z|Liverpool|Newcastle United|not_started||
+2027-04-10T14:00:00Z|AFC Bournemouth|Manchester City|not_started||
 2027-04-10T14:00:00Z|Aston Villa|Brighton & Hove Albion|not_started||
+2027-04-10T14:00:00Z|Chelsea|Fulham|not_started||
+2027-04-10T14:00:00Z|Coventry City|Arsenal|not_started||
+2027-04-10T14:00:00Z|Leeds United|Nottingham Forest|not_started||
+2027-04-10T14:00:00Z|Manchester United|Hull City|not_started||
+2027-04-10T14:00:00Z|Sunderland|Ipswich Town|not_started||
 2027-04-10T14:00:00Z|Crystal Palace|Everton|not_started||
 2027-04-10T14:00:00Z|Tottenham Hotspur|Brentford|not_started||
-2027-04-10T14:00:00Z|Liverpool|Newcastle United|not_started||
-2027-04-10T14:00:00Z|Sunderland|Ipswich Town|not_started||
-2027-04-10T14:00:00Z|Manchester United|Hull City|not_started||
-2027-04-10T14:00:00Z|Leeds United|Nottingham Forest|not_started||
-2027-04-10T14:00:00Z|AFC Bournemouth|Manchester City|not_started||
 2027-04-17T14:00:00Z|Fulham|Sunderland|not_started||
 2027-04-17T14:00:00Z|Manchester City|Crystal Palace|not_started||
-2027-04-17T14:00:00Z|Ipswich Town|Manchester United|not_started||
 2027-04-17T14:00:00Z|Nottingham Forest|Liverpool|not_started||
 2027-04-17T14:00:00Z|Arsenal|Aston Villa|not_started||
 2027-04-17T14:00:00Z|Newcastle United|Tottenham Hotspur|not_started||
 2027-04-17T14:00:00Z|Brentford|Leeds United|not_started||
+2027-04-17T14:00:00Z|Ipswich Town|Manchester United|not_started||
 2027-04-17T14:00:00Z|Everton|AFC Bournemouth|not_started||
 2027-04-17T14:00:00Z|Brighton & Hove Albion|Chelsea|not_started||
 2027-04-17T14:00:00Z|Hull City|Coventry City|not_started||
@@ -333,8 +333,8 @@
 2027-05-01T14:00:00Z|Liverpool|Chelsea|not_started||
 2027-05-01T14:00:00Z|Ipswich Town|Leeds United|not_started||
 2027-05-01T14:00:00Z|Arsenal|Tottenham Hotspur|not_started||
-2027-05-01T14:00:00Z|Crystal Palace|Aston Villa|not_started||
 2027-05-01T14:00:00Z|Brighton & Hove Albion|Nottingham Forest|not_started||
+2027-05-01T14:00:00Z|Crystal Palace|Aston Villa|not_started||
 2027-05-01T14:00:00Z|Coventry City|Manchester United|not_started||
 2027-05-01T14:00:00Z|Manchester City|Brentford|not_started||
 2027-05-01T14:00:00Z|Hull City|AFC Bournemouth|not_started||
@@ -377,5 +377,5 @@
 2027-05-30T15:00:00Z|Hull City|Newcastle United|not_started||
 2027-05-30T15:00:00Z|Chelsea|Brentford|not_started||
 2027-05-30T15:00:00Z|Coventry City|Nottingham Forest|not_started||
-2027-05-30T15:00:00Z|Ipswich Town|Everton|not_started||
 2027-05-30T15:00:00Z|Sunderland|Manchester City|not_started||
+2027-05-30T15:00:00Z|Ipswich Town|Everton|not_started||

@@ -1,4 +1,4 @@
-<!--2027-01-01T02:00:26Z-->
+<!--2027-01-01T16:27:06Z-->
 {{Use dmy dates|date=June 2026}}
 {{Infobox football league season
 | name = [[Saudi Pro League]]<br>دوري روشن السعودي
@@ -17,8 +17,8 @@
 | continental_cup2_qualifiers = 
 | continental_cup3 = [[2027–28 GFF Gulf Club Champions League|GFF Gulf Club Champions League]]
 | continental_cup3_qualifiers = 
-| matches = 147<!-- no commas -->
-| goals = 451
+| matches = 149<!-- no commas -->
+| goals = 457
 | top_goalscorer = [[Ivan Toney]]<br>(20 goals)
 | best_goalkeeper = [[Yassine Bounou]]<br>(9 clean sheets)
 | biggest_home_win = {{nowrap|[[Al-Ahli Saudi FC|Al-Ahli]] 5–0 [[Al-Riyadh SC|Al-Riyadh]]}}<br>(4 September 2026)
@@ -35,7 +35,7 @@
 | average_attendance = 7,689
 | prev_season = [[2025–26 Saudi Pro League|2025–26]]
 | next_season = [[2027–28 Saudi Pro League|2027–28]]
-| updated = 31 December 2026
+| updated = 1 January 2027
 }}
 
 The 2026–27 '''Saudi Pro League''' (known as the '''[[Roshn]] Saudi League''' for sponsorship reasons) is the 70th season of the [[Saudi Pro League|top-tier Saudi football league]], established in 1957, and the 19th season since it was rebranded as the '''Saudi Pro League''' in [[2008–09 Saudi Pro League|2008]].
@@ -826,7 +826,7 @@ The following table lists the positions of teams after each week of matches. In 
 |match_ABH_DIR=
 |match_ABH_ETT=0–1
 |match_ABH_FAI=0–1
-|match_ABH_FAT=
+|match_ABH_FAT=2–0
 |match_ABH_FAY=
 |match_ABH_HAZ=1–2
 |match_ABH_HIL=
@@ -1146,7 +1146,7 @@ The following table lists the positions of teams after each week of matches. In 
 
 |name_NEO=[[Neom SC|Neom]]
 |match_NEO_ABH=2–0
-|match_NEO_AHL=
+|match_NEO_AHL=2–2
 |match_NEO_DIR=
 |match_NEO_ETT=
 |match_NEO_FAT=4–2
@@ -1165,7 +1165,7 @@ The following table lists the positions of teams after each week of matches. In 
 }}
 
 == Season statistics ==
-{{updated|31 December 2026}}
+{{updated|1 January 2027}}
 === Top scorers ===
 {| class="wikitable sortable" style="text-align:center;white-space:nowrap"
 |-
@@ -1246,6 +1246,39 @@ The following table lists the positions of teams after each week of matches. In 
 |{{flagicon|URU}} [[Darwin Núñez]] || Diriyah || Al-Khaleej || style="text-align:center;"|5–1 (A) || {{dts|format=dmy|2026|12|18}}
 |}
 
+=== Top assists ===
+{| class="wikitable sortable" style="text-align:center;white-space:nowrap"
+|-
+! Rank
+! Player
+! Club
+! Goals<ref name="auto">{{Cite web |title=Player Stats |url=https://www.spl.com.sa/en/stats |website=Saudi Professional League Association}}</ref>
+|-
+|1
+| align="left" |{{flagicon|POR}} [[João Félix]]
+| align="left" |Al-Nassr
+|9
+|-
+|rowspan="3"|2
+| align="left" |{{flagicon|ENG}} [[Ollie Watkins]]
+| align="left" |Al-Hilal
+|rowspan="3"|6
+|-
+| align="left" |{{flagicon|KSA}} [[Musab Al-Juwayr]]
+| align="left" |Al-Qadsiah
+|-
+|align="left"|{{flagicon|MAR}} [[Mourad Batna]]
+|align="left"|Al-Fateh
+|-
+|5
+|colspan="2"|''7 players''
+|5
+|-
+|12
+|colspan="2"|''12 players''
+|4
+|}
+
 === Clean sheets ===
 {| class="wikitable sortable" style="text-align:center;white-space:nowrap"
 |-
@@ -1283,10 +1316,10 @@ The following table lists the positions of teams after each week of matches. In 
 |align="left"|{{flagicon|CAN}} [[Milan Borjan]]
 |align="left"|Al-Riyadh
 |-
-|rowspan="6"|8
+|rowspan="7"|8
 |align="left"|{{flagicon|POL}} [[Marcin Bułka]]
 |align="left"|Neom
-|rowspan="6"|3
+|rowspan="7"|3
 |-
 |align="left"|{{flagicon|KSA}} Turki Ba Al-Jawsh
 |align="left"|Al-Ettifaq
@@ -1302,6 +1335,9 @@ The following table lists the positions of teams after each week of matches. In 
 |-
 |align="left"|{{flagicon|BIH}} [[Nikola Vasilj]]
 |align="left"|Diriyah
+|-
+|align="left"|{{flagicon|GUF}} [[Donovan Léon]]
+|align="left"|Abha
 |}
 
 == Awards ==

@@ -1,4 +1,4 @@
-<!--2026-12-30T14:58:14Z-->
+<!--2027-01-01T19:48:26Z-->
 {{Short description|69th season of top tier Turkish football league}}
 {{Infobox football league season
 | name = [[Süper Lig]]
@@ -517,7 +517,7 @@ Eighteen teams will compete in the league – the top fifteen teams from the [[2
 |{{flagicon|GER}} [[Thomas Reis]]
 |17 September 2026
 |-
-|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
+| rowspan="2" |[[Fenerbahçe S.K. (football)|Fenerbahçe]]
 |{{flagicon|TUR}} [[İsmail Kartal]]
 |Resigned
 |27 October 2026
@@ -525,7 +525,6 @@ Eighteen teams will compete in the league – the top fifteen teams from the [[2
 |{{flagicon|NED}} [[Dirk Kuyt]] (interim)
 |28 October 2026<ref>{{Cite web |date=28 October 2026 |title=Kamuoyuna Duyuru |url=https://www.fenerbahce.org/haberler/futbol/2026/10/kamuoyuna-duyuru |url-status=live |website=[[Fenerbahçe S.K.]]}}</ref>
 |-
-|[[Fenerbahçe S.K. (football)|Fenerbahçe]]
 |{{flagicon|NED}} [[Dirk Kuyt]]
 |End of interim spell
 |3 November 2026
