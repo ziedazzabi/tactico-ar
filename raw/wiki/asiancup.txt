@@ -1,4 +1,4 @@
-<!--2026-12-28T12:21:21Z-->
+<!--2027-01-01T10:30:47Z-->
 {{Short description|Association football competition}}
 {{Use dmy dates|date=April 2023}}
 {{Infobox international football competition
@@ -1596,7 +1596,7 @@ The following suspensions will be served during the tournament:
 |}
 
 == See also ==
-*[[Football in Saudi Arabia]]
+*[[2028 AFC U-23 Asian Cup]]
 
 == Notes ==
 {{notelist-ua}}

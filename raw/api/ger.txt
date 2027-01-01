@@ -1,4 +1,4 @@
-# 2026/2027 2026-12-31T21:28:06.108Z
+# 2026/2027 2027-01-01T11:30:46.483Z
 2026-08-28T18:30:00Z|Bayern München|VfB Stuttgart|finished|5|1
 2026-08-29T13:30:00Z|1. FC Köln|Hoffenheim|finished|3|2
 2026-08-29T13:30:00Z|Elversberg|Bayer Leverkusen|finished|3|2
@@ -108,10 +108,10 @@
 2026-12-06T14:30:00Z|Schalke 04|Borussia Dortmund|finished|0|1
 2026-12-06T16:30:00Z|Elversberg|VfB Stuttgart|finished|5|2
 2026-12-11T19:30:00Z|Hamburger SV|Schalke 04|finished|1|3
-2026-12-12T14:30:00Z|Borussia Dortmund|Augsburg|finished|4|2
 2026-12-12T14:30:00Z|1. FC Köln|RB Leipzig|finished|4|1
 2026-12-12T14:30:00Z|Paderborn|Elversberg|finished|1|4
 2026-12-12T14:30:00Z|VfB Stuttgart|Union Berlin|finished|2|1
+2026-12-12T14:30:00Z|Borussia Dortmund|Augsburg|finished|4|2
 2026-12-12T17:30:00Z|Borussia Mönchengladbach|Eintracht Frankfurt|finished|2|2
 2026-12-13T14:30:00Z|Mainz 05|Freiburg|finished|1|4
 2026-12-13T16:30:00Z|Hoffenheim|Bayern München|finished|3|1
@@ -126,65 +126,65 @@
 2026-12-20T16:30:00Z|Union Berlin|Hoffenheim|finished|1|5
 2026-12-20T18:30:00Z|Schalke 04|Borussia Mönchengladbach|finished|2|1
 2027-01-08T19:30:00Z|Borussia Dortmund|Mainz 05|not_started||
+2027-01-09T14:30:00Z|Eintracht Frankfurt|Schalke 04|not_started||
 2027-01-09T14:30:00Z|1. FC Köln|Freiburg|not_started||
 2027-01-09T14:30:00Z|Paderborn|RB Leipzig|not_started||
 2027-01-09T14:30:00Z|VfB Stuttgart|Augsburg|not_started||
-2027-01-09T14:30:00Z|Eintracht Frankfurt|Schalke 04|not_started||
 2027-01-09T14:30:00Z|Hoffenheim|Elversberg|not_started||
 2027-01-09T17:30:00Z|Borussia Mönchengladbach|Bayern München|not_started||
 2027-01-10T14:30:00Z|Werder Bremen|Union Berlin|not_started||
 2027-01-10T16:30:00Z|Hamburger SV|Bayer Leverkusen|not_started||
 2027-01-12T17:30:00Z|RB Leipzig|VfB Stuttgart|not_started||
 2027-01-12T19:30:00Z|1. FC Köln|Borussia Dortmund|not_started||
-2027-01-12T19:30:00Z|Augsburg|Borussia Mönchengladbach|not_started||
 2027-01-12T19:30:00Z|Mainz 05|Hoffenheim|not_started||
+2027-01-12T19:30:00Z|Augsburg|Borussia Mönchengladbach|not_started||
 2027-01-13T17:30:00Z|Elversberg|Eintracht Frankfurt|not_started||
 2027-01-13T19:30:00Z|Bayern München|Bayer Leverkusen|not_started||
 2027-01-13T19:30:00Z|Freiburg|Hamburger SV|not_started||
 2027-01-13T19:30:00Z|Union Berlin|Paderborn|not_started||
 2027-01-14T19:30:00Z|Schalke 04|Werder Bremen|not_started||
 2027-01-15T19:30:00Z|VfB Stuttgart|Mainz 05|not_started||
-2027-01-16T14:30:00Z|Borussia Mönchengladbach|Union Berlin|not_started||
-2027-01-16T14:30:00Z|Borussia Dortmund|Freiburg|not_started||
 2027-01-16T14:30:00Z|Paderborn|1. FC Köln|not_started||
+2027-01-16T14:30:00Z|Borussia Dortmund|Freiburg|not_started||
+2027-01-16T14:30:00Z|Borussia Mönchengladbach|Union Berlin|not_started||
 2027-01-16T14:30:00Z|Hamburger SV|Augsburg|not_started||
 2027-01-16T14:30:00Z|Hoffenheim|RB Leipzig|not_started||
 2027-01-16T17:30:00Z|Eintracht Frankfurt|Bayern München|not_started||
 2027-01-17T14:30:00Z|Werder Bremen|Elversberg|not_started||
 2027-01-17T16:30:00Z|Bayer Leverkusen|Schalke 04|not_started||
 2027-01-22T19:30:00Z|Werder Bremen|Freiburg|not_started||
-2027-01-23T14:30:00Z|VfB Stuttgart|Bayern München|not_started||
 2027-01-23T14:30:00Z|Schalke 04|Augsburg|not_started||
-2027-01-23T14:30:00Z|Paderborn|Mainz 05|not_started||
 2027-01-23T14:30:00Z|Borussia Mönchengladbach|RB Leipzig|not_started||
+2027-01-23T14:30:00Z|VfB Stuttgart|Bayern München|not_started||
+2027-01-23T14:30:00Z|Paderborn|Mainz 05|not_started||
 2027-01-23T17:30:00Z|Hamburger SV|Borussia Dortmund|not_started||
 2027-01-24T14:30:00Z|Eintracht Frankfurt|Union Berlin|not_started||
 2027-01-24T16:30:00Z|Bayer Leverkusen|Elversberg|not_started||
 2027-01-24T18:30:00Z|Hoffenheim|1. FC Köln|not_started||
 2027-01-29T19:30:00Z|Augsburg|Eintracht Frankfurt|not_started||
 2027-01-30T14:30:00Z|Mainz 05|Hamburger SV|not_started||
-2027-01-30T14:30:00Z|Freiburg|Paderborn|not_started||
-2027-01-30T14:30:00Z|RB Leipzig|Werder Bremen|not_started||
 2027-01-30T14:30:00Z|Elversberg|Borussia Mönchengladbach|not_started||
+2027-01-30T14:30:00Z|RB Leipzig|Werder Bremen|not_started||
+2027-01-30T14:30:00Z|Freiburg|Paderborn|not_started||
 2027-01-30T17:30:00Z|Bayern München|Schalke 04|not_started||
 2027-01-31T14:30:00Z|Union Berlin|Bayer Leverkusen|not_started||
 2027-01-31T16:30:00Z|Borussia Dortmund|Hoffenheim|not_started||
 2027-01-31T18:30:00Z|1. FC Köln|VfB Stuttgart|not_started||
 2027-02-05T19:30:00Z|Werder Bremen|1. FC Köln|not_started||
-2027-02-06T14:30:00Z|Eintracht Frankfurt|Mainz 05|not_started||
 2027-02-06T14:30:00Z|Borussia Mönchengladbach|Freiburg|not_started||
 2027-02-06T14:30:00Z|Bayer Leverkusen|Augsburg|not_started||
 2027-02-06T14:30:00Z|VfB Stuttgart|Hoffenheim|not_started||
+2027-02-06T14:30:00Z|Eintracht Frankfurt|Mainz 05|not_started||
 2027-02-06T14:30:00Z|Schalke 04|Union Berlin|not_started||
 2027-02-06T17:30:00Z|Hamburger SV|RB Leipzig|not_started||
 2027-02-07T14:30:00Z|Bayern München|Elversberg|not_started||
 2027-02-07T16:30:00Z|Paderborn|Borussia Dortmund|not_started||
 2027-02-12T19:30:00Z|Elversberg|Schalke 04|not_started||
-2027-02-13T14:30:00Z|Union Berlin|Bayern München|not_started||
-2027-02-13T14:30:00Z|Borussia Dortmund|VfB Stuttgart|not_started||
 2027-02-13T14:30:00Z|RB Leipzig|Bayer Leverkusen|not_started||
-2027-02-13T14:30:00Z|Hoffenheim|Paderborn|not_started||
+2027-02-13T14:30:00Z|Borussia Dortmund|VfB Stuttgart|not_started||
 2027-02-13T14:30:00Z|Mainz 05|Borussia Mönchengladbach|not_started||
+2027-02-13T14:30:00Z|Union Berlin|Bayern München|not_started||
+2027-02-13T14:30:00Z|Hoffenheim|Paderborn|not_started||
 2027-02-13T17:30:00Z|1. FC Köln|Hamburger SV|not_started||
 2027-02-14T14:30:00Z|Augsburg|Werder Bremen|not_started||
 2027-02-14T16:30:00Z|Freiburg|Eintracht Frankfurt|not_started||
@@ -207,12 +207,12 @@
 2027-02-27T00:00:00Z|Paderborn|Werder Bremen|not_started||
 2027-02-27T00:00:00Z|Augsburg|Elversberg|not_started||
 2027-03-03T00:00:00Z|Elversberg|RB Leipzig|not_started||
-2027-03-03T00:00:00Z|Bayern München|Freiburg|not_started||
+2027-03-03T00:00:00Z|Union Berlin|Augsburg|not_started||
 2027-03-03T00:00:00Z|Eintracht Frankfurt|Borussia Dortmund|not_started||
 2027-03-03T00:00:00Z|Bayer Leverkusen|Hoffenheim|not_started||
 2027-03-03T00:00:00Z|Borussia Mönchengladbach|VfB Stuttgart|not_started||
+2027-03-03T00:00:00Z|Bayern München|Freiburg|not_started||
 2027-03-03T00:00:00Z|Werder Bremen|Mainz 05|not_started||
-2027-03-03T00:00:00Z|Union Berlin|Augsburg|not_started||
 2027-03-03T00:00:00Z|Schalke 04|1. FC Köln|not_started||
 2027-03-03T00:00:00Z|Hamburger SV|Paderborn|not_started||
 2027-03-06T00:00:00Z|Hamburger SV|Eintracht Frankfurt|not_started||
@@ -249,8 +249,8 @@
 2027-04-03T00:00:00Z|Union Berlin|Mainz 05|not_started||
 2027-04-03T00:00:00Z|Borussia Mönchengladbach|Werder Bremen|not_started||
 2027-04-03T00:00:00Z|Bayer Leverkusen|Borussia Dortmund|not_started||
-2027-04-03T00:00:00Z|Bayern München|Hamburger SV|not_started||
 2027-04-03T00:00:00Z|Augsburg|Hoffenheim|not_started||
+2027-04-03T00:00:00Z|Bayern München|Hamburger SV|not_started||
 2027-04-10T00:00:00Z|Hoffenheim|Freiburg|not_started||
 2027-04-10T00:00:00Z|Paderborn|Bayern München|not_started||
 2027-04-10T00:00:00Z|VfB Stuttgart|Elversberg|not_started||

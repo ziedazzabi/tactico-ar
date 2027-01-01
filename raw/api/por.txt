@@ -1,12 +1,12 @@
-# 2026/2027 2026-12-31T21:28:07.241Z
+# 2026/2027 2027-01-01T11:30:47.690Z
 2026-08-07T19:15:00Z|Estoril|Famalicão|finished|1|1
 2026-08-08T14:30:00Z|Marítimo|Casa Pia AC|finished|1|0
 2026-08-08T17:00:00Z|Vitória de Guimarães|Arouca|finished|0|1
 2026-08-08T19:30:00Z|Estrela da Amadora|Sporting CP|finished|2|2
 2026-08-09T17:00:00Z|FC Porto|Alverca|finished|2|0
-2026-08-09T19:30:00Z|Benfica|Académico Viseu|finished|2|2
 2026-08-09T19:30:00Z|Moreirense|Braga|finished|2|2
 2026-08-09T19:30:00Z|Gil Vicente|Rio Ave|finished|1|0
+2026-08-09T19:30:00Z|Benfica|Académico Viseu|finished|2|2
 2026-08-10T19:15:00Z|Santa Clara|Nacional|finished|2|2
 2026-08-14T19:15:00Z|Sporting CP|Vitória de Guimarães|finished|3|2
 2026-08-15T14:30:00Z|Alverca|Estrela da Amadora|finished|2|2
@@ -52,8 +52,8 @@
 2026-09-14T17:45:00Z|Rio Ave|Estrela da Amadora|finished|3|3
 2026-09-14T19:15:00Z|Moreirense|Marítimo|finished|3|1
 2026-09-14T19:45:00Z|Braga|Estoril|finished|1|0
-2026-09-19T14:30:00Z|Gil Vicente|Marítimo|finished|1|1
 2026-09-19T14:30:00Z|Nacional|Famalicão|finished|0|4
+2026-09-19T14:30:00Z|Gil Vicente|Marítimo|finished|1|1
 2026-09-19T17:00:00Z|Alverca|Rio Ave|finished|1|0
 2026-09-19T19:30:00Z|Sporting CP|Arouca|finished|2|2
 2026-09-20T14:30:00Z|Vitória de Guimarães|Moreirense|finished|1|1
@@ -64,8 +64,8 @@
 2026-10-09T17:45:00Z|Moreirense|Gil Vicente|finished|0|1
 2026-10-09T19:15:00Z|Braga|Sporting CP|finished|1|3
 2026-10-10T17:00:00Z|Marítimo|FC Porto|finished|1|2
-2026-10-10T19:30:00Z|Académico Viseu|Estoril|finished|2|1
 2026-10-10T19:30:00Z|Casa Pia AC|Santa Clara|finished|0|1
+2026-10-10T19:30:00Z|Académico Viseu|Estoril|finished|2|1
 2026-10-11T14:30:00Z|Rio Ave|Nacional|finished|3|2
 2026-10-11T17:00:00Z|Benfica|Vitória de Guimarães|finished|2|0
 2026-10-11T19:30:00Z|Arouca|Estrela da Amadora|finished|1|0
@@ -146,8 +146,8 @@
 2027-01-04T20:15:00Z|Estoril|Marítimo|not_started||
 2027-01-10T15:30:00Z|Nacional|Gil Vicente|not_started||
 2027-01-10T15:30:00Z|Alverca|Marítimo|not_started||
-2027-01-10T18:00:00Z|Rio Ave|Moreirense|not_started||
 2027-01-10T18:00:00Z|Arouca|Benfica|not_started||
+2027-01-10T18:00:00Z|Rio Ave|Moreirense|not_started||
 2027-01-10T18:00:00Z|Académico Viseu|Casa Pia AC|not_started||
 2027-01-10T20:30:00Z|Braga|FC Porto|not_started||
 2027-01-11T18:45:00Z|Famalicão|Vitória de Guimarães|not_started||
@@ -161,42 +161,42 @@
 2027-01-17T20:30:00Z|Rio Ave|Gil Vicente|not_started||
 2027-01-18T18:45:00Z|Famalicão|Estoril|not_started||
 2027-01-18T20:45:00Z|Arouca|Vitória de Guimarães|not_started||
-2027-01-24T17:00:00Z|Moreirense|Arouca|not_started||
-2027-01-24T17:00:00Z|Benfica|Casa Pia AC|not_started||
-2027-01-24T17:00:00Z|Vitória de Guimarães|Sporting CP|not_started||
-2027-01-24T17:00:00Z|FC Porto|Rio Ave|not_started||
-2027-01-24T17:00:00Z|Estrela da Amadora|Alverca|not_started||
-2027-01-24T17:00:00Z|Gil Vicente|Braga|not_started||
-2027-01-24T17:00:00Z|Estoril|Nacional|not_started||
-2027-01-24T17:00:00Z|Marítimo|Famalicão|not_started||
-2027-01-24T17:00:00Z|Santa Clara|Académico Viseu|not_started||
-2027-01-31T17:00:00Z|Arouca|FC Porto|not_started||
+2027-01-23T15:30:00Z|Santa Clara|Académico Viseu|not_started||
+2027-01-23T18:00:00Z|Gil Vicente|Braga|not_started||
+2027-01-23T20:30:00Z|FC Porto|Rio Ave|not_started||
+2027-01-24T15:30:00Z|Marítimo|Famalicão|not_started||
+2027-01-24T15:30:00Z|Moreirense|Arouca|not_started||
+2027-01-24T15:30:00Z|Estoril|Nacional|not_started||
+2027-01-24T18:00:00Z|Vitória de Guimarães|Sporting CP|not_started||
+2027-01-24T20:30:00Z|Estrela da Amadora|Alverca|not_started||
+2027-01-25T20:15:00Z|Benfica|Casa Pia AC|not_started||
 2027-01-31T17:00:00Z|Rio Ave|Estoril|not_started||
-2027-01-31T17:00:00Z|Nacional|Vitória de Guimarães|not_started||
 2027-01-31T17:00:00Z|Famalicão|Santa Clara|not_started||
 2027-01-31T17:00:00Z|Casa Pia AC|Gil Vicente|not_started||
 2027-01-31T17:00:00Z|Braga|Estrela da Amadora|not_started||
 2027-01-31T17:00:00Z|Benfica|Moreirense|not_started||
-2027-01-31T17:00:00Z|Alverca|Sporting CP|not_started||
+2027-01-31T17:00:00Z|Arouca|FC Porto|not_started||
 2027-01-31T17:00:00Z|Académico Viseu|Marítimo|not_started||
-2027-02-07T17:00:00Z|FC Porto|Académico Viseu|not_started||
-2027-02-07T17:00:00Z|Marítimo|Arouca|not_started||
+2027-01-31T17:00:00Z|Alverca|Sporting CP|not_started||
+2027-01-31T17:00:00Z|Nacional|Vitória de Guimarães|not_started||
 2027-02-07T17:00:00Z|Santa Clara|Alverca|not_started||
+2027-02-07T17:00:00Z|FC Porto|Académico Viseu|not_started||
 2027-02-07T17:00:00Z|Vitória de Guimarães|Braga|not_started||
 2027-02-07T17:00:00Z|Sporting CP|Rio Ave|not_started||
 2027-02-07T17:00:00Z|Moreirense|Casa Pia AC|not_started||
 2027-02-07T17:00:00Z|Gil Vicente|Famalicão|not_started||
 2027-02-07T17:00:00Z|Estrela da Amadora|Nacional|not_started||
 2027-02-07T17:00:00Z|Estoril|Benfica|not_started||
+2027-02-07T17:00:00Z|Marítimo|Arouca|not_started||
+2027-02-14T17:00:00Z|Académico Viseu|Gil Vicente|not_started||
 2027-02-14T17:00:00Z|Famalicão|Estrela da Amadora|not_started||
 2027-02-14T17:00:00Z|Moreirense|FC Porto|not_started||
-2027-02-14T17:00:00Z|Casa Pia AC|Vitória de Guimarães|not_started||
-2027-02-14T17:00:00Z|Benfica|Marítimo|not_started||
-2027-02-14T17:00:00Z|Arouca|Estoril|not_started||
-2027-02-14T17:00:00Z|Braga|Alverca|not_started||
-2027-02-14T17:00:00Z|Académico Viseu|Gil Vicente|not_started||
 2027-02-14T17:00:00Z|Nacional|Sporting CP|not_started||
 2027-02-14T17:00:00Z|Rio Ave|Santa Clara|not_started||
+2027-02-14T17:00:00Z|Arouca|Estoril|not_started||
+2027-02-14T17:00:00Z|Benfica|Marítimo|not_started||
+2027-02-14T17:00:00Z|Braga|Alverca|not_started||
+2027-02-14T17:00:00Z|Casa Pia AC|Vitória de Guimarães|not_started||
 2027-02-21T17:00:00Z|Estoril|Braga|not_started||
 2027-02-21T17:00:00Z|Alverca|Nacional|not_started||
 2027-02-21T17:00:00Z|Estrela da Amadora|Rio Ave|not_started||

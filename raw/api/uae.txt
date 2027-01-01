@@ -1,4 +1,4 @@
-# 2026/2027 2026-12-31T21:28:08.871Z
+# 2026/2027 2027-01-01T11:30:49.330Z
 2026-08-14T14:10:00Z|Al Nasr|Kalba|finished|2|2
 2026-08-14T16:45:00Z|Al Wahda|Ajman|finished|2|3
 2026-08-15T14:10:00Z|Al Dhafra|Sharjah|finished|1|3
@@ -61,10 +61,10 @@
 2026-12-04T12:45:00Z|Ajman|Dubai United|finished|1|1
 2026-12-04T15:25:00Z|Al Nasr|Shabab Al Ahli|finished|0|1
 2026-12-05T12:45:00Z|Hatta|Kalba|finished|2|1
-2026-12-05T15:25:00Z|Al Dhafra|Bani Yas|finished|0|1
 2026-12-05T15:25:00Z|Sharjah|Khorfakkan|finished|2|2
-2026-12-12T12:45:00Z|Bani Yas|Shabab Al Ahli|finished|1|3
+2026-12-05T15:25:00Z|Al Dhafra|Bani Yas|finished|0|1
 2026-12-12T12:45:00Z|Al Ain|Hatta|finished|4|0
+2026-12-12T12:45:00Z|Bani Yas|Shabab Al Ahli|finished|1|3
 2026-12-12T15:30:00Z|Al Wasl|Sharjah|finished|1|1
 2026-12-13T12:45:00Z|Khorfakkan|Ajman|finished|4|5
 2026-12-13T12:45:00Z|Kalba|Al Wahda|finished|2|0
@@ -77,14 +77,14 @@
 2026-12-24T15:35:00Z|Sharjah|Al Ain|finished|1|2
 2026-12-25T12:50:00Z|Al Jazira|Al Dhafra|finished|2|0
 2026-12-25T15:35:00Z|Shabab Al Ahli|Al Wahda|finished|1|2
-2026-12-29T12:55:00Z|Dubai United|Khorfakkan|finished|0|1
 2026-12-29T12:55:00Z|Sharjah|Al Nasr|finished|4|0
+2026-12-29T12:55:00Z|Dubai United|Khorfakkan|finished|0|1
 2026-12-29T15:45:00Z|Al Ain|Ajman|finished|3|0
 2026-12-30T12:55:00Z|Al Wahda|Hatta|finished|2|0
 2026-12-30T12:55:00Z|Shabab Al Ahli|Kalba|finished|2|3
 2026-12-30T15:45:00Z|Al Jazira|Bani Yas|finished|4|1
-2027-01-02T12:55:00Z|Dubai United|Al Ain|not_started||
 2027-01-02T12:55:00Z|Al Dhafra|Ajman|not_started||
+2027-01-02T12:55:00Z|Dubai United|Al Ain|not_started||
 2027-01-02T15:45:00Z|Al Wasl|Al Nasr|not_started||
 2027-01-03T12:55:00Z|Khorfakkan|Kalba|not_started||
 2027-01-03T12:55:00Z|Bani Yas|Sharjah|not_started||
@@ -104,17 +104,17 @@
 2027-01-23T16:00:00Z|Al Dhafra|Al Wasl|not_started||
 2027-01-24T13:10:00Z|Hatta|Ajman|not_started||
 2027-01-24T16:00:00Z|Al Jazira|Shabab Al Ahli|not_started||
-2027-01-29T13:15:00Z|Dubai United|Al Dhafra|not_started||
 2027-01-29T13:15:00Z|Kalba|Al Nasr|not_started||
+2027-01-29T13:15:00Z|Dubai United|Al Dhafra|not_started||
 2027-01-29T16:00:00Z|Al Ain|Al Wahda|not_started||
 2027-01-30T13:15:00Z|Khorfakkan|Hatta|not_started||
 2027-01-30T13:15:00Z|Shabab Al Ahli|Bani Yas|not_started||
-2027-01-30T16:00:00Z|Sharjah|Ajman|not_started||
 2027-01-30T16:00:00Z|Al Wasl|Al Jazira|not_started||
-2027-02-19T17:15:00Z|Hatta|Al Wasl|not_started||
+2027-01-30T16:00:00Z|Sharjah|Ajman|not_started||
 2027-02-19T17:15:00Z|Shabab Al Ahli|Dubai United|not_started||
-2027-02-20T17:15:00Z|Bani Yas|Kalba|not_started||
+2027-02-19T17:15:00Z|Hatta|Al Wasl|not_started||
 2027-02-20T17:15:00Z|Al Nasr|Sharjah|not_started||
-2027-02-21T17:15:00Z|Al Wahda|Khorfakkan|not_started||
+2027-02-20T17:15:00Z|Bani Yas|Kalba|not_started||
 2027-02-21T17:15:00Z|Ajman|Al Ain|not_started||
+2027-02-21T17:15:00Z|Al Wahda|Khorfakkan|not_started||
 2027-02-21T17:15:00Z|Al Dhafra|Al Jazira|not_started||

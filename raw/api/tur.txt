@@ -1,4 +1,4 @@
-# 2026/2027 2026-12-31T21:28:08.327Z
+# 2026/2027 2027-01-01T11:30:48.771Z
 2026-08-14T18:30:00Z|Galatasaray|Çorum FK|finished|2|2
 2026-08-15T16:00:00Z|Kasımpaşa|Trabzonspor|finished|1|1
 2026-08-15T16:00:00Z|Konyaspor|Rizespor|finished|0|1
@@ -212,33 +212,33 @@
 2027-02-21T00:00:00Z|Fenerbahçe|Gaziantep FK|not_started||
 2027-02-21T00:00:00Z|Trabzonspor|Konyaspor|not_started||
 2027-02-21T00:00:00Z|Rizespor|Eyüpspor|not_started||
+2027-02-28T00:00:00Z|Eyüpspor|Fenerbahçe|not_started||
+2027-02-28T00:00:00Z|Samsunspor|Erzurumspor FK|not_started||
+2027-02-28T00:00:00Z|Rizespor|Göztepe|not_started||
+2027-02-28T00:00:00Z|Gençlerbirliği|Başakşehir|not_started||
+2027-02-28T00:00:00Z|Konyaspor|Kasımpaşa|not_started||
 2027-02-28T00:00:00Z|Gaziantep FK|Kocaelispor|not_started||
 2027-02-28T00:00:00Z|Galatasaray|Trabzonspor|not_started||
 2027-02-28T00:00:00Z|Beşiktaş|Amed Sportif|not_started||
 2027-02-28T00:00:00Z|Alanyaspor|Çorum FK|not_started||
-2027-02-28T00:00:00Z|Rizespor|Göztepe|not_started||
-2027-02-28T00:00:00Z|Eyüpspor|Fenerbahçe|not_started||
-2027-02-28T00:00:00Z|Samsunspor|Erzurumspor FK|not_started||
-2027-02-28T00:00:00Z|Konyaspor|Kasımpaşa|not_started||
-2027-02-28T00:00:00Z|Gençlerbirliği|Başakşehir|not_started||
-2027-03-07T00:00:00Z|Kasımpaşa|Galatasaray|not_started||
 2027-03-07T00:00:00Z|Göztepe|Eyüpspor|not_started||
+2027-03-07T00:00:00Z|Amed Sportif|Gençlerbirliği|not_started||
 2027-03-07T00:00:00Z|Fenerbahçe|Rizespor|not_started||
 2027-03-07T00:00:00Z|Erzurumspor FK|Alanyaspor|not_started||
 2027-03-07T00:00:00Z|Başakşehir|Konyaspor|not_started||
-2027-03-07T00:00:00Z|Amed Sportif|Gençlerbirliği|not_started||
+2027-03-07T00:00:00Z|Kasımpaşa|Galatasaray|not_started||
 2027-03-07T00:00:00Z|Çorum FK|Gaziantep FK|not_started||
 2027-03-07T00:00:00Z|Trabzonspor|Samsunspor|not_started||
 2027-03-07T00:00:00Z|Kocaelispor|Beşiktaş|not_started||
+2027-03-14T00:00:00Z|Eyüpspor|Erzurumspor FK|not_started||
+2027-03-14T00:00:00Z|Alanyaspor|Fenerbahçe|not_started||
+2027-03-14T00:00:00Z|Beşiktaş|Trabzonspor|not_started||
+2027-03-14T00:00:00Z|Galatasaray|Gençlerbirliği|not_started||
+2027-03-14T00:00:00Z|Gaziantep FK|Başakşehir|not_started||
 2027-03-14T00:00:00Z|Göztepe|Kocaelispor|not_started||
 2027-03-14T00:00:00Z|Rizespor|Çorum FK|not_started||
 2027-03-14T00:00:00Z|Samsunspor|Kasımpaşa|not_started||
-2027-03-14T00:00:00Z|Eyüpspor|Erzurumspor FK|not_started||
-2027-03-14T00:00:00Z|Alanyaspor|Fenerbahçe|not_started||
 2027-03-14T00:00:00Z|Konyaspor|Amed Sportif|not_started||
-2027-03-14T00:00:00Z|Galatasaray|Gençlerbirliği|not_started||
-2027-03-14T00:00:00Z|Gaziantep FK|Başakşehir|not_started||
-2027-03-14T00:00:00Z|Beşiktaş|Trabzonspor|not_started||
 2027-03-21T00:00:00Z|Fenerbahçe|Galatasaray|not_started||
 2027-03-21T00:00:00Z|Erzurumspor FK|Gaziantep FK|not_started||
 2027-03-21T00:00:00Z|Kasımpaşa|Eyüpspor|not_started||
