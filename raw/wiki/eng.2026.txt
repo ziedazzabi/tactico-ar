@@ -1,4 +1,4 @@
-<!--2027-01-02T07:52:22Z-->
+<!--2027-01-02T19:28:45Z-->
 {{Short description|Football season in England}}
 {{other uses}}
 {{Use British English|date=May 2026}}
@@ -15,26 +15,26 @@
 | continental_cup2_qualifiers = 
 | continental_cup3 = [[2027–28 UEFA Conference League|Conference League]]
 | continental_cup3_qualifiers = 
-| matches = 181
-| goals = 512
+| matches = 187
+| goals = 533
 | best_player = 
 | top_goalscorer = [[Erling Haaland]]<br/>(16 goals)
 | top_goalscorer_section = Top scorers
 | best_goalkeeper = 
 | biggest_home_win = [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]] 5–0 [[Crystal Palace F.C.|Crystal Palace]]<br/>(18 October 2026)
 | biggest_away_win = [[Coventry City F.C.|Coventry City]] 0–6<br/>[[Aston Villa F.C.|Aston Villa]]<br/>(13 December 2026)
-| highest_scoring = [[Manchester City F.C.|Manchester City]] 5–3<br/>[[Sunderland A.F.C.|Sunderland]]<br/>(20 September 2026) [[Manchester United F.C.|Manchester United]] 4–4<br/>Aston Villa<br/>(8 November 2026)
+| highest_scoring = [[Manchester City F.C.|Manchester City]] 5–3<br/>[[Sunderland A.F.C.|Sunderland]]<br/>(20 September 2026) [[Manchester United F.C.|Manchester United]] 4–4<br/>Aston Villa<br/>(8 November 2026) [[Brentford F.C.|Brentford]] 4–4<br/>Crystal Palace<br/>(2 January 2027)
 | longest_winning_run = 7 games<br/>Manchester City
-| longest_unbeaten_run = 13 games<br/>[[Arsenal F.C.|Arsenal]]<br/>Aston Villa
-| longest_winless_run = 12 games<br/>[[Ipswich Town F.C.|Ipswich Town]]
+| longest_unbeaten_run = 14 games<br/>[[Arsenal F.C.|Arsenal]]
+| longest_winless_run = 13 games<br/>[[Ipswich Town F.C.|Ipswich Town]]
 | longest_losing_run = 7 games<br/>Crystal Palace
 | highest_attendance = 74,161<br/>Manchester United 0–1 Manchester City<br/>(13 September 2026)
 | lowest_attendance = 11,135<br/>[[AFC Bournemouth|Bournemouth]] 1–1 [[Everton F.C.|Everton]]<br/>(29 August 2026)
 | total_attendance = {{formatnum:{{#expr: <!--Matchweek 1--> + 60098 + 24470 + 51820 + 29669 + 30739 + 17180 + 31746 + 60645 + 52630 + 27461 <!--Matchweek 2--> + 25149 + 60415 + 11135 + 31239 + 61025 + 39494 + 35974 + 46781 + 74148 + 36804 <!--Matchweek 3--> + 30019 + 52643 + 17131 + 31661 + 27014 + 60765 + 30686 + 24425 + 52302 + 60240 <!--Matchweek 4--> + 36714 + 11183 + 39352 + 25122 + 60160 + 60477 + 46861 + 31492 + 74161 + 36693 <!--Matchweek 5--> + 17193 + 60920 + 31944 + 52008 + 52647 + 30666 + 11316 + 36462 + 60312 + 27563 <!--Matchweek 6--> + 60315 + 36636 + 39676 + 29445 + 47196 + 74129 + 25120 + 24458 + 60338 + 30811 <!--Matchweek 7--> + 52271 + 17232 + 27531 + 60817 + 52626 + 12004 + 31440 + 36983 + 30893 + 60913 <!--Matchweek 8--> + 29198 + 36743 + 60207 + 31449 + 39402 + 25018 + 24259 + 60404 + 74142 + 46182 <!--Matchweek 9--> + 39503 + 12041 + 17108 + 31455 + 24459 + 60503 + 60549 + 34649 + 60406 + 52279 <!--Matchweek 10--> + 52395 + 36924 + 60285 + 27367 + 30762 + 31629 + 25176 + 29396 + 46388 + 74149 <!--Matchweek 11--> + 60038 + 36701 + 12067 + 39573 + 31209 + 61533 + 52661 + 24461 + 60343 + 17168 <!--Matchweek 12--> + 30851 + 36896 + 74026 + 29158 + 52681 + 31759 + 25035 + 27331 + 46223 + 60243 <!--Matchweek 13--> + 29200 + 39270 + 24450 + 60417 + 55224 + 35646 + 12079 + 17109 + 52627 + 60616 <!--Matchweek 14--> + 39619 + 36212 + 12081 + 36724 + 74111 + 30571 + 17190 + 51226 + 52667 + 61581 <!--Matchweek 15--> + 27278 + 29312 + 60414 + 60356 + 60170 + 30943 + 44858 + 31572 + 25165 + 24466 <!--Matchweek 16--> + 17187 + 12124 + 36151 + 60018 + 60409 + 31660 + 30800 + 43559 + 60259 + 39699 <!--Matchweek 17--> + 36701 + 52316 + 27338 + 28362 + 61112 + 24470 + 52473 + 31729 + 74118 + 25173 <!--Matchweek 18--> + 24468 + 61489 + 52420 + 31428 + 25083 + 27568 + 74091 + 52616 + 36888 + 29697 <!--Matchweek 19--> + 37060}}}}
 | average_attendance = {{formatnum:{{#expr:((7305592/181) round 0)}}}}
 | prev_season = [[2025–26 Premier League|2025–26]]
-| next_season = ''2027–28''
-| updated = 1 January 2027
+| next_season = [[2027–28 Premier League|2027–28]]
+| updated = 2 January 2027
 }}
 
 The '''2026–27 Premier League''' is the 35th season of the [[Premier League]] and the 128th season of {{nowrap|top-flight}} [[English football]] overall. The season began on 21 August 2026 and is scheduled to conclude on 30 May 2027. The full list of fixtures was released at 10:00 BST on 19 June 2026. 
@@ -300,7 +300,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |{{#invoke:flag|icon|GBR}} [[McVitie's]]<ref>{{cite news|url=https://www.wearehullcity.co.uk/news/2026/august/21/Hull-City-and-McVities-announce-new-partnership/|title=Hull City and McVitie’s announce new partnership|publisher=Hull City A.F.C.|date=21 August 2026|access-date=22 August 2026}}</ref>
 |-
 |Ipswich Town
-|data-sort-value="Aluko, Sone"|{{#invoke:flag|icon|NGA}} [[Sone Aluko]] (caretaker)
+|data-sort-value="Aluko, Sone"|{{#invoke:flag|icon|ESP}} [[Rafael Benítez]]
 |data-sort-value="O'Shea, Dara"|{{#invoke:flag|icon|IRL}} [[Dara O'Shea]]<ref>{{cite news |date=4 August 2025 |title=Dara Named Captain |url=https://www.itfc.co.uk/news/2025/august/04/dara-oshea-named-ipswich-town-captain/ |access-date=4 August 2025 |publisher=Ipswich Town F.C.}}</ref>
 |{{#invoke:flag|icon|GBR}} [[Umbro]]<ref>{{#invoke:cite|news|title=Umbro become official kit supplier|url=https://www.itfc.co.uk/news/2022/june/ipswich-town-and-umbro-partnership/ |access-date=4 June 2026 |date=4 June 2022 |publisher=Ipswich Town F.C.}}</ref>
 |{{#invoke:flag|icon|GBR}} Halo Service Solutions<ref>{{cite press release|title=Halo New Front Of Shirt Sponsor|url=https://www.itfc.co.uk/news/2025/june/30/halo-new-front-of-shirt-sponsor/|date=30 June 2025|access-date=26 June 2026|publisher=Ipswich Town F.C.|location=Ipswich}}</ref>
@@ -455,8 +455,8 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | data-sort-value="O'Neil, Gary" |{{#invoke:flag|icon|ENG}} Gary O'Neil<ref>{{cite news |date=20 December 2026 |title=Club statement: Gary O'Neil |url=https://www.itfc.co.uk/news/2026/december/20/ipswich-town-club-statement/ |publisher=Ipswich Town F.C.}}</ref>
 |20 December 2026
 |19th
-|data-sort-value="Aluko, Sone" |{{#invoke:flag|icon|NGA}} [[Sone Aluko]] (caretaker)
-|20 December 2026
+|data-sort-value="Aluko, Sone" |{{#invoke:flag|icon|ESP}} [[Rafael Benítez]]<ref>{{Cite news |date=2 January 2027 |title=TOWN APPOINT RAFAEL BENÍTEZ |url=https://www.itfc.co.uk/news/2027/january/02/town-appoint-rafael-benitez/ |access-date=2 January 2027 |publisher=Ipswich Town F.C.}}</ref>
+|2 January 2027
 |}
 
 ==League table==
@@ -519,7 +519,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |note_res_ELLS=The winners of the [[2026–27 FA Cup]] and the 5th-placed team both qualify for the Europa League. If the FA Cup winners finish in the top five, the 6th-placed team will qualify. If England are one of the two associations with the highest UEFA coefficient points, 5th place will qualify for the [[UEFA Champions League|Champions League]] and the other qualifying spots will move down one position.
 
 <!--Update match results here; these automatically generate the standings table. Don't forget to update the date (update parameter).-->
-|update=1 January 2027
+|update=2 January 2027
 
 |match_ARS_AVL=
 |match_ARS_BOU=4–1
@@ -531,7 +531,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_ARS_EVE=2–0
 |match_ARS_FUL=
 |match_ARS_HUL=1–0
-|match_ARS_IPS=
+|match_ARS_IPS=2–0
 |match_ARS_LEE=2–1
 |match_ARS_LIV=
 |match_ARS_MCI=[[Arsenal F.C.–Manchester City F.C. rivalry|2–2]]
@@ -562,7 +562,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_AVL_TOT=
 
 |match_BOU_ARS=
-|match_BOU_AVL=
+|match_BOU_AVL=1–1
 |match_BOU_BRE=2–2
 |match_BOU_BHA=0–0
 |match_BOU_CHE=
@@ -587,7 +587,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_BRE_BHA=
 |match_BRE_CHE=[[West London derby|3–0]]
 |match_BRE_COV=
-|match_BRE_CRY=
+|match_BRE_CRY=4–4
 |match_BRE_EVE=4–0
 |match_BRE_FUL=[[West London derby|a]]
 |match_BRE_HUL=
@@ -615,7 +615,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_BHA_LEE=1–1
 |match_BHA_LIV=
 |match_BHA_MCI=
-|match_BHA_MUN=
+|match_BHA_MUN=4–2
 |match_BHA_NEW=0–1
 |match_BHA_NFO=
 |match_BHA_SUN=
@@ -787,7 +787,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_LIV_BRE=
 |match_LIV_BHA=2–0
 |match_LIV_CHE=[[Chelsea F.C.–Liverpool F.C. rivalry|a]]
-|match_LIV_COV=
+|match_LIV_COV=2–1
 |match_LIV_CRY=
 |match_LIV_EVE=[[Merseyside derby|a]]
 |match_LIV_FUL=0–0
@@ -870,7 +870,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_NFO_COV=0–1
 |match_NFO_CRY=
 |match_NFO_EVE=2–1
-|match_NFO_FUL=
+|match_NFO_FUL=1–0
 |match_NFO_HUL=
 |match_NFO_IPS=
 |match_NFO_LEE=0–1
@@ -891,7 +891,7 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |match_SUN_CRY=2–2
 |match_SUN_EVE=
 |match_SUN_FUL=1–0
-|match_SUN_HUL=
+|match_SUN_HUL=0–1
 |match_SUN_IPS=
 |match_SUN_LEE=0–0
 |match_SUN_LIV=
@@ -965,10 +965,13 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | align="left" | {{#invoke:flag|icon|POR}} [[Bruno Fernandes]]
 | align="left" | Manchester United
 |-
-| rowspan="5" | 8
+| rowspan="6" | 8
 | align="left" | {{#invoke:flag|icon|FRA}} [[Thierno Barry (footballer, born 2002)|Thierno Barry]]
 | align="left" | Everton
-| rowspan="5" | 7
+| rowspan="6" | 7
+|-
+| align="left" | {{#invoke:flag|icon|GER}} [[Pascal Groß]]
+| align="left" | Brighton & Hove Albion
 |-
 | align="left" | {{#invoke:flag|icon|GER}} [[Kai Havertz]]
 | align="left" | Arsenal
@@ -1025,23 +1028,26 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 | align="left" | Brighton & Hove Albion
 | 11
 |-
-| 2
+| rowspan="2" | 2
+| align="left" | {{#invoke:flag|icon|ESP}} [[David Raya]]
+| align="left" | Arsenal
+| rowspan="2" | 8
+|-
 | align="left" | {{#invoke:flag|icon|ENG}} [[James Trafford]]
 | align="left" | Leeds United
-| 8
 |-
-| rowspan="2" | 3
+| rowspan="2" | 4
 | align="left" |{{#invoke:flag|icon|CZE}} [[Antonín Kinský (footballer, born 2003)|Antonín Kinský]]
 | align="left" | Tottenham Hotspur
 | rowspan="2" | 7
 |-
-| align="left" | {{#invoke:flag|icon|ESP}} [[David Raya]]
-| align="left" | Arsenal
+| align="left" | {{#invoke:flag|icon|GRE}} [[Konstantinos Tzolakis]]
+| align="left" | Hull City
 |-
-| rowspan="6" | 5
+| rowspan="5" | 6
 | align="left" | {{#invoke:flag|icon|BRA}} [[Alisson Becker|Alisson]]
 | align="left" | Liverpool
-| rowspan="6" | 6
+| rowspan="5" | 6
 |-
 | align="left" | {{#invoke:flag|icon|IRL}} [[Caoimhín Kelleher]]
 | align="left" | Brentford
@@ -1054,9 +1060,6 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 |-
 | align="left" |{{#invoke:flag|icon|JPN}} [[Zion Suzuki]]
 | align="left" | Aston Villa
-|-
-| align="left" | {{#invoke:flag|icon|GRE}} [[Konstantinos Tzolakis]]
-| align="left" | Hull City
 |}
 
 ===Discipline===
@@ -1068,10 +1071,10 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 **{{#invoke:flag|icon|BRA}} [[João Gomes (footballer, born 2001)|João Gomes]] (Aston Villa)
 
 ====Club====
-* Most yellow cards: '''55'''<ref name="Yellow cards">{{#invoke:cite|web|title=Premier League Top Club Stats – Yellow Cards|url=https://www.premierleague.com/en/stats/top/clubs/yellow-cards/2026-27|publisher=Premier League|access-date=12 September 2026}}</ref>
+* Most yellow cards: '''57'''<ref name="Yellow cards">{{#invoke:cite|web|title=Premier League Top Club Stats – Yellow Cards|url=https://www.premierleague.com/en/stats/top/clubs/yellow-cards/2026-27|publisher=Premier League|access-date=12 September 2026}}</ref>
 **Hull City
 
-* Fewest yellow cards: '''21'''<ref name="Yellow cards"/>
+* Fewest yellow cards: '''22'''<ref name="Yellow cards"/>
 **Coventry City
 
 * Most red cards: '''4'''<ref name="Red cards">{{#invoke:cite|web|title=Premier League Top Club Stats – Red Cards|url=https://www.premierleague.com/en/stats/top/clubs/total-red-cards/2026-27|publisher=Premier League|access-date=13 September 2026}}</ref>
@@ -1082,7 +1085,6 @@ For the 2026–27 season, the combined stadium capacity of the 20 Premier League
 **Arsenal
 **Hull City
 **Leeds United
-**Nottingham Forest
 
 ==Awards==
 ===Monthly awards===

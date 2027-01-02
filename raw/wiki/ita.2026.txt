@@ -1,4 +1,4 @@
-<!--2026-12-27T07:02:49Z-->
+<!--2027-01-02T18:55:15Z-->
 {{Short description|125th season of top-tier Italian football}}
 {{Use dmy dates|date=March 2026}}
 {{Infobox football league season
@@ -700,7 +700,7 @@ Twenty teams are competing, including the top seventeen teams from the previous 
 |note_res_ELGS=The winners of the [[2026–27 Coppa Italia]] and the fifth-placed team both qualify for the Europa League league phase. If the Coppa Italia winners finish in the top five, the sixth-placed team will qualify for the Europa League league phase. If Italy are one of the two associations with the highest UEFA coefficient points, fifth place will qualify for the Champions League league phase and the other qualifying spots will move down one position.
 
 <!--Update team match results here to generate the standings. Don't forget to update the date (update parameter).-->
-|update=20 December 2026
+|update=2 January 2027
 
 |match_ATA_BOL = 1–0
 |match_ATA_CAG = 1–2
@@ -747,7 +747,7 @@ Twenty teams are competing, including the top seventeen teams from the previous 
 |match_CAG_COM =
 |match_CAG_FIO =
 |match_CAG_FRO = 1–0  
-|match_CAG_GEN =  
+|match_CAG_GEN = 2–1 
 |match_CAG_INT = 0–1
 |match_CAG_JUV = 1–1
 |match_CAG_LAZ =   
@@ -790,7 +790,7 @@ Twenty teams are competing, including the top seventeen teams from the previous 
 |match_FIO_GEN =   
 |match_FIO_INT =   
 |match_FIO_JUV = [[ACF Fiorentina–Juventus FC rivalry|2–2]]  
-|match_FIO_LAZ =   
+|match_FIO_LAZ = 5–2  
 |match_FIO_LEC =  
 |match_FIO_MIL =  
 |match_FIO_MON =  
@@ -1007,7 +1007,7 @@ Twenty teams are competing, including the top seventeen teams from the previous 
 |match_ROM_CAG = 4–2 
 |match_ROM_COM =  
 |match_ROM_FIO = 4–0
-|match_ROM_FRO = 
+|match_ROM_FRO = 2–1
 |match_ROM_GEN = 2–0 
 |match_ROM_INT = 2–2
 |match_ROM_JUV = 0–3 
@@ -1060,7 +1060,7 @@ Twenty teams are competing, including the top seventeen teams from the previous 
 |match_TOR_ROM = 0–2
 |match_TOR_SAS =   
 |match_TOR_UDI = 2–1 
-|match_TOR_VEN =  
+|match_TOR_VEN = 2–1
 
 |match_UDI_ATA =  
 |match_UDI_BOL =  

@@ -1,4 +1,4 @@
-# 2026/2027 2027-01-02T10:39:23.167Z
+# 2026/2027 2027-01-02T20:10:48.205Z
 2026-08-21T18:45:00Z|Marseille|Strasbourg|finished|4|0
 2026-08-22T15:15:00Z|Lens|Auxerre|finished|5|2
 2026-08-22T18:45:00Z|Nice|Lorient|finished|0|0
@@ -125,7 +125,7 @@
 2026-12-13T14:00:00Z|Lorient|Lille|finished|2|0
 2026-12-13T16:15:00Z|Rennes|Monaco|finished|4|2
 2026-12-13T19:45:00Z|Lyon|Marseille|finished|1|2
-2027-01-02T16:00:00Z|Brest|Marseille|not_started||
+2027-01-02T16:00:00Z|Brest|Marseille|finished|2|1
 2027-01-02T20:00:00Z|Lorient|Auxerre|not_started||
 2027-01-02T20:00:00Z|Troyes|Rennes|not_started||
 2027-01-02T20:00:00Z|Monaco|Nice|not_started||

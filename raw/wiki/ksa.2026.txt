@@ -1,4 +1,4 @@
-<!--2027-01-02T01:33:29Z-->
+<!--2027-01-02T14:28:54Z-->
 {{Use dmy dates|date=June 2026}}
 {{Infobox football league season
 | name = [[Saudi Pro League]]<br>دوري روشن السعودي
@@ -740,8 +740,8 @@ The number of foreign players a club could register is ten, with eight players o
 | {{flagicon|URU}} [[Darwin Núñez]]
 | {{flagicon|POR}} [[Mathys De Carvalho]]<br>{{flagicon|SEN}} [[Clayton Diandy]]
 | {{flagicon|CRO}} [[Lovro Chelfi]]
-| {{flagicon|FRA}} [[Gaëtan Laborde]]
-| {{flagicon|CMR}} ''[[Georges-Kévin Nkoudou]]''<br>{{flagicon|GAM}} ''[[Omar Colley]]''
+| 
+| {{flagicon|CMR}} ''[[Georges-Kévin Nkoudou]]''<br>{{flagicon|FRA}} ''[[Gaëtan Laborde]]''<br>{{flagicon|GAM}} ''[[Omar Colley]]''
 |-
 | [[Neom SC|Neom]]
 | {{flagicon|ALG}} [[Saïd Benrahma]]

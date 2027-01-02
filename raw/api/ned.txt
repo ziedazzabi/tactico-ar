@@ -1,4 +1,4 @@
-# 2026/2027 2027-01-02T10:39:24.290Z
+# 2026/2027 2027-01-02T20:10:49.472Z
 2026-08-07T18:00:00Z|Cambuur|Excelsior|finished|0|4
 2026-08-08T14:30:00Z|NEC Nijmegen|Telstar|finished|1|2
 2026-08-08T16:45:00Z|Go Ahead Eagles|Willem II|finished|4|1

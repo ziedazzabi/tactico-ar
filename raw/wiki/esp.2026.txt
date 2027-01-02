@@ -1,4 +1,4 @@
-<!--2026-12-26T10:39:19Z-->
+<!--2027-01-02T15:19:36Z-->
 {{Short description|96th season of La Liga}}
 {{Infobox football league season
 | image = 
@@ -688,9 +688,9 @@ The [[Ricardo Zamora Trophy|Zamora Trophy]] is awarded by newspaper ''[[Marca (n
 |rowspan="1"|5
 |align="left"|{{flagicon|SVN}} [[Jan Oblak]]
 |align="left"|Atletico Madrid
-|rowspan="1"|18
-|rowspan="1"|22
-|rowspan="1"|1.22
+|rowspan="1"|19
+|rowspan="1"|23
+|rowspan="1"|1.21
 |-
 |}
 

@@ -1,4 +1,4 @@
-<!--2026-12-24T22:55:44Z-->
+<!--2027-01-02T19:26:32Z-->
 {{Short description|none}}
 <noinclude>{{main|2026–27 La Liga}}
 <!--'''READ THIS BEFORE UPDATING:''' Please do not forget to update the date ({{para|update}}).<br />'''AFTER UPDATING:''' Pages with the template might not be updated immediately so the page can be updated with a [[WP:NULL]] on the article in question.-->
@@ -53,7 +53,7 @@
 |col_REL=red1 |text_REL=Relegation to [[2027–28 Segunda División|Segunda División]]
 
 <!--Update team match results here. Don't forget to update the date (update parameter).-->
-|update=21 December 2026
+|update=2 January 2027
 
 | match_ALA_ATH = [[Basque football derbies|a]]
 | match_ALA_ATM = 1–2
@@ -252,7 +252,7 @@
 | match_LEV_RMA =
 | match_LEV_RSO =
 | match_LEV_SEV = 3–3
-| match_LEV_VAL = [[Valencia derby|a]]
+| match_LEV_VAL = [[Valencia derby|0–0]]
 | match_LEV_VIL =
 
 | match_MAL_ALA =
@@ -317,7 +317,7 @@
 
 | match_RAY_ALA = 1–1
 | match_RAY_ATH = 0–5
-| match_RAY_ATM =
+| match_RAY_ATM = 1–2
 | match_RAY_BAR =
 | match_RAY_CEL = 3–0
 | match_RAY_DEP =
@@ -386,7 +386,7 @@
 | match_RSO_GET = 2–0
 | match_RSO_LEV = 2–1
 | match_RSO_MAL =
-| match_RSO_OSA = [[Basque football derbies|a]]
+| match_RSO_OSA = [[Basque football derbies|1–1]]
 | match_RSO_RAC =
 | match_RSO_RAY = 1–0
 | match_RSO_BET =

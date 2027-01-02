@@ -1,4 +1,4 @@
-# 2026/2027 2027-01-02T10:39:27.111Z
+# 2026/2027 2027-01-02T20:10:52.226Z
 2026-08-21T14:00:00Z|Wadi Degla FC|ZED FC|finished|0|0
 2026-08-21T17:00:00Z|Abo Qir Semad|National Bank|finished|1|0
 2026-08-21T17:00:00Z|Zamalek SC|Al Ittihad Alexandria|finished|0|0
