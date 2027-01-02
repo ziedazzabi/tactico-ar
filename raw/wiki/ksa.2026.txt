@@ -1,4 +1,4 @@
-<!--2027-01-01T16:27:06Z-->
+<!--2027-01-02T01:33:29Z-->
 {{Use dmy dates|date=June 2026}}
 {{Infobox football league season
 | name = [[Saudi Pro League]]<br>دوري روشن السعودي
@@ -17,8 +17,8 @@
 | continental_cup2_qualifiers = 
 | continental_cup3 = [[2027–28 GFF Gulf Club Champions League|GFF Gulf Club Champions League]]
 | continental_cup3_qualifiers = 
-| matches = 149<!-- no commas -->
-| goals = 457
+| matches = 150<!-- no commas -->
+| goals = 458
 | top_goalscorer = [[Ivan Toney]]<br>(20 goals)
 | best_goalkeeper = [[Yassine Bounou]]<br>(9 clean sheets)
 | biggest_home_win = {{nowrap|[[Al-Ahli Saudi FC|Al-Ahli]] 5–0 [[Al-Riyadh SC|Al-Riyadh]]}}<br>(4 September 2026)
@@ -817,7 +817,7 @@ The following table lists the positions of teams after each week of matches. In 
 {{#invoke:sports results|main
 |matches_style=FBR|solid_cell=grey
 |source={{URL|https://www.spl.com.sa/en|spl.com.sa}}
-|update= 31 December 2026
+|update= 1 January 2026
 |a_note=yes
 |team1=ABH |team2=AHL |team3=DIR |team4=ETT |team5=FAI |team6=FAT |team7=FAY |team8=HAZ |team9=HIL |team10=ITT |team11=KHJ |team12=KHO |team13=NSR |team14=QAD |team15=RIY |team16=SHB |team17=TWN |team18=NEO
 
@@ -1039,7 +1039,7 @@ The following table lists the positions of teams after each week of matches. In 
 |match_NSR_FAY=
 |match_NSR_FAI=
 |match_NSR_HAZ=
-|match_NSR_HIL=
+|match_NSR_HIL=[[Riyadh derby|0–1]]
 |match_NSR_ITT=
 |match_NSR_KHJ=
 |match_NSR_KHO=5–3
@@ -1271,11 +1271,11 @@ The following table lists the positions of teams after each week of matches. In 
 |align="left"|Al-Fateh
 |-
 |5
-|colspan="2"|''7 players''
+|colspan="2"|''8 players''
 |5
 |-
-|12
-|colspan="2"|''12 players''
+|13
+|colspan="2"|''11 players''
 |4
 |}
 
@@ -1290,7 +1290,7 @@ The following table lists the positions of teams after each week of matches. In 
 |1
 |align="left"|{{flagicon|MAR}} [[Yassine Bounou]]
 |align="left"|Al-Hilal
-|9
+|10
 |-
 |rowspan="2"|2
 |align="left"|{{flagicon|BEL}} [[Koen Casteels]]

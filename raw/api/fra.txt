@@ -1,4 +1,4 @@
-# 2026/2027 2027-01-01T21:44:45.746Z
+# 2026/2027 2027-01-02T10:39:23.167Z
 2026-08-21T18:45:00Z|Marseille|Strasbourg|finished|4|0
 2026-08-22T15:15:00Z|Lens|Auxerre|finished|5|2
 2026-08-22T18:45:00Z|Nice|Lorient|finished|0|0
@@ -38,17 +38,17 @@
 2026-09-18T18:45:00Z|Monaco|Lens|finished|2|1
 2026-09-19T15:15:00Z|Paris FC|Strasbourg|finished|2|1
 2026-09-19T18:45:00Z|Lyon|Rennes|finished|4|0
-2026-09-19T18:45:00Z|Toulouse|Le Havre|finished|3|2
 2026-09-19T18:45:00Z|Angers|Troyes|finished|2|0
+2026-09-19T18:45:00Z|Toulouse|Le Havre|finished|3|2
 2026-09-19T18:45:00Z|Le Mans|Lorient|finished|2|1
 2026-09-20T13:00:00Z|Auxerre|Brest|finished|2|1
 2026-09-20T15:15:00Z|Nice|Lille|finished|2|1
 2026-09-20T18:45:00Z|Marseille|Paris Saint-Germain|finished|1|2
 2026-10-09T18:45:00Z|Lens|Lyon|finished|2|1
 2026-10-10T15:15:00Z|Lille|Le Havre|finished|1|0
-2026-10-10T18:45:00Z|Lorient|Paris FC|finished|1|0
 2026-10-10T18:45:00Z|Monaco|Toulouse|finished|2|2
 2026-10-10T18:45:00Z|Paris Saint-Germain|Le Mans|finished|3|1
+2026-10-10T18:45:00Z|Lorient|Paris FC|finished|1|0
 2026-10-10T18:45:00Z|Brest|Angers|finished|5|1
 2026-10-11T13:00:00Z|Nice|Strasbourg|finished|2|1
 2026-10-11T15:15:00Z|Rennes|Auxerre|finished|4|1
@@ -91,10 +91,10 @@
 2026-11-08T19:45:00Z|Lens|Marseille|finished|1|2
 2026-11-20T19:45:00Z|Troyes|Le Havre|finished|3|1
 2026-11-21T16:15:00Z|Nice|Paris Saint-Germain|finished|2|3
-2026-11-21T19:45:00Z|Lens|Toulouse|finished|1|1
 2026-11-21T19:45:00Z|Lille|Lyon|finished|0|1
-2026-11-21T19:45:00Z|Monaco|Auxerre|finished|1|1
 2026-11-21T19:45:00Z|Strasbourg|Brest|finished|0|1
+2026-11-21T19:45:00Z|Lens|Toulouse|finished|1|1
+2026-11-21T19:45:00Z|Monaco|Auxerre|finished|1|1
 2026-11-22T14:00:00Z|Paris FC|Angers|finished|4|0
 2026-11-22T16:15:00Z|Lorient|Rennes|finished|1|1
 2026-11-22T19:45:00Z|Marseille|Le Mans|finished|2|3
@@ -110,8 +110,8 @@
 2026-12-04T19:45:00Z|Toulouse|Paris Saint-Germain|finished|0|2
 2026-12-05T16:15:00Z|Lille|Auxerre|finished|1|1
 2026-12-05T19:45:00Z|Strasbourg|Lorient|finished|0|2
-2026-12-05T19:45:00Z|Monaco|Angers|finished|2|1
 2026-12-05T19:45:00Z|Paris FC|Le Mans|finished|0|0
+2026-12-05T19:45:00Z|Monaco|Angers|finished|2|1
 2026-12-05T19:45:00Z|Lens|Le Havre|finished|0|1
 2026-12-06T14:00:00Z|Troyes|Lyon|finished|1|2
 2026-12-06T16:15:00Z|Rennes|Brest|finished|4|3
@@ -119,36 +119,36 @@
 2026-12-11T19:45:00Z|Auxerre|Toulouse|finished|1|1
 2026-12-12T16:15:00Z|Paris Saint-Germain|Paris FC|finished|2|0
 2026-12-12T19:45:00Z|Le Havre|Le Mans|finished|2|0
-2026-12-12T19:45:00Z|Nice|Lens|finished|1|2
-2026-12-12T19:45:00Z|Brest|Troyes|finished|0|1
 2026-12-12T19:45:00Z|Angers|Strasbourg|finished|1|0
+2026-12-12T19:45:00Z|Brest|Troyes|finished|0|1
+2026-12-12T19:45:00Z|Nice|Lens|finished|1|2
 2026-12-13T14:00:00Z|Lorient|Lille|finished|2|0
 2026-12-13T16:15:00Z|Rennes|Monaco|finished|4|2
 2026-12-13T19:45:00Z|Lyon|Marseille|finished|1|2
 2027-01-02T16:00:00Z|Brest|Marseille|not_started||
-2027-01-02T20:00:00Z|Troyes|Rennes|not_started||
 2027-01-02T20:00:00Z|Lorient|Auxerre|not_started||
+2027-01-02T20:00:00Z|Troyes|Rennes|not_started||
 2027-01-02T20:00:00Z|Monaco|Nice|not_started||
 2027-01-02T20:00:00Z|Toulouse|Angers|not_started||
 2027-01-03T14:00:00Z|Le Mans|Lyon|not_started||
-2027-01-03T16:15:00Z|Lille|Strasbourg|not_started||
 2027-01-03T16:15:00Z|Paris FC|Le Havre|not_started||
+2027-01-03T16:15:00Z|Lille|Strasbourg|not_started||
 2027-01-03T19:45:00Z|Lens|Paris Saint-Germain|not_started||
 2027-01-15T19:45:00Z|Marseille|Lille|not_started||
 2027-01-16T16:15:00Z|Angers|Paris Saint-Germain|not_started||
-2027-01-16T19:45:00Z|Nice|Le Havre|not_started||
 2027-01-16T19:45:00Z|Rennes|Lens|not_started||
-2027-01-16T19:45:00Z|Strasbourg|Le Mans|not_started||
+2027-01-16T19:45:00Z|Nice|Le Havre|not_started||
 2027-01-16T19:45:00Z|Auxerre|Troyes|not_started||
+2027-01-16T19:45:00Z|Strasbourg|Le Mans|not_started||
 2027-01-17T14:00:00Z|Paris FC|Toulouse|not_started||
 2027-01-17T16:15:00Z|Monaco|Brest|not_started||
 2027-01-17T19:45:00Z|Lyon|Lorient|not_started||
 2027-01-22T19:45:00Z|Troyes|Monaco|not_started||
 2027-01-23T16:15:00Z|Lille|Paris FC|not_started||
-2027-01-23T19:45:00Z|Le Mans|Angers|not_started||
-2027-01-23T19:45:00Z|Toulouse|Nice|not_started||
-2027-01-23T19:45:00Z|Paris Saint-Germain|Auxerre|not_started||
 2027-01-23T19:45:00Z|Lens|Brest|not_started||
+2027-01-23T19:45:00Z|Le Mans|Angers|not_started||
+2027-01-23T19:45:00Z|Paris Saint-Germain|Auxerre|not_started||
+2027-01-23T19:45:00Z|Toulouse|Nice|not_started||
 2027-01-24T14:00:00Z|Le Havre|Rennes|not_started||
 2027-01-24T16:15:00Z|Lorient|Marseille|not_started||
 2027-01-24T19:45:00Z|Strasbourg|Lyon|not_started||
@@ -161,87 +161,87 @@
 2027-01-31T14:00:00Z|Rennes|Lorient|not_started||
 2027-01-31T16:15:00Z|Marseille|Troyes|not_started||
 2027-01-31T19:45:00Z|Lyon|Lille|not_started||
-2027-02-06T00:00:00Z|Troyes|Lille|not_started||
+2027-02-06T00:00:00Z|Nice|Brest|not_started||
 2027-02-06T00:00:00Z|Rennes|Lyon|not_started||
+2027-02-06T00:00:00Z|Troyes|Lille|not_started||
+2027-02-06T00:00:00Z|Lorient|Le Mans|not_started||
+2027-02-06T00:00:00Z|Strasbourg|Paris FC|not_started||
 2027-02-06T00:00:00Z|Auxerre|Monaco|not_started||
 2027-02-06T00:00:00Z|Lens|Angers|not_started||
-2027-02-06T00:00:00Z|Strasbourg|Paris FC|not_started||
-2027-02-06T00:00:00Z|Lorient|Le Mans|not_started||
 2027-02-06T00:00:00Z|Le Havre|Toulouse|not_started||
-2027-02-06T00:00:00Z|Nice|Brest|not_started||
 2027-02-07T19:45:00Z|Paris Saint-Germain|Marseille|not_started||
-2027-02-13T00:00:00Z|Lille|Nice|not_started||
+2027-02-13T00:00:00Z|Marseille|Angers|not_started||
 2027-02-13T00:00:00Z|Lyon|Lens|not_started||
 2027-02-13T00:00:00Z|Le Mans|Paris Saint-Germain|not_started||
-2027-02-13T00:00:00Z|Marseille|Angers|not_started||
+2027-02-13T00:00:00Z|Lille|Nice|not_started||
 2027-02-13T00:00:00Z|Brest|Rennes|not_started||
 2027-02-13T19:45:00Z|Paris FC|Troyes|not_started||
 2027-02-13T19:45:00Z|Auxerre|Strasbourg|not_started||
 2027-02-13T19:45:00Z|Lorient|Le Havre|not_started||
 2027-02-14T14:00:00Z|Toulouse|Monaco|not_started||
 2027-02-20T00:00:00Z|Monaco|Le Mans|not_started||
-2027-02-20T00:00:00Z|Angers|Paris FC|not_started||
-2027-02-20T00:00:00Z|Le Havre|Lyon|not_started||
-2027-02-20T00:00:00Z|Lens|Troyes|not_started||
-2027-02-20T00:00:00Z|Lille|Lorient|not_started||
-2027-02-20T00:00:00Z|Nice|Auxerre|not_started||
-2027-02-20T00:00:00Z|Paris Saint-Germain|Brest|not_started||
-2027-02-20T00:00:00Z|Rennes|Toulouse|not_started||
 2027-02-20T00:00:00Z|Strasbourg|Marseille|not_started||
-2027-02-27T00:00:00Z|Lyon|Toulouse|not_started||
+2027-02-20T00:00:00Z|Rennes|Toulouse|not_started||
+2027-02-20T00:00:00Z|Paris Saint-Germain|Brest|not_started||
+2027-02-20T00:00:00Z|Nice|Auxerre|not_started||
+2027-02-20T00:00:00Z|Lille|Lorient|not_started||
+2027-02-20T00:00:00Z|Lens|Troyes|not_started||
+2027-02-20T00:00:00Z|Le Havre|Lyon|not_started||
+2027-02-20T00:00:00Z|Angers|Paris FC|not_started||
 2027-02-27T00:00:00Z|Troyes|Nice|not_started||
+2027-02-27T00:00:00Z|Lyon|Toulouse|not_started||
+2027-02-27T00:00:00Z|Marseille|Rennes|not_started||
+2027-02-27T00:00:00Z|Auxerre|Lille|not_started||
 2027-02-27T00:00:00Z|Lorient|Angers|not_started||
 2027-02-27T00:00:00Z|Le Mans|Paris FC|not_started||
-2027-02-27T00:00:00Z|Brest|Monaco|not_started||
-2027-02-27T00:00:00Z|Auxerre|Lille|not_started||
 2027-02-27T00:00:00Z|Strasbourg|Le Havre|not_started||
-2027-02-27T00:00:00Z|Marseille|Rennes|not_started||
+2027-02-27T00:00:00Z|Brest|Monaco|not_started||
 2027-02-28T19:45:00Z|Paris Saint-Germain|Lens|not_started||
-2027-03-06T00:00:00Z|Lens|Strasbourg|not_started||
+2027-03-06T00:00:00Z|Monaco|Lyon|not_started||
 2027-03-06T00:00:00Z|Angers|Auxerre|not_started||
 2027-03-06T00:00:00Z|Lille|Marseille|not_started||
 2027-03-06T00:00:00Z|Le Havre|Nice|not_started||
-2027-03-06T00:00:00Z|Troyes|Lorient|not_started||
 2027-03-06T00:00:00Z|Toulouse|Le Mans|not_started||
 2027-03-06T00:00:00Z|Paris Saint-Germain|Rennes|not_started||
+2027-03-06T00:00:00Z|Lens|Strasbourg|not_started||
+2027-03-06T00:00:00Z|Troyes|Lorient|not_started||
 2027-03-06T00:00:00Z|Paris FC|Brest|not_started||
-2027-03-06T00:00:00Z|Monaco|Lyon|not_started||
+2027-03-13T00:00:00Z|Marseille|Monaco|not_started||
+2027-03-13T00:00:00Z|Le Mans|Rennes|not_started||
+2027-03-13T00:00:00Z|Brest|Lille|not_started||
+2027-03-13T00:00:00Z|Le Havre|Lens|not_started||
+2027-03-13T00:00:00Z|Auxerre|Paris Saint-Germain|not_started||
 2027-03-13T00:00:00Z|Strasbourg|Angers|not_started||
 2027-03-13T00:00:00Z|Paris FC|Lorient|not_started||
 2027-03-13T00:00:00Z|Nice|Toulouse|not_started||
-2027-03-13T00:00:00Z|Marseille|Monaco|not_started||
 2027-03-13T00:00:00Z|Lyon|Troyes|not_started||
-2027-03-13T00:00:00Z|Le Mans|Rennes|not_started||
-2027-03-13T00:00:00Z|Brest|Lille|not_started||
-2027-03-13T00:00:00Z|Auxerre|Paris Saint-Germain|not_started||
-2027-03-13T00:00:00Z|Le Havre|Lens|not_started||
-2027-03-20T00:00:00Z|Angers|Le Mans|not_started||
-2027-03-20T00:00:00Z|Lens|Lille|not_started||
 2027-03-20T00:00:00Z|Paris Saint-Germain|Strasbourg|not_started||
-2027-03-20T00:00:00Z|Lorient|Nice|not_started||
-2027-03-20T00:00:00Z|Monaco|Le Havre|not_started||
 2027-03-20T00:00:00Z|Troyes|Auxerre|not_started||
 2027-03-20T00:00:00Z|Toulouse|Brest|not_started||
 2027-03-20T00:00:00Z|Rennes|Paris FC|not_started||
+2027-03-20T00:00:00Z|Monaco|Le Havre|not_started||
+2027-03-20T00:00:00Z|Lorient|Nice|not_started||
+2027-03-20T00:00:00Z|Lens|Lille|not_started||
+2027-03-20T00:00:00Z|Angers|Le Mans|not_started||
 2027-03-21T19:45:00Z|Marseille|Lyon|not_started||
 2027-04-03T00:00:00Z|Nice|Lyon|not_started||
+2027-04-03T00:00:00Z|Lille|Rennes|not_started||
+2027-04-03T00:00:00Z|Strasbourg|Toulouse|not_started||
 2027-04-03T00:00:00Z|Angers|Monaco|not_started||
+2027-04-03T00:00:00Z|Le Mans|Marseille|not_started||
+2027-04-03T00:00:00Z|Auxerre|Lens|not_started||
+2027-04-03T00:00:00Z|Paris FC|Paris Saint-Germain|not_started||
 2027-04-03T00:00:00Z|Brest|Lorient|not_started||
 2027-04-03T00:00:00Z|Le Havre|Troyes|not_started||
-2027-04-03T00:00:00Z|Strasbourg|Toulouse|not_started||
-2027-04-03T00:00:00Z|Paris FC|Paris Saint-Germain|not_started||
-2027-04-03T00:00:00Z|Auxerre|Lens|not_started||
-2027-04-03T00:00:00Z|Le Mans|Marseille|not_started||
-2027-04-03T00:00:00Z|Lille|Rennes|not_started||
-2027-04-10T00:00:00Z|Le Mans|Auxerre|not_started||
 2027-04-10T00:00:00Z|Marseille|Brest|not_started||
-2027-04-10T00:00:00Z|Lille|Toulouse|not_started||
-2027-04-10T00:00:00Z|Paris Saint-Germain|Le Havre|not_started||
-2027-04-10T00:00:00Z|Nice|Paris FC|not_started||
+2027-04-10T00:00:00Z|Le Mans|Auxerre|not_started||
 2027-04-10T00:00:00Z|Troyes|Angers|not_started||
-2027-04-10T00:00:00Z|Monaco|Rennes|not_started||
-2027-04-10T00:00:00Z|Lorient|Lens|not_started||
+2027-04-10T00:00:00Z|Nice|Paris FC|not_started||
 2027-04-10T00:00:00Z|Lyon|Strasbourg|not_started||
+2027-04-10T00:00:00Z|Lorient|Lens|not_started||
+2027-04-10T00:00:00Z|Monaco|Rennes|not_started||
+2027-04-10T00:00:00Z|Paris Saint-Germain|Le Havre|not_started||
+2027-04-10T00:00:00Z|Lille|Toulouse|not_started||
 2027-04-17T00:00:00Z|Brest|Le Mans|not_started||
 2027-04-17T00:00:00Z|Lens|Nice|not_started||
 2027-04-17T00:00:00Z|Angers|Lyon|not_started||
@@ -253,22 +253,22 @@
 2027-04-17T00:00:00Z|Auxerre|Lorient|not_started||
 2027-04-24T00:00:00Z|Le Mans|Le Havre|not_started||
 2027-04-24T00:00:00Z|Troyes|Toulouse|not_started||
+2027-04-24T00:00:00Z|Paris FC|Lens|not_started||
 2027-04-24T00:00:00Z|Strasbourg|Rennes|not_started||
 2027-04-24T00:00:00Z|Nice|Angers|not_started||
 2027-04-24T00:00:00Z|Marseille|Auxerre|not_started||
 2027-04-24T00:00:00Z|Lyon|Brest|not_started||
 2027-04-24T00:00:00Z|Lorient|Paris Saint-Germain|not_started||
-2027-04-24T00:00:00Z|Paris FC|Lens|not_started||
 2027-04-24T00:00:00Z|Lille|Monaco|not_started||
-2027-05-01T00:00:00Z|Rennes|Nice|not_started||
+2027-05-01T00:00:00Z|Strasbourg|Lille|not_started||
 2027-05-01T00:00:00Z|Lens|Le Mans|not_started||
 2027-05-01T00:00:00Z|Monaco|Lorient|not_started||
-2027-05-01T00:00:00Z|Paris Saint-Germain|Angers|not_started||
+2027-05-01T00:00:00Z|Rennes|Nice|not_started||
 2027-05-01T00:00:00Z|Auxerre|Lyon|not_started||
+2027-05-01T00:00:00Z|Paris Saint-Germain|Angers|not_started||
 2027-05-01T00:00:00Z|Le Havre|Paris FC|not_started||
 2027-05-01T00:00:00Z|Troyes|Brest|not_started||
 2027-05-01T00:00:00Z|Toulouse|Marseille|not_started||
-2027-05-01T00:00:00Z|Strasbourg|Lille|not_started||
 2027-05-08T00:00:00Z|Le Mans|Troyes|not_started||
 2027-05-08T00:00:00Z|Nice|Marseille|not_started||
 2027-05-08T00:00:00Z|Paris FC|Lille|not_started||
@@ -278,30 +278,30 @@
 2027-05-08T00:00:00Z|Lens|Monaco|not_started||
 2027-05-08T00:00:00Z|Angers|Toulouse|not_started||
 2027-05-09T18:45:00Z|Lyon|Paris Saint-Germain|not_started||
-2027-05-16T00:00:00Z|Brest|Le Havre|not_started||
-2027-05-16T00:00:00Z|Strasbourg|Troyes|not_started||
 2027-05-16T00:00:00Z|Lille|Angers|not_started||
-2027-05-16T00:00:00Z|Auxerre|Rennes|not_started||
-2027-05-16T00:00:00Z|Toulouse|Lorient|not_started||
 2027-05-16T00:00:00Z|Lyon|Le Mans|not_started||
 2027-05-16T00:00:00Z|Marseille|Lens|not_started||
 2027-05-16T00:00:00Z|Monaco|Paris FC|not_started||
+2027-05-16T00:00:00Z|Auxerre|Rennes|not_started||
+2027-05-16T00:00:00Z|Brest|Le Havre|not_started||
 2027-05-16T00:00:00Z|Paris Saint-Germain|Nice|not_started||
+2027-05-16T00:00:00Z|Toulouse|Lorient|not_started||
+2027-05-16T00:00:00Z|Strasbourg|Troyes|not_started||
+2027-05-22T00:00:00Z|Le Havre|Lille|not_started||
+2027-05-22T00:00:00Z|Paris FC|Marseille|not_started||
+2027-05-22T00:00:00Z|Le Mans|Strasbourg|not_started||
+2027-05-22T00:00:00Z|Toulouse|Auxerre|not_started||
 2027-05-22T00:00:00Z|Lens|Rennes|not_started||
 2027-05-22T00:00:00Z|Nice|Monaco|not_started||
 2027-05-22T00:00:00Z|Lorient|Lyon|not_started||
-2027-05-22T00:00:00Z|Angers|Brest|not_started||
-2027-05-22T00:00:00Z|Le Havre|Lille|not_started||
-2027-05-22T00:00:00Z|Le Mans|Strasbourg|not_started||
 2027-05-22T00:00:00Z|Troyes|Paris Saint-Germain|not_started||
-2027-05-22T00:00:00Z|Toulouse|Auxerre|not_started||
-2027-05-22T00:00:00Z|Paris FC|Marseille|not_started||
-2027-05-29T00:00:00Z|Lille|Le Mans|not_started||
+2027-05-22T00:00:00Z|Angers|Brest|not_started||
+2027-05-29T00:00:00Z|Lyon|Paris FC|not_started||
+2027-05-29T00:00:00Z|Paris Saint-Germain|Toulouse|not_started||
 2027-05-29T00:00:00Z|Rennes|Angers|not_started||
+2027-05-29T00:00:00Z|Auxerre|Le Havre|not_started||
+2027-05-29T00:00:00Z|Lille|Le Mans|not_started||
+2027-05-29T00:00:00Z|Brest|Lens|not_started||
 2027-05-29T00:00:00Z|Strasbourg|Nice|not_started||
 2027-05-29T00:00:00Z|Monaco|Troyes|not_started||
 2027-05-29T00:00:00Z|Marseille|Lorient|not_started||
-2027-05-29T00:00:00Z|Lyon|Paris FC|not_started||
-2027-05-29T00:00:00Z|Paris Saint-Germain|Toulouse|not_started||
-2027-05-29T00:00:00Z|Auxerre|Le Havre|not_started||
-2027-05-29T00:00:00Z|Brest|Lens|not_started||

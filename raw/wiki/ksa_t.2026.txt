@@ -1,33 +1,33 @@
-<!--2027-01-01T02:05:13Z-->
+<!--2027-01-02T08:40:39Z-->
 <noinclude>{{main|2026–27 Saudi Pro League}}</noinclude>
 <onlyinclude>{{#invoke:Sports table|main|style=WDL|param1_valid=y
 |class_rules=
 |source=[https://www.spl.com.sa/en/table?compSeason=867 Saudi Pro League]
 
 <!--Update team positions below (check tiebreakers)-->
-|team_order= HIL, NAS, QAD, AHL, ITT, ETT, SHA, NEO, KHO, DIR, HAZ, KHA, FAY, FAI, RDH, TAW, FAT, ABH
+|team_order= HIL, NAS, QAD, AHL, ITT, ETT, SHA, NEO, KHO, DIR, HAZ, KHA, FAY, FAI, TAW, RDH, FAT, ABH
 
 <!--Update team results below (including date)-->
-|update=31 December 2026
+|update=1 January 2027
 
-|win_ABH=0 |draw_ABH=5 |loss_ABH=11 |gf_ABH=9 |ga_ABH=24 |status_ABH=
-|win_AHL=11|draw_AHL=1 |loss_AHL=4 |gf_AHL=40 |ga_AHL=24 |status_AHL=
+|win_ABH=1 |draw_ABH=5 |loss_ABH=11 |gf_ABH=11 |ga_ABH=24 |status_ABH=
+|win_AHL=11|draw_AHL=2 |loss_AHL=4 |gf_AHL=42 |ga_AHL=26 |status_AHL=
 |win_DIR=5 |draw_DIR=5 |loss_DIR=6 |gf_DIR=18 |ga_DIR=20 |status_DIR=
 |win_ETT=7 |draw_ETT=4 |loss_ETT=6 |gf_ETT=24 |ga_ETT=26 |status_ETT=
 |win_FAI=3 |draw_FAI=5 |loss_FAI=8 |gf_FAI=19 |ga_FAI=31 |status_FAI=
-|win_FAT=2 |draw_FAT=3 |loss_FAT=11 |gf_FAT=14 |ga_FAT=32 |status_FAT=
+|win_FAT=2 |draw_FAT=3 |loss_FAT=12 |gf_FAT=14 |ga_FAT=34 |status_FAT=
 |win_FAY=3 |draw_FAY=6 |loss_FAY=8 |gf_FAY=23 |ga_FAY=30 |status_FAY=
 |win_HAZ=4 |draw_HAZ=4 |loss_HAZ=9 |gf_HAZ=25 |ga_HAZ=32 |status_HAZ=
-|win_HIL=14|draw_HIL=1 |loss_HIL=1 |gf_HIL=45 |ga_HIL=12 |status_HIL=
+|win_HIL=15|draw_HIL=1 |loss_HIL=1 |gf_HIL=46 |ga_HIL=12 |status_HIL=
 |win_ITT=9 |draw_ITT=7 |loss_ITT=1 |gf_ITT=33 |ga_ITT=20 |status_ITT=
 |win_KHA=3 |draw_KHA=7 |loss_KHA=6 |gf_KHA=19 |ga_KHA=31 |status_KHA=
 |win_KHO=6 |draw_KHO=5 |loss_KHO=6 |gf_KHO=28 |ga_KHO=35 |status_KHO=
-|win_NAS=13|draw_NAS=1 |loss_NAS=2 |gf_NAS=37 |ga_NAS=17 |status_NAS=
+|win_NAS=13|draw_NAS=1 |loss_NAS=3 |gf_NAS=37 |ga_NAS=18 |status_NAS=
 |win_QAD=12|draw_QAD=1 |loss_QAD=3 |gf_QAD=42 |ga_QAD=15 |status_QAD=
 |win_RDH=3 |draw_RDH=4 |loss_RDH=9 |gf_RDH=13 |ga_RDH=38 |status_RDH=
 |win_SHA=6 |draw_SHA=6 |loss_SHA=4 |gf_SHA=31 |ga_SHA=23 |status_SHA=
 |win_TAW=2 |draw_TAW=7 |loss_TAW=8 |gf_TAW=13 |ga_TAW=26 |status_TAW=
-|win_NEO=7 |draw_NEO=2 |loss_NEO=7 |gf_NEO=21 |ga_NEO=18 |status_NEO=
+|win_NEO=7 |draw_NEO=3 |loss_NEO=7 |gf_NEO=23 |ga_NEO=20 |status_NEO=
 
 <!--Team definitions-->
 

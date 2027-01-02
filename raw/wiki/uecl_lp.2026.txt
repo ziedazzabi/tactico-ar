@@ -1,4 +1,4 @@
-<!--2026-12-23T03:05:47Z-->
+<!--2027-01-02T04:39:04Z-->
 {{Short description|International football club competition in Europe}}
 {{EngvarB|date=August 2026}}
 {{Use dmy dates|date=August 2026}}
@@ -808,7 +808,7 @@ Times are [[Central European Time|CET]] or [[Central European Summer Time|CEST]]
 |goals2     =
 *[[Timi Max Elšnik|Elšnik]] {{goal|32}} 
 *[[Rade Krunić|Krunić]] {{goal|67}} 
-|stadium    = {{ill|AIL Arena|it||nl}}, [[Lugano]]
+|stadium    = [[AIL Arena]], [[Lugano]]
 |attendance = 7,898<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050315_FR.pdf |title=Full Time Summary Matchday 1 – Lugano v Red Star Belgrade |work=[[UEFA]] |publisher=Union of European Football Associations |date=15 October 2026 |access-date=15 October 2026}}</ref>
 |referee    = [[Florian Badstübner]] ([[German Football Association|Germany]])
 |report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2050315/ |title=Lugano vs. Crvena Zvezda |publisher=UEFA |access-date=15 October 2026}}</ref>
@@ -1586,7 +1586,7 @@ Times are [[Central European Time|CET]] or [[Central European Summer Time|CEST]]
 *[[Ezgjan Alioski|Alioski]] {{goal|24}}
 *[[Daniel Dos Santos (footballer)|Dos Santos]] {{goal|32}}
 |goals2     =
-|stadium    = {{ill|AIL Arena|it||nl}}, [[Lugano]]
+|stadium    = [[AIL Arena]], [[Lugano]]
 |attendance = 5,429<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050351_FR.pdf |title=Full Time Summary Matchday 3 – Lugano v Kauno Žalgiris |work=[[UEFA]] |publisher=Union of European Football Associations |date=5 November 2026 |access-date=5 November 2026}}</ref>
 |referee    = [[Yigal Frid]] ([[Israel Football Association|Israel]])
 |report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2050351/ |title=Lugano vs. Kauno Žalgiris |publisher=UEFA |access-date=5 November 2026}}</ref>
@@ -2357,7 +2357,7 @@ Times are [[Central European Time|CET]] or [[Central European Summer Time|CEST]]
 *[[Antonios Papadopoulos (footballer)|Papadopoulos]] {{goal|23}}
 *[[Leo Kokubo|Kokubo]] {{goal|28|o.g.}}
 |goals2     =
-|stadium    = {{ill|AIL Arena|it||nl}}, [[Lugano]]
+|stadium    = [[AIL Arena]], [[Lugano]]
 |attendance = 5,932<ref>{{cite web |url=https://www.uefa.com/newsfiles/uefaeuropaconferenceleague/2027/2050408_FR.pdf |title=Full Time Summary Matchday 6 – Lugano v Sint-Truiden |work=[[UEFA]] |publisher=Union of European Football Associations |date=17 December 2026 |access-date=18 December 2026}}</ref>
 |referee    = [[Vasilios Fotias]] ([[Hellenic Football Federation|Greece]])
 |report     = Report<ref>{{cite web |url=https://www.uefa.com/uefaconferenceleague/match/2050408/ |title=Lugano vs. Sint-Truidense |publisher=UEFA |access-date=17 December 2026}}</ref>

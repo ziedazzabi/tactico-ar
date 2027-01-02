@@ -1,4 +1,4 @@
-<!--2026-12-29T19:00:45Z-->
+<!--2027-01-02T01:42:04Z-->
 {{Use dmy dates|date=March 2025}}
 {{Infobox football league season
 |name                       = [[Bundesliga]]
@@ -20,8 +20,8 @@
 |highest_scoring            = Paderborn 8–1 Schalke
 |longest_winning_run        = 6 games<br>[[Bayer 04 Leverkusen|Leverkusen]]
 |longest_unbeaten_run       = 12 games<br>Munich
-|longest_winless_run        = 9 games<br>Schalke
-|longest_losing_run         = 6 games<br>[[Borussia Mönchengladbach|Mönchengladbach]]
+|longest_winless_run        = 9 games<br>Berlin<br>Schalke
+|longest_losing_run         = 6 games<br>Berlin<br>[[Borussia Mönchengladbach|Mönchengladbach]]
 |highest_attendance         = 81,365<br>[[Borussia Dortmund|Dortmund]] v Hamburg
 |lowest_attendance          = {{Nowrap|9,307<br>[[SV Elversberg|Elversberg]] v Leverkusen}}
 |calculated_attendance      = 5355512

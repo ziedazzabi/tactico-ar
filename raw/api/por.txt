@@ -1,4 +1,4 @@
-# 2026/2027 2027-01-01T21:44:46.216Z
+# 2026/2027 2027-01-02T10:39:23.693Z
 2026-08-07T19:15:00Z|Estoril|Famalicão|finished|1|1
 2026-08-08T14:30:00Z|Marítimo|Casa Pia AC|finished|1|0
 2026-08-08T17:00:00Z|Vitória de Guimarães|Arouca|finished|0|1
@@ -269,7 +269,7 @@
 2027-04-18T16:00:00Z|Académico Viseu|Famalicão|not_started||
 2027-04-18T16:00:00Z|Benfica|Nacional|not_started||
 2027-04-18T16:00:00Z|FC Porto|Santa Clara|not_started||
-2027-04-25T16:00:00Z|Braga|Benfica|not_started||
+2027-04-25T16:00:00Z|Estrela da Amadora|FC Porto|not_started||
 2027-04-25T16:00:00Z|Arouca|Académico Viseu|not_started||
 2027-04-25T16:00:00Z|Alverca|Vitória de Guimarães|not_started||
 2027-04-25T16:00:00Z|Santa Clara|Estoril|not_started||
@@ -277,7 +277,7 @@
 2027-04-25T16:00:00Z|Rio Ave|Marítimo|not_started||
 2027-04-25T16:00:00Z|Nacional|Casa Pia AC|not_started||
 2027-04-25T16:00:00Z|Famalicão|Moreirense|not_started||
-2027-04-25T16:00:00Z|Estrela da Amadora|FC Porto|not_started||
+2027-04-25T16:00:00Z|Braga|Benfica|not_started||
 2027-05-02T16:00:00Z|Marítimo|Estrela da Amadora|not_started||
 2027-05-02T16:00:00Z|Gil Vicente|Alverca|not_started||
 2027-05-02T16:00:00Z|Casa Pia AC|Arouca|not_started||
